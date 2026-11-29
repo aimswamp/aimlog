@@ -115423,7 +115423,7 @@
         "score": 9,
         "body_en": "6 years is kinda ass for a mouse. My old Logi G5 made it like 20 years, and then I sold it on ebay since it was still kicking.\n\nIronically, some of the newer mice these days are designed to be $150+ and disposable.",
         "depth": 0,
-        "body_ja": "マウスにとって6年はちょっとクソだな。俺の古いLogicoolのG5は20年くらいもって、まだ動いたからeBayで売ったよ。\n皮肉なことに、最近の新しいマウスのいくつかは150ドル以上もするのに使い捨てするように設計されている。"
+        "body_ja": "マウスにとって6年ってのは微妙だな。俺の古いLogicool G5なんて20年近く持って、まだ動いてたからeBayで売ったくらいだぞ。皮肉なことに、最近の新しいマウスは150ドル以上もするのに使い捨て前提で設計されてたりするからな。"
       },
       {
         "id": "19t9hh4kt5izp",
@@ -115434,7 +115434,7 @@
         "score": 6,
         "body_en": "20 years for a mouse is crazy",
         "depth": 1,
-        "body_ja": "マウスで20年はやばいな"
+        "body_ja": "マウスが20年持つってマジでやばいな"
       },
       {
         "id": "19t9hwyu8e7a8",
@@ -115445,7 +115445,7 @@
         "score": 1,
         "body_en": "Maybe for a viper v3 pro",
         "depth": 2,
-        "body_ja": "Razer Viper V3 Proならそうかもしれないな"
+        "body_ja": "Viper V3 Proとかの話かもね"
       },
       {
         "id": "19t9i7phjtysj",
@@ -115456,7 +115456,7 @@
         "score": 4,
         "body_en": "Yeah there's no way any current mice can last that long",
         "depth": 3,
-        "body_ja": "ああ、今のマウスがそんなに長くもつわけがないよ"
+        "body_ja": "ああ、現在のマウスがそんなに長持ちするわけないよな"
       },
       {
         "id": "19t9f0ylumj4z",
@@ -115478,27 +115478,33 @@
         "score": 5,
         "body_en": "Young kid in 2020??? I'm getting old...",
         "depth": 0,
-        "body_ja": "2020年の若者??? 俺も年をとったもんだ…"
+        "body_ja": "2020年に若い子供だった？？俺も年をとるわけだ…"
       }
     ],
     "title_ja": "ゲーミングマウスの寿命議論：昔の旧機種と現代の150ドル超え軽量マウスの耐久性比較",
     "hook_ja": "過去のゲーミングマウスと現代の高性能マウスにおける耐久性の違いについてコミュニティ内で意見が交わされました。旧世代のタフな設計と、軽量化・高価格化が進んだ現代マウスの寿命に関するリアルな反応が寄せられています。",
-    "op_post_ja": "",
+    "op_post_ja": "（本文なし）",
     "consensus_points": [
-      "昔のLogicool製マウスなどは20年近く動作し続けた個体もあるほど耐久性が高かった",
-      "最近の150ドルを超えるような最新のゲーミングマウスは、以前の製品に比べて使い捨てのように設計されていると感じるユーザーが多い",
-      "現代のハイエンドマウスが長年生き残ることは構造上ほぼ不可能であるという意見で一致している"
+      "昔のモデル（Logicool G5など）は20年近く動作し続けるほどの圧倒的な耐久性を持っていた",
+      "現代の150ドルを超えるようなフラッグシップマウスは、長期耐久性よりも軽量化や性能を優先して使い捨てのように作られているという意見がある",
+      "ビルドクオリティやパーツ構成の変化により、現代のマウスが20年も維持するのは難しいと考えられている"
     ],
-    "detailed_analysis_ja": "【1. ゲーミングマウスの耐久性の変化】\n昔のオフィス向けや初期のゲーミングマウスは、重量を犠牲にしてでも堅牢なプラスチックやシンプルなスイッチ構造を採用していたため、10年〜20年近く稼働し続けることが珍しくありませんでした。一方で、近年の150ドルを超えるような軽量なハイエンドモデルは、極限まで重量を削ぎ落とし、最新のセンサーや基盤を詰め込んでいるため、物理的な耐久性よりもパフォーマンスが重視されています。\n\n【2. 軽量化とコストパフォーマンスのトレードオフ】\n現代の競技シーンにおいて、マウスの軽量化はエイムの精度や疲労軽減に直結する絶対的な正義となっています。しかし、その代償としてバッテリーの劣化、エンコーダーの故障、スイッチのチャタリングなど、数年単位での買い替えを前提とした設計にならざるを得ない側面があり、コミュニティでは懐古的な意見と現代の性能を天秤にかける議論が絶えません。",
+    "detailed_analysis_ja": "ゲーミングマウスの進化に伴い、製品の「寿命」や「耐久性」に対するコミュニティの見解は大きく変化しています。\n\n【1. オールドスクール製品の耐久性とその背景】\nかつて製造されていたLogicool G5などのクラシックなマウスは、非常に強固なシェルと余裕を持った内部構造で作られていました。当時（2000年代半ば）のマウスは超軽量化を競っておらず、肉厚なプラスチックシェルと堅牢なスイッチが採用されていたため、10年〜20年にわたって動作し続けるケースもしばしば見られました。\n\n【2. 現代のフラッグシップマウスが持つ耐久性の問題】\n一方で、現代のトップエンドモデル（Razer Viper V3 Proなど）は、徹底した軽量化（60g以下）や高リフレッシュレート技術（8KHzpolling）を追求しています。肉薄化されたシェル構造や極小化された基板は、長期間のハードな使用における機械的疲労を受けやすく、「150ドル以上する高級マウスが数年でガタが来る」という現状に対して不満を抱くユーザーも存在します。使い捨て前提の設計（ disposable design ）という指摘は、近年のゲーミングデバイス業界における共通の議論となっています。",
     "devices": [
+      {
+        "name": "Logicool G5",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "20年近く動作し続けた非常に頑丈なクラシックマウスとして言及されています。"
+      },
       {
         "name": "Razer Viper V3 Pro",
         "category": "mouse",
         "sentiment": "neutral",
-        "comment_ja": "現代のハイエンドな軽量ゲーミングマウスの代表例として言及されている。"
+        "comment_ja": "現代の代表的なハイエンドモデル例として挙げられていますが、昔のような長期の耐久性は期待できないと評されています。"
       }
     ],
-    "x_main_post": "昔のマウスは20年使えたのに最近の高価格マウスは使い捨て？現代のゲーミングマウスの耐久性と寿命に関する海外の議論まとめ。",
+    "x_main_post": "マウスの寿命は6年じゃ短い？昔のLogicool G5が20年動いたという報告に対し、海外猛者からは「今の150ドル超の高級マウスは使い捨て前提の構造」との指摘が。\n超軽量化と引き換えに現代マウスの耐久性が低下している点について熱い議論が交わされています！",
     "x_reply_post": "スレッド全文＆登場デバイス一覧はこちら\n{{ARTICLE_URL}}",
     "short_script": [
       {
@@ -115551,7 +115557,7 @@
         "flair": "17x10/Claw/OP1 8k PF",
         "is_op": false,
         "score": 9,
-        "text": "マウスにとって6年はちょっとクソだな。俺の古いLogicoolのG5は20年くらいもって、まだ動いたからeBayで売ったよ。\n皮肉なことに、最近の新しいマウスのいくつかは150ドル以上もするのに使い捨てするように設計されている。"
+        "text": "マウスにとって6年ってのは微妙だな。俺の古いLogicool G5なんて20年近く持って、まだ動いてたからeBayで売ったくらいだぞ。皮肉なことに、最近の新しいマウスは150ドル以上もするのに使い捨て前提で設計されてたりするからな。"
       },
       {
         "id": "19t9hh4kt5izp",
@@ -115561,7 +115567,7 @@
         "flair": "ViperV3Pro/EC2-CW/XM2w/DAv3Pro/ViperV2Pro/G502x/GPX/MadG/X1Pro",
         "is_op": false,
         "score": 6,
-        "text": "マウスで20年はやばいな"
+        "text": "マウスが20年持つってマジでやばいな"
       },
       {
         "id": "19t9hwyu8e7a8",
@@ -115571,7 +115577,7 @@
         "flair": "Sword X",
         "is_op": false,
         "score": 1,
-        "text": "Razer Viper V3 Proならそうかもしれないな"
+        "text": "Viper V3 Proとかの話かもね"
       },
       {
         "id": "19t9i7phjtysj",
@@ -115581,7 +115587,7 @@
         "flair": "ViperV3Pro/EC2-CW/XM2w/DAv3Pro/ViperV2Pro/G502x/GPX/MadG/X1Pro",
         "is_op": false,
         "score": 4,
-        "text": "ああ、今のマウスがそんなに長くもつわけがないよ"
+        "text": "ああ、現在のマウスがそんなに長持ちするわけないよな"
       },
       {
         "id": "19t9f0ylumj4z",
@@ -115601,13 +115607,13 @@
         "flair": "",
         "is_op": false,
         "score": 5,
-        "text": "2020年の若者??? 俺も年をとったもんだ…"
+        "text": "2020年に若い子供だった？？俺も年をとるわけだ…"
       }
     ],
     "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1y6ip29.html",
-    "x_intent_url": "https://twitter.com/intent/tweet?text=%E6%98%94%E3%81%AE%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AF20%E5%B9%B4%E4%BD%BF%E3%81%88%E3%81%9F%E3%81%AE%E3%81%AB%E6%9C%80%E8%BF%91%E3%81%AE%E9%AB%98%E4%BE%A1%E6%A0%BC%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AF%E4%BD%BF%E3%81%84%E6%8D%A8%E3%81%A6%EF%BC%9F%E7%8F%BE%E4%BB%A3%E3%81%AE%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AE%E8%80%90%E4%B9%85%E6%80%A7%E3%81%A8%E5%AF%BF%E5%91%BD%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%B5%B7%E5%A4%96%E3%81%AE%E8%AD%B0%E8%AB%96%E3%81%BE%E3%81%A8%E3%82%81%E3%80%82%0A%0A%E8%A9%B3%E7%B4%B0%E3%83%BB%E7%99%BB%E5%A0%B4%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%BE%E3%81%A8%E3%82%81%F0%9F%91%87%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1y6ip29.html",
+    "x_intent_url": "https://twitter.com/intent/tweet?text=%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AE%E5%AF%BF%E5%91%BD%E3%81%AF6%E5%B9%B4%E3%81%98%E3%82%83%E7%9F%AD%E3%81%84%EF%BC%9F%E6%98%94%E3%81%AELogicool%20G5%E3%81%8C20%E5%B9%B4%E5%8B%95%E3%81%84%E3%81%9F%E3%81%A8%E3%81%84%E3%81%86%E5%A0%B1%E5%91%8A%E3%81%AB%E5%AF%BE%E3%81%97%E3%80%81%E6%B5%B7%E5%A4%96%E7%8C%9B%E8%80%85%E3%81%8B%E3%82%89%E3%81%AF%E3%80%8C%E4%BB%8A%E3%81%AE150%E3%83%89%E3%83%AB%E8%B6%85%E3%81%AE%E9%AB%98%E7%B4%9A%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AF%E4%BD%BF%E3%81%84%E6%8D%A8%E3%81%A6%E5%89%8D%E6%8F%90%E3%81%AE%E6%A7%8B%E9%80%A0%E3%80%8D%E3%81%A8%E3%81%AE%E6%8C%87%E6%91%98%E3%81%8C%E3%80%82%0A%E8%B6%85%E8%BB%BD%E9%87%8F%E5%8C%96%E3%81%A8%E5%BC%95%E3%81%8D%E6%8F%9B%E3%81%88%E3%81%AB%E7%8F%BE%E4%BB%A3%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AE%E8%80%90%E4%B9%85%E6%80%A7%E3%81%8C%E4%BD%8E%E4%B8%8B%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E7%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E7%86%B1%E3%81%84%E8%AD%B0%E8%AB%96%E3%81%8C%E4%BA%A4%E3%82%8F%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%EF%BC%81%0A%0A%E8%A9%B3%E7%B4%B0%E3%83%BB%E7%99%BB%E5%A0%B4%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%BE%E3%81%A8%E3%82%81%F0%9F%91%87%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1y6ip29.html",
     "created_at": "2026-11-28T03:49:55.152899+00:00"
   },
   {
@@ -117644,7 +117650,7 @@
         "score": 1,
         "body_en": "So factorial  20! = 2,432,902,008,176,640,000\n\nSo its one to two quintillion, four hundred thirty-two quadrillion, nine hundred two trillion, eight billion, one hundred seventy-six million, six hundred forty thousand and its pretty impressive  /s",
         "depth": 1,
-        "body_ja": "つまり階乗の 20! = 2,432,902,008,176,640,000 だから、243京2902兆81億7664万分の1ってことだね、かなりすごい確率だ /s"
+        "body_ja": "つまり階乗の 20! = 2,432,902,008,176,640,000 だから、243京2902兆81億7664万分の1ってことか。めちゃくちゃ凄いな /s"
       },
       {
         "id": "19tafne22cx4z",
@@ -117655,7 +117661,7 @@
         "score": 1,
         "body_en": "Honestly I was never good at math so I'm a little bit confused but yes, maybe... probably!",
         "depth": 2,
-        "body_ja": "正直、数学は昔から苦手だからちょっと混乱してるけど、うん、たぶん…おそらくそう！"
+        "body_ja": "正直、数学は全然得意じゃないからちょっと混乱してるけど、うん、たぶん…おそらくそう！"
       },
       {
         "id": "19t8r6av4gnuq",
@@ -117666,27 +117672,27 @@
         "score": 5,
         "body_en": "Sell it and you'll receive a real gold",
         "depth": 0,
-        "body_ja": "売れば本物の金（ゴールド）が手に入るぞ"
+        "body_ja": "それを売れば本物のゴールドが手に入るぞ"
       }
     ],
     "title_ja": "黄金の「X3 Superstrike」が当選！これってレアなの？海外の反応",
     "hook_ja": "海外掲示板r/MouseReviewにて、黄金カラーの「X3 Superstrike」が当選したユーザーの投稿が話題に。20分の1の確率という希少性や、数学ジョークを交えた祝福の声が集まっています。",
     "op_post_ja": "",
     "consensus_points": [
-      "当選確率は20分の1（5%）であり、十分にレアな限定品として祝福されている",
-      "「売れば本物の金（ゴールド）が手に入るぞ」と、その価値の高さを冗談交じりに評価する声がある",
-      "コメント欄では「20!」の表記を「20の階乗」と解釈する海外特有の数学ジョークで盛り上がっている"
+      "当選確率は20分の1（5%）であり、かなり希少な限定モデルである",
+      "驚きの声とともに、当選を祝福するコメントが寄せられている",
+      "希少性の高さから、売れば本物の金（ゴールド）になるのではという冗談も飛び出している"
     ],
-    "detailed_analysis_ja": "【1. スレッドの概要と当選確率】\n今回のスレッドは、スレ主が「黄金のX3 Superstrikeが当たったんだけど、これってレアなの？」と海外のマウスコミュニティ（r/MouseReview）に投稿したものです。これに対し、コメント欄では「20分の1（1 in 20!）の確率だよ！当選おめでとう」という具体的な情報とともに、祝福の声が寄せられています。ゲーミングデバイスの懸賞や限定カラーにおいて、20分の1という確率は十分に希少性が高く、コミュニティ内でも「マジかよ（Holy shit bro）」と驚かれるほどの引きの強さと言えます。\n\n【2. 海外特有の「階乗（!）」ジョーク】\nコメント欄で特に盛り上がっているのが、「1 in 20!」という表記に対する数学ジョークです。英語で「20!」と感嘆符（エクスクラメーションマーク）を付けて書かれたのを見て、別のユーザーが意図的に数学の「階乗（factorial）」として解釈し、「20! = 2,432,902,008,176,640,000（約243京）分の1だから、かなりすごい確率だね /s（皮肉・冗談）」と返しています。これに対して元のコメント主も「正直、数学は昔から苦手だからちょっと混乱してるけど、うん、たぶん…おそらくそう！」と乗っかっており、Redditらしいユーモアのあるやり取りが展開されています。\n\n【3. 限定デバイスの資産価値】\n最も多くの高評価（スコア5）を集めたコメントは、「売れば本物の金（ゴールド）が手に入るぞ」というものでした。限定カラーや非売品のゲーミングマウスは、コレクターズアイテムとして二次流通市場で高値がつくことが珍しくありません。実際に使用してFPSなどをプレイするのも良いですが、希少な限定モデルならではの価値をどう扱うか、という点でも注目を集めています。",
+    "detailed_analysis_ja": "【1. 黄金のX3 Superstrikeと希少性】\n今回のスレッドは、ゴールドカラーの限定マウス「X3 Superstrike」を手に入れたユーザーからの「これはレアなのか？」という問いかけから始まっています。コメント欄の指摘によれば、このモデルの当選確率（または生産比率）は「20分の1（1 in 20）」とのことです。確率にすると5%にあたり、通常の市販品とは異なる特別なカラーリングやキャンペーン景品として、コレクターズアイテム的な価値が高いことがうかがえます。\n\n【2. 「20!」をめぐる海外特有の数学ジョーク】\nコメント欄で盛り上がりを見せたのが、確率を伝えた「1 in 20!」という返信に対する数学ジョークです。英語圏のネットミームでは、数字の後ろに感嘆符（!）がついていると、それを数学の「階乗（factorial）」として解釈するお決まりのネタがあります。返信ユーザーは「20!（20の階乗）」を計算し、「243京2902兆81億7664万分の1」という天文学的な数字を挙げて「めちゃくちゃ凄いな」と皮肉（/s）を込めて返しています。これに対し、元のコメント主も「数学は苦手だから混乱してるけど、たぶんそう！」とノリ良く返答しており、海外コミュニティらしいユーモアが感じられます。\n\n【3. 限定デバイスの価値とコミュニティの反応】\nゲーミングマウス界隈では、限定カラーやプロ選手仕様の特別モデルが登場するたびに大きな注目を集めます。今回のスレッドでも「マジかよ（Holy shit bro）」といった率直な驚きの声や、「売れば本物のゴールドが手に入るぞ」といった、その希少性とプレミア価値を称えるコメントが最も高い評価（スコア5）を集めました。性能面だけでなく、所有欲を満たす限定デバイスの魅力が共有されたスレッドと言えます。",
     "devices": [
       {
-        "name": "X3 Superstrike（ゴールデン限定版）",
+        "name": "X3 Superstrike",
         "category": "mouse",
         "sentiment": "positive",
-        "comment_ja": "20分の1の確率で手に入る希少な限定カラーとして祝福されており、売れば本物の金が手に入るほどの価値があると冗談交じりに評価されている。"
+        "comment_ja": "20分の1の確率で手に入るゴールドカラーの限定モデルとして言及され、その希少性から「売れば本物の金になる」と高く評価されています。"
       }
     ],
-    "x_main_post": "黄金の「X3 Superstrike」が当選した海外ユーザーの投稿が話題に！\n・当選確率は20分の1の激レア仕様\n・「売れば本物の金が手に入るぞ」と羨望の声\n・コメント欄では「20!」を階乗と解釈する数学ジョークも勃発",
+    "x_main_post": "黄金の限定マウス『X3 Superstrike』が当選した海外勢、レア度を質問した結果…\n\n・20分の1（5%）の確率でかなり希少\n・「20!」を階乗で計算する数学ジョークが勃発\n・「売れば本物のゴールドが手に入る」と話題に",
     "x_reply_post": "スレッド全文＆登場デバイス一覧はこちら\n{{ARTICLE_URL}}",
     "short_script": [
       {
@@ -117759,7 +117765,7 @@
         "flair": "",
         "is_op": false,
         "score": 1,
-        "text": "つまり階乗の 20! = 2,432,902,008,176,640,000 だから、243京2902兆81億7664万分の1ってことだね、かなりすごい確率だ /s"
+        "text": "つまり階乗の 20! = 2,432,902,008,176,640,000 だから、243京2902兆81億7664万分の1ってことか。めちゃくちゃ凄いな /s"
       },
       {
         "id": "19tafne22cx4z",
@@ -117769,7 +117775,7 @@
         "flair": "",
         "is_op": false,
         "score": 1,
-        "text": "正直、数学は昔から苦手だからちょっと混乱してるけど、うん、たぶん…おそらくそう！"
+        "text": "正直、数学は全然得意じゃないからちょっと混乱してるけど、うん、たぶん…おそらくそう！"
       },
       {
         "id": "19t8r6av4gnuq",
@@ -117779,13 +117785,13 @@
         "flair": "Razer Viper Mini V4 Wired 8khz pls",
         "is_op": false,
         "score": 5,
-        "text": "売れば本物の金（ゴールド）が手に入るぞ"
+        "text": "それを売れば本物のゴールドが手に入るぞ"
       }
     ],
     "status": "draft",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1y66d01.html",
-    "x_intent_url": "https://twitter.com/intent/tweet?text=%E9%BB%84%E9%87%91%E3%81%AE%E3%80%8CX3%20Superstrike%E3%80%8D%E3%81%8C%E5%BD%93%E9%81%B8%E3%81%97%E3%81%9F%E6%B5%B7%E5%A4%96%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%81%AE%E6%8A%95%E7%A8%BF%E3%81%8C%E8%A9%B1%E9%A1%8C%E3%81%AB%EF%BC%81%0A%E3%83%BB%E5%BD%93%E9%81%B8%E7%A2%BA%E7%8E%87%E3%81%AF20%E5%88%86%E3%81%AE1%E3%81%AE%E6%BF%80%E3%83%AC%E3%82%A2%E4%BB%95%E6%A7%98%0A%E3%83%BB%E3%80%8C%E5%A3%B2%E3%82%8C%E3%81%B0%E6%9C%AC%E7%89%A9%E3%81%AE%E9%87%91%E3%81%8C%E6%89%8B%E3%81%AB%E5%85%A5%E3%82%8B%E3%81%9E%E3%80%8D%E3%81%A8%E7%BE%A8%E6%9C%9B%E3%81%AE%E5%A3%B0%0A%E3%83%BB%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E6%AC%84%E3%81%A7%E3%81%AF%E3%80%8C20%21%E3%80%8D%E3%82%92%E9%9A%8E%E4%B9%97%E3%81%A8%E8%A7%A3%E9%87%88%E3%81%99%E3%82%8B%E6%95%B0%E5%AD%A6%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%AF%E3%82%82%E5%8B%83%E7%99%BA%0A%0A%E8%A9%B3%E7%B4%B0%E3%83%BB%E7%99%BB%E5%A0%B4%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%BE%E3%81%A8%E3%82%81%F0%9F%91%87%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1y66d01.html",
+    "x_intent_url": "https://twitter.com/intent/tweet?text=%E9%BB%84%E9%87%91%E3%81%AE%E9%99%90%E5%AE%9A%E3%83%9E%E3%82%A6%E3%82%B9%E3%80%8EX3%20Superstrike%E3%80%8F%E3%81%8C%E5%BD%93%E9%81%B8%E3%81%97%E3%81%9F%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%80%81%E3%83%AC%E3%82%A2%E5%BA%A6%E3%82%92%E8%B3%AA%E5%95%8F%E3%81%97%E3%81%9F%E7%B5%90%E6%9E%9C%E2%80%A6%0A%0A%E3%83%BB20%E5%88%86%E3%81%AE1%EF%BC%885%25%EF%BC%89%E3%81%AE%E7%A2%BA%E7%8E%87%E3%81%A7%E3%81%8B%E3%81%AA%E3%82%8A%E5%B8%8C%E5%B0%91%0A%E3%83%BB%E3%80%8C20%21%E3%80%8D%E3%82%92%E9%9A%8E%E4%B9%97%E3%81%A7%E8%A8%88%E7%AE%97%E3%81%99%E3%82%8B%E6%95%B0%E5%AD%A6%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%AF%E3%81%8C%E5%8B%83%E7%99%BA%0A%E3%83%BB%E3%80%8C%E5%A3%B2%E3%82%8C%E3%81%B0%E6%9C%AC%E7%89%A9%E3%81%AE%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%89%E3%81%8C%E6%89%8B%E3%81%AB%E5%85%A5%E3%82%8B%E3%80%8D%E3%81%A8%E8%A9%B1%E9%A1%8C%E3%81%AB%0A%0A%E8%A9%B3%E7%B4%B0%E3%83%BB%E7%99%BB%E5%A0%B4%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%BE%E3%81%A8%E3%82%81%F0%9F%91%87%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1y66d01.html",
     "created_at": "2026-11-28T17:21:33.269868+00:00"
   },
   {
@@ -118009,5 +118015,2057 @@
     "article_url": "https://aimswamp.github.io/aimlog/articles/1y6thkt.html",
     "x_intent_url": "https://twitter.com/intent/tweet?text=%E6%B5%B7%E5%A4%96Reddit%E3%81%A7%E3%80%8C%E4%BA%88%E7%AE%97%E7%B4%8467%E3%83%89%E3%83%AB%E3%83%BB%E6%B5%B7%E5%A4%96%E7%99%BA%E9%80%81%E5%AF%BE%E5%BF%9C%E3%81%AE%E5%88%9D%E3%83%8F%E3%82%A4%E3%82%A8%E3%83%B3%E3%83%89%E3%83%9E%E3%82%A6%E3%82%B9%E3%83%91%E3%83%83%E3%83%89%E3%80%8D%E3%81%8C%E8%A9%B1%E9%A1%8C%E3%81%AB%EF%BC%81%0A%0A%E3%83%BBARTISAN%E3%82%84%E3%82%AC%E3%83%A9%E3%82%B9%E3%83%91%E3%83%83%E3%83%89%E7%B5%8C%E9%A8%93%E8%80%85%E3%81%8C%E3%80%8CPD%2B%20151%E3%80%8D%E3%82%92%E3%83%80%E3%83%B3%E3%83%88%E3%83%84%E3%81%A7%E6%8E%A8%E5%A5%A8%0A%E3%83%BB%E3%82%A2%E3%83%BC%E3%83%A0%E3%82%AB%E3%83%90%E3%83%BC%E3%81%AA%E3%81%97%E3%81%A7%E3%82%82%E5%95%8F%E9%A1%8C%E3%81%AA%E3%81%8F%E4%BD%BF%E3%81%88%E3%82%8B%E3%81%A8%E9%AB%98%E8%A9%95%E4%BE%A1%0A%E3%83%BBElite5%20Noctis%E3%82%82%E6%8C%99%E3%81%8C%E3%82%8B%E3%81%8C%E6%94%AF%E6%8C%81%E3%81%AF%E4%BD%8E%E8%AA%BF%0A%0A%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%AE%E3%83%AA%E3%82%A2%E3%83%AB%E3%81%AA%E8%A9%95%E4%BE%A1%E3%82%92%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%F0%9F%91%87%0A%0A%E8%A9%B3%E7%B4%B0%E3%83%BB%E7%99%BB%E5%A0%B4%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%BE%E3%81%A8%E3%82%81%F0%9F%91%87%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1y6thkt.html",
     "created_at": "2026-11-28T17:21:44.084601+00:00"
+  },
+  {
+    "id": "1y77hya",
+    "subreddit": "FPSAimTrainer",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "How much time should you really be putting into aim training everyday?",
+    "selftext_en": "I mean this question in a sense of lets say you wanna improve on dynamic clicking. How many minutes a day should you work on it for it to be truly effective?",
+    "image_urls": [],
+    "score": 4,
+    "num_comments": 14,
+    "permalink": "https://www.reddit.com/r/FPSAimTrainer/comments/1y77hya/how_much_time_should_you_really_be_putting_into/",
+    "comments": [
+      "[+1] Depends on your overall skill level and time generally. For beginners you can easily make good progress with 45 mins a day every day of focused practice. As you get to more advanced level (like masters-gm+) would say probably closer to the 1.5-2hr minimum mark to truly make good progress probably even a bit more some days.\n\nI wouldn’t necessarily recommend just spamming dynamic clicking only every day it’s good to get some variety. For example I had to practice static clicking, linear clicking, speed switching to really improve my dynamic clicking bc I wasn’t fast enough or precise enough.\n\nIv been practicing for 3.5 years nearly everyday for about 2 hrs give or take. But I was trying to go pro for most of that so I guess it wasn’t rlly just a hobby in my eyes so im a bit of an outlier but I definitely see good progress still. When I have periods that I play for closer to the 40 min mark or im less focused my progress definitely slows down but it’s still there.",
+      "[+1] 2 hours per day for 3.5 years is \\~2500 hours. That's insane dedication. What are your ranks?",
+      "[+1] How do I get variety in? Like what do you personally practice with? I’ve been doing VDIM and the playlists are too repetitive. I get bored.",
+      "[+5] Not longer than you can actually focus for. If you want the most out of aim training you really should be consciously practicing technique and form. Like actively concentrating on your bad habits. Doing this for 10 minutes will be significantly better than autopiloting for an hour. \n\nThat being said, the actual length of time sort of depends on the person and their attention span alongside their skill level. Fwiw, i just hit diamond complete on the vt bench marks and i generally aim train once a day for 30 minutes.\n\nI also forgot to mention another variable which is your availability generally. If you only have 2 hours to play a day, you shouldnt aim train for an hour. The ratio thats thrown around here alot is roughly 3:1. As in you should spend 3x the amount of time in your main game as you do in the aim trainer. Thats how you actually get the skills to transfer.",
+      "[+2] For it to be truly effective it more depends on deep practice and organized efforts rather than minutes spent.\n\nBut it's always better to spend more time.",
+      "[+2] 30-90 minutes, until your scores start stagnating and your arm hurts. Depends on the person though, gotta answer it for yourself",
+      "[+4] like 1-2hrs per session is what works best for me. some people say 30m-1hr, but for me personally the 1-2hr range is better and that extra hour is when things start to click for me. sometimes i play for 3-4hrs because my scores are still improving & im still practicing well, but once the scores start to fall off its best to just get off (and highkey, its best to log off when ur getting good scores rather than waiting for yourself to start playing bad)",
+      "[+3] I'm similar, partly because it takes so long to warmup enough to where my tremors are manageable via the \"warmup phenomenon. So much of my time in kovaaks is simply warmup for that reason, makes my sessions considerably longer, and is a big reason why my hours are so high (apart from leaving it open). I have done some.... insanely long sessions but with a lot of breaks and still found a bunch of improvement.\n\nBoth of us are rather experienced and trained though so we need a bit more stimulus compared to beginners.",
+      "[+2] right exactly, the higher your PBs are the longer it takes to get warmup. i had to warmup my ground tracking for legit an hour yesterday (also was my first time playing ground in awhile), but during that 2nd hour everything started to click. i got 4 GM scores on jade palace with only like 3-5 tries on each scenario, if it wasnt thanksgiving im sure i could have gotten a lot more scores xD\n\ni have also played some crazy long sessions, im embarrassed to even say how long tbh, lets just say all day. not the greatest idea, but if im in a bad slump ive found it to be a great catalyst. sometimes i just play a scenario im terrible for 2-3+ hours straight. people will say thats \"a terrible idea\", or its \"inefficient\", but thats where a lot of my breakthroughs happen",
+      "[+2] And what do you play for that long of a session? I was doing the VDIM but those playlists are too repetitive for my liking",
+      "[+1] depends what i want to improve or whats bothering me. if i dont like how my technique/form is looking in tracking for example, i might spam a TSK playlist for an hour to practice speed matching. when i first found \"Ground Plaza Sparky v3\" i was so bad at it that i just spammed it for hours until i had a stronger understanding of whats going wrong.\n\nits important to learn how to find good scenarios where you can isolate a part of your form, they usually arent on the popular benchmarks/playlists, but VDIM has some amazing scenarios for this. start w/ playing a easier/harder variant of whatever scenario u want to improve",
+      "[+1] At least 90 minutes a week, 30 minutes a session.",
+      "[+1] 67 minutes a day",
+      "[+1] 2 microsecond"
+    ],
+    "comment_tree": [
+      {
+        "id": "19tahrcgpdu02",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Depends on your overall skill level and time generally. For beginners you can easily make good progress with 45 mins a day every day of focused practice. As you get to more advanced level (like masters-gm+) would say probably closer to the 1.5-2hr minimum mark to truly make good progress probably even a bit more some days.\n\nI wouldn’t necessarily recommend just spamming dynamic clicking only every day it’s good to get some variety. For example I had to practice static clicking, linear clicking, speed switching to really improve my dynamic clicking bc I wasn’t fast enough or precise enough.\n\nIv been practicing for 3.5 years nearly everyday for about 2 hrs give or take. But I was trying to go pro for most of that so I guess it wasn’t rlly just a hobby in my eyes so im a bit of an outlier but I definitely see good progress still. When I have periods that I play for closer to the 40 min mark or im less focused my progress definitely slows down but it’s still there.",
+        "depth": 0,
+        "body_ja": "一般的には、全体のスキルレベルと使える時間によるね。初心者なら、毎日45分の集中した練習で簡単に良い成長ができるよ。もっと上級レベル（Master〜GM以上とか）になってくると、本当に良い進歩を遂げるには最低でも1.5〜2時間くらい、日によってはもう少し必要になると思う。\n\nあと、毎日Dynamic Clickingばかりをひたすら連打するのはあまりおすすめしないな。バリエーションを持たせるのが大事。例えば俺の場合、スピードや正確性が足りなかったから、Dynamic Clickingを本当に上達させるためにStatic ClickingやLinear Clicking、Speed Switchingも練習する必要があったんだ。\n\n俺は3.5年間、ほぼ毎日2時間前後練習してきた。ただ、そのほとんどの期間はプロを目指していたから、単なる趣味って感じじゃなかったし、ちょっと外れ値（特殊な例）ではあると思うけど、今でも確実に成長を感じているよ。40分くらいしかやれない時期や集中力が低い時は、間違いなく成長が鈍化するけど、それでもゼロではないね。"
+      },
+      {
+        "id": "19taiuxpd7tid",
+        "parent_id": "19tahrcgpdu02",
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "2 hours per day for 3.5 years is \\~2500 hours. That's insane dedication. What are your ranks?",
+        "depth": 1,
+        "body_ja": "3.5年間、1日2時間は約2500時間だね。凄まじい継続力だ。ランクはいくつなの？"
+      },
+      {
+        "id": "19tao3862i7tw",
+        "parent_id": "19tahrcgpdu02",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "How do I get variety in? Like what do you personally practice with? I’ve been doing VDIM and the playlists are too repetitive. I get bored.",
+        "depth": 1,
+        "body_ja": "どうやってバリエーションを出せばいいですか？個人的には何を使って練習していますか？VDIMをやっているんですが、プレイリストが単調すぎて飽きてしまいます。"
+      },
+      {
+        "id": "19taib0djfv35",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 5,
+        "body_en": "Not longer than you can actually focus for. If you want the most out of aim training you really should be consciously practicing technique and form. Like actively concentrating on your bad habits. Doing this for 10 minutes will be significantly better than autopiloting for an hour. \n\nThat being said, the actual length of time sort of depends on the person and their attention span alongside their skill level. Fwiw, i just hit diamond complete on the vt bench marks and i generally aim train once a day for 30 minutes.\n\nI also forgot to mention another variable which is your availability generally. If you only have 2 hours to play a day, you shouldnt aim train for an hour. The ratio thats thrown around here alot is roughly 3:1. As in you should spend 3x the amount of time in your main game as you do in the aim trainer. Thats how you actually get the skills to transfer.",
+        "depth": 0,
+        "body_ja": "自分が実際に集中できる時間以上はやらないこと。エイム練習から最大限の効果を得たいなら、テクニックやフォームを意識的に練習するべき。自分の悪い癖に意識を集中させるような感じだね。これを10分やる方が、無意識（オートパイロット）で1時間やるよりはるかにマシだよ。\n\nとはいえ、実際の時間はその人の集中力の持続時間やスキルレベルにもよる。参考までに言うと、俺はVoltaicベンチマークでちょうどDiamond Completeを達成したところで、普段は1日1回30分だけエイム練習をしているよ。\n\nあと、もう一つ大事な要素を言い忘れていたけど、普段のプレイ可能時間だね。もし1日に2時間しかプレイできないなら、そのうち1時間をエイム練習に使うべきじゃない。ここでよく言われる比率は大体「3：1」だよ。つまり、エイムトレーナーに使う時間の3倍をメインゲームに費やすべきってこと。そうやって初めて、スキルが実戦に移行するんだ。"
+      },
+      {
+        "id": "19taib7othl44",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "For it to be truly effective it more depends on deep practice and organized efforts rather than minutes spent.\n\nBut it's always better to spend more time.",
+        "depth": 0,
+        "body_ja": "本当に効果を出すためには、費やした時間（分）よりも「深い練習（ディープ・プラクティス）」と整理された取り組み方の方が重要だね。\n\nでも、より多くの時間を費やすに越したことはないよ。"
+      },
+      {
+        "id": "19tajqh1g1hd1",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "30-90 minutes, until your scores start stagnating and your arm hurts. Depends on the person though, gotta answer it for yourself",
+        "depth": 0,
+        "body_ja": "30〜90分かな。スコアが停滞し始めて腕が痛くなるまで。ただ人によるから、自分自身で答えを見つけるしかないね。"
+      },
+      {
+        "id": "19tajwkkzilur",
+        "parent_id": null,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "body_en": "like 1-2hrs per session is what works best for me. some people say 30m-1hr, but for me personally the 1-2hr range is better and that extra hour is when things start to click for me. sometimes i play for 3-4hrs because my scores are still improving & im still practicing well, but once the scores start to fall off its best to just get off (and highkey, its best to log off when ur getting good scores rather than waiting for yourself to start playing bad)",
+        "depth": 0,
+        "body_ja": "俺に一番合っているのは1セッション1〜2時間くらいかな。30分〜1時間って言う人もいるけど、個人的には1〜2時間の範囲がベストで、その「追加の1時間」で感覚が掴めてくる（クリックし始める）んだ。スコアが伸び続けていて良い練習ができている時は3〜4時間やることもあるけど、スコアが落ち始めたら切り上げるのが一番（それに正直、下手なプレイになり始めるのを待つより、良いスコアが出ているうちにログオフするのがベストだよ）。"
+      },
+      {
+        "id": "19takwq80q339",
+        "parent_id": "19tajwkkzilur",
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "I'm similar, partly because it takes so long to warmup enough to where my tremors are manageable via the \"warmup phenomenon. So much of my time in kovaaks is simply warmup for that reason, makes my sessions considerably longer, and is a big reason why my hours are so high (apart from leaving it open). I have done some.... insanely long sessions but with a lot of breaks and still found a bunch of improvement.\n\nBoth of us are rather experienced and trained though so we need a bit more stimulus compared to beginners.",
+        "depth": 1,
+        "body_ja": "俺も似たような感じだよ。理由の一つは、「ウォームアップ現象」によって手の震えをコントロールできる状態まで温めるのに時間がかかるから。そのせいでKovaaK'sでの時間の多くが単なるウォームアップになってしまい、セッションがかなり長くなる。プレイ時間がすごく長くなっている大きな理由の一つだね（つけっぱなしにしている以外にも）。めちゃくちゃ長いセッションをやったこともあるけど、休憩をたくさん挟みながらでもかなりの上達を感じたよ。\n\nただ、俺たちは二人ともかなり経験豊富でトレーニングを積んでいるから、初心者に比べて少し多くの刺激が必要なんだと思う。"
+      },
+      {
+        "id": "19tam57l8bg2r",
+        "parent_id": "19takwq80q339",
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "right exactly, the higher your PBs are the longer it takes to get warmup. i had to warmup my ground tracking for legit an hour yesterday (also was my first time playing ground in awhile), but during that 2nd hour everything started to click. i got 4 GM scores on jade palace with only like 3-5 tries on each scenario, if it wasnt thanksgiving im sure i could have gotten a lot more scores xD\n\ni have also played some crazy long sessions, im embarrassed to even say how long tbh, lets just say all day. not the greatest idea, but if im in a bad slump ive found it to be a great catalyst. sometimes i just play a scenario im terrible for 2-3+ hours straight. people will say thats \"a terrible idea\", or its \"inefficient\", but thats where a lot of my breakthroughs happen",
+        "depth": 2,
+        "body_ja": "そう、まさにそれ。自己ベスト（PB）が高くなるほど、ウォームアップにかかる時間も長くなるんだ。昨日はGround Trackingのウォームアップにマジで1時間かかったよ（久しぶりにGroundをやったのもあるけど）。でも、その2時間目にすべてが噛み合い始めたんだ。Jade Palaceで各シナリオ3〜5トライくらいしかしていないのにGMスコアを4つも取れたよ。感謝祭じゃなかったらもっとたくさんスコアを出せていたはず（笑）。\n\n俺もクレイジーなくらい長いセッションをやったことがあるよ、正直どれくらい長いか言うのも恥ずかしいくらい、まあ一日中ってことにしておこう。一番良いアイデアとは言えないけど、ひどいスランプに陥っている時は素晴らしい起爆剤になることがわかったんだ。苦手なシナリオを2〜3時間以上ぶっ続けでプレイすることもある。みんな「ひどいアイデアだ」とか「非効率だ」って言うだろうけど、俺のブレイクスルーの多くはそういう時に起きているんだよ。"
+      },
+      {
+        "id": "19tao1cop0baa",
+        "parent_id": "19tajwkkzilur",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 2,
+        "body_en": "And what do you play for that long of a session? I was doing the VDIM but those playlists are too repetitive for my liking",
+        "depth": 1,
+        "body_ja": "その長いセッションでは何をプレイしているんですか？私はVDIMをやっていたのですが、あのプレイリストは単調すぎて好みではありませんでした。"
+      },
+      {
+        "id": "19tao9udlez35",
+        "parent_id": "19tao1cop0baa",
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "depends what i want to improve or whats bothering me. if i dont like how my technique/form is looking in tracking for example, i might spam a TSK playlist for an hour to practice speed matching. when i first found \"Ground Plaza Sparky v3\" i was so bad at it that i just spammed it for hours until i had a stronger understanding of whats going wrong.\n\nits important to learn how to find good scenarios where you can isolate a part of your form, they usually arent on the popular benchmarks/playlists, but VDIM has some amazing scenarios for this. start w/ playing a easier/harder variant of whatever scenario u want to improve",
+        "depth": 2,
+        "body_ja": "何を改善したいか、あるいは何が気になっているかによるね。例えばTrackingのテクニックやフォームが気に入らない時は、スピードマッチングを練習するためにTSKプレイリストを1時間連打するかもしれない。初めて「Ground Plaza Sparky v3」を見つけた時は、あまりにも下手すぎて、何が悪いのかをより深く理解できるまで何時間も連打したよ。\n\nフォームの一部を分離して練習できる良いシナリオを見つける方法を学ぶのが大事だね。そういうのは大抵、人気のベンチマークやプレイリストには入っていないんだけど、VDIMにはこの目的に合う素晴らしいシナリオがいくつか入っているよ。改善したいシナリオの「簡単版」や「難しい版」をプレイすることから始めてみるといい。"
+      },
+      {
+        "id": "19tao778d5dt0",
+        "parent_id": null,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "At least 90 minutes a week, 30 minutes a session.",
+        "depth": 0,
+        "body_ja": "週に最低90分、1回のセッションで30分。"
+      },
+      {
+        "id": "19tapq6yq1ueb",
+        "parent_id": null,
+        "author": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "67 minutes a day",
+        "depth": 0,
+        "body_ja": "1日67分"
+      },
+      {
+        "id": "19tb4zpk8v4tc",
+        "parent_id": null,
+        "author": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "2 microsecond",
+        "depth": 0,
+        "body_ja": "2マイクロ秒"
+      }
+    ],
+    "title_ja": "【海外勢の結論】エイム練習は1日何分やるべき？初心者から上位勢までスキル別の最適な練習時間と効率的な取り組み方",
+    "hook_ja": "Dynamic Clickingなどを上達させるために、1日何分のエイム練習が最も効果的なのかを海外エイム勢が議論。結論として「集中力が続く時間」が最優先であり、初心者は30〜45分、上位勢は1.5〜2時間が目安とされています。",
+    "op_post_ja": "例えばDynamic Clickingを上達させたいとして、本当に効果を出すためには1日何分くらい練習に取り組むべきでしょうか？",
+    "consensus_points": [
+      "無意識（オートパイロット）で1時間やるより、悪い癖を意識して修正する「集中した10分」の方がはるかに効果的",
+      "初心者は1日30〜45分、Master〜GM以上の上位勢はウォームアップも含めて1.5〜2時間以上が目安になることが多い",
+      "メインゲームへのスキル移行を重視するなら、エイムトレーナーとメインゲームのプレイ時間比率を「1：3」程度にするのが推奨されている"
+    ],
+    "detailed_analysis_ja": "【1. 「時間」よりも「集中力と意図的な練習」が最優先】\n海外のr/FPSAimTrainerコミュニティで最も強く支持された意見は、「自分が本当に集中できる時間以上はやるべきではない」という点です。フォームやテクニック、自分の悪い癖を意識しながら行う10分間の練習は、何も考えずにダラダラと1時間こなす（オートパイロット状態の）練習よりもはるかに高い効果を発揮します。腕の痛みやスコアの停滞を感じたら、その時点で切り上げるのがベストとされています。\n\n【2. スキルレベル別の推奨練習時間】\n必要な練習時間は現在の実力によっても変わります。\n・初心者〜中級者：1日30〜45分（または週90分、1回30分程度）でも十分に成長を実感できます。実際、1日30分の練習でVoltaicベンチマークのDiamond Completeに到達したという報告もあります。\n・上級者（Master〜GM以上）：自己ベスト（PB）が高くなるほど、手の震えを抑えたり感覚を研ぎ澄ませたりするためのウォームアップに時間がかかるようになります。そのため、1〜2時間（時にはそれ以上）のセッションで、2時間目あたりからようやく調子が乗ってくるという意見が目立ちました。\n\n【3. メインゲームとの時間配分（3:1の法則）】\n1日にプレイできる時間が限られている場合（例：1日2時間）、その半分をエイム練習に費やすのは非効率とされています。よく推奨されるのは「メインゲーム3：エイムトレーナー1」の比率です。エイムトレーナーで培ったマウスコントロールを実際のゲームに落とし込む（トランスファーする）ためには、メインゲームでの実戦時間が不可欠だからです。\n\n【4. VDIMが単調に感じる場合の工夫】\nスレ主は「VDIM（Voltaic Daily Improvement Method）のプレイリストは単調で飽きる」と相談していますが、これに対して上位勢からは「特定の課題（スピードマッチングなど）を分離して練習できるシナリオを自分で探す」「苦手なシナリオの難易度を変えたバリエーションをプレイする」といったアドバイスが寄せられています。また、Dynamic Clickingを伸ばすためだけにそればかりを連打するのではなく、Static ClickingやSpeed Switchingなど他のカテゴリも混ぜて基礎的なスピードと正確性を底上げすることが推奨されています。",
+    "devices": [],
+    "x_main_post": "海外エイム勢に聞く「1日何分のエイム練習が効果的？」\n\n・初心者は集中した30〜45分で十分伸びる\n・上位勢はウォームアップ込みで1.5〜2時間以上\n・無意識の1時間より「課題を意識した10分」が勝る\n・実戦移行のため「メインゲーム3：エイム練習1」の比率が推奨",
+    "x_reply_post": "スレッド全文＆登場デバイス一覧はこちら\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "エイム練習って1日何分やるのが一番効果的なのだ？",
+        "caption": "エイム練習の最適時間"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "結論から言うと、自分が集中できる時間以上はやらないのがベストだよ！",
+        "caption": "海外猛者の結論"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "長くやればやるほど上手くなるんじゃないのだ？",
+        "caption": "なぜそうなる？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "無意識で1時間やるより、悪い癖を意識して10分練習する方がずっと効果的だからなんだよね。",
+        "caption": "質が最優先！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "目安は初心者なら30〜45分、上位勢はウォームアップ込みで1.5〜2時間くらいがおすすめされてるよ！",
+        "caption": "レベル別の目安時間"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "なるほど！実力によっても変わるのだ！",
+        "caption": "目からウロコ！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ、メインゲーム3：エイム練習1の比率を意識しないと実戦で活きないから気をつけてね！",
+        "caption": "3対1の法則"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "詳しい解説やスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19tahrcgpdu02",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "一般的には、全体のスキルレベルと使える時間によるね。初心者なら、毎日45分の集中した練習で簡単に良い成長ができるよ。もっと上級レベル（Master〜GM以上とか）になってくると、本当に良い進歩を遂げるには最低でも1.5〜2時間くらい、日によってはもう少し必要になると思う。\n\nあと、毎日Dynamic Clickingばかりをひたすら連打するのはあまりおすすめしないな。バリエーションを持たせるのが大事。例えば俺の場合、スピードや正確性が足りなかったから、Dynamic Clickingを本当に上達させるためにStatic ClickingやLinear Clicking、Speed Switchingも練習する必要があったんだ。\n\n俺は3.5年間、ほぼ毎日2時間前後練習してきた。ただ、そのほとんどの期間はプロを目指していたから、単なる趣味って感じじゃなかったし、ちょっと外れ値（特殊な例）ではあると思うけど、今でも確実に成長を感じているよ。40分くらいしかやれない時期や集中力が低い時は、間違いなく成長が鈍化するけど、それでもゼロではないね。"
+      },
+      {
+        "id": "19taiuxpd7tid",
+        "parent_id": "19tahrcgpdu02",
+        "depth": 1,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "3.5年間、1日2時間は約2500時間だね。凄まじい継続力だ。ランクはいくつなの？"
+      },
+      {
+        "id": "19tao3862i7tw",
+        "parent_id": "19tahrcgpdu02",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "どうやってバリエーションを出せばいいですか？個人的には何を使って練習していますか？VDIMをやっているんですが、プレイリストが単調すぎて飽きてしまいます。"
+      },
+      {
+        "id": "19taib0djfv35",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 5,
+        "text": "自分が実際に集中できる時間以上はやらないこと。エイム練習から最大限の効果を得たいなら、テクニックやフォームを意識的に練習するべき。自分の悪い癖に意識を集中させるような感じだね。これを10分やる方が、無意識（オートパイロット）で1時間やるよりはるかにマシだよ。\n\nとはいえ、実際の時間はその人の集中力の持続時間やスキルレベルにもよる。参考までに言うと、俺はVoltaicベンチマークでちょうどDiamond Completeを達成したところで、普段は1日1回30分だけエイム練習をしているよ。\n\nあと、もう一つ大事な要素を言い忘れていたけど、普段のプレイ可能時間だね。もし1日に2時間しかプレイできないなら、そのうち1時間をエイム練習に使うべきじゃない。ここでよく言われる比率は大体「3：1」だよ。つまり、エイムトレーナーに使う時間の3倍をメインゲームに費やすべきってこと。そうやって初めて、スキルが実戦に移行するんだ。"
+      },
+      {
+        "id": "19taib7othl44",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "本当に効果を出すためには、費やした時間（分）よりも「深い練習（ディープ・プラクティス）」と整理された取り組み方の方が重要だね。\n\nでも、より多くの時間を費やすに越したことはないよ。"
+      },
+      {
+        "id": "19tajqh1g1hd1",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "30〜90分かな。スコアが停滞し始めて腕が痛くなるまで。ただ人によるから、自分自身で答えを見つけるしかないね。"
+      },
+      {
+        "id": "19tajwkkzilur",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "text": "俺に一番合っているのは1セッション1〜2時間くらいかな。30分〜1時間って言う人もいるけど、個人的には1〜2時間の範囲がベストで、その「追加の1時間」で感覚が掴めてくる（クリックし始める）んだ。スコアが伸び続けていて良い練習ができている時は3〜4時間やることもあるけど、スコアが落ち始めたら切り上げるのが一番（それに正直、下手なプレイになり始めるのを待つより、良いスコアが出ているうちにログオフするのがベストだよ）。"
+      },
+      {
+        "id": "19takwq80q339",
+        "parent_id": "19tajwkkzilur",
+        "depth": 1,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "俺も似たような感じだよ。理由の一つは、「ウォームアップ現象」によって手の震えをコントロールできる状態まで温めるのに時間がかかるから。そのせいでKovaaK'sでの時間の多くが単なるウォームアップになってしまい、セッションがかなり長くなる。プレイ時間がすごく長くなっている大きな理由の一つだね（つけっぱなしにしている以外にも）。めちゃくちゃ長いセッションをやったこともあるけど、休憩をたくさん挟みながらでもかなりの上達を感じたよ。\n\nただ、俺たちは二人ともかなり経験豊富でトレーニングを積んでいるから、初心者に比べて少し多くの刺激が必要なんだと思う。"
+      },
+      {
+        "id": "19tam57l8bg2r",
+        "parent_id": "19takwq80q339",
+        "depth": 2,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "そう、まさにそれ。自己ベスト（PB）が高くなるほど、ウォームアップにかかる時間も長くなるんだ。昨日はGround Trackingのウォームアップにマジで1時間かかったよ（久しぶりにGroundをやったのもあるけど）。でも、その2時間目にすべてが噛み合い始めたんだ。Jade Palaceで各シナリオ3〜5トライくらいしかしていないのにGMスコアを4つも取れたよ。感謝祭じゃなかったらもっとたくさんスコアを出せていたはず（笑）。\n\n俺もクレイジーなくらい長いセッションをやったことがあるよ、正直どれくらい長いか言うのも恥ずかしいくらい、まあ一日中ってことにしておこう。一番良いアイデアとは言えないけど、ひどいスランプに陥っている時は素晴らしい起爆剤になることがわかったんだ。苦手なシナリオを2〜3時間以上ぶっ続けでプレイすることもある。みんな「ひどいアイデアだ」とか「非効率だ」って言うだろうけど、俺のブレイクスルーの多くはそういう時に起きているんだよ。"
+      },
+      {
+        "id": "19tao1cop0baa",
+        "parent_id": "19tajwkkzilur",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 2,
+        "text": "その長いセッションでは何をプレイしているんですか？私はVDIMをやっていたのですが、あのプレイリストは単調すぎて好みではありませんでした。"
+      },
+      {
+        "id": "19tao9udlez35",
+        "parent_id": "19tao1cop0baa",
+        "depth": 2,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "何を改善したいか、あるいは何が気になっているかによるね。例えばTrackingのテクニックやフォームが気に入らない時は、スピードマッチングを練習するためにTSKプレイリストを1時間連打するかもしれない。初めて「Ground Plaza Sparky v3」を見つけた時は、あまりにも下手すぎて、何が悪いのかをより深く理解できるまで何時間も連打したよ。\n\nフォームの一部を分離して練習できる良いシナリオを見つける方法を学ぶのが大事だね。そういうのは大抵、人気のベンチマークやプレイリストには入っていないんだけど、VDIMにはこの目的に合う素晴らしいシナリオがいくつか入っているよ。改善したいシナリオの「簡単版」や「難しい版」をプレイすることから始めてみるといい。"
+      },
+      {
+        "id": "19tao778d5dt0",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "週に最低90分、1回のセッションで30分。"
+      },
+      {
+        "id": "19tapq6yq1ueb",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "1日67分"
+      },
+      {
+        "id": "19tb4zpk8v4tc",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "2マイクロ秒"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1y77hya.html",
+    "x_intent_url": "https://twitter.com/intent/tweet?text=%E6%B5%B7%E5%A4%96%E3%82%A8%E3%82%A4%E3%83%A0%E5%8B%A2%E3%81%AB%E8%81%9E%E3%81%8F%E3%80%8C1%E6%97%A5%E4%BD%95%E5%88%86%E3%81%AE%E3%82%A8%E3%82%A4%E3%83%A0%E7%B7%B4%E7%BF%92%E3%81%8C%E5%8A%B9%E6%9E%9C%E7%9A%84%EF%BC%9F%E3%80%8D%0A%0A%E3%83%BB%E5%88%9D%E5%BF%83%E8%80%85%E3%81%AF%E9%9B%86%E4%B8%AD%E3%81%97%E3%81%9F30%E3%80%9C45%E5%88%86%E3%81%A7%E5%8D%81%E5%88%86%E4%BC%B8%E3%81%B3%E3%82%8B%0A%E3%83%BB%E4%B8%8A%E4%BD%8D%E5%8B%A2%E3%81%AF%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%A0%E3%82%A2%E3%83%83%E3%83%97%E8%BE%BC%E3%81%BF%E3%81%A71.5%E3%80%9C2%E6%99%82%E9%96%93%E4%BB%A5%E4%B8%8A%0A%E3%83%BB%E7%84%A1%E6%84%8F%E8%AD%98%E3%81%AE1%E6%99%82%E9%96%93%E3%82%88%E3%82%8A%E3%80%8C%E8%AA%B2%E9%A1%8C%E3%82%92%E6%84%8F%E8%AD%98%E3%81%97%E3%81%9F10%E5%88%86%E3%80%8D%E3%81%8C%E5%8B%9D%E3%82%8B%0A%E3%83%BB%E5%AE%9F%E6%88%A6%E7%A7%BB%E8%A1%8C%E3%81%AE%E3%81%9F%E3%82%81%E3%80%8C%E3%83%A1%E3%82%A4%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A03%EF%BC%9A%E3%82%A8%E3%82%A4%E3%83%A0%E7%B7%B4%E7%BF%921%E3%80%8D%E3%81%AE%E6%AF%94%E7%8E%87%E3%81%8C%E6%8E%A8%E5%A5%A8%0A%0A%E8%A9%B3%E7%B4%B0%E3%83%BB%E7%99%BB%E5%A0%B4%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%BE%E3%81%A8%E3%82%81%F0%9F%91%87%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1y77hya.html",
+    "created_at": "2026-11-29T02:57:09.016167+00:00"
+  },
+  {
+    "id": "1y75zfz",
+    "subreddit": "FPSAimTrainer",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "m0narcS & hizku Reactive Tracking",
+    "selftext_en": "are these benchmarks just too hard for my current level and i need something simpler or should i just keep playing? and if i should how do i work on improvement in reactive tracking? if i shouldn't what are some good reactive playlists to supplement my weakness training?\n\nGold complete, mammoth complete\n\nforgot to crop out audio, excuse the afrobeats in the background 💀",
+    "image_urls": [
+      "https://v.redd.it/l3wxis36e84i1"
+    ],
+    "score": 4,
+    "num_comments": 15,
+    "permalink": "https://www.reddit.com/r/FPSAimTrainer/comments/1y75zfz/m0narcs_hizku_reactive_tracking/",
+    "comments": [
+      "[+2] good music bud <3 also she look's hot af. ( for me atleast )",
+      "[+1] thx bro, she is indeed",
+      "[+5] My general rule of thumb I made before I became quite good at it (now VT GM and Nova in Jade Palace) for reactive strafe stuff is if I’m below 15-20% accuracy it’s teetering on the edge of being too difficult. I do think you can climb score/accuracy if your accuracy % is around this but it’s harder than working on something different. \n\nI would also recommend trying the ‘racer’ bot skin/overlay in visual settings. I personally much prefer this. \n\nIf you haven’t already, definitely check out the Jade Palace Ground benchmarks. I usually pick 2-6 scenarios and I really play them before moving on to working on the next. The whole benchmark/playlist really helped my abilities in game. \n\nMy journey into my love for reactive tracking started with becoming absurdly addicted to ‘VSS GP9 thin’. It’s likely my most played scenario and I’m currently in pursuit of 40%+ accuracy. I must’ve played this 1000+ times before I even stumbled upon Jade Palace and I was getting GM scores on my first day and I attribute it purely down to the fact I abused VSS GP9 thin so much.",
+      "[+1] i mean most of the benchmarks my acc is around 25 - 30% but it sure feels likes its 10% :/\n\ni haven't but ill check them out, i just finished this playlist to benchmark myself and it feels hella rough ngl, maybe tmrw ill read about jade palace and try them out, didn't know it was a reactive category of scenarios\n\ni remember trying that scenario from a friend who recommended it to me, it was SO FAST i could barely keep up, maybe ill revisit and see how it feels",
+      "[+2] Jade palace ground is what you’re looking for IMO it’ll really help\n\nAnd yeah VSS GP9 thin is brutal, but I love it, I play it every day for some reason\n\nAlso don’t neglect movement tracking, super helpful too!",
+      "[+1] bet ill give it a try, thanks for the advice",
+      "[+3] Some of the scores needed for these scenarios correlate to ranks on the medium Viscose benchmarks, like Iron for Air Spectral being equivalent to Celadon, or Gold in Ground Plaza Sparky V3 being around Viridian. If you're mammoth on the reactive portion of Viscose, you might be better off focusing elsewhere.\n\nThere's nothing wrong with pushing yourself on harder stuff if you want, but you might benefit from refining your technique on things like Jade Palace Ground Fundamentals, or trying to reach Seal in reactive tracking on the easy Viscose benchmarks.",
+      "[+1] i see. i didn't realize the difficulty spike was this large. i was looking for other routines or playlists as a supplement to my weakness in the reactive category then go back and try to get seal. guess i shot too far 💀",
+      "[+1] Below 20% accuracy is definitely too hard for you. Below 30% accuracy is arguably too hard. Ideal accuracy range for improvement is around 40-60% or 30-70%, IMO. You don't want the scenario too hard that you're mostly getting hits via luck, and you don't want the scenario too easy that you don't have enough errors to learn from.\n\nIf you're a beginner to Reactive, then play Jade Palace Ground. There's a \"Fundamentals\" difficulty which is really great for beginners. Take the time to read and understand the Jade Palace benchmarks overview. They give a good explanation of how Reactive is supposed to be played, and what good technique looks like.",
+      "[+1] i think aiming for 40-60% is a good tool i could use to review myself so ill use that advice actually thanks, i also didn't even notice the overview when i found the benchmark yesterday 💀, appreciate it goat",
+      "[+3] i started playing this playlist about a month after i hit master complete on VT, and it was pretty damn hard for me at first but i kept playing & started improving a lot. i just focused on one scenario at a time rather than playing multiple\n\nbut watching the vod, i think its too hard for you. i would suggest you go to the \"fundamentals\" section on jade palace ground & play those 2 scenarios, they are very good for learning the technique. try playing smooth tracking as well & learn to properly speed match",
+      "[+2] seems everyone agrees it's too hard and that the fundamentals in jade palace ground is where i should be rn so thats my sesh for today, thanks for the advice",
+      "[+2] im going to be honest, jade palace is going to be too hard for you, the 2 scenarios in the fundamentals section is all i would suggest for you. m0narcs is easier than jade palace, i have played both quite a lot. even the creators of jade palace say its for diamond+\n\nat ur rank id be playing easy variants & just learning the technique of ground. you do not need to play a set of benchmarks all the time. ill list some scenarios to help out\n\nCFSEI 90, Close Long Strafes Invincible, Close Fast Strafes Easy Invincible, Kindaclose Fast Strafes Iron, Kindaclose Mid Strafes, Ground Plaza Sparky v3 Easy\n\nthe VDIM playlists have some great scenarios as well. every1 hates on VDIM here, but they can be a great resource\n\nentry - KovaaKsBottingFlyNerf\n\nnovice - KovaaKsChattingGoldenrodGulag\n\nadept - KovaaKsCamouflagingGhostpeekedOfficer\n\ntake some time to learn how ground works. the speed matching, the corrections when the bot changes direction, reading the bots speed, trusting the bots strafe, etc. jade palace has a short written guide in the introduction section, read it a few times & keep going back to it. here is a video guide on it, 5 minutes long.",
+      "[+2] appreciate this, ill make a playlist of these scenarios and play em out, i read the guide and realized that yeah all ill be playing for a while is the fundamentals section but for good reason,  \ni don't only struggle at ground, but at air and reactive as a whole so it's all good just practice and patience",
+      "[+1] reactive is the hardest tracking category imo. i improved by playing some precise & control along side it as well. precise is great for speed matching, control for reading acceleration"
+    ],
+    "comment_tree": [
+      {
+        "id": "19taf611309d1",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "good music bud <3 also she look's hot af. ( for me atleast )",
+        "depth": 0,
+        "body_ja": "いい音楽だね兄弟 <3 あと彼女めちゃくちゃホットだな。（少なくとも僕にとっては）"
+      },
+      {
+        "id": "19tagxy672bmp",
+        "parent_id": "19taf611309d1",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "thx bro, she is indeed",
+        "depth": 1,
+        "body_ja": "ありがとうBro、本当にそうだね"
+      },
+      {
+        "id": "19tafafa4fbz5",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 5,
+        "body_en": "My general rule of thumb I made before I became quite good at it (now VT GM and Nova in Jade Palace) for reactive strafe stuff is if I’m below 15-20% accuracy it’s teetering on the edge of being too difficult. I do think you can climb score/accuracy if your accuracy % is around this but it’s harder than working on something different. \n\nI would also recommend trying the ‘racer’ bot skin/overlay in visual settings. I personally much prefer this. \n\nIf you haven’t already, definitely check out the Jade Palace Ground benchmarks. I usually pick 2-6 scenarios and I really play them before moving on to working on the next. The whole benchmark/playlist really helped my abilities in game. \n\nMy journey into my love for reactive tracking started with becoming absurdly addicted to ‘VSS GP9 thin’. It’s likely my most played scenario and I’m currently in pursuit of 40%+ accuracy. I must’ve played this 1000+ times before I even stumbled upon Jade Palace and I was getting GM scores on my first day and I attribute it purely down to the fact I abused VSS GP9 thin so much. Much like how static progress has always been quite linear; I spent my first ever 100 hours aim training playing 1w6t small and it’s carried me ever since even now in 1200+ hours in.",
+        "depth": 0,
+        "body_ja": "僕がエイムがかなり上手くなる前（今はJade PalaceでVT GMとNova）に作った大まかな経験則なんだけど、Reactive Strafe系で命中率が15〜20%を下回っているなら、それは難しすぎる領域にかかっているね。命中率がこれくらいでもスコアや精度を上げていくことはできると思うけど、別のことに取り組むよりハードだよ。\n\n視覚設定でボットのスキン/オーバーレイを「racer」にするのも試してみてほしい。個人的にはこっちの方が断然好みなんだ。\n\nまだやっていないなら、絶対Jade Palace Groundのベンチマークをチェックしてみて。僕は普段2〜6個のシナリオを選んで、次の練習に移る前にしっかりやり込むようにしている。ベンチマークやプレイリスト全体がインゲームの実力向上にすごく役立ったよ。\n\n僕のReactive Trackingへの愛の始まりは、「VSS GP9 thin」に異常なほどハマったことだった。おそらく僕が最もプレイしたシナリオで、現在は命中率40%+を目指して追及している。Jade Palaceに出会う前にこれを1000回以上プレイしたと思うんだけど、初日からGMスコアを取れたのは、純粋にVSS GP9 thinをやり込みまくったおかげだと思ってる。Staticの進捗が常に直線的だったように、僕がエイム練習を始めてからの最初の100時間は1w6t smallばかりプレイしていて、1200時間以上経った今でもそれが活きているんだ。"
+      },
+      {
+        "id": "19tahe4vtu3j6",
+        "parent_id": "19tafafa4fbz5",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "i mean most of the benchmarks my acc is around 25 - 30% but it sure feels likes its 10% :/\n\ni haven't but ill check them out, i just finished this playlist to benchmark myself and it feels hella rough ngl, maybe tmrw ill read about jade palace and try them out, didn't know it was a reactive category of scenarios\n\ni remember trying that scenario from a friend who recommended it to me, it was SO FAST i could barely keep up, maybe ill revisit and see how it feels",
+        "depth": 1,
+        "body_ja": "なるほど。大半のベンチマークで自分の命中率は25〜30%くらいなんだけど、体感では10%くらいに感じちゃうんだよね :/ \n\nまだチェックしてなかったから見てみるよ。自分をテストするためにこのプレイリストを終わらせたばかりなんだけど、正直めちゃくちゃキツく感じた。明日Jade Palaceについて読んで試してみるよ。Reactiveのカテゴリのシナリオがあるなんて知らなかったな。\n\n友達からお薦めされてそのシナリオ（VSS GP9 thin）を試したのを覚えてるよ。速すぎてほとんどついていけなかったんだけど、もう一度やってみてどう感じるか確認してみるよ。"
+      },
+      {
+        "id": "19tahul61cmld",
+        "parent_id": "19tahe4vtu3j6",
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Jade palace ground is what you’re looking for IMO it’ll really help\n\nAnd yeah VSS GP9 thin is brutal, but I love it, I play it every day for some reason\n\nAlso don’t neglect movement tracking, super helpful too!",
+        "depth": 2,
+        "body_ja": "Jade Palace Groundこそ君が探しているものだと思う、本当に役立つよ。\n\nあとそうだね、VSS GP9 thinはエグいけど、僕は大好きでなぜか毎日プレイしてるんだ。\n\nそれとMovement Trackingも怠らないでね、超役立つから！"
+      },
+      {
+        "id": "19tahx55lzjhe",
+        "parent_id": "19tahul61cmld",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "bet ill give it a try, thanks for the advice",
+        "depth": 3,
+        "body_ja": "了解、試してみるよ。アドバイスありがとう。"
+      },
+      {
+        "id": "19tahfjuli4ww",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "Some of the scores needed for these scenarios correlate to ranks on the medium Viscose benchmarks, like Iron for Air Spectral being equivalent to Celadon, or Gold in Ground Plaza Sparky V3 being around Viridian. If you're mammoth on the reactive portion of Viscose, you might be better off focusing elsewhere.\n\nThere's nothing wrong with pushing yourself on harder stuff if you want, but you might benefit from refining your technique on things like Jade Palace Ground Fundamentals, or trying to reach Seal in reactive tracking on the easy Viscose benchmarks.",
+        "depth": 0,
+        "body_ja": "これらのシナリオで求められるスコアのいくつかは、Viscoseベンチマークのmediumのランクに対応しているよ。例えばAir SpectralのIronはCeladon相当だったり、Ground Plaza Sparky V3のGoldはViridianあたりだったりね。もしViscoseのReactive部分でMammothを取れているなら、他の部分に集中した方がいいかもしれない。\n\nもっと難しいもので自分を追い込むのは何も悪くないけど、Jade Palace Ground Fundamentalsで技術を磨いたり、ViscoseのeasyベンチマークのReactive TrackingでSealを目指したりする方がプラスになると思うよ。"
+      },
+      {
+        "id": "19tai0wp4vy3p",
+        "parent_id": "19tahfjuli4ww",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "i see. i didn't realize the difficulty spike was this large. i was looking for other routines or playlists as a supplement to my weakness in the reactive category then go back and try to get seal. guess i shot too far 💀",
+        "depth": 1,
+        "body_ja": "なるほどね。難易度の跳ね上がり方がこんなに大きいとは気づかなかった。Reactiveカテゴリでの自分の弱点を補うための別ルートやプレイリストを探していて、それから戻ってSealを取ろうと思ってたんだ。高望みしすぎちゃったみたい 💀"
+      },
+      {
+        "id": "19taimpo26fkx",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Below 20% accuracy is definitely too hard for you. Below 30% accuracy is arguably too hard. Ideal accuracy range for improvement is around 40-60% or 30-70%, IMO. You don't want the scenario too hard that you're mostly getting hits via luck, and you don't want the scenario too easy that you don't have enough errors to learn from.\n\nIf you're a beginner to Reactive, then play Jade Palace Ground. There's a \"Fundamentals\" difficulty which is really great for beginners. Take the time to read and understand the Jade Palace benchmarks overview. They give a good explanation of how Reactive is supposed to be played, and what good technique looks like.",
+        "depth": 0,
+        "body_ja": "命中率20%未満は間違いなく君には難しすぎるね。30%未満も議論の余地なく難しすぎると思う。上達に理想的な命中率の範囲は、僕の意見では40-60%か30-70%あたりだね。運で弾が当たってしまうほど難しすぎるシナリオも良くないし、学習するためのエラーが得られないほど簡単すぎるシナリオも良くない。\n\nもしReactiveの初心者なら、Jade Palace Groundをプレイしてみて。「Fundamentals」という難易度があって、初心者に本当に素晴らしいよ。時間を取ってJade Palaceベンチマークの概要を読んで理解してみて。Reactiveをどのようにプレイすべきか、良い技術とは何なのかを分かりやすく解説してくれているから。"
+      },
+      {
+        "id": "19tbi8dt1o8kk",
+        "parent_id": "19taimpo26fkx",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "i think aiming for 40-60% is a good tool i could use to review myself so ill use that advice actually thanks, i also didn't even notice the overview when i found the benchmark yesterday 💀, appreciate it goat",
+        "depth": 1,
+        "body_ja": "40-60%を目指すというのは、自分を見つめ直すのに良い指標になりそうだから実際そのアドバイスを使わせてもらうよ、ありがとう。昨日ベンチマークを見つけた時に概要にすら気づいてなかったよ 💀 感謝するよ、最高だ。"
+      },
+      {
+        "id": "19tanzav2jcys",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "i started playing this playlist about a month after i hit master complete on VT, and it was pretty damn hard for me at first but i kept playing & started improving a lot. i just focused on one scenario at a time rather than playing multiple\n\nbut watching the vod, i think its too hard for you. i would suggest you go to the \"fundamentals\" section on jade palace ground & play those 2 scenarios, they are very good for learning the technique. try playing smooth tracking as well & learn to properly speed match",
+        "depth": 0,
+        "body_ja": "僕はVTでMaster Completeを取ってから約1ヶ月後にこのプレイリストをやり始めたんだけど、最初はめちゃくちゃ難しかった。でもプレイし続けたらすごく上達し始めたんだ。複数やるより1回につき1つのシナリオに集中したよ。\n\nでもクリップの動画を見る限り、君には難しすぎると思う。Jade Palace Groundの「Fundamentals」セクションに行って、その2つのシナリオをプレイするのをお勧めするよ。技術を学ぶのにすごくいい。Smooth Trackingもプレイして、適切に速度を合わせる（speed match）ことを学んでみて。"
+      },
+      {
+        "id": "19tbi4wsplxlv",
+        "parent_id": "19tanzav2jcys",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 2,
+        "body_en": "seems everyone agrees it's too hard and that the fundamentals in jade palace ground is where i should be rn so thats my sesh for today, thanks for the advice",
+        "depth": 1,
+        "body_ja": "みんな難しすぎるって意見で一致してるみたいだし、今の自分にはJade Palace GroundのFundamentalsが合ってるみたいだから、今日のセッションはそれにするよ。アドバイスありがとう。"
+      },
+      {
+        "id": "19tbrg543u7vn",
+        "parent_id": "19tbi4wsplxlv",
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "im going to be honest, jade palace is going to be too hard for you, the 2 scenarios in the fundamentals section is all i would suggest for you. m0narcs is easier than jade palace, i have played both quite a lot. even the creators of jade palace say its for diamond+\n\nat ur rank id be playing easy variants & just learning the technique of ground. you do not need to play a set of benchmarks all the time. ill list some scenarios to help out\n\nCFSEI 90, Close Long Strafes Invincible, Close Fast Strafes Easy Invincible, Kindaclose Fast Strafes Iron, Kindaclose Mid Strafes, Ground Plaza Sparky v3 Easy\n\nthe VDIM playlists have some great scenarios as well. every1 hates on VDIM here, but they can be a great resource\n\nentry - KovaaKsBottingFlyNerf\n\nnovice - KovaaKsChattingGoldenrodGulag\n\nadept - KovaaKsCamouflagingGhostpeekedOfficer\n\ntake some time to learn how ground works. the speed matching, the corrections when the bot changes direction, reading the bots speed, trusting the bots strafe, etc. jade palace has a short written guide in the introduction section, read it a few times & keep going back to it. here is a video guide on it, 5 minutes long.\n\n[https://www.youtube.com/watch?v=CYTXN5pQR4k](https://www.youtube.com/watch?v=CYTXN5pQR4k)\n\nalso if u have trouble with a certain bot on these gauntlet scenarios like ground plaza, search for the isolated version like \"Ground Plaza Sparky v3 Easy bot 4\". lmk if u need help, dm me on twitter preferably (@316dez)",
+        "depth": 2,
+        "body_ja": "正直に言うと、Jade Palaceすら君には難しすぎるかもしれない。Fundamentalsセクションの2つのシナリオだけが君にお勧めできるすべてだ。m0narcsはJade Palaceより簡単なんだ、僕は両方かなりプレイしたから分かる。Jade Palaceの制作者ですらDiamond以上向けと言っているよ。\n\n君のランクなら、easy系統のバリエーションをプレイしてGroundの技術を学ぶべきだね。常にベンチマークのセットをフルでプレイする必要はないよ。役に立つシナリオをいくつかリストアップしておくね：\n\nCFSEI 90, Close Long Strafes Invincible, Close Fast Strafes Easy Invincible, Kindaclose Fast Strafes Iron, Kindaclose Mid Strafes, Ground Plaza Sparky v3 Easy\n\nVDIMのプレイリストにも素晴らしいシナリオがある。ここではみんなVDIMを嫌ってるけど、すごく良いリソースになり得るよ。\n\nentry - KovaaKsBottingFlyNerf\n\nnovice - KovaaKsChattingGoldenrodGulag\n\nadept - KovaaKsCamouflagingGhostpeekedOfficer\n\n時間をかけてGroundがどう機能するか学んでみて。スピードマッチング、ボットが方向転換した時の修正、ボットの速度の読み取り、ボットの切り返しを信じること、などね。Jade Palaceの導入セクションに短いテキストガイドがあるから、数回読んで何度も読み返してみて。5分くらいの動画ガイドもあるよ。\n\n[https://www.youtube.com/watch?v=CYTXN5pQR4k](https://www.youtube.com/watch?v=CYTXN5pQR4k)\n\nあと、Ground Plazaのようなガントレット系のシナリオで特定のボットに苦戦する場合は、「Ground Plaza Sparky v3 Easy bot 4」みたいに単体分離されたバージョンを検索してみて。助けが必要ならTwitter（@316dez）でDMしてね。"
+      },
+      {
+        "id": "19tbsvwaiaycl",
+        "parent_id": "19tbrg543u7vn",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 2,
+        "body_en": "appreciate this, ill make a playlist of these scenarios and play em out, i read the guide and realized that yeah all ill be playing for a while is the fundamentals section but for good reason,  \ni don't only struggle at ground, but at air and reactive as a whole so it's all good just practice and patience",
+        "depth": 3,
+        "body_ja": "本当に助かるよ、これらのシナリオでプレイリストを作ってプレイしてみるね。ガイドを読んだら、当分はFundamentalsセクションだけをやり込むことになるって分かったけど、ちゃんとした理由があるからね。\nGroundだけじゃなくて、AirもReactive全体に苦戦してるから問題ないよ、練習と忍耐あるのみだね。"
+      },
+      {
+        "id": "19tbtro4hoyn7",
+        "parent_id": "19tbsvwaiaycl",
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "reactive is the hardest tracking category imo. i improved by playing some precise & control along side it as well. precise is great for speed matching, control for reading acceleration",
+        "depth": 4,
+        "body_ja": "ReactiveはTrackingの中で一番難しいカテゴリだと思うよ。僕はPreciseとControlも並行してプレイすることで上達した。Preciseはスピードマッチングに最適だし、Controlは加速を読み取るのに素晴らしいよ。"
+      }
+    ],
+    "title_ja": "【KovaaK's】Reactive Trackingが難しすぎる問題の克服法とJade Palaceの活用術",
+    "hook_ja": "Reactive Trackingの難易度設定に悩むプレイヤーへのアドバイスが集まったスレッド。適切な命中率の目安や初心者向けの練習方法が詳しく議論されています。",
+    "op_post_ja": "これらのベンチマークは僕の現在のレベルには難しすぎて、もっとシンプルなものをやるべきでしょうか？それともこのままプレイし続けるべきですか？もし続けるべきなら、Reactive Trackingの上達にはどう取り組めばいいでしょうか？もしやめるべきなら、自分の弱点を補うのに良いReactiveのプレイリストは何がありますか？\n\nGold Complete、Mammoth Completeです。\n\n音声を切り取るのを忘れていました、背景でAfrobeatsが流れているのは許してください 💀",
+    "consensus_points": [
+      "命中率が20%〜30%を下回るシナリオは難易度過多であり、40%〜60%程度を維持できる難易度でフォームと技術を固めるのが効率的。",
+      "Jade Palace Groundの「Fundamentals」セクションや初心者向けシナリオ（CFSEI 90、Close Long Strafes Invincibleなど）を活用して基本動作を身に付けるのが推奨される。",
+      "Reactive Trackingの上達には、単に追いかけるだけでなく、Smooth Tracking（Speed Matching）やPrecise / Control Trackingを取り入れてボットの速度認識と加速の読みを鍛えることが有効。"
+    ],
+    "detailed_analysis_ja": "FPSにおけるエイム練習（特にKovaaK'sやAimlabs）において、**Reactive Tracking**は最も脳の処理速度と精密な視認・修正能力が求められる難関カテゴリの一つです。敵ボットがランダムかつ高速に左右・上下へ切り返す（Strafing）ため、過度な予測エイムを排除し、ボットの動きを目で見て素早く「速度マッチング（Speed Matching）」しながら正確に追従する技術が必要とされます。\n\n本スレッドでは、Gold〜Mammothランクのプレイヤーが高度なReactiveベンチマーク（m0narcS & hizku Reactive）に挑戦し、難易度の壁に直面した際の適切な練習方針が議論されています。\n\n【1. 難易度設定の黄金律（命中率の目安）】\n複数の上級者（Voltaic Grandmaster / Novaランク保持者含む）が一致して指摘しているのが、「練習中の命中率（Accuracy）」の重要性です。命中率が20%〜30%を切る状態では、単なる運頼みの着弾や乱暴なフリックの癖がついてしまい、正確な技術の習得に繋がりません。最も学習効率が高い難易度の目安は**命中率40%〜60%**（あるいは30%〜70%）とされています。エラーから修正点を学びつつ、適切なフォームを維持できる難易度を選ぶことが上達の近道です。\n\n【2. Jade Palace Groundと基礎シナリオの活用】\n高難易度ベンチマークで躓いた場合、海外コミュニティで非常に評価の高いリソースが「Jade Palace Ground」や各種Fundamentals（基礎）シナリオです。Jade Palaceのガイドでは、ボットの切り返しに対して焦ってフリックするのではなく、相手の速度と切り替えのタイトさをしっかり「視認」して合わせる技術が解説されています。初心者・中級者段階では、いきなり本編のJade Palaceに挑戦するのではなく、その「Fundamentals」セクションや、Close Long Strafes Invincibleなどの低難易度・不変（Invincible）シナリオでじっくり技術を磨くことが強く推奨されています。\n\n【3. 他のAimカテゴリとの相乗効果】\nReactive Trackingを克服するためには、Reactive単体だけでなく**Smooth Tracking**や**Precise / Control Tracking**を組み合わせて練習することが効果的です。Smooth Trackingによってボットと同速度でカーソルを動かす基礎筋力・コントロール力を養い、Precise / Controlで加速や減速の読みを深めることで、切り返し時の過度な修正動作（オーバースhoot）を防ぐことができます。",
+    "devices": [],
+    "x_main_post": "【KovaaK's】Reactive Tracking上達の極意\n\n・命中率20〜30%以下は難易度過多！効率的な学習には命中率40〜60%の維持が最適\n・初心者はJade Palace Groundの「Fundamentals」で基礎を固めるべし\n・Smooth/Precise Trackingの併用が速度合わせに効果的",
+    "x_reply_post": "スレッド全文＆登場デバイス一覧はこちら\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "Reactive Trackingが難しすぎて全くだめなのだ！どうすればいいのだ？",
+        "caption": "難しすぎて全くだめ！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "命中率が20%を切ってるなら難易度が高すぎるよ！40〜60%を目安にするのがベストなんだよね！",
+        "caption": "理想の命中率は40〜60%"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "む、難しすぎるシナリオをやっても上達しないのだ？",
+        "caption": "難しいのはダメ？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "運頼みになっちゃうからね！まずはJade Palace Groundの Fundamentals から始めるのがおすすめだよ！",
+        "caption": "Jade Palaceで基礎固め"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "Smooth TrackingやPrecise Trackingも一緒に練習すると速度合わせが格段に上手くなるよ！",
+        "caption": "他のTrackingも並行"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "なるほどなのだ！自分の命中率に合った難易度でフォームを磨くのだ！",
+        "caption": "適切な難易度で練習！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "焦ってフリックせず、ボットの切り返しをしっかり視認して追いかけてね！",
+        "caption": "視認して追従しよう"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19taf611309d1",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "いい音楽だね兄弟 <3 あと彼女めちゃくちゃホットだな。（少なくとも僕にとっては）"
+      },
+      {
+        "id": "19tagxy672bmp",
+        "parent_id": "19taf611309d1",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "ありがとうBro、本当にそうだね"
+      },
+      {
+        "id": "19tafafa4fbz5",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 5,
+        "text": "僕がエイムがかなり上手くなる前（今はJade PalaceでVT GMとNova）に作った大まかな経験則なんだけど、Reactive Strafe系で命中率が15〜20%を下回っているなら、それは難しすぎる領域にかかっているね。命中率がこれくらいでもスコアや精度を上げていくことはできると思うけど、別のことに取り組むよりハードだよ。\n\n視覚設定でボットのスキン/オーバーレイを「racer」にするのも試してみてほしい。個人的にはこっちの方が断然好みなんだ。\n\nまだやっていないなら、絶対Jade Palace Groundのベンチマークをチェックしてみて。僕は普段2〜6個のシナリオを選んで、次の練習に移る前にしっかりやり込むようにしている。ベンチマークやプレイリスト全体がインゲームの実力向上にすごく役立ったよ。\n\n僕のReactive Trackingへの愛の始まりは、「VSS GP9 thin」に異常なほどハマったことだった。おそらく僕が最もプレイしたシナリオで、現在は命中率40%+を目指して追及している。Jade Palaceに出会う前にこれを1000回以上プレイしたと思うんだけど、初日からGMスコアを取れたのは、純粋にVSS GP9 thinをやり込みまくったおかげだと思ってる。Staticの進捗が常に直線的だったように、僕がエイム練習を始めてからの最初の100時間は1w6t smallばかりプレイしていて、1200時間以上経った今でもそれが活きているんだ。"
+      },
+      {
+        "id": "19tahe4vtu3j6",
+        "parent_id": "19tafafa4fbz5",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "なるほど。大半のベンチマークで自分の命中率は25〜30%くらいなんだけど、体感では10%くらいに感じちゃうんだよね :/ \n\nまだチェックしてなかったから見てみるよ。自分をテストするためにこのプレイリストを終わらせたばかりなんだけど、正直めちゃくちゃキツく感じた。明日Jade Palaceについて読んで試してみるよ。Reactiveのカテゴリのシナリオがあるなんて知らなかったな。\n\n友達からお薦めされてそのシナリオ（VSS GP9 thin）を試したのを覚えてるよ。速すぎてほとんどついていけなかったんだけど、もう一度やってみてどう感じるか確認してみるよ。"
+      },
+      {
+        "id": "19tahul61cmld",
+        "parent_id": "19tahe4vtu3j6",
+        "depth": 2,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "Jade Palace Groundこそ君が探しているものだと思う、本当に役立つよ。\n\nあとそうだね、VSS GP9 thinはエグいけど、僕は大好きでなぜか毎日プレイしてるんだ。\n\nそれとMovement Trackingも怠らないでね、超役立つから！"
+      },
+      {
+        "id": "19tahx55lzjhe",
+        "parent_id": "19tahul61cmld",
+        "depth": 3,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "了解、試してみるよ。アドバイスありがとう。"
+      },
+      {
+        "id": "19tahfjuli4ww",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "これらのシナリオで求められるスコアのいくつかは、Viscoseベンチマークのmediumのランクに対応しているよ。例えばAir SpectralのIronはCeladon相当だったり、Ground Plaza Sparky V3のGoldはViridianあたりだったりね。もしViscoseのReactive部分でMammothを取れているなら、他の部分に集中した方がいいかもしれない。\n\nもっと難しいもので自分を追い込むのは何も悪くないけど、Jade Palace Ground Fundamentalsで技術を磨いたり、ViscoseのeasyベンチマークのReactive TrackingでSealを目指したりする方がプラスになると思うよ。"
+      },
+      {
+        "id": "19tai0wp4vy3p",
+        "parent_id": "19tahfjuli4ww",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "なるほどね。難易度の跳ね上がり方がこんなに大きいとは気づかなかった。Reactiveカテゴリでの自分の弱点を補うための別ルートやプレイリストを探していて、それから戻ってSealを取ろうと思ってたんだ。高望みしすぎちゃったみたい 💀"
+      },
+      {
+        "id": "19taimpo26fkx",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "命中率20%未満は間違いなく君には難しすぎるね。30%未満も議論の余地なく難しすぎると思う。上達に理想的な命中率の範囲は、僕の意見では40-60%か30-70%あたりだね。運で弾が当たってしまうほど難しすぎるシナリオも良くないし、学習するためのエラーが得られないほど簡単すぎるシナリオも良くない。\n\nもしReactiveの初心者なら、Jade Palace Groundをプレイしてみて。「Fundamentals」という難易度があって、初心者に本当に素晴らしいよ。時間を取ってJade Palaceベンチマークの概要を読んで理解してみて。Reactiveをどのようにプレイすべきか、良い技術とは何なのかを分かりやすく解説してくれているから。"
+      },
+      {
+        "id": "19tbi8dt1o8kk",
+        "parent_id": "19taimpo26fkx",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "40-60%を目指すというのは、自分を見つめ直すのに良い指標になりそうだから実際そのアドバイスを使わせてもらうよ、ありがとう。昨日ベンチマークを見つけた時に概要にすら気づいてなかったよ 💀 感謝するよ、最高だ。"
+      },
+      {
+        "id": "19tanzav2jcys",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "僕はVTでMaster Completeを取ってから約1ヶ月後にこのプレイリストをやり始めたんだけど、最初はめちゃくちゃ難しかった。でもプレイし続けたらすごく上達し始めたんだ。複数やるより1回につき1つのシナリオに集中したよ。\n\nでもクリップの動画を見る限り、君には難しすぎると思う。Jade Palace Groundの「Fundamentals」セクションに行って、その2つのシナリオをプレイするのをお勧めするよ。技術を学ぶのにすごくいい。Smooth Trackingもプレイして、適切に速度を合わせる（speed match）ことを学んでみて。"
+      },
+      {
+        "id": "19tbi4wsplxlv",
+        "parent_id": "19tanzav2jcys",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 2,
+        "text": "みんな難しすぎるって意見で一致してるみたいだし、今の自分にはJade Palace GroundのFundamentalsが合ってるみたいだから、今日のセッションはそれにするよ。アドバイスありがとう。"
+      },
+      {
+        "id": "19tbrg543u7vn",
+        "parent_id": "19tbi4wsplxlv",
+        "depth": 2,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "正直に言うと、Jade Palaceすら君には難しすぎるかもしれない。Fundamentalsセクションの2つのシナリオだけが君にお勧めできるすべてだ。m0narcsはJade Palaceより簡単なんだ、僕は両方かなりプレイしたから分かる。Jade Palaceの制作者ですらDiamond以上向けと言っているよ。\n\n君のランクなら、easy系統のバリエーションをプレイしてGroundの技術を学ぶべきだね。常にベンチマークのセットをフルでプレイする必要はないよ。役に立つシナリオをいくつかリストアップしておくね：\n\nCFSEI 90, Close Long Strafes Invincible, Close Fast Strafes Easy Invincible, Kindaclose Fast Strafes Iron, Kindaclose Mid Strafes, Ground Plaza Sparky v3 Easy\n\nVDIMのプレイリストにも素晴らしいシナリオがある。ここではみんなVDIMを嫌ってるけど、すごく良いリソースになり得るよ。\n\nentry - KovaaKsBottingFlyNerf\n\nnovice - KovaaKsChattingGoldenrodGulag\n\nadept - KovaaKsCamouflagingGhostpeekedOfficer\n\n時間をかけてGroundがどう機能するか学んでみて。スピードマッチング、ボットが方向転換した時の修正、ボットの速度の読み取り、ボットの切り返しを信じること、などね。Jade Palaceの導入セクションに短いテキストガイドがあるから、数回読んで何度も読み返してみて。5分くらいの動画ガイドもあるよ。\n\n[https://www.youtube.com/watch?v=CYTXN5pQR4k](https://www.youtube.com/watch?v=CYTXN5pQR4k)\n\nあと、Ground Plazaのようなガントレット系のシナリオで特定のボットに苦戦する場合は、「Ground Plaza Sparky v3 Easy bot 4」みたいに単体分離されたバージョンを検索してみて。助けが必要ならTwitter（@316dez）でDMしてね。"
+      },
+      {
+        "id": "19tbsvwaiaycl",
+        "parent_id": "19tbrg543u7vn",
+        "depth": 3,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 2,
+        "text": "本当に助かるよ、これらのシナリオでプレイリストを作ってプレイしてみるね。ガイドを読んだら、当分はFundamentalsセクションだけをやり込むことになるって分かったけど、ちゃんとした理由があるからね。\nGroundだけじゃなくて、AirもReactive全体に苦戦してるから問題ないよ、練習と忍耐あるのみだね。"
+      },
+      {
+        "id": "19tbtro4hoyn7",
+        "parent_id": "19tbsvwaiaycl",
+        "depth": 4,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ReactiveはTrackingの中で一番難しいカテゴリだと思うよ。僕はPreciseとControlも並行してプレイすることで上達した。Preciseはスピードマッチングに最適だし、Controlは加速を読み取るのに素晴らしいよ。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1y75zfz.html",
+    "x_intent_url": "https://twitter.com/intent/tweet?text=%E3%80%90KovaaK%27s%E3%80%91Reactive%20Tracking%E4%B8%8A%E9%81%94%E3%81%AE%E6%A5%B5%E6%84%8F%0A%0A%E3%83%BB%E5%91%BD%E4%B8%AD%E7%8E%8720%E3%80%9C30%25%E4%BB%A5%E4%B8%8B%E3%81%AF%E9%9B%A3%E6%98%93%E5%BA%A6%E9%81%8E%E5%A4%9A%EF%BC%81%E5%8A%B9%E7%8E%87%E7%9A%84%E3%81%AA%E5%AD%A6%E7%BF%92%E3%81%AB%E3%81%AF%E5%91%BD%E4%B8%AD%E7%8E%8740%E3%80%9C60%25%E3%81%AE%E7%B6%AD%E6%8C%81%E3%81%8C%E6%9C%80%E9%81%A9%0A%E3%83%BB%E5%88%9D%E5%BF%83%E8%80%85%E3%81%AFJade%20Palace%20Ground%E3%81%AE%E3%80%8CFundamentals%E3%80%8D%E3%81%A7%E5%9F%BA%E7%A4%8E%E3%82%92%E5%9B%BA%E3%82%81%E3%82%8B%E3%81%B9%E3%81%97%0A%E3%83%BBSmooth/Precise%20Tracking%E3%81%AE%E4%BD%B5%E7%94%A8%E3%81%8C%E9%80%9F%E5%BA%A6%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E5%8A%B9%E6%9E%9C%E7%9A%84%0A%0A%E8%A9%B3%E7%B4%B0%E3%83%BB%E7%99%BB%E5%A0%B4%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%BE%E3%81%A8%E3%82%81%F0%9F%91%87%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1y75zfz.html",
+    "created_at": "2026-11-29T02:59:26.411106+00:00"
+  },
+  {
+    "id": "1y7b6f0",
+    "subreddit": "MouseReview",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Which gaming mouse for big hands?",
+    "selftext_en": "Hands are 21x9 cm I'm actually buying it for my brother who has similar hands in size to me his are actually a little bigger. My budget is probably 80$ cad at most. Any suggestions would be greatly appreciated.",
+    "image_urls": [],
+    "score": 2,
+    "num_comments": 5,
+    "permalink": "https://www.reddit.com/r/MouseReview/comments/1y7b6f0/which_gaming_mouse_for_big_hands/",
+    "comments": [
+      "[+2] Rapoo VT2 or VT7 or VT3.\n\nMaybe max versions if under budget, but the regular versions are good too.",
+      "[+1] Rapoo vt3 gen 3 \n\nTeevolution terra \n\nDeathadder V3 wired",
+      "[+1] Try claw grip or a variation of claw grip on a smaller mouse, I find it works quite well\n\nAlso fingertip could work but I find my pinky drags along the mousepad",
+      "[+1] TB Kone II Air is a big, wide mouse."
+    ],
+    "comment_tree": [
+      {
+        "id": "19taq2hixwog4",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Rapoo VT2 or VT7 or VT3.\n\nMaybe max versions if under budget, but the regular versions are good too.",
+        "depth": 0,
+        "body_ja": "Rapoo VT2、VT7、またはVT3。\n\n予算内であればMaxバージョンがいいかもしれないけれど、通常バージョンでも十分良いですよ。"
+      },
+      {
+        "id": "19tb27i9d7fsy",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "Razer Viper Mini V4 Wired 8khz pls",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Rapoo vt3 gen 3 \n\nTeevolution terra \n\nDeathadder V3 wired",
+        "depth": 0,
+        "body_ja": "Rapoo VT3 Gen 3\n\nTeevolution Terra\n\nDeathAdder V3 有線版"
+      },
+      {
+        "id": "19tbcfyhquw91",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Try claw grip or a variation of claw grip on a smaller mouse, I find it works quite well\n\nAlso fingertip could work but I find my pinky drags along the mousepad",
+        "depth": 0,
+        "body_ja": "少し小さめのマウスでつかみ持ちや、その派生の持ち方を試してみてください。個人的にはかなり上手くいくと感じています。\n\nあとつまみ持ちも機能するかもしれませんが、自分の場合は小指がマウスパッドの上に擦れて引きずってしまいます。"
+      },
+      {
+        "id": "19tbnnkqkuqbn",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "U2-DW",
+        "is_op": false,
+        "score": 1,
+        "body_en": "TB Kone II Air is a big, wide mouse.",
+        "depth": 0,
+        "body_ja": "TB Kone II Airは大きくて幅が広いマウスですよ。"
+      }
+    ],
+    "title_ja": "手長21cm以上の大きめの手向けゲーミングマウスのおすすめ（予算80CAD以下）",
+    "hook_ja": "手長21cm超えの大きな手を持つ弟のために、約80カナダドル（CAD）以下の低予算で購入できるゲーミングマウスの選択肢を求めたスレッド。RapooやRazer、Turtle Beachなどの大型向けモデルや持ち方の工夫が提案されました。",
+    "op_post_ja": "手のサイズは21x9cmです。実は自分と似たような手のサイズ（実際には自分より少し大きい）の弟のために購入を考えています。予算は最高でも80カナダドル（CAD）程度です。おすすめがあれば教えていただけると非常に助かります。",
+    "consensus_points": [
+      "低予算で大きな手向けの大型モデルとしては、Rapoo VT2 / VT3 / VT7 や Razer DeathAdder V3 有線版が有力な選択肢となる",
+      "Turtle Beach Kone II Air のような幅広で大型のマウスも選択肢に挙がる",
+      "あえて少し小さめのマウスを選び、つかみ持ちやつまみ持ちといった持ち方を工夫して対応する方法も提案された"
+    ],
+    "detailed_analysis_ja": "手長21cm・手幅9cmというサイズは、ゲーミングマウス市場においては明確に「大型手（Big Hands）」の部類に入ります。特に縦長で手のひらが大きいプレイヤーの場合、エルゴノミクス形状（エルゴマウス）やバックハンプ（背面の隆起）がしっかりした大型シェルでなければ、手のひらが余ってしまったり持ちにくさを感じたりすることが多くなります。\n\n【1. 予算設定と海外市場の選択肢】\nスレ主が提示した「80カナダドル（CAD）」は、米ドル換算で約60ドル前後に相当するエントリー〜ミドルレンジの価格帯です。この価格帯で大型の手に対応する高品質なマウスを探す場合、以下のアプローチが一般的です。\n・**中国系コスパブランド**：Rapoo（VT2 / VT3 / VT7シリーズ）やTeevolution（Terra）など、手頃な価格で最新センサーや大型シェルを提供するブランド。\n・**メジャーブランドの有線版・型落ちモデル**：Razer DeathAdder V3（有線版）は、上位の無線版と同等の優れた大型エルゴ形状を持ちながら価格が抑えられており、低予算・大型手プレイヤーの定番として推奨されます。\n・**大型エルゴシェルの変遷**：Turtle Beach (旧ROCCAT) Kone II Airのように、幅広で安定感のある大型エルゴノミクス形状を好む層も存在します。\n\n【2. 持ち方によるアプローチの変化】\n大型手だからといって必ずしも超大型マウスを使う必要はなく、持ち方を「つかみ持ち」や「つまみ持ち」に適応させることで、中型～小型のマウスでも高いパフォーマンスを発揮できます。コメント欄でも触れられている通り、つかみ持ちであれば指先と手のひら基部でマウスを固定するため、中型マウスでも安定して操作が可能です。一方でつまみ持ちの場合は、手のサイズが大きすぎると小指がマウスパッドに擦れてしまう問題（Pinky Drag）が発生しやすいため、サイドの高さや形状の選定が重要になります。",
+    "devices": [
+      {
+        "name": "Razer DeathAdder V3",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "低予算で大型手向けのマウスを探す際の優秀な選択肢として、有線版が推奨されています。"
+      },
+      {
+        "name": "Rapoo VT3",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "コスパに優れた大型・中型向け選択肢としてVT3やVT3 Gen 3、Maxバージョンなどが挙げられています。"
+      },
+      {
+        "name": "Rapoo VT2",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "手頃な価格帯で手格が大きいユーザー向けの候補として提案されています。"
+      },
+      {
+        "name": "Rapoo VT7",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "予算内で購入可能な大型手向けのマウス候補として挙げられています。"
+      },
+      {
+        "name": "Teevolution Terra",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "低予算かつ大きな手向けの選択肢として名前が挙げられています。"
+      },
+      {
+        "name": "Turtle Beach Kone II Air",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "本体サイズが大きく幅広なマウスとして言及されています。"
+      }
+    ],
+    "x_main_post": "手長21cm以上の大きな手向けゲーミングマウスのおすすめ（予算約80CAD以下）\n・定番エルゴのRazer DeathAdder V3（有線版）が低予算＆大型手向けに優秀\n・Rapoo VT2/VT3/VT7などコスパブランドも高評価\n・小型マウスでつかみ持ちを試すアプローチも",
+    "x_reply_post": "スレッド全文＆登場デバイス一覧はこちら\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "手長21cm以上の大きな手向けのマウスって何が良いのだ？",
+        "caption": "大きな手向けのマウスは？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "低予算ならRazer DeathAdder V3の有線版が鉄板だよ！",
+        "caption": "海外猛者の結論"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "有線版がおすすめなのはなぜなのだ？",
+        "caption": "なぜ有線版？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "形状が大きくて優秀なのに、有線だから価格が安く抑えられてるからなんだよね！",
+        "caption": "ポイント①"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "中華コスパ系のRapoo VT3やTurtle Beach Kone II Airも人気だよ！",
+        "caption": "ポイント②"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "持ち方を工夫するのもアリなのだ？",
+        "caption": "持ち方の工夫"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "つかみ持ちなら小さめマウスでもいけるけど、つまみ持ちは小指が擦れやすいから注意してね！",
+        "caption": "注意点"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19taq2hixwog4",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "Rapoo VT2、VT7、またはVT3。\n\n予算内であればMaxバージョンがいいかもしれないけれど、通常バージョンでも十分良いですよ。"
+      },
+      {
+        "id": "19tb27i9d7fsy",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "Razer Viper Mini V4 Wired 8khz pls",
+        "is_op": false,
+        "score": 1,
+        "text": "Rapoo VT3 Gen 3\n\nTeevolution Terra\n\nDeathAdder V3 有線版"
+      },
+      {
+        "id": "19tbcfyhquw91",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "少し小さめのマウスでつかみ持ちや、その派生の持ち方を試してみてください。個人的にはかなり上手くいくと感じています。\n\nあとつまみ持ちも機能するかもしれませんが、自分の場合は小指がマウスパッドの上に擦れて引きずってしまいます。"
+      },
+      {
+        "id": "19tbnnkqkuqbn",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "U2-DW",
+        "is_op": false,
+        "score": 1,
+        "text": "TB Kone II Airは大きくて幅が広いマウスですよ。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1y7b6f0.html",
+    "x_intent_url": "https://twitter.com/intent/tweet?text=%E6%89%8B%E9%95%B721cm%E4%BB%A5%E4%B8%8A%E3%81%AE%E5%A4%A7%E3%81%8D%E3%81%AA%E6%89%8B%E5%90%91%E3%81%91%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AE%E3%81%8A%E3%81%99%E3%81%99%E3%82%81%EF%BC%88%E4%BA%88%E7%AE%97%E7%B4%8480CAD%E4%BB%A5%E4%B8%8B%EF%BC%89%0A%E3%83%BB%E5%AE%9A%E7%95%AA%E3%82%A8%E3%83%AB%E3%82%B4%E3%81%AERazer%20DeathAdder%20V3%EF%BC%88%E6%9C%89%E7%B7%9A%E7%89%88%EF%BC%89%E3%81%8C%E4%BD%8E%E4%BA%88%E7%AE%97%EF%BC%86%E5%A4%A7%E5%9E%8B%E6%89%8B%E5%90%91%E3%81%91%E3%81%AB%E5%84%AA%E7%A7%80%0A%E3%83%BBRapoo%20VT2/VT3/VT7%E3%81%AA%E3%81%A9%E3%82%B3%E3%82%B9%E3%83%91%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E3%82%82%E9%AB%98%E8%A9%95%E4%BE%A1%0A%E3%83%BB%E5%B0%8F%E5%9E%8B%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%A7%E3%81%A4%E3%81%8B%E3%81%BF%E6%8C%81%E3%81%A1%E3%82%92%E8%A9%A6%E3%81%99%E3%82%A2%E3%83%97%E3%83%AD%E3%83%BC%E3%83%81%E3%82%82%0A%0A%E8%A9%B3%E7%B4%B0%E3%83%BB%E7%99%BB%E5%A0%B4%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%BE%E3%81%A8%E3%82%81%F0%9F%91%87%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1y7b6f0.html",
+    "created_at": "2026-11-29T02:59:39.259431+00:00"
+  },
+  {
+    "id": "1y78its",
+    "subreddit": "MouseReview",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "You guys roped me into this..",
+    "selftext_en": "What began as a simple quest to find a new mouse, to stop buying MMO mice in the hope that  they could fill my Rival 500’s shoes (RIP), has turned into a full blown consumerist Goldilocks story so that I can find the mouse that fits *juuuuust* right.\n\nIt started affordably, on AliExpress and FB Marketplace, where else?! The first few to join the crew were a VXE R1 SE, a Glorious O 2, and an Attack Shark R1.\n\nMany have come and gone, but here’s the current stable. Terra Pro, VT3 Max Gen-2, Helios Go XD5, Leviathan V4 GT, X2H Crazylight, Zero, Beast X V2 Mini, and HTX Mini Asym.\n\nJust wanted to say thanks /mousereview for the rumor buzz, informative reviews, the constant FOMO, and your inadvertent financial enabling. Here’s looking to 2027, and another year of buying  mice because their hump is 2mm taller. AMA?",
+    "image_urls": [
+      "https://i.redd.it/62gwv895094i1.jpeg"
+    ],
+    "score": 102,
+    "num_comments": 29,
+    "permalink": "https://www.reddit.com/r/MouseReview/comments/1y78its/you_guys_roped_me_into_this/",
+    "comments": [
+      "[+4] Would you mind giving these a ranking?",
+      "[+4] Dannng.. I’m gonna have to think about that. It definitely kinda depends on use case, shape, what have you. The Terra is easily the most comfortable, probably followed by the VT3 and the Leviathan. The HTX Mini Asym is incredible for FPS and more competitive gaming. It’s my go-to for sure, but I just got this X2H and it’s gonna be a contender. The Beast V2 has the most satisfying clicks and the nicest fit and finish. The VT3 Max is the best deal of the bunch by a significant margin. Rapoo seems pretty money as far as bang for your buck. The Zero and Leviathan (probably the X2H) are the best-rounded, jack-of-all-trades type. I had the HTX/Terra pulled out until the X2H showed up today.",
+      "[+5] 1. HTX Mini Asym\n2.  Beast X V2 Mini\n3.  Terra Pro\n4.  X2H Crazylight\n5.  Leviathan V4 GT\n6.  Zero\n7.  VT3 Max Gen-2\n8.  Helios Go XD5\n\nThat’s the best I can come up with. Pretty tough for me to suss out, but those top four are definitely the correct four.",
+      "[+2] How does the Beast X v2 compare to v1? Battery swelled on mine and I’m looking to replace it.",
+      "[+1] I never had the original, but I’ve read people are pretty satisfied with the new version. It’s pretty premium, but I obviously can’t speak to its reliability at this point.",
+      "[+1] lightest clicks of the bunch ranked?",
+      "[+5] No questions here, congrats on the lovely green Terra and envious that your hands fit the XD5",
+      "[+1] It’s great, and so sparkly!",
+      "[+2] Unfortunately I think im on the same path.\n\nAnyways how's the terra? Ive only ever heard good things but its a little shorter than I would typically go for (length not height).",
+      "[+2] Honestly, fantastic. The green and orange colorways are so good! I dunno what size hand you’ve got, I think I’m 20x9(?), but how tall and wide it is definitely fills your hand/palm. I do palm it though. I imagine if you claw it, ymmv.",
+      "[+2] Thats helpful youre the exact same handsize as me lol. Im kind of weird though i wildly fly between palm and claw depending on what I need to do lol, so just a palm claw or relaxed claw.\n\nOf the mice you have which one do you think is the best?\n\nEdit: just saw your ranking in another comment so dw about the question",
+      "[+1] The Terra would be a great daily driver, if you didn’t want to buy a dozen mice. Which would be the sane thing to do, let me tell ya.",
+      "[+2] Would like that helios in 126,127cm range...",
+      "[+1] Yeah.. it’s probably the next one to go. I think it’s the heaviest I’ve got here as well, ironically. Hoping to snag a larger Vaxee or Zowie ergo next, I think.",
+      "[+6] Heyy 2 mm is a lot that’s totally justified. Honestly I’ve gone the opposite way, my mice are getting cheaper and cheaper, I’m way less eager to buy mainstream mice now. Amazing lineup tho, love to see another post that eventually results in me getting another mouse👍…",
+      "[+1] I’m always down for a good deal, but when you buy anything new nowadays, it’s like $120+. The mouse arms race gettin’ pricey!",
+      "[+1] To be fair, I just got the X2H for $60 because of Black Friday.",
+      "[+2] Wow me too actually! And yeah, mice are getting pricier and pricier. I do love how there is so much variety, almost anybody can find an endgame shape if they search hard enough.",
+      "[+2] sometimes the cheaper options end up being just as enjoyable as the mainstream ones",
+      "[+2] I bought the Fantech XD5 on a whim. It was 20 CAD. Thumb felt weird as to almost be unusable at first, but then I put a 3mm bump on the thumb position and it became my endgame claw shape. I have no idea why. It is just perfect for me, I dont even have very small hands (19 x 9cm). I should have gotten another as a backup.",
+      "[+1] It’s not my favorite shape, I don’t really buy ergos to claw grip them. I just can’t really stand the coating. 20 CAD is a way better deal than I got though!",
+      "[+2] Yeah, I think most reviewers didnt like it. I just have weird ass hands",
+      "[+3] Actually a nice collection I like the Green terra",
+      "[+8] I hope you never try coke",
+      "[+2] Haha! Now that I truly can’t afford..",
+      "[+5] you cant do drugs, you have gaming mice to buy",
+      "[+1] Waiting for atk arc 01?",
+      "[+1] An NP-01 variant is on my shortlist, so if it comes out pretty quick, I’ll be real interested to see how it reviews. I keep finding that I have these desired shapes to try, and ATK keeps cloning every shape under the sun! Thought about looking for a Zowie U2, only to find ATK’s is a third the cost and super well received. I love ATK, but I do think it’s time I experience the fit and finish of a Vaxee or Zowie product in earnest.",
+      "[+2] Sir, you overlooked every warning to enter here. Reddit > sub about gaming mic > everyone has at least 5 \"main\" posts over the last 3 years."
+    ],
+    "comment_tree": [
+      {
+        "id": "19tajnger98hv",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "body_en": "Would you mind giving these a ranking?",
+        "depth": 0,
+        "body_ja": "これらにランキングをつけてもらえませんか？"
+      },
+      {
+        "id": "19tam1a3d4myq",
+        "parent_id": "19tajnger98hv",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 4,
+        "body_en": "Dannng.. I’m gonna have to think about that. It definitely kinda depends on use case, shape, what have you. The Terra is easily the most comfortable, probably followed by the VT3 and the Leviathan. The HTX Mini Asym is incredible for FPS and more competitive gaming. It’s my go-to for sure, but I just got this X2H and it’s gonna be a contender. The Beast V2 has the most satisfying clicks and the nicest fit and finish. The VT3 Max is the best deal of the bunch by a significant margin. Rapoo seems pretty money as far as bang for your buck. The Zero and Leviathan (probably the X2H) are the best-rounded, jack-of-all-trades type. I had the HTX/Terra pulled out until the X2H showed up today.",
+        "depth": 1,
+        "body_ja": "うーん……ちょっと考えないといけないですね。用途や形状などによって間違いなく変わってきます。Terraは間違いなく一番快適で、おそらくその次にVT3とLeviathanが続きます。HTX Mini AsymはFPSやより競技的なゲームにおいて信じられないほど素晴らしいです。間違いなく私のメイン機ですが、今日このX2Hが届いたばかりなので、強力なライバルになりそうです。Beast V2はクリック感が一番気持ちよく、フィット感と仕上げも最高です。VT3 Maxはこの中では圧倒的にお買い得ですね。Rapooはコスパという点ではかなり優秀だと思います。ZeroとLeviathan（おそらくX2Hも）は最もバランスの取れた万能タイプです。今日X2Hが届くまでは、HTXとTerraを出して使っていました。"
+      },
+      {
+        "id": "19tamlvkxstoh",
+        "parent_id": "19tam1a3d4myq",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 5,
+        "body_en": "1. HTX Mini Asym\n2.  Beast X V2 Mini\n3.  Terra Pro\n4.  X2H Crazylight\n5.  Leviathan V4 GT\n6.  Zero\n7.  VT3 Max Gen-2\n8.  Helios Go XD5\n\nThat’s the best I can come up with. Pretty tough for me to suss out, but those top four are definitely the correct four.",
+        "depth": 2,
+        "body_ja": "1. HTX Mini Asym\n2. Beast X V2 Mini\n3. Terra Pro\n4. X2H Crazylight\n5. Leviathan V4 GT\n6. Zero\n7. VT3 Max Gen-2\n8. Helios Go XD5\n\n今思いつくベストはこれですね。見極めるのはかなり難しいですが、このトップ4は間違いなく正解の4台です。"
+      },
+      {
+        "id": "19taxwvnw93k2",
+        "parent_id": "19tamlvkxstoh",
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "How does the Beast X v2 compare to v1? Battery swelled on mine and I’m looking to replace it.",
+        "depth": 3,
+        "body_ja": "Beast X v2はv1と比べてどうですか？自分のv1はバッテリーが膨張してしまったので、買い替えを検討しています。"
+      },
+      {
+        "id": "19taybfsxqjid",
+        "parent_id": "19taxwvnw93k2",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "I never had the original, but I’ve read people are pretty satisfied with the new version. It’s pretty premium, but I obviously can’t speak to its reliability at this point.",
+        "depth": 4,
+        "body_ja": "初代は持ったことがないのですが、新バージョンにはみんなかなり満足していると読みました。かなりプレミアムな作りですが、現時点では耐久性については何とも言えません。"
+      },
+      {
+        "id": "19tb8jyqe6xq9",
+        "parent_id": "19tamlvkxstoh",
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "lightest clicks of the bunch ranked?",
+        "depth": 3,
+        "body_ja": "この中でクリックが一番軽い順にランク付けするとどうなりますか？"
+      },
+      {
+        "id": "19tajonqa4280",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "Teevo Terra, G309",
+        "is_op": false,
+        "score": 5,
+        "body_en": "No questions here, congrats on the lovely green Terra and envious that your hands fit the XD5",
+        "depth": 0,
+        "body_ja": "質問はないですが、素敵なグリーンのTerraおめでとうございます。あとXD5が手に合うのが羨ましいです。"
+      },
+      {
+        "id": "19tam1zvow56p",
+        "parent_id": "19tajonqa4280",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "It’s great, and so sparkly!",
+        "depth": 1,
+        "body_ja": "最高ですよ、すごくキラキラしています！"
+      },
+      {
+        "id": "19tajxo5mlr2a",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Unfortunately I think im on the same path.\n\nAnyways how's the terra? Ive only ever heard good things but its a little shorter than I would typically go for (length not height).",
+        "depth": 0,
+        "body_ja": "残念ながら自分も同じ道を辿っている気がします。\n\nところでTerraはどうですか？良い評判しか聞いたことがないのですが、自分が普段選ぶものより少し短いんですよね（高さではなく長さが）。"
+      },
+      {
+        "id": "19tam8wy0x004",
+        "parent_id": "19tajxo5mlr2a",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 2,
+        "body_en": "Honestly, fantastic. The green and orange colorways are so good! I dunno what size hand you’ve got, I think I’m 20x9(?), but how tall and wide it is definitely fills your hand/palm. I do palm it though. I imagine if you claw it, ymmv.",
+        "depth": 1,
+        "body_ja": "正直、最高です。グリーンとオレンジのカラーリングがすごく良いんですよ！あなたの手のサイズがどのくらいか分かりませんが、私は20x9cmくらいで、この高さと幅が手のひらを確実に満たしてくれます。ただ私はかぶせ持ちをしています。もしつかみ持ちをするなら、人によって評価が分かれると思います。"
+      },
+      {
+        "id": "19tao1k30xi68",
+        "parent_id": "19tam8wy0x004",
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Thats helpful youre the exact same handsize as me lol. Im kind of weird though i wildly fly between palm and claw depending on what I need to do lol, so just a palm claw or relaxed claw.\n\nOf the mice you have which one do you think is the best?\n\nEdit: just saw your ranking in another comment so dw about the question",
+        "depth": 2,
+        "body_ja": "すごく参考になります、私と全く同じ手のサイズですね（笑）。ただ私はちょっと変わっていて、その時必要な操作に応じてかぶせ持ちとつかみ持ちを激しく行き来するので、リラックスしたつかみ持ちみたいな感じです。\n\n持っているマウスの中でどれが一番だと思いますか？\n\n追記：別コメントのランキングを今見たので、質問は気にしないでください。"
+      },
+      {
+        "id": "19tau6lv36mh0",
+        "parent_id": "19tao1k30xi68",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "The Terra would be a great daily driver, if you didn’t want to buy a dozen mice. Which would be the sane thing to do, let me tell ya.",
+        "depth": 3,
+        "body_ja": "もし何十個もマウスを買いたくないのであれば、Terraは素晴らしい普段使いの1台になりますよ。というか、そうするのが正気な判断だと断言できます。"
+      },
+      {
+        "id": "19taltxbwkrwl",
+        "parent_id": null,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Would like that helios in 126,127cm range...",
+        "depth": 0,
+        "body_ja": "そのHelios、126〜127mmくらいのサイズがあればいいのに……。"
+      },
+      {
+        "id": "19tamdd7q4qpv",
+        "parent_id": "19taltxbwkrwl",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Yeah.. it’s probably the next one to go. I think it’s the heaviest I’ve got here as well, ironically. Hoping to snag a larger Vaxee or Zowie ergo next, I think.",
+        "depth": 1,
+        "body_ja": "ええ……おそらく次に手放すのはこれですね。皮肉なことに、手持ちの中で一番重い気もします。次は大きめのVAXEEかZOWIEのエルゴノミクス形状を手に入れたいと思っています。"
+      },
+      {
+        "id": "19taoh3zltsg0",
+        "parent_id": null,
+        "author": "海外ユーザー7",
+        "flair": "Pulsar X2 CL Medium | EGG OP1 8K | Kysona Mercury",
+        "is_op": false,
+        "score": 6,
+        "body_en": "Heyy 2 mm is a lot that’s totally justified. Honestly I’ve gone the opposite way, my mice are getting cheaper and cheaper, I’m way less eager to buy mainstream mice now. Amazing lineup tho, love to see another post that eventually results in me getting another mouse👍…",
+        "depth": 0,
+        "body_ja": "いやいや、2mmは大きいですよ、それは完全に正当な理由です。正直、私は逆の方向に向かっていて、買うマウスがどんどん安くなっています。今は大手メーカーのマウスを買う気があまり起きません。それにしても素晴らしいラインナップですね。結局自分がまた別のマウスを買う羽目になる投稿を見るのは大好きです👍"
+      },
+      {
+        "id": "19tav2ksjorwj",
+        "parent_id": "19taoh3zltsg0",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "I’m always down for a good deal, but when you buy anything new nowadays, it’s like $120+. The mouse arms race gettin’ pricey!",
+        "depth": 1,
+        "body_ja": "お得な買い物にはいつでも飛びつきますが、最近新しいものを買おうとすると120ドル以上しますからね。マウスの軍拡競争は高くつきます！"
+      },
+      {
+        "id": "19tav4ldj7zgg",
+        "parent_id": "19tav2ksjorwj",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "To be fair, I just got the X2H for $60 because of Black Friday.",
+        "depth": 2,
+        "body_ja": "公平を期すために言うと、このX2Hはブラックフライデーのおかげで60ドルで手に入れました。"
+      },
+      {
+        "id": "19tbxi374anno",
+        "parent_id": "19tav4ldj7zgg",
+        "author": "海外ユーザー7",
+        "flair": "Pulsar X2 CL Medium | EGG OP1 8K | Kysona Mercury",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Wow me too actually! And yeah, mice are getting pricier and pricier. I do love how there is so much variety, almost anybody can find an endgame shape if they search hard enough.",
+        "depth": 3,
+        "body_ja": "おぉ、実は私もです！そして確かに、マウスはどんどん高くなっていますよね。でも選択肢がすごく豊富なので、十分に探し回ればほぼ誰でもエンドゲーム（理想の1台）を見つけられるのは最高だと思います。"
+      },
+      {
+        "id": "19tbam81yczsx",
+        "parent_id": "19taoh3zltsg0",
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "sometimes the cheaper options end up being just as enjoyable as the mainstream ones",
+        "depth": 1,
+        "body_ja": "時には安い選択肢の方が、大手製品と同じくらい楽しめることもありますよね。"
+      },
+      {
+        "id": "19tas00nlmxxh",
+        "parent_id": null,
+        "author": "海外ユーザー9",
+        "flair": "Waizowl 雲Cloud XS",
+        "is_op": false,
+        "score": 2,
+        "body_en": "I bought the Fantech XD5 on a whim. It was 20 CAD. Thumb felt weird as to almost be unusable at first, but then I put a 3mm bump on the thumb position and it became my endgame claw shape. I have no idea why. It is just perfect for me, I dont even have very small hands (19 x 9cm). I should have gotten another as a backup.",
+        "depth": 0,
+        "body_ja": "Fantech XD5を衝動買いしました。20カナダドルでした。最初は親指の感覚が変で使えないかと思いましたが、親指の位置に3mmの盛り上がり（グリップテープ等）を付けたら、私にとって究極のつかみ持ち形状になりました。なぜかは分かりません。とにかく私に完璧なんです。手もそこまで小さくありません（19×9cm）。予備にもう1台買っておけばよかったです。"
+      },
+      {
+        "id": "19tav985weblv",
+        "parent_id": "19tas00nlmxxh",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "It’s not my favorite shape, I don’t really buy ergos to claw grip them. I just can’t really stand the coating. 20 CAD is a way better deal than I got though!",
+        "depth": 1,
+        "body_ja": "私のお気に入りの形状ではないですね、つかみ持ちをするためにエルゴマウスは買わないので。それにコーティングがどうしても好きになれません。でも20カナダドルは私よりずっとお得に買えていますね！"
+      },
+      {
+        "id": "19tb23rq4c66c",
+        "parent_id": "19tav985weblv",
+        "author": "海外ユーザー9",
+        "flair": "Waizowl 雲Cloud XS",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Yeah, I think most reviewers didnt like it. I just have weird ass hands",
+        "depth": 2,
+        "body_ja": "ええ、ほとんどのレビュアーが気に入らなかったと思います。単に私の手が変な形をしているだけです。"
+      },
+      {
+        "id": "19tb22xajveir",
+        "parent_id": null,
+        "author": "海外ユーザー10",
+        "flair": "Razer Viper Mini V4 Wired 8khz pls",
+        "is_op": false,
+        "score": 3,
+        "body_en": "Actually a nice collection I like the Green terra",
+        "depth": 0,
+        "body_ja": "本当に素敵なコレクションですね。グリーンのTerraが気に入りました。"
+      },
+      {
+        "id": "19tb5juodqts0",
+        "parent_id": null,
+        "author": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 8,
+        "body_en": "I hope you never try coke",
+        "depth": 0,
+        "body_ja": "あなたがコカインに手を出さないことを祈ります。"
+      },
+      {
+        "id": "19tb67pi8y9tw",
+        "parent_id": "19tb5juodqts0",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 2,
+        "body_en": "Haha! Now that I truly can’t afford..",
+        "depth": 1,
+        "body_ja": "ハハ！今となっては本当にそんな余裕はありませんよ……。"
+      },
+      {
+        "id": "19tb98yveg4sk",
+        "parent_id": "19tb67pi8y9tw",
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 5,
+        "body_en": "you cant do drugs, you have gaming mice to buy",
+        "depth": 2,
+        "body_ja": "ドラッグなんてやってる場合じゃない、買うべきゲーミングマウスがあるんだから。"
+      },
+      {
+        "id": "19tbhup11jl1d",
+        "parent_id": null,
+        "author": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Waiting for atk arc 01?",
+        "depth": 0,
+        "body_ja": "ATK Arc 01待ちですか？"
+      },
+      {
+        "id": "19tbox2hmpiyq",
+        "parent_id": "19tbhup11jl1d",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "An NP-01 variant is on my shortlist, so if it comes out pretty quick, I’ll be real interested to see how it reviews. I keep finding that I have these desired shapes to try, and ATK keeps cloning every shape under the sun! Thought about looking for a Zowie U2, only to find ATK’s is a third the cost and super well received. I love ATK, but I do think it’s time I experience the fit and finish of a Vaxee or Zowie product in earnest.",
+        "depth": 1,
+        "body_ja": "NP-01の派生モデルは欲しいものリストに入っているので、もしすぐに出るならレビューがどうなるかすごく興味があります。試したい形状が次々見つかるのに、ATKがあらゆる形状のクローンを出し続けるんですよね！ZOWIE U2を探そうかと思ったら、ATKのものが3分の1の価格ですごく高評価だったりして。ATKは大好きですが、そろそろ本気でVAXEEやZOWIE製品のフィット感と仕上げの良さを体験する時だとも思っています。"
+      },
+      {
+        "id": "19tbhxqilkldv",
+        "parent_id": null,
+        "author": "海外ユーザー14",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Sir, you overlooked every warning to enter here. Reddit > sub about gaming mic > everyone has at least 5 \"main\" posts over the last 3 years.",
+        "depth": 0,
+        "body_ja": "旦那、ここに入る際のあらゆる警告を見落としましたね。Reddit ＞ ゲーミングマウス板 ＞ 過去3年間で全員が少なくとも5回は「メイン機決定」の投稿をしている場所ですよ。"
+      }
+    ],
+    "title_ja": "【マウス沼】Rival 500難民がたどり着いた8台の厳選コレクションと個人ランキング",
+    "hook_ja": "MMOマウスの代替探しから始まったはずが、気づけば2mmのコブの違いを求めてマウスを買い漁る沼へ。スレ主が現在所有する8台の個人ランキングと、コスパ重視の中華マウスからハイエンドまで海外勢のリアルな評価をまとめました。",
+    "op_post_ja": "Rival 500（安らかに眠れ）の代わりになるものを求めてMMOマウスを買い漁るのをやめ、新しいマウスを探すシンプルな旅だったはずが、気づけば「*ちょうどいい*」マウスを見つけるための完全な消費主義的ゴルディロックス物語（理想の1台を探す旅）になってしまいました。\n\n最初は手頃な価格で、AliExpressやFacebook Marketplaceから始まりました。他にどこがあるっていうんだ？！最初に仲間に加わったのは、VXE R1 SE、Glorious O 2、そしてAttack Shark R1でした。\n\n多くのマウスが来ては去っていきましたが、現在のスタメンは以下の通りです。Terra Pro、VT3 Max Gen-2、Helios Go XD5、Leviathan V4 GT、X2H Crazylight、Zero、Beast X V2 Mini、そしてHTX Mini Asymです。\n\n噂話や有益なレビュー、絶え間ないFOMO（取り残される恐怖）、そして意図せず金銭的に後押ししてくれた /mousereview のみんなに感謝を言いたいです。2027年も、コブの高さが2mm高いという理由だけでマウスを買い続ける1年になりますように。何か質問ある？",
+    "consensus_points": [
+      "HTX Mini AsymやBeast X V2 MiniはFPSや競技シーンで非常に高い評価を得ている",
+      "Terra Proはかぶせ持ちでの快適性が抜群で、グリーンのカラーリングも好評",
+      "VT3 Max Gen-2やATK製品など、低価格帯・中華クローンのコスパの良さが支持されている一方、VAXEEやZOWIEのビルドクオリティを求める声もある"
+    ],
+    "detailed_analysis_ja": "【1. マウス沼の典型「2mmの違い」とコレクションの変遷】\n本スレッドは、SteelSeries Rival 500の後継機探しから始まり、AliExpress等で安価なVXE R1 SEやAttack Shark R1を購入したことで「マウス沼（r/MouseReview）」にハマったユーザーの報告です。現在手元に残った8台は、軽量な競技向けモデルからエルゴノミクス形状まで多岐にわたります。\n\n【2. スレ主による8台の個人ランキングと特徴】\n1位に選ばれたのはG-Wolvesの「HTX Mini Asym」で、FPSや競技的なゲームにおいて圧倒的なパフォーマンスを発揮するメイン機とされています。2位のWLmouse「Beast X V2 Mini」は、クリック感の気持ちよさとビルドクオリティ（仕上げの良さ）で最高評価を獲得しました。3位の「Terra Pro」は、20x9cmの手でかぶせ持ちをする際に手のひらにぴったり収まる快適性が魅力です。4位のPulsar「X2H Crazylight」はブラックフライデーで60ドルという破格で入手され、オールラウンダーとして上位に食い込んでいます。\n\n【3. コスパ重視の中華マウス vs 老舗ブランド】\nコメント欄では、価格高騰（120ドル超えが当たり前）が進むハイエンド市場に対し、Rapoo（VT3 Max Gen-2）やATKといった中華ブランドのコストパフォーマンスを称賛する声が多く見られます。特にATKはZOWIE U2やVAXEE NP-01などの人気形状を低価格でクローンしており、ユーザーから高い関心を集めています。一方で、最終的にはVAXEEやZOWIEといった老舗ブランドの質感や完成度を体験したいという意見も根強く残っています。",
+    "devices": [
+      {
+        "name": "G-Wolves HTX Mini Asym",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "FPSや競技シーンにおいて非常に高いパフォーマンスを発揮するメイン機として1位に評価されています。"
+      },
+      {
+        "name": "WLmouse Beast X V2 Mini",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "クリック感の心地よさとフィット感、ビルドクオリティの高さが絶賛されています。"
+      },
+      {
+        "name": "Teevolution Terra Pro",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "かぶせ持ちでの快適性が抜群で、グリーンなどのカラーリングも好評です。"
+      },
+      {
+        "name": "Pulsar X2H Crazylight",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "バランスの取れた万能型として高評価。ブラックフライデーで60ドルで購入できた点も喜ばれています。"
+      },
+      {
+        "name": "Rapoo VT3 Max Gen-2",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "非常にコストパフォーマンスに優れており、快適性も高いと評価されています。"
+      },
+      {
+        "name": "Fantech Helios Go XD5",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "重量やコーティングに不満の声がある一方、20カナダドルという安さや親指の調整次第でつかみ持ちに合うという意見もあります。"
+      },
+      {
+        "name": "SteelSeries Rival 500",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "MMOマウスからの乗り換え元として言及されており、その代替品を探すことがマウス沼の始まりとなっています。"
+      },
+      {
+        "name": "VXE R1 SE",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "AliExpress等で手頃に購入できる入門機として初期に購入されたモデルです。"
+      },
+      {
+        "name": "Glorious Model O 2",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "初期に購入された手頃なマウスのひとつとして挙げられています。"
+      },
+      {
+        "name": "Attack Shark R1",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "初期に購入された手頃なマウスのひとつとして挙げられています。"
+      },
+      {
+        "name": "ZOWIE U2",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "購入候補として検討されたものの、ATKから3分の1の価格でクローンが出ている点が話題に上がっています。"
+      }
+    ],
+    "x_main_post": "海外マウス沼民が8台の厳選マウスをガチ順位付け！\n・1位：HTX Mini Asym（FPS競技向け最強）\n・2位：Beast X V2 Mini（極上のクリック感）\n・3位：Terra Pro（かぶせ持ちの快適性抜群）\n2mmのコブの違いを求めて買い漁る海外勢のリアルな評価とコスパ最強中華マウスの話題も👇",
+    "x_reply_post": "スレッド全文＆登場デバイス一覧はこちら\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "海外のマウス沼民が選んだ最強マウスランキングが気になるのだ！",
+        "caption": "海外マウス沼民のランキング"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "MMOマウス探しから沼にハマって、8台も厳選マウスを持ってる人のランキングだよ！",
+        "caption": "厳選8台のガチ順位"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "栄えある1位はどのマウスだったのだ？",
+        "caption": "気になる1位は？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "1位はHTX Mini Asym！FPSや競技シーンで圧倒的に使いやすいんだよね",
+        "caption": "1位：HTX Mini Asym"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "2位はクリック感が最高のBeast X V2 Mini、3位はかぶせ持ちが快適なTerra Proだよ！",
+        "caption": "2位Beast X / 3位Terra"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "どれも良さそうなのだ！安い中華マウスも人気みたいだよね",
+        "caption": "コスパ中華マウスも人気"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "そうそう！RapooやATKはコスパ最強だけど、最後はVAXEEやZOWIEの質感も気になるみたいだよ！",
+        "caption": "コスパ機と老舗ブランド"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19tajnger98hv",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "text": "これらにランキングをつけてもらえませんか？"
+      },
+      {
+        "id": "19tam1a3d4myq",
+        "parent_id": "19tajnger98hv",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 4,
+        "text": "うーん……ちょっと考えないといけないですね。用途や形状などによって間違いなく変わってきます。Terraは間違いなく一番快適で、おそらくその次にVT3とLeviathanが続きます。HTX Mini AsymはFPSやより競技的なゲームにおいて信じられないほど素晴らしいです。間違いなく私のメイン機ですが、今日このX2Hが届いたばかりなので、強力なライバルになりそうです。Beast V2はクリック感が一番気持ちよく、フィット感と仕上げも最高です。VT3 Maxはこの中では圧倒的にお買い得ですね。Rapooはコスパという点ではかなり優秀だと思います。ZeroとLeviathan（おそらくX2Hも）は最もバランスの取れた万能タイプです。今日X2Hが届くまでは、HTXとTerraを出して使っていました。"
+      },
+      {
+        "id": "19tamlvkxstoh",
+        "parent_id": "19tam1a3d4myq",
+        "depth": 2,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 5,
+        "text": "1. HTX Mini Asym\n2. Beast X V2 Mini\n3. Terra Pro\n4. X2H Crazylight\n5. Leviathan V4 GT\n6. Zero\n7. VT3 Max Gen-2\n8. Helios Go XD5\n\n今思いつくベストはこれですね。見極めるのはかなり難しいですが、このトップ4は間違いなく正解の4台です。"
+      },
+      {
+        "id": "19taxwvnw93k2",
+        "parent_id": "19tamlvkxstoh",
+        "depth": 3,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "Beast X v2はv1と比べてどうですか？自分のv1はバッテリーが膨張してしまったので、買い替えを検討しています。"
+      },
+      {
+        "id": "19taybfsxqjid",
+        "parent_id": "19taxwvnw93k2",
+        "depth": 4,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "初代は持ったことがないのですが、新バージョンにはみんなかなり満足していると読みました。かなりプレミアムな作りですが、現時点では耐久性については何とも言えません。"
+      },
+      {
+        "id": "19tb8jyqe6xq9",
+        "parent_id": "19tamlvkxstoh",
+        "depth": 3,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "この中でクリックが一番軽い順にランク付けするとどうなりますか？"
+      },
+      {
+        "id": "19tajonqa4280",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "Teevo Terra, G309",
+        "is_op": false,
+        "score": 5,
+        "text": "質問はないですが、素敵なグリーンのTerraおめでとうございます。あとXD5が手に合うのが羨ましいです。"
+      },
+      {
+        "id": "19tam1zvow56p",
+        "parent_id": "19tajonqa4280",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "最高ですよ、すごくキラキラしています！"
+      },
+      {
+        "id": "19tajxo5mlr2a",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "残念ながら自分も同じ道を辿っている気がします。\n\nところでTerraはどうですか？良い評判しか聞いたことがないのですが、自分が普段選ぶものより少し短いんですよね（高さではなく長さが）。"
+      },
+      {
+        "id": "19tam8wy0x004",
+        "parent_id": "19tajxo5mlr2a",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 2,
+        "text": "正直、最高です。グリーンとオレンジのカラーリングがすごく良いんですよ！あなたの手のサイズがどのくらいか分かりませんが、私は20x9cmくらいで、この高さと幅が手のひらを確実に満たしてくれます。ただ私はかぶせ持ちをしています。もしつかみ持ちをするなら、人によって評価が分かれると思います。"
+      },
+      {
+        "id": "19tao1k30xi68",
+        "parent_id": "19tam8wy0x004",
+        "depth": 2,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "すごく参考になります、私と全く同じ手のサイズですね（笑）。ただ私はちょっと変わっていて、その時必要な操作に応じてかぶせ持ちとつかみ持ちを激しく行き来するので、リラックスしたつかみ持ちみたいな感じです。\n\n持っているマウスの中でどれが一番だと思いますか？\n\n追記：別コメントのランキングを今見たので、質問は気にしないでください。"
+      },
+      {
+        "id": "19tau6lv36mh0",
+        "parent_id": "19tao1k30xi68",
+        "depth": 3,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "もし何十個もマウスを買いたくないのであれば、Terraは素晴らしい普段使いの1台になりますよ。というか、そうするのが正気な判断だと断言できます。"
+      },
+      {
+        "id": "19taltxbwkrwl",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "そのHelios、126〜127mmくらいのサイズがあればいいのに……。"
+      },
+      {
+        "id": "19tamdd7q4qpv",
+        "parent_id": "19taltxbwkrwl",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "ええ……おそらく次に手放すのはこれですね。皮肉なことに、手持ちの中で一番重い気もします。次は大きめのVAXEEかZOWIEのエルゴノミクス形状を手に入れたいと思っています。"
+      },
+      {
+        "id": "19taoh3zltsg0",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "Pulsar X2 CL Medium | EGG OP1 8K | Kysona Mercury",
+        "is_op": false,
+        "score": 6,
+        "text": "いやいや、2mmは大きいですよ、それは完全に正当な理由です。正直、私は逆の方向に向かっていて、買うマウスがどんどん安くなっています。今は大手メーカーのマウスを買う気があまり起きません。それにしても素晴らしいラインナップですね。結局自分がまた別のマウスを買う羽目になる投稿を見るのは大好きです👍"
+      },
+      {
+        "id": "19tav2ksjorwj",
+        "parent_id": "19taoh3zltsg0",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "お得な買い物にはいつでも飛びつきますが、最近新しいものを買おうとすると120ドル以上しますからね。マウスの軍拡競争は高くつきます！"
+      },
+      {
+        "id": "19tav4ldj7zgg",
+        "parent_id": "19tav2ksjorwj",
+        "depth": 2,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "公平を期すために言うと、このX2Hはブラックフライデーのおかげで60ドルで手に入れました。"
+      },
+      {
+        "id": "19tbxi374anno",
+        "parent_id": "19tav4ldj7zgg",
+        "depth": 3,
+        "speaker": "海外ユーザー7",
+        "flair": "Pulsar X2 CL Medium | EGG OP1 8K | Kysona Mercury",
+        "is_op": false,
+        "score": 2,
+        "text": "おぉ、実は私もです！そして確かに、マウスはどんどん高くなっていますよね。でも選択肢がすごく豊富なので、十分に探し回ればほぼ誰でもエンドゲーム（理想の1台）を見つけられるのは最高だと思います。"
+      },
+      {
+        "id": "19tbam81yczsx",
+        "parent_id": "19taoh3zltsg0",
+        "depth": 1,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "時には安い選択肢の方が、大手製品と同じくらい楽しめることもありますよね。"
+      },
+      {
+        "id": "19tas00nlmxxh",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー9",
+        "flair": "Waizowl 雲Cloud XS",
+        "is_op": false,
+        "score": 2,
+        "text": "Fantech XD5を衝動買いしました。20カナダドルでした。最初は親指の感覚が変で使えないかと思いましたが、親指の位置に3mmの盛り上がり（グリップテープ等）を付けたら、私にとって究極のつかみ持ち形状になりました。なぜかは分かりません。とにかく私に完璧なんです。手もそこまで小さくありません（19×9cm）。予備にもう1台買っておけばよかったです。"
+      },
+      {
+        "id": "19tav985weblv",
+        "parent_id": "19tas00nlmxxh",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "私のお気に入りの形状ではないですね、つかみ持ちをするためにエルゴマウスは買わないので。それにコーティングがどうしても好きになれません。でも20カナダドルは私よりずっとお得に買えていますね！"
+      },
+      {
+        "id": "19tb23rq4c66c",
+        "parent_id": "19tav985weblv",
+        "depth": 2,
+        "speaker": "海外ユーザー9",
+        "flair": "Waizowl 雲Cloud XS",
+        "is_op": false,
+        "score": 2,
+        "text": "ええ、ほとんどのレビュアーが気に入らなかったと思います。単に私の手が変な形をしているだけです。"
+      },
+      {
+        "id": "19tb22xajveir",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー10",
+        "flair": "Razer Viper Mini V4 Wired 8khz pls",
+        "is_op": false,
+        "score": 3,
+        "text": "本当に素敵なコレクションですね。グリーンのTerraが気に入りました。"
+      },
+      {
+        "id": "19tb5juodqts0",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 8,
+        "text": "あなたがコカインに手を出さないことを祈ります。"
+      },
+      {
+        "id": "19tb67pi8y9tw",
+        "parent_id": "19tb5juodqts0",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 2,
+        "text": "ハハ！今となっては本当にそんな余裕はありませんよ……。"
+      },
+      {
+        "id": "19tb98yveg4sk",
+        "parent_id": "19tb67pi8y9tw",
+        "depth": 2,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 5,
+        "text": "ドラッグなんてやってる場合じゃない、買うべきゲーミングマウスがあるんだから。"
+      },
+      {
+        "id": "19tbhup11jl1d",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ATK Arc 01待ちですか？"
+      },
+      {
+        "id": "19tbox2hmpiyq",
+        "parent_id": "19tbhup11jl1d",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "NP-01の派生モデルは欲しいものリストに入っているので、もしすぐに出るならレビューがどうなるかすごく興味があります。試したい形状が次々見つかるのに、ATKがあらゆる形状のクローンを出し続けるんですよね！ZOWIE U2を探そうかと思ったら、ATKのものが3分の1の価格ですごく高評価だったりして。ATKは大好きですが、そろそろ本気でVAXEEやZOWIE製品のフィット感と仕上げの良さを体験する時だとも思っています。"
+      },
+      {
+        "id": "19tbhxqilkldv",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー14",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "旦那、ここに入る際のあらゆる警告を見落としましたね。Reddit ＞ ゲーミングマウス板 ＞ 過去3年間で全員が少なくとも5回は「メイン機決定」の投稿をしている場所ですよ。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1y78its.html",
+    "x_intent_url": "https://twitter.com/intent/tweet?text=%E6%B5%B7%E5%A4%96%E3%83%9E%E3%82%A6%E3%82%B9%E6%B2%BC%E6%B0%91%E3%81%8C8%E5%8F%B0%E3%81%AE%E5%8E%B3%E9%81%B8%E3%83%9E%E3%82%A6%E3%82%B9%E3%82%92%E3%82%AC%E3%83%81%E9%A0%86%E4%BD%8D%E4%BB%98%E3%81%91%EF%BC%81%0A%E3%83%BB1%E4%BD%8D%EF%BC%9AHTX%20Mini%20Asym%EF%BC%88FPS%E7%AB%B6%E6%8A%80%E5%90%91%E3%81%91%E6%9C%80%E5%BC%B7%EF%BC%89%0A%E3%83%BB2%E4%BD%8D%EF%BC%9ABeast%20X%20V2%20Mini%EF%BC%88%E6%A5%B5%E4%B8%8A%E3%81%AE%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E6%84%9F%EF%BC%89%0A%E3%83%BB3%E4%BD%8D%EF%BC%9ATerra%20Pro%EF%BC%88%E3%81%8B%E3%81%B6%E3%81%9B%E6%8C%81%E3%81%A1%E3%81%AE%E5%BF%AB%E9%81%A9%E6%80%A7%E6%8A%9C%E7%BE%A4%EF%BC%89%0A2mm%E3%81%AE%E3%82%B3%E3%83%96%E3%81%AE%E9%81%95%E3%81%84%E3%82%92%E6%B1%82%E3%82%81%E3%81%A6%E8%B2%B7%E3%81%84%E6%BC%81%E3%82%8B%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%AE%E3%83%AA%E3%82%A2%E3%83%AB%E3%81%AA%E8%A9%95%E4%BE%A1%E3%81%A8%E3%82%B3%E3%82%B9%E3%83%91%E6%9C%80%E5%BC%B7%E4%B8%AD%E8%8F%AF%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AE%E8%A9%B1%E9%A1%8C%E3%82%82%F0%9F%91%87%0A%0A%E8%A9%B3%E7%B4%B0%E3%83%BB%E7%99%BB%E5%A0%B4%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%BE%E3%81%A8%E3%82%81%F0%9F%91%87%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1y78its.html",
+    "created_at": "2026-11-29T03:01:31.495063+00:00"
+  },
+  {
+    "id": "1y7aco9",
+    "subreddit": "MousepadReview",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "I need help looking for a mouse pad",
+    "selftext_en": "I’ve been looking. At mousepads for the last couple of days, And I can’t seem to find what I’m looking for . I play a lot of fps games (Fortnite, Apex, etc.)and I use my forearm to aim. Because of this I feel like I need a bigger mousepad ,I’m thinking around 25 inches in width ish . I have a lower sense and I’m trying to find something good with good quality(not fray on the side).I was looking at the Artisan Zero, but the import costs are just too much. I am wondering if there are any other mouse pads I could get that are good.",
+    "image_urls": [],
+    "score": 1,
+    "num_comments": 9,
+    "permalink": "https://www.reddit.com/r/MousepadReview/comments/1y7aco9/i_need_help_looking_for_a_mouse_pad/",
+    "comments": [
+      "[+1] Hey - Have you tried checking [MouseCTRL](http://www.mouseCTRL.com) for an answer first? If so consider checking out our [weekly mousepad advice thread!](https://www.reddit.com/r/MousepadReview/search/?q=Flair%3Aweekly+title%3Aadvice&type=posts&t=week&restrict_sr=on)\n\nWe use the weekly thread to make it easier for people to help you. You can get better advice there, especially if read & follow the template/resources in the thread. Thanks!\n\n*I am a bot, and this action was performed automatically. Please [contact the moderators of this subreddit](/message/compose/?to=/r/MousepadReview) if you have any questions or concerns.*",
+      "[+1] Infinity Mice Speed V4 is great for fast games, it’s a close copy of the Artisan Raiden but cheaper and so far in my tests, lasts a bit longer too",
+      "[+1] Which country are you in? There might be a verified resaler where you can buy an artisan pad without the import fees.",
+      "[+0] I highly recommend glass pads instead of cloth pads. Check out the gogofree glasspad",
+      "[+1] PD+ 151, same speed as the zero but glides smooth on the forearm. 500x500mm",
+      "[+1] For apex and fortnite try glasspads",
+      "[+1] Atk sky is a decent clone of the Artisan Zero according to reviews.  Could be a more affordable option for you",
+      "[+1] qck plus, bassicaly cheapest and best"
+    ],
+    "comment_tree": [
+      {
+        "id": "19tanqpmfkxhg",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Hey - Have you tried checking [MouseCTRL](http://www.mouseCTRL.com) for an answer first? If so consider checking out our [weekly mousepad advice thread!](https://www.reddit.com/r/MousepadReview/search/?q=Flair%3Aweekly+title%3Aadvice&type=posts&t=week&restrict_sr=on)\n\nWe use the weekly thread to make it easier for people to help you. You can get better advice there, especially if read & follow the template/resources in the thread. Thanks!\n\n*I am a bot, and this action was performed automatically. Please [contact the moderators of this subreddit](/message/compose/?to=/r/MousepadReview) if you have any questions or concerns.*",
+        "depth": 0,
+        "body_ja": "やあ！まず解決策として [MouseCTRL](http://www.mouseCTRL.com) は確認してみましたか？もしそうなら、ぜひ当コミュニティの [週刊マウスパッド相談スレッド](https://www.reddit.com/r/MousepadReview/search/?q=Flair%3Aweekly+title%3Aadvice&type=posts&t=week&restrict_sr=on) をチェックしてみてください！\n\nみなさんの相談により答えやすくするために週刊スレッドを活用しています。スレッド内のテンプレートやリソースを読んで従っていただければ、より適切なアドバイスが得られますよ。よろしくね！\n\n*私はボットです。質問や懸念がある場合は[このサブレディットのモデレーターにお問い合わせください](/message/compose/?to=/r/MousepadReview)。*"
+      },
+      {
+        "id": "19taojliuba11",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Infinity Mice Speed V4 is great for fast games, it’s a close copy of the Artisan Raiden but cheaper and so far in my tests, lasts a bit longer too",
+        "depth": 0,
+        "body_ja": "InfinityMice Speed V4はスピード系のゲームに最適だよ。ARTISAN 雷電にかなり近いクローンだけど、安価だし、今のところ自分のテストでは雷電よりも少し長持ちしているね。"
+      },
+      {
+        "id": "19taqc5tu81vo",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Which country are you in? There might be a verified resaler where you can buy an artisan pad without the import fees.",
+        "depth": 0,
+        "body_ja": "どこの国に住んでいるの？正規販売代理店があれば、輸入手数料を払わずにARTISANのマウスパッドを買えるかもしれないよ。"
+      },
+      {
+        "id": "19taqi49p5z0l",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "body_en": "I highly recommend glass pads instead of cloth pads. Check out the gogofree glasspad",
+        "depth": 0,
+        "body_ja": "布製パッドよりもガラスパッドを強くお勧めするよ。gogofreeのガラスパッドをチェックしてみて。"
+      },
+      {
+        "id": "19taqm4hpv2ww",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "PD+ 151, same speed as the zero but glides smooth on the forearm. 500x500mm",
+        "depth": 0,
+        "body_ja": "PD+ 151だね。ARTISAN 零と同じスピード感でありながら、前腕の滑りがスムーズだよ。サイズは500x500mm。"
+      },
+      {
+        "id": "19tawkdk3z345",
+        "parent_id": null,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "For apex and fortnite try glasspads",
+        "depth": 0,
+        "body_ja": "ApexとFortniteならガラスパッドを試してみて。"
+      },
+      {
+        "id": "19tb1trvtoio0",
+        "parent_id": null,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Atk sky is a decent clone of the Artisan Zero according to reviews.  Could be a more affordable option for you",
+        "depth": 0,
+        "body_ja": "レビューによると、ATK SkyはARTISAN 零のなかなか良いクローンらしいよ。より手頃な選択肢になるかもしれない。"
+      },
+      {
+        "id": "19tb2po2qxv2c",
+        "parent_id": null,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "qck plus, bassicaly cheapest and best",
+        "depth": 0,
+        "body_ja": "QcK+かな、基本的に一番安くて最高だよ。"
+      }
+    ],
+    "title_ja": "ローセンシ・腕振りに最適な大型布マウスパッド＆ガラスパッドの選び方",
+    "hook_ja": "FortniteやApexといった追従性が求められるFPSにおいて、前腕でエイムするローセンシプレイヤー向けのマウスパッド選びが話題となっています。高い輸入コストを避けつつ、耐久性と滑り心地を備えた大判モデルの候補が挙げられています。",
+    "op_post_ja": "ここ数日マウスパッドを探しているのですが、求めるものが見つかりません。FortniteやApexなどのFPSゲームをよくプレイしていて、エイムには前腕を使っています。そのため、横幅25インチ（約63.5cm）前後の大きめなマウスパッドが必要だと感じています。ローセンシでプレイしており、端がほつれない品質の良いものを探しています。ARTISAN 零を検討していたのですが、輸入コストが高すぎます。他に購入できる良いマウスパッドはあるでしょうか？",
+    "consensus_points": [
+      "輸入コストが高額なARTISAN製品の代わりに、他社製クローンや安価な選択肢（ATK Sky、InfinityMice Speed V4など）が提案された",
+      "前腕を使った激しいエイム操作やスピード系タイトル（Apex/Fortnite）には、ガラスパッドも有効な選択肢として挙げられた",
+      "居住国によっては正規代理店を利用することで個人輸入手数料を抑えられる可能性がある"
+    ],
+    "detailed_analysis_ja": "FPSにおいてローセンシ（低感度）かつ前腕全体を動かしてエイムするスタイルでは、広大な可動域（500×500mm以上）と前腕への不快感がない表面加工が重視されます。\n\n【1. コストパフォーマンスとクローンモデル】\n日本国外のユーザーにとって、ARTISAN製マウスパッドは高い性能から人気を集めていますが、個人輸入に伴う送料や関税が課題となります。スレッド内では、ARTISAN 零のフィーリングに近い手頃な代替品として「ATK Sky」が推奨されています。また、スピード感を重視するユーザー向けには、ARTISAN 雷電に近い滑りを安価かつ高耐久で実現した「InfinityMice Speed V4」などが挙げられています。\n\n【2. ガラスマウスパッドという選択肢】\nFortniteやApexのようなDynamic TrackingやTracking性能が重視されるタイトルにおいて、近年は布製ではなくガラスマウスパッドを選択するプレイヤーが増加しています。ガラス表面は前腕との摩擦が起きにくく、ステッチほつれの心配がない点もメリットですが、アームカバーの使用が推奨される場合もあります。\n\n【3. 定番・低価格モデルの再評価】\n極限まで予算を抑える選択肢として、長年競技シーンで愛用されているSteelSeries QcK+のようなクラシックな定番品も言及されています。布製パッドの滑走感や前腕への当たり、サイズ感（500mm角サイズやデスクマットサイズ）を自身の操作スタイルに合わせて検討することが重要です。",
+    "devices": [
+      {
+        "name": "ARTISAN 零",
+        "category": "mousepad",
+        "sentiment": "positive",
+        "comment_ja": "高い性能で評価されているが、海外からの購入では輸入費用が高額になることが懸念された。"
+      },
+      {
+        "name": "ARTISAN 雷電",
+        "category": "mousepad",
+        "sentiment": "positive",
+        "comment_ja": "高い滑走性能を持つスピード系マウスパッドの代表格として引き合いに出された。"
+      },
+      {
+        "name": "SteelSeries QcK+",
+        "category": "mousepad",
+        "sentiment": "positive",
+        "comment_ja": "非常に安価でありながら十分な性能を持つ定番布製マウスパッドとして推奨された。"
+      }
+    ],
+    "x_main_post": "【海外語録】前腕振りのローセンシにおくる大型パッド選び！\n輸入費が高いARTISAN 零の代替としてATK SkyやInfinityMice Speed V4が注目。\nApexやFortnite向けにガラスパッドを推す声も多数あがっています！",
+    "x_reply_post": "スレッド全文＆登場デバイス一覧はこちら\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "前腕で滑らせる大型パッドを探してるのだ！",
+        "caption": "大型パッドを探し中！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "海外ではクローンモデルやガラスパッドが注目だよ！",
+        "caption": "海外の注目モデル"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "ARTISANは送料が高すぎるのだ…",
+        "caption": "輸入コストの問題"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ARTISAN 零に近いATK Skyがコスパ良くておすすめなんだよね",
+        "caption": "コスパ抜群の代替案"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "Apexならガラスパッドや雷電系のInfinityMiceも人気だよ！",
+        "caption": "Apex向きの選択肢"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "安くて滑らかな選択肢がたくさんあるのだ！",
+        "caption": "選択肢が豊富！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ腕との擦れやステッチの処理には気をつけてね！",
+        "caption": "擦れとステッチに注意"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19tanqpmfkxhg",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "やあ！まず解決策として [MouseCTRL](http://www.mouseCTRL.com) は確認してみましたか？もしそうなら、ぜひ当コミュニティの [週刊マウスパッド相談スレッド](https://www.reddit.com/r/MousepadReview/search/?q=Flair%3Aweekly+title%3Aadvice&type=posts&t=week&restrict_sr=on) をチェックしてみてください！\n\nみなさんの相談により答えやすくするために週刊スレッドを活用しています。スレッド内のテンプレートやリソースを読んで従っていただければ、より適切なアドバイスが得られますよ。よろしくね！\n\n*私はボットです。質問や懸念がある場合は[このサブレディットのモデレーターにお問い合わせください](/message/compose/?to=/r/MousepadReview)。*"
+      },
+      {
+        "id": "19taojliuba11",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "InfinityMice Speed V4はスピード系のゲームに最適だよ。ARTISAN 雷電にかなり近いクローンだけど、安価だし、今のところ自分のテストでは雷電よりも少し長持ちしているね。"
+      },
+      {
+        "id": "19taqc5tu81vo",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "どこの国に住んでいるの？正規販売代理店があれば、輸入手数料を払わずにARTISANのマウスパッドを買えるかもしれないよ。"
+      },
+      {
+        "id": "19taqi49p5z0l",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "text": "布製パッドよりもガラスパッドを強くお勧めするよ。gogofreeのガラスパッドをチェックしてみて。"
+      },
+      {
+        "id": "19taqm4hpv2ww",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "PD+ 151だね。ARTISAN 零と同じスピード感でありながら、前腕の滑りがスムーズだよ。サイズは500x500mm。"
+      },
+      {
+        "id": "19tawkdk3z345",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ApexとFortniteならガラスパッドを試してみて。"
+      },
+      {
+        "id": "19tb1trvtoio0",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "レビューによると、ATK SkyはARTISAN 零のなかなか良いクローンらしいよ。より手頃な選択肢になるかもしれない。"
+      },
+      {
+        "id": "19tb2po2qxv2c",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "QcK+かな、基本的に一番安くて最高だよ。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1y7aco9.html",
+    "x_intent_url": "https://twitter.com/intent/tweet?text=%E3%80%90%E6%B5%B7%E5%A4%96%E8%AA%9E%E9%8C%B2%E3%80%91%E5%89%8D%E8%85%95%E6%8C%AF%E3%82%8A%E3%81%AE%E3%83%AD%E3%83%BC%E3%82%BB%E3%83%B3%E3%82%B7%E3%81%AB%E3%81%8A%E3%81%8F%E3%82%8B%E5%A4%A7%E5%9E%8B%E3%83%91%E3%83%83%E3%83%89%E9%81%B8%E3%81%B3%EF%BC%81%0A%E8%BC%B8%E5%85%A5%E8%B2%BB%E3%81%8C%E9%AB%98%E3%81%84ARTISAN%20%E9%9B%B6%E3%81%AE%E4%BB%A3%E6%9B%BF%E3%81%A8%E3%81%97%E3%81%A6ATK%20Sky%E3%82%84InfinityMice%20Speed%20V4%E3%81%8C%E6%B3%A8%E7%9B%AE%E3%80%82%0AApex%E3%82%84Fortnite%E5%90%91%E3%81%91%E3%81%AB%E3%82%AC%E3%83%A9%E3%82%B9%E3%83%91%E3%83%83%E3%83%89%E3%82%92%E6%8E%A8%E3%81%99%E5%A3%B0%E3%82%82%E5%A4%9A%E6%95%B0%E3%81%82%E3%81%8C%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%EF%BC%81%0A%0A%E8%A9%B3%E7%B4%B0%E3%83%BB%E7%99%BB%E5%A0%B4%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%BE%E3%81%A8%E3%82%81%F0%9F%91%87%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1y7aco9.html",
+    "created_at": "2026-11-29T03:02:42.261534+00:00"
   }
 ]
