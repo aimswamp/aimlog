@@ -10,6 +10,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: read
   contents: write
   pages: write
   id-token: write
@@ -26,11 +27,11 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python
         if: github.event_name != 'push'
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.12'
 
@@ -64,13 +65,30 @@ jobs:
           git diff --staged --quiet || (git commit -m "chore: update curated articles and static site" && git push)
 
       - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: './dist'
 
+      - name: Wait for Pages artifact availability
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # アーティファクト登録直後のAPI反映遅延による deploy-pages 失敗を防止
+          for i in $(seq 1 12); do
+            COUNT=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts" --jq '[.artifacts[] | select(.name == "github-pages")] | length' 2>/dev/null || true)
+            if [[ "${COUNT}" =~ ^[1-9][0-9]*$ ]]; then
+              echo "github-pages artifact is visible (attempt ${i})."
+              sleep 3
+              exit 0
+            fi
+            echo "Waiting for github-pages artifact... (attempt ${i}/12)"
+            sleep 5
+          done
+          echo "::warning::Artifact visibility check timed out; proceeding to deploy-pages anyway."
+
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
