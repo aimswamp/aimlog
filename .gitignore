@@ -16,6 +16,7 @@ assets/bg/
 assets/bgm/
 vids/
 dist/shorts/
+dist/digests/
 
 # Pythonキャッシュ・一時ファイル
 __pycache__/

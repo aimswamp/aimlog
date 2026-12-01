@@ -76,6 +76,9 @@ JP_NAME_RULES: list[tuple[re.Pattern[str], str]] = [
     (re.compile(r"\bArtisan\s+(?:Type[-\s]*99\b|99式+|99\b(?!式))", re.IGNORECASE | re.ASCII), "ARTISAN 99式"),
     (re.compile(r"\bArtisan\s+(?:Key[-\s]*83|結\s*83|キ\s*83)\b", re.IGNORECASE | re.ASCII), "ARTISAN キ83"),
     (re.compile(r"\bXraypad\b", re.IGNORECASE | re.ASCII), "X-raypad"),
+    (re.compile(r"\bEndgame\s+Gear\s+OP1\s*8k\b", re.IGNORECASE | re.ASCII), "Endgame Gear OP1 8K"),
+    (re.compile(r"\bSkyPAD\s*3\.0\b", re.IGNORECASE | re.ASCII), "SkyPAD 3.0"),
+    (re.compile(r"\bDeathadder\b", re.IGNORECASE | re.ASCII), "DeathAdder"),
 ]
 
 
@@ -87,6 +90,67 @@ def normalize_product_name_jp(name: str) -> str:
     # "Logicool Logicool" のような重複を防止
     cleaned = re.sub(r"\b(Logicool)\s+\1\b", r"\1", cleaned, flags=re.IGNORECASE)
     return cleaned
+
+
+# デバイス別まとめページ用の親モデル集約ルール（硬度バリエーションや内外型番違いを同一機種ページへ統合）
+DEVICE_HUB_GROUP_RULES: list[tuple[re.Pattern[str], str]] = [
+    (
+        re.compile(
+            r"^(ARTISAN\s+(?:零|飛燕|疾風乙|雷電|99式|キ83|紫電改))\s+(?:X?Soft|Mid|FX|Classic).*$",
+            re.IGNORECASE,
+        ),
+        r"\1",
+    ),
+    (re.compile(r"^Logicool\s+G30[45]$", re.IGNORECASE | re.ASCII), "Logicool G304 (G305)"),
+    (re.compile(r"^Pulsar\s+Superglide\s+Glass\s+Mousepad$", re.IGNORECASE | re.ASCII), "Pulsar Superglide"),
+    (re.compile(r"^BenQ\s+ZOWIE\s+", re.IGNORECASE | re.ASCII), "ZOWIE "),
+]
+
+_SLUG_JA_REPLACEMENTS: list[tuple[str, str]] = [
+    ("ARTISAN 零", "artisan-zero"),
+    ("ARTISAN 飛燕", "artisan-hien"),
+    ("ARTISAN 疾風乙", "artisan-hayate-otsu"),
+    ("ARTISAN 雷電", "artisan-raiden"),
+    ("ARTISAN 99式", "artisan-type-99"),
+    ("ARTISAN キ83", "artisan-key-83"),
+    ("ARTISAN 紫電改", "artisan-shidenkai"),
+    ("零", "zero"),
+    ("飛燕", "hien"),
+    ("疾風乙", "hayate-otsu"),
+    ("雷電", "raiden"),
+    ("99式", "type-99"),
+    ("キ83", "key-83"),
+    ("紫電改", "shidenkai"),
+    ("QcK+", "qck-plus"),
+]
+
+
+def canonical_device_hub_name(name: str) -> str:
+    """
+    デバイス別海外評価まとめページ用に、硬度バリエーション（Soft/Mid等）や
+    同一機種の型番表記揺れ（G304/G305、OP18k/OP1 8K等）を親モデル名へ統合する。
+    """
+    norm = normalize_product_name_jp(name)
+    if not norm:
+        return ""
+    for pat, repl in DEVICE_HUB_GROUP_RULES:
+        norm = pat.sub(repl, norm)
+    return norm.strip()
+
+
+def make_device_slug(device_name: str) -> str:
+    """デバイス名からURL安全かつ衝突しないASCIIスラッグを生成する（例: Wallhack SP-004 -> wallhack-sp-004）。"""
+    work = canonical_device_hub_name(device_name) or device_name.strip()
+    for ja_str, en_str in _SLUG_JA_REPLACEMENTS:
+        work = work.replace(ja_str, f" {en_str} ")
+    slug = re.sub(r"[^a-z0-9]+", "-", work.lower()).strip("-")
+    if not slug or any(ord(ch) > 127 for ch in work):
+        # 日本語等の非ASCII文字が含まれていて英数字変換だけでは重複し得る場合は短いハッシュを付与して安全化
+        residual = re.sub(r"[a-zA-Z0-9\s\-_./()+]+", "", work)
+        if residual:
+            short_hash = hashlib.md5(work.lower().encode("utf-8")).hexdigest()[:6]
+            slug = f"{slug}-{short_hash}" if slug else f"device-{short_hash}"
+    return slug or "device"
 
 
 # 表記統一辞書（data/glossary.csv）が無い場合の最低限フォールバックルール
@@ -979,7 +1043,7 @@ def summarize_with_gemini(thread: dict[str, Any]) -> dict[str, Any]:
     {"speaker": "tsumugi", "text": "理由1の解説（「〜だからなんだよね」）", "caption": "ポイント①"},
     {"speaker": "tsumugi", "text": "理由2や具体的デバイス・対策の解説（「〜がおすすめされてるよ！」）", "caption": "ポイント②"},
     {"speaker": "zundamon", "text": "納得のリアクション（「〜なのだ！」）", "caption": "目からウロコ！"},
-    {"speaker": "tsumugi", "text": "注意点や補足（「ただ〜には気をつけてね！」）", "caption": "注意点"},
+    {"speaker": "tsumugi", "text": "注意点や補足＋動画外の詳細予告や視聴者への問いかけ（「ただ〜には注意！他のおすすめ候補や全コメントはサイトにまとめたよ、みんなはどう思う？」）", "caption": "注意点＆詳細はサイトへ"},
     {"speaker": "zundamon", "text": "締めの一言（「登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！」）", "caption": "詳細はプロフのリンクへ"}
   ]
 }"""
@@ -994,7 +1058,7 @@ def summarize_with_gemini(thread: dict[str, Any]) -> dict[str, Any]:
         "1. **嘘・創作・水増しの完全禁止**: スレッドに実在しないコメントや発言を勝手に作ったり、原文にない内容を付け足したりすることは絶対に行わないでください。\n"
         "2. **1対1の忠実な全文翻訳**: `op_post_ja` にはスレ主の本文を省略せず全文翻訳してください。`comment_translations` には、入力された【実在コメント一覧】のすべての `id` に対して1対1で、省略・要約せず自然な日本語の全文翻訳（`body_ja`）を返してください。親コメントへの返信（`reply_to=...`）は文脈を踏まえて自然な口語で訳してください。\n"
         "3. `devices` にはスレッド内で実際に言及された市販のマウス (`mouse`)・マウスパッド (`mousepad`)・ソール (`skates`) のみを抽出し、国内名称（`Logitech` → `Logicool`、`Artisan Raiden` → `ARTISAN 雷電`、`Artisan Zero` → `ARTISAN 零`、`Artisan Type-99` → `ARTISAN 99式`、`Artisan Key-83` → `ARTISAN キ83`）に統一してください。また `comment_ja` には『スレ主が〜』『OPが〜』という主語は入れず、製品への評価として記述してください。\n"
-        "4. `short_script` は必ず8発言以上で、`zundamon`（ずんだもん：「〜なのだ！」）と `tsumugi`（春日部つむぎ：埼玉ギャル風「〜だよ！」「〜なんだよね」）の2人で構成し、最後の8発言目では必ず『登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！』のようにプロフィールのリンクへ誘導する一言で締めてください。\n"
+        "4. `short_script` は必ず8発言以上で、`zundamon`（ずんだもん：「〜なのだ！」）と `tsumugi`（春日部つむぎ：埼玉ギャル風「〜だよ！」「〜なんだよね」）の2人で構成してください。特に7発言目（本編ラスト）には注意点や実戦のコツに加えて『他の候補や細かい設定はサイトにあるよ』『みんなはどっち派？』のようなコメント誘発・サイトへの好奇心を残す表現を自然に含め、最後の8発言目では『登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！』で締めてください。\n"
         f"{glossary_block}"
         "出力は必ず以下のJSON形式（キー名を完全一致）のみを返してください。\n\n"
         f"【出力JSON形式】:\n{json_template}\n\n"
@@ -1325,14 +1389,16 @@ def aggregate_device_ranking(
             cat = (dev.get("category") or "other").strip().lower()
             if cat not in ("mouse", "mousepad", "skates"):
                 continue
-            raw_name = normalize_product_name_jp(dev.get("name") or "")
+            raw_name = canonical_device_hub_name(dev.get("name") or "")
             if not raw_name or "modkit" in raw_name.lower():
                 continue
             key = raw_name.lower()
             if key not in stats:
-                links = build_affiliate_urls(raw_name, master, env)
+                search_name = re.sub(r"\s*\([^)]*\)\s*", " ", raw_name).strip()
+                links = build_affiliate_urls(search_name, master, env)
                 stats[key] = {
                     "name": raw_name,
+                    "slug": make_device_slug(raw_name),
                     "category": cat,
                     "mentions": 0,
                     "positive": 0,
@@ -1367,6 +1433,162 @@ def aggregate_device_ranking(
         reverse=True,
     )
     return ranked
+
+
+def aggregate_device_hubs(
+    articles: list[dict[str, Any]],
+    master: dict[str, dict[str, str]] | None = None,
+    env: dict[str, str] | None = None,
+    min_mentions: int = 3,
+) -> list[dict[str, Any]]:
+    """
+    公開記事全体から市販デバイス（mouse / mousepad / skates）を親モデル単位で横断集計し、
+    `min_mentions` スレッド以上で言及されている人気デバイスの「海外評価まとめページ」用データを返す。
+    - 賛否内訳（positive / neutral / negative）
+    - 含まれるバリエーション（Soft / Mid / XSoft 等）
+    - 同じスレッドでよく比較・併用される相性デバイス上位リスト
+    - 全関連スレッドの評価要約とリンク一覧
+    """
+    hubs: dict[str, dict[str, Any]] = {}
+    # 記事ごとに登場するユニークなハブ名セットを先に作成（共起デバイス計算用）
+    art_hub_names_list: list[set[str]] = []
+
+    for art in articles:
+        aid = str(art.get("id") or "").strip()
+        if not aid:
+            art_hub_names_list.append(set())
+            continue
+
+        art_hub_set: set[str] = set()
+        seen_in_article: dict[str, dict[str, Any]] = {}
+
+        for dev in art.get("devices") or []:
+            if not isinstance(dev, dict):
+                continue
+            cat = (dev.get("category") or "other").strip().lower()
+            if cat not in ("mouse", "mousepad", "skates"):
+                continue
+            norm_raw = normalize_product_name_jp(str(dev.get("name") or ""))
+            hub_name = canonical_device_hub_name(norm_raw)
+            if not hub_name or "modkit" in hub_name.lower():
+                continue
+            key = hub_name.lower()
+            art_hub_set.add(key)
+
+            sentiment = str(dev.get("sentiment") or "neutral").strip().lower()
+            if sentiment not in ("positive", "neutral", "negative"):
+                sentiment = "neutral"
+            comment_ja = _clean_device_comment_ja(str(dev.get("comment_ja") or ""))
+
+            # 1つの記事内で同一親モデルが複数回出た場合（例: 零 Soft と 零 Mid）はコメントを結合して1エントリにする
+            if key not in seen_in_article:
+                seen_in_article[key] = {
+                    "hub_name": hub_name,
+                    "cat": cat,
+                    "sentiment": sentiment,
+                    "comments": [comment_ja] if comment_ja else [],
+                    "variants": [norm_raw] if norm_raw else [],
+                }
+            else:
+                prev = seen_in_article[key]
+                if comment_ja and comment_ja not in prev["comments"]:
+                    prev["comments"].append(comment_ja)
+                if norm_raw and norm_raw not in prev["variants"]:
+                    prev["variants"].append(norm_raw)
+                # 賛否は positive / negative があれば neutral より優先
+                if prev["sentiment"] == "neutral" and sentiment != "neutral":
+                    prev["sentiment"] = sentiment
+
+        art_hub_names_list.append(art_hub_set)
+
+        total_comments, _, _ = _compute_thread_metrics(art)
+        for key, info in seen_in_article.items():
+            if key not in hubs:
+                hub_name = info["hub_name"]
+                search_name = re.sub(r"\s*\([^)]*\)\s*", " ", hub_name).strip()
+                links = build_affiliate_urls(search_name, master, env)
+                hubs[key] = {
+                    "key": key,
+                    "name": hub_name,
+                    "slug": make_device_slug(hub_name),
+                    "cat_counts": {},
+                    "mentions": 0,
+                    "positive": 0,
+                    "neutral": 0,
+                    "negative": 0,
+                    "variants": [],
+                    "co_counts": {},
+                    "entries": [],
+                    "amazon_url": links["amazon_url"],
+                    "rakuten_url": links["rakuten_url"],
+                }
+            h = hubs[key]
+            h["mentions"] += 1
+            h["cat_counts"][info["cat"]] = h["cat_counts"].get(info["cat"], 0) + 1
+            h[info["sentiment"]] += 1
+            for v in info["variants"]:
+                if v not in h["variants"]:
+                    h["variants"].append(v)
+            h["entries"].append({
+                "article_id": aid,
+                "title_ja": _strip_markdown_plain(str(art.get("title_ja") or "")),
+                "hook_ja": _strip_markdown_plain(str(art.get("hook_ja") or "")),
+                "subreddit": str(art.get("subreddit") or ""),
+                "created_at": str(art.get("created_at") or ""),
+                "comment_count": total_comments,
+                "sentiment": info["sentiment"],
+                "comment_ja": " / ".join(info["comments"]),
+                "variants": info["variants"],
+            })
+
+    # 共起（同じスレッドで比較・併用されたデバイス）を集計
+    for art_hub_set in art_hub_names_list:
+        if len(art_hub_set) < 2:
+            continue
+        for k1 in art_hub_set:
+            if k1 not in hubs:
+                continue
+            for k2 in art_hub_set:
+                if k1 == k2 or k2 not in hubs:
+                    continue
+                hubs[k1]["co_counts"][k2] = hubs[k1]["co_counts"].get(k2, 0) + 1
+
+    # スラッグ衝突回避 & min_mentions 以上でフィルタ
+    qualified = [h for h in hubs.values() if h["mentions"] >= min_mentions]
+    qualified.sort(key=lambda x: (x["mentions"], x["positive"], x["name"].lower()), reverse=True)
+
+    used_slugs: set[str] = set()
+    for h in qualified:
+        base_slug = h["slug"]
+        slug = base_slug
+        n_suf = 2
+        while slug in used_slugs:
+            slug = f"{base_slug}-{n_suf}"
+            n_suf += 1
+        used_slugs.add(slug)
+        h["slug"] = slug
+        # カテゴリは最頻カテゴリを採用
+        h["category"] = max(h["cat_counts"].items(), key=lambda kv: kv[1])[0]
+        # エントリは新着順
+        h["entries"].sort(key=lambda e: e.get("created_at", ""), reverse=True)
+
+    qualified_by_key = {h["key"]: h for h in qualified}
+    for h in qualified:
+        co_sorted = sorted(h["co_counts"].items(), key=lambda kv: (-kv[1], kv[0]))
+        co_list: list[dict[str, Any]] = []
+        for other_key, cnt in co_sorted[:8]:
+            other_hub = hubs.get(other_key)
+            if not other_hub:
+                continue
+            co_list.append({
+                "name": other_hub["name"],
+                "count": cnt,
+                "category": max(other_hub["cat_counts"].items(), key=lambda kv: kv[1])[0],
+                "slug": qualified_by_key[other_key]["slug"] if other_key in qualified_by_key else "",
+            })
+        h["co_occurring"] = co_list
+
+    return qualified
 
 
 def _clean_device_comment_ja(text: str) -> str:
@@ -1595,6 +1817,7 @@ def build_site(
     out_dir: Path = DIST_DIR,
     master: dict[str, dict[str, str]] | None = None,
     env: dict[str, str] | None = None,
+    min_device_mentions: int = 3,
 ) -> None:
     """
     公開承認済み (status == 'published') の記事（未公開時はdraftプレビュー）と話題度ランキングから、
@@ -1602,6 +1825,8 @@ def build_site(
     """
     articles_dir = out_dir / "articles"
     articles_dir.mkdir(parents=True, exist_ok=True)
+    devices_dir = out_dir / "devices"
+    devices_dir.mkdir(parents=True, exist_ok=True)
     published = [a for a in articles if a.get("status") == "published"]
     if not published and articles:
         published = list(articles)
@@ -1611,6 +1836,12 @@ def build_site(
         if old_html.name not in published_ids:
             old_html.unlink(missing_ok=True)
     ranking = aggregate_device_ranking(published, master, env)
+    device_hubs = aggregate_device_hubs(published, master, env, min_mentions=min_device_mentions)
+    device_hub_map: dict[str, dict[str, Any]] = {h["key"]: h for h in device_hubs}
+    valid_device_files = {"index.html"} | {f"{h['slug']}.html" for h in device_hubs}
+    for old_dev_html in devices_dir.glob("*.html"):
+        if old_dev_html.name not in valid_device_files:
+            old_dev_html.unlink(missing_ok=True)
     updated_date = dt.datetime.now().strftime("%Y.%m.%d")
 
     cfg = env if env is not None else os.environ
@@ -1631,8 +1862,8 @@ def build_site(
             f"\n      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;"
             f"\n      if (!a || typeof gtag !== 'function') return;"
             f"\n      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');"
-            f"\n      var card = a.closest('.gear-row, .rank-row');"
-            f"\n      var nameEl = card ? card.querySelector('.gear-title, .rank-name') : null;"
+            f"\n      var card = a.closest('.gear-row, .rank-row, .device-summary-sheet, .device-dir-row');"
+            f"\n      var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hub-name, .device-dir-name') : null;"
             f"\n      var itemName = nameEl ? nameEl.textContent.trim() : '';"
             f"\n      gtag('event', 'affiliate_click', {{ store: store, item_name: itemName, link_url: a.href }});"
             f"\n    }});"
@@ -2762,6 +2993,208 @@ a.gear-chip:hover {
     grid-column: auto;
   }
 }
+
+/* デバイス別・海外評価まとめページ (/devices/) */
+.filter-tab-link {
+  display: inline-flex;
+  align-items: center;
+  margin-left: auto;
+  text-decoration: none;
+  border-left: 1px solid var(--color-rule);
+  border-right: none;
+  color: var(--color-accent);
+  font-weight: 700;
+}
+.filter-tab-link:hover {
+  background-color: var(--color-paper-3);
+  color: var(--color-accent-hover);
+}
+.rank-name-link {
+  text-decoration: none;
+  color: var(--color-ink);
+}
+.rank-name-link:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+.gear-hub-link {
+  display: inline-block;
+  margin-top: 0.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--color-accent);
+  text-decoration: none;
+}
+.gear-hub-link:hover {
+  text-decoration: underline;
+}
+.device-summary-sheet {
+  border-top: 2px solid var(--color-ink);
+  border-bottom: 1px solid var(--color-rule-strong);
+  background-color: var(--color-paper-2);
+  padding: var(--space-lg);
+  margin: var(--space-lg) 0 var(--space-xl);
+}
+.device-hub-name {
+  display: none;
+}
+.sentiment-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 0.75rem;
+}
+.sent-stat-pos { color: var(--color-pos); font-weight: 700; }
+.sent-stat-neu { color: var(--color-neu); font-weight: 700; }
+.sent-stat-neg { color: var(--color-neg); font-weight: 700; }
+.sentiment-bar {
+  display: flex;
+  width: 100%;
+  height: 8px;
+  background-color: var(--color-paper-3);
+  overflow: hidden;
+  margin-bottom: var(--space-md);
+}
+.sentiment-seg-pos { background-color: var(--color-pos); }
+.sentiment-seg-neu { background-color: var(--color-rule-strong); }
+.sentiment-seg-neg { background-color: var(--color-neg); }
+.device-variants-line {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--color-ink-muted);
+  margin: 0 0 var(--space-md);
+}
+.sent-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: var(--space-md);
+}
+.sent-filter-btn {
+  appearance: none;
+  background-color: var(--color-paper-2);
+  border: 1px solid var(--color-rule-strong);
+  padding: 0.3rem 0.7rem;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-ink-2);
+  cursor: pointer;
+}
+.sent-filter-btn:hover {
+  background-color: var(--color-paper-3);
+}
+.sent-filter-btn.active {
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+  border-color: var(--color-ink);
+}
+.device-review-row {
+  padding: var(--space-md) 0;
+  border-bottom: 1px solid var(--color-rule);
+}
+.device-review-quote {
+  margin: 0.45rem 0 0.5rem;
+  padding: 0.65rem 0.9rem;
+  border-left: 3px solid var(--color-rule-strong);
+  background-color: var(--color-paper-2);
+  font-size: 0.95rem;
+  color: var(--color-ink);
+  line-height: 1.75;
+}
+.device-review-row[data-sent="positive"] .device-review-quote {
+  border-left-color: var(--color-pos);
+}
+.device-review-row[data-sent="negative"] .device-review-quote {
+  border-left-color: var(--color-neg);
+}
+.device-review-thread-title {
+  margin: 0.35rem 0 0.25rem;
+  font-size: 1.05rem;
+  line-height: 1.45;
+}
+.device-review-thread-title a {
+  text-decoration: none;
+}
+.device-review-thread-title a:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+.co-gear-list {
+  list-style: none;
+  margin: 0 0 var(--space-lg);
+  padding: 0;
+}
+.co-gear-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--color-rule);
+  font-size: 0.86rem;
+}
+.co-gear-count {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--color-ink-muted);
+  white-space: nowrap;
+}
+.device-dir-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-md);
+}
+@media (max-width: 720px) {
+  .device-dir-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.device-dir-row {
+  border: 1px solid var(--color-rule-strong);
+  background-color: var(--color-paper-2);
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+.device-dir-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+.device-dir-name {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 0;
+}
+.device-dir-name a {
+  text-decoration: none;
+}
+.device-dir-name a:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+.device-dir-excerpt {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--color-ink-2);
+  line-height: 1.6;
+}
+.device-dir-foot {
+  margin-top: auto;
+  padding-top: 0.35rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.4rem;
+}
 """
 
     # 各記事のデバイス名セット（正規化済み）を事前計算し、関連スレッド選出に使う
@@ -2851,15 +3284,22 @@ a.gear-chip:hover {
             sent_cls, sent_label = SENTIMENT_BADGES.get(dev.get("sentiment", "neutral"), SENTIMENT_BADGES["neutral"])
             links = build_affiliate_urls(d_name, master, env)
             clean_desc = _clean_device_comment_ja(dev.get("comment_ja", ""))
-            d_q_href = html.escape(f"../index.html?q={urllib.parse.quote(d_name)}")
+            d_hub = device_hub_map.get(canonical_device_hub_name(d_name).lower())
+            if d_hub:
+                d_title_href = html.escape(f"../devices/{d_hub['slug']}.html")
+                d_hub_badge = f'<div><a class="gear-hub-link" href="{d_title_href}">海外評価まとめ（{d_hub["mentions"]}スレッド集計） →</a></div>'
+            else:
+                d_title_href = html.escape(f"../index.html?q={urllib.parse.quote(d_name)}")
+                d_hub_badge = ""
             devices_html += f"""
             <div class="gear-row">
               <div class="gear-meta-line">
                 <span class="gear-cat-code">{html.escape(cat_label)}</span>
                 <span class="status-tag {sent_cls}">{html.escape(sent_label)}</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="{d_q_href}">{html.escape(d_name)}</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="{d_title_href}">{html.escape(d_name)}</a></h3>
               <p class="gear-desc">{html.escape(clean_desc)}</p>
+              {d_hub_badge}
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="{html.escape(links["amazon_url"])}" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="{html.escape(links["rakuten_url"])}" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -3112,7 +3552,7 @@ a.gear-chip:hover {
       <div class="colophon-mono">
         <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
         <div>UPDATED: {updated_date} · {len(published)} THREADS</div>
-        <div>INDEX: <a href="../archive.html">全スレッド索引</a></div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> · <a href="../devices/index.html">デバイス別評価</a></div>
         {x_footer_html}
       </div>
     </div>
@@ -3142,14 +3582,23 @@ a.gear-chip:hover {
     for idx, item in enumerate(ranking[:10], start=1):
         cat_label = CATEGORY_LABELS.get(item["category"], item["category"])
         comments_str = " / ".join(html.escape(c) for c in item["comments"])
+        r_hub = device_hub_map.get(item["name"].lower())
+        if r_hub:
+            r_href = html.escape(f"devices/{r_hub['slug']}.html")
+            rank_name_html = f'<a class="rank-name-link" href="{r_href}">{html.escape(item["name"])}</a>'
+            rank_hub_link = f'<div><a class="gear-hub-link" href="{r_href}">海外評価まとめを読む →</a></div>'
+        else:
+            rank_name_html = html.escape(item["name"])
+            rank_hub_link = ""
         ranking_html += f"""
         <div class="rank-row">
           <div class="rank-head">
-            <div><span class="rank-no">{idx:02d}</span><span class="rank-name">{html.escape(item['name'])}</span></div>
+            <div><span class="rank-no">{idx:02d}</span><span class="rank-name">{rank_name_html}</span></div>
             <span class="rank-cat">{html.escape(cat_label)}</span>
           </div>
           <div class="rank-stats">高評価 {item['positive']}件 / 計{item['mentions']}スレッドで言及</div>
           <p class="rank-comment">{comments_str}</p>
+          {rank_hub_link}
           <div class="shop-actions">
             <a class="shop-btn shop-btn-amzn" href="{html.escape(item['amazon_url'])}" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
             <a class="shop-btn shop-btn-rktn" href="{html.escape(item['rakuten_url'])}" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -3175,10 +3624,17 @@ a.gear-chip:hover {
             if not d_norm:
                 continue
             d_esc = html.escape(d_norm)
-            q_href = html.escape(f"index.html?q={urllib.parse.quote(d_norm)}")
-            dev_chips_list.append(
-                f'<a class="gear-chip" href="{q_href}" data-device="{d_esc}" onclick="filterByDevice(this.dataset.device); return false;">{d_esc}</a>'
-            )
+            chip_hub = device_hub_map.get(canonical_device_hub_name(d_norm).lower())
+            if chip_hub:
+                c_href = html.escape(f"devices/{chip_hub['slug']}.html")
+                dev_chips_list.append(
+                    f'<a class="gear-chip" href="{c_href}" title="{html.escape(chip_hub["name"])}の海外評価まとめ（{chip_hub["mentions"]}スレ）">{d_esc}</a>'
+                )
+            else:
+                q_href = html.escape(f"index.html?q={urllib.parse.quote(d_norm)}")
+                dev_chips_list.append(
+                    f'<a class="gear-chip" href="{q_href}" data-device="{d_esc}" onclick="filterByDevice(this.dataset.device); return false;">{d_esc}</a>'
+                )
         dev_chips = "".join(dev_chips_list)
 
         # スレッド内の実コメントから先頭2件を抜粋プレビュー表示（匿名表記）
@@ -3440,6 +3896,7 @@ a.gear-chip:hover {
         <button class="filter-tab" data-sub="FPSAimTrainer" onclick="filterSub('FPSAimTrainer', this)">AIM練習・理論</button>
         <button class="filter-tab" data-sub="MouseReview" onclick="filterSub('MouseReview', this)">マウス</button>
         <button class="filter-tab" data-sub="MousepadReview" onclick="filterSub('MousepadReview', this)">マウスパッド・ソール</button>
+        <a class="filter-tab filter-tab-link" href="devices/index.html">デバイス別評価 ({len(device_hubs)}) →</a>
       </nav>
     </div>
   </header>
@@ -3469,6 +3926,7 @@ a.gear-chip:hover {
 
         <div class="section-header">
           <h2 class="section-title">高評価ギア番付</h2>
+          <a class="section-archive-link" href="devices/index.html">全機種一覧 →</a>
         </div>
         <p class="ledger-lead">スレッド内で好評だったマウス・マウスパッド・ソールの集計</p>
         {ranking_html or '<p class="ledger-lead">高評価デバイスが集計されるとここに表示されます。</p>'}
@@ -3495,7 +3953,7 @@ a.gear-chip:hover {
       <div class="colophon-mono">
         <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
         <div>UPDATED: {updated_date} · {len(published)} THREADS</div>
-        <div>INDEX: <a href="archive.html">全スレッド索引</a></div>
+        <div>INDEX: <a href="archive.html">全スレッド索引</a> · <a href="devices/index.html">デバイス別評価</a></div>
         {x_footer_html}
       </div>
     </div>
@@ -3890,7 +4348,7 @@ a.gear-chip:hover {
       <div class="colophon-mono">
         <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
         <div>UPDATED: {updated_date} · {len(published)} THREADS</div>
-        <div>INDEX: <a href="index.html">トップへ戻る</a></div>
+        <div>INDEX: <a href="index.html">トップへ戻る</a> · <a href="devices/index.html">デバイス別評価</a></div>
         {x_footer_html}
       </div>
     </div>
@@ -3915,6 +4373,495 @@ a.gear-chip:hover {
 </html>"""
     (out_dir / "archive.html").write_text(archive_html, encoding="utf-8")
 
+    # デバイス別・海外評価まとめページ (dist/devices/<slug>.html) ＆ 一覧ページ (dist/devices/index.html) の自動生成
+    device_cats_order: list[tuple[str, str]] = [
+        ("mouse", "ゲーミングマウス"),
+        ("mousepad", "マウスパッド"),
+        ("skates", "マウスソール"),
+    ]
+    hubs_by_cat: dict[str, list[dict[str, Any]]] = {k: [] for k, _ in device_cats_order}
+    for h in device_hubs:
+        hubs_by_cat.setdefault(h["category"], []).append(h)
+
+    for hub in device_hubs:
+        h_name = str(hub["name"])
+        h_name_esc = html.escape(h_name)
+        h_slug = str(hub["slug"])
+        h_cat = str(hub["category"])
+        h_cat_label = CATEGORY_LABELS.get(h_cat, h_cat)
+        h_cat_esc = html.escape(h_cat_label)
+        h_mentions = int(hub["mentions"])
+        h_pos = int(hub["positive"])
+        h_neu = int(hub["neutral"])
+        h_neg = int(hub["negative"])
+        h_total_sent = max(1, h_pos + h_neu + h_neg)
+        pos_pct = round(h_pos * 100.0 / h_total_sent, 1)
+        neu_pct = round(h_neu * 100.0 / h_total_sent, 1)
+        neg_pct = max(0.0, round(100.0 - pos_pct - neu_pct, 1))
+
+        variants_list = [v for v in hub.get("variants") or [] if v and v.lower() != h_name.lower()]
+        variants_html = (
+            f'<p class="device-variants-line">収録バリエーション: {html.escape(" / ".join(variants_list[:8]))}</p>'
+            if variants_list
+            else ""
+        )
+
+        # 海外評価エントリ一覧（各スレッドでの生の評価コメント＋スレッド全訳リンク）
+        review_rows_html = ""
+        for ent in hub["entries"]:
+            e_sent = str(ent.get("sentiment") or "neutral")
+            s_cls, s_label = SENTIMENT_BADGES.get(e_sent, SENTIMENT_BADGES["neutral"])
+            e_sub_raw = str(ent.get("subreddit") or "")
+            e_sub_label = html.escape(SUBREDDIT_LABELS.get(e_sub_raw, "海外FPS議論"))
+            e_aid = html.escape(str(ent.get("article_id") or ""))
+            e_title = html.escape(str(ent.get("title_ja") or ""))
+            e_hook = html.escape(str(ent.get("hook_ja") or ""))
+            e_comment = html.escape(str(ent.get("comment_ja") or ""))
+            e_c_cnt = int(ent.get("comment_count") or 0)
+            e_vars = [v for v in (ent.get("variants") or []) if v and v.lower() != h_name.lower()]
+            e_var_tag = f'<span class="meta-sep">/</span><span>{html.escape("・".join(e_vars[:2]))}</span>' if e_vars else ""
+            e_date_raw = str(ent.get("created_at") or "")[:10]
+            e_date = e_date_raw.replace("-", ".") if re.match(r"^\d{4}-\d{2}-\d{2}$", e_date_raw) else updated_date
+            quote_block = f'<blockquote class="device-review-quote">{e_comment}</blockquote>' if e_comment else ""
+            review_rows_html += f"""
+            <article class="device-review-row" data-sent="{html.escape(e_sent)}">
+              <div class="thread-meta-bar">
+                <span class="status-tag {s_cls}">{html.escape(s_label)}</span>
+                <span class="meta-sep">/</span>
+                <span>{e_sub_label}</span>
+                {e_var_tag}
+                <span class="meta-sep">/</span>
+                <span>{html.escape(e_date)}</span>
+              </div>
+              {quote_block}
+              <h3 class="device-review-thread-title">
+                <a href="../articles/{e_aid}.html">{e_title}</a>
+              </h3>
+              <p class="index-thread-hook">{e_hook}</p>
+              <div class="thread-footer-bar">
+                <a class="read-log-link" href="../articles/{e_aid}.html">このスレッド全訳を読む（{e_c_cnt}件） →</a>
+              </div>
+            </article>
+            """
+
+        # サイドバー: 同じスレッドでよく比較・併用される相性デバイス
+        co_items_html = ""
+        for co in hub.get("co_occurring") or []:
+            co_name = html.escape(str(co["name"]))
+            co_cnt = int(co["count"])
+            co_slug = str(co.get("slug") or "")
+            if co_slug:
+                co_link = f'<a href="{html.escape(co_slug)}.html">{co_name}</a>'
+            else:
+                co_q = html.escape(f"../index.html?q={urllib.parse.quote(str(co['name']))}")
+                co_link = f'<a href="{co_q}">{co_name}</a>'
+            co_items_html += (
+                f'<li class="co-gear-item">'
+                f'<span>{co_link}</span>'
+                f'<span class="co-gear-count">同時言及 {co_cnt}件</span>'
+                f'</li>'
+            )
+        co_section_html = (
+            f'<section class="gear-section">'
+            f'<div class="section-header"><h2 class="section-title">よく比較・併用される機材</h2></div>'
+            f'<ul class="co-gear-list">{co_items_html}</ul>'
+            f'</section>'
+            if co_items_html
+            else ""
+        )
+
+        # サイドバー: 同カテゴリの他人気デバイスまとめ
+        same_cat_items_html = ""
+        for peer in hubs_by_cat.get(h_cat, []):
+            if peer["slug"] == h_slug:
+                continue
+            same_cat_items_html += (
+                f'<li class="co-gear-item">'
+                f'<a href="{html.escape(peer["slug"])}.html">{html.escape(peer["name"])}</a>'
+                f'<span class="co-gear-count">{peer["mentions"]}スレ</span>'
+                f'</li>'
+            )
+            if same_cat_items_html.count("<li ") >= 8:
+                break
+        same_cat_section_html = (
+            f'<section class="gear-section">'
+            f'<div class="section-header">'
+            f'<h2 class="section-title">同じカテゴリの人気機種</h2>'
+            f'<a class="section-archive-link" href="index.html">一覧 →</a>'
+            f'</div>'
+            f'<ul class="co-gear-list">{same_cat_items_html}</ul>'
+            f'</section>'
+            if same_cat_items_html
+            else ""
+        )
+
+        dev_canonical_url = f"{site_base_url}/devices/{h_slug}.html"
+        dev_canonical_esc = html.escape(dev_canonical_url)
+        dev_page_title = f"{h_name} の海外評価・評判まとめ（{h_mentions}スレッド集計）| エイム沼の海外ログ"
+        dev_page_title_esc = html.escape(dev_page_title)
+        top_excerpt = next((str(e.get("comment_ja") or "") for e in hub["entries"] if e.get("comment_ja")), "")
+        dev_desc_raw = (
+            f"海外Redditの{h_mentions}スレッドから集計した{h_name}のリアルな評判・レビューまとめ"
+            f"（高評価{h_pos}件・賛否両論{h_neu}件・要注意{h_neg}件）。"
+        )
+        if top_excerpt:
+            dev_desc_raw += top_excerpt
+        if len(dev_desc_raw) > 155:
+            dev_desc_raw = dev_desc_raw[:154] + "…"
+        dev_desc_esc = html.escape(dev_desc_raw)
+
+        dev_item_elements = [
+            {
+                "@type": "ListItem",
+                "position": idx_p,
+                "name": str(ent.get("title_ja") or ""),
+                "url": f"{site_base_url}/articles/{ent.get('article_id')}.html",
+            }
+            for idx_p, ent in enumerate(hub["entries"][:20], start=1)
+        ]
+        dev_collection_ld = {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": dev_page_title,
+            "url": dev_canonical_url,
+            "inLanguage": "ja",
+            "description": dev_desc_raw,
+            "about": {
+                "@type": "Product",
+                "name": h_name,
+                "category": h_cat_label,
+            },
+            "mainEntity": {
+                "@type": "ItemList",
+                "numberOfItems": h_mentions,
+                "itemListElement": dev_item_elements,
+            },
+        }
+        dev_breadcrumb_ld = {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": f"{site_base_url}/"},
+                {"@type": "ListItem", "position": 2, "name": "デバイス別海外評価", "item": f"{site_base_url}/devices/index.html"},
+                {"@type": "ListItem", "position": 3, "name": h_name, "item": dev_canonical_url},
+            ],
+        }
+        dev_json_ld_str = json.dumps([dev_collection_ld, dev_breadcrumb_ld], ensure_ascii=False).replace("</", "<\\/")
+
+        dev_page_html = f"""<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{dev_page_title_esc}</title>
+  <meta name="description" content="{dev_desc_esc}">
+  <meta name="robots" content="index, follow">{google_verify_tag}{ga_head_tag}
+  <link rel="canonical" href="{dev_canonical_esc}">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="{dev_page_title_esc}">
+  <meta property="og:description" content="{dev_desc_esc}">
+  <meta property="og:url" content="{dev_canonical_esc}">
+  <meta name="twitter:card" content="summary">{index_twitter_site_tag}
+  <meta name="twitter:title" content="{dev_page_title_esc}">
+  <meta name="twitter:description" content="{dev_desc_esc}">
+  <script type="application/ld+json">{dev_json_ld_str}</script>
+  {font_links}
+  <style>{css}</style>
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="index.html" class="back-index-link">← デバイス別評価一覧へ</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">トップ</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="index.html">デバイス別評価</a>
+            <span class="meta-sep">/</span>
+            <span>{h_cat_esc}</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">{h_name_esc} の海外評価・評判まとめ</h1>
+          <p class="thread-source-line">
+            海外Redditの議論 {h_mentions}スレッドから集計したリアルな評価・長所・弱点アーカイブ
+          </p>
+        </header>
+
+        <section class="device-summary-sheet">
+          <span class="device-hub-name">{h_name_esc}</span>
+          <div class="sentiment-metrics">
+            <span>集計スレッド: <strong>{h_mentions}件</strong></span>
+            <span class="sent-stat-pos">高評価 {h_pos}件 ({pos_pct:.0f}%)</span>
+            <span class="sent-stat-neu">賛否両論 {h_neu}件</span>
+            <span class="sent-stat-neg">要注意・弱点 {h_neg}件</span>
+          </div>
+          <div class="sentiment-bar" role="img" aria-label="高評価 {h_pos}件、賛否両論 {h_neu}件、要注意 {h_neg}件">
+            <div class="sentiment-seg-pos" style="width:{pos_pct}%"></div>
+            <div class="sentiment-seg-neu" style="width:{neu_pct}%"></div>
+            <div class="sentiment-seg-neg" style="width:{neg_pct}%"></div>
+          </div>
+          {variants_html}
+          <div class="shop-actions">
+            <a class="shop-btn shop-btn-amzn" href="{html.escape(hub['amazon_url'])}" target="_blank" rel="nofollow sponsored noopener">Amazonで価格を見る ↗</a>
+            <a class="shop-btn shop-btn-rktn" href="{html.escape(hub['rakuten_url'])}" target="_blank" rel="nofollow sponsored noopener">楽天で価格を見る ↗</a>
+          </div>
+        </section>
+
+        <section>
+          <div class="section-header">
+            <h2 class="section-title">海外ユーザーのリアルな評価（{h_mentions}スレッド）</h2>
+          </div>
+          <div class="sent-filter-bar" role="tablist" aria-label="評価で絞り込み">
+            <button type="button" class="sent-filter-btn active" onclick="filterSent('all', this)">すべて ({h_mentions})</button>
+            <button type="button" class="sent-filter-btn" onclick="filterSent('positive', this)">高評価 ({h_pos})</button>
+            <button type="button" class="sent-filter-btn" onclick="filterSent('neutral', this)">賛否両論 ({h_neu})</button>
+            <button type="button" class="sent-filter-btn" onclick="filterSent('negative', this)">要注意・弱点 ({h_neg})</button>
+          </div>
+          <div id="device-review-list">
+            {review_rows_html}
+          </div>
+        </section>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="マウス名・用語・悩みで検索..." aria-label="スレッド検索">
+        </form>
+        {co_section_html}
+        {same_cat_section_html}
+        {x_sidebar_html}
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({{top: 0, behavior: 'smooth'}})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
+        <div>UPDATED: {updated_date} · {len(published)} THREADS</div>
+        <div>INDEX: <a href="../index.html">トップ</a> · <a href="../archive.html">全スレッド索引</a> · <a href="index.html">デバイス別評価</a></div>
+        {x_footer_html}
+      </div>
+    </div>
+  </footer>
+  <script>
+    function filterSent(sent, btn) {{
+      document.querySelectorAll('.sent-filter-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      document.querySelectorAll('#device-review-list .device-review-row').forEach(el => {{
+        el.style.display = (sent === 'all' || el.dataset.sent === sent) ? '' : 'none';
+      }});
+    }}
+    function shareToX() {{
+      const u = window.location.href;
+      const t = document.title;
+      window.open('https://twitter.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }}
+    function copyPageUrl(btn) {{
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {{
+        navigator.clipboard.writeText(u);
+      }}
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => {{ btn.textContent = orig; }}, 1600);
+    }}
+  </script>
+</body>
+</html>"""
+        (devices_dir / f"{h_slug}.html").write_text(dev_page_html, encoding="utf-8")
+
+    # デバイス別・海外評価一覧ハブページ (dist/devices/index.html) の自動生成
+    dev_dir_jump_links: list[str] = []
+    dev_dir_sections_list: list[str] = []
+    for cat_key, cat_title in device_cats_order:
+        cat_hubs = hubs_by_cat.get(cat_key) or []
+        if not cat_hubs:
+            continue
+        dev_dir_jump_links.append(
+            f'<a class="archive-jump-link" href="#dev-{html.escape(cat_key)}">{html.escape(cat_title)} ({len(cat_hubs)}機種)</a>'
+        )
+        cards_html: list[str] = []
+        for hub in cat_hubs:
+            h_name_esc = html.escape(str(hub["name"]))
+            h_slug_esc = html.escape(str(hub["slug"]))
+            h_m = int(hub["mentions"])
+            h_p = int(hub["positive"])
+            h_n = int(hub["negative"])
+            excerpt_raw = next((str(e.get("comment_ja") or "") for e in hub["entries"] if e.get("comment_ja")), "")
+            if len(excerpt_raw) > 96:
+                excerpt_raw = excerpt_raw[:95] + "…"
+            cards_html.append(
+                f'<article class="device-dir-row">'
+                f'  <div class="device-dir-head">'
+                f'    <h3 class="device-dir-name"><a href="{h_slug_esc}.html">{h_name_esc}</a></h3>'
+                f'    <span class="co-gear-count">{h_m}スレ</span>'
+                f'  </div>'
+                f'  <div class="rank-stats">高評価 {h_p}件 / 要注意 {h_n}件</div>'
+                f'  <p class="device-dir-excerpt">{html.escape(excerpt_raw)}</p>'
+                f'  <div class="device-dir-foot">'
+                f'    <a class="gear-hub-link" href="{h_slug_esc}.html">海外評価まとめを見る →</a>'
+                f'    <div class="shop-actions">'
+                f'      <a class="shop-btn shop-btn-amzn" href="{html.escape(hub["amazon_url"])}" target="_blank" rel="nofollow sponsored noopener">Amazon ↗</a>'
+                f'      <a class="shop-btn shop-btn-rktn" href="{html.escape(hub["rakuten_url"])}" target="_blank" rel="nofollow sponsored noopener">楽天 ↗</a>'
+                f'    </div>'
+                f'  </div>'
+                f'</article>'
+            )
+        dev_dir_sections_list.append(
+            f'<section class="archive-cat-section" id="dev-{html.escape(cat_key)}">\n'
+            f'  <div class="section-header"><h2 class="section-title">{html.escape(cat_title)}（{len(cat_hubs)}機種）</h2></div>\n'
+            f'  <div class="device-dir-grid">\n'
+            + "\n".join(cards_html)
+            + '\n  </div>\n</section>'
+        )
+
+    dev_dir_canonical = f"{site_base_url}/devices/index.html"
+    dev_dir_title = f"デバイス別・海外評価まとめ一覧（{len(device_hubs)}機種）| エイム沼の海外ログ"
+    dev_dir_desc = (
+        f"海外Reddit（r/MouseReview・r/MousepadReview等）の全{len(published)}スレッドから自動集計した、"
+        f"人気ゲーミングマウス・マウスパッド・ソール{len(device_hubs)}機種の海外評価・評判まとめ一覧。"
+    )
+    if len(dev_dir_desc) > 155:
+        dev_dir_desc = dev_dir_desc[:154] + "…"
+    dev_dir_ld = json.dumps(
+        [
+            {
+                "@context": "https://schema.org",
+                "@type": "CollectionPage",
+                "name": dev_dir_title,
+                "url": dev_dir_canonical,
+                "inLanguage": "ja",
+                "description": dev_dir_desc,
+                "mainEntity": {
+                    "@type": "ItemList",
+                    "numberOfItems": len(device_hubs),
+                    "itemListElement": [
+                        {
+                            "@type": "ListItem",
+                            "position": idx_d,
+                            "name": f"{h['name']} の海外評価まとめ",
+                            "url": f"{site_base_url}/devices/{h['slug']}.html",
+                        }
+                        for idx_d, h in enumerate(device_hubs, start=1)
+                    ],
+                },
+            },
+            {
+                "@context": "https://schema.org",
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": f"{site_base_url}/"},
+                    {"@type": "ListItem", "position": 2, "name": "デバイス別海外評価", "item": dev_dir_canonical},
+                ],
+            },
+        ],
+        ensure_ascii=False,
+    ).replace("</", "<\\/")
+
+    dev_dir_html = f"""<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{html.escape(dev_dir_title)}</title>
+  <meta name="description" content="{html.escape(dev_dir_desc)}">
+  <meta name="robots" content="index, follow">{google_verify_tag}{ga_head_tag}
+  <link rel="canonical" href="{html.escape(dev_dir_canonical)}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="{html.escape(dev_dir_title)}">
+  <meta property="og:description" content="{html.escape(dev_dir_desc)}">
+  <meta property="og:url" content="{html.escape(dev_dir_canonical)}">
+  <meta name="twitter:card" content="summary">{index_twitter_site_tag}
+  <meta name="twitter:title" content="{html.escape(dev_dir_title)}">
+  <meta name="twitter:description" content="{html.escape(dev_dir_desc)}">
+  <script type="application/ld+json">{dev_dir_ld}</script>
+  {font_links}
+  <style>{css}</style>
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="archive-wrap">
+    <header class="archive-head">
+      <h1 class="archive-title">デバイス別・海外評価まとめ（{len(device_hubs)}機種）</h1>
+      <p class="archive-lead">複数スレッドで話題になった定番ゲーミングマウス・マウスパッド・ソールについて、海外ユーザーのリアルな賛否と関連議論を機種ごとに横断集計したアーカイブです。</p>
+      <nav class="archive-jump-nav" aria-label="デバイス種別ジャンプ">{"".join(dev_dir_jump_links)}</nav>
+    </header>
+    {"".join(dev_dir_sections_list) or '<p class="analysis-para">集計対象のデバイスがまだありません。</p>'}
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({{top: 0, behavior: 'smooth'}})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
+        <div>UPDATED: {updated_date} · {len(published)} THREADS · {len(device_hubs)} DEVICES</div>
+        <div>INDEX: <a href="../index.html">トップ</a> · <a href="../archive.html">全スレッド索引</a></div>
+        {x_footer_html}
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {{
+      const u = window.location.href;
+      const t = document.title;
+      window.open('https://twitter.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }}
+    function copyPageUrl(btn) {{
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {{
+        navigator.clipboard.writeText(u);
+      }}
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => {{ btn.textContent = orig; }}, 1600);
+    }}
+  </script>
+</body>
+</html>"""
+    (devices_dir / "index.html").write_text(dev_dir_html, encoding="utf-8")
+
     # Google Search Console / クローラー向け sitemap.xml ＆ robots.txt の自動生成
     today_iso = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
     latest_lastmod = today_iso
@@ -3931,12 +4878,28 @@ a.gear-chip:hover {
         f"    <priority>1.0</priority>\n"
         f"  </url>",
         f"  <url>\n"
+        f"    <loc>{html.escape(site_base_url)}/devices/index.html</loc>\n"
+        f"    <lastmod>{latest_lastmod}</lastmod>\n"
+        f"    <changefreq>daily</changefreq>\n"
+        f"    <priority>0.9</priority>\n"
+        f"  </url>",
+        f"  <url>\n"
         f"    <loc>{html.escape(site_base_url)}/archive.html</loc>\n"
         f"    <lastmod>{latest_lastmod}</lastmod>\n"
         f"    <changefreq>daily</changefreq>\n"
         f"    <priority>0.9</priority>\n"
         f"  </url>",
     ]
+    for hub in device_hubs:
+        dev_loc = f"{site_base_url}/devices/{hub['slug']}.html"
+        sitemap_urls.append(
+            f"  <url>\n"
+            f"    <loc>{html.escape(dev_loc)}</loc>\n"
+            f"    <lastmod>{latest_lastmod}</lastmod>\n"
+            f"    <changefreq>weekly</changefreq>\n"
+            f"    <priority>0.85</priority>\n"
+            f"  </url>"
+        )
     for art in published:
         aid = str(art.get("id") or "").strip()
         if not aid:
@@ -3961,11 +4924,15 @@ a.gear-chip:hover {
     )
     (out_dir / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8")
 
-    sitemap_txt_lines = [f"{site_base_url}/", f"{site_base_url}/archive.html"] + [
-        f"{site_base_url}/articles/{str(art.get('id')).strip()}.html"
-        for art in published
-        if str(art.get("id") or "").strip()
-    ]
+    sitemap_txt_lines = (
+        [f"{site_base_url}/", f"{site_base_url}/devices/index.html", f"{site_base_url}/archive.html"]
+        + [f"{site_base_url}/devices/{hub['slug']}.html" for hub in device_hubs]
+        + [
+            f"{site_base_url}/articles/{str(art.get('id')).strip()}.html"
+            for art in published
+            if str(art.get("id") or "").strip()
+        ]
+    )
     (out_dir / "sitemap.txt").write_text("\n".join(sitemap_txt_lines) + "\n", encoding="utf-8")
 
     robots_txt = (
@@ -4198,15 +5165,20 @@ def self_test() -> None:
             sample_articles,
             out_dir=tmp_path,
             env={"AMAZON_ASSOC_TAG": "test-22", "SITE_BASE_URL": "https://aimswamp.github.io/aimlog"},
+            min_device_mentions=1,
         )
         index_content = (tmp_path / "index.html").read_text(encoding="utf-8")
         archive_content = (tmp_path / "archive.html").read_text(encoding="utf-8")
         article_content = (tmp_path / "articles" / "demo1.html").read_text(encoding="utf-8")
+        dev_index_content = (tmp_path / "devices" / "index.html").read_text(encoding="utf-8")
+        dev_viper_content = (tmp_path / "devices" / "razer-viper-v3-pro.html").read_text(encoding="utf-8")
         sitemap_content = (tmp_path / "sitemap.xml").read_text(encoding="utf-8")
         sitemap_txt_content = (tmp_path / "sitemap.txt").read_text(encoding="utf-8")
         robots_content = (tmp_path / "robots.txt").read_text(encoding="utf-8")
         assert "Razer Viper V3 Pro" in index_content
         assert 'href="archive.html"' in index_content
+        assert 'href="devices/index.html"' in index_content
+        assert 'href="devices/razer-viper-v3-pro.html"' in index_content
         assert 'rel="canonical" href="https://aimswamp.github.io/aimlog/"' in index_content
         assert "application/ld+json" in index_content
         assert "全スレッド索引" in archive_content
@@ -4214,13 +5186,25 @@ def self_test() -> None:
         assert 'rel="canonical" href="https://aimswamp.github.io/aimlog/archive.html"' in archive_content
         assert "tag=test-22" in article_content
         assert 'href="../archive.html"' in article_content
+        assert 'href="../devices/razer-viper-v3-pro.html"' in article_content
         assert "<title>【海外エイム理論】「脱力（テンション管理）」を意識したらトラッキング精度が劇的に上がった話 | エイム沼の海外ログ</title>" in article_content
         assert 'rel="canonical" href="https://aimswamp.github.io/aimlog/articles/demo1.html"' in article_content
         assert "DiscussionForumPosting" in article_content
+        assert "デバイス別・海外評価まとめ" in dev_index_content
+        assert 'href="razer-viper-v3-pro.html"' in dev_index_content
+        assert "Razer Viper V3 Pro の海外評価・評判まとめ" in dev_viper_content
+        assert "X-raypad Jade Skates" in dev_viper_content
+        assert "<loc>https://aimswamp.github.io/aimlog/devices/index.html</loc>" in sitemap_content
+        assert "<loc>https://aimswamp.github.io/aimlog/devices/razer-viper-v3-pro.html</loc>" in sitemap_content
         assert "<loc>https://aimswamp.github.io/aimlog/archive.html</loc>" in sitemap_content
         assert "<loc>https://aimswamp.github.io/aimlog/articles/demo1.html</loc>" in sitemap_content
+        assert "https://aimswamp.github.io/aimlog/devices/razer-viper-v3-pro.html" in sitemap_txt_content
         assert "https://aimswamp.github.io/aimlog/archive.html" in sitemap_txt_content
         assert "Sitemap: https://aimswamp.github.io/aimlog/sitemap.xml" in robots_content
+        assert canonical_device_hub_name("ARTISAN 零 Soft") == "ARTISAN 零"
+        assert canonical_device_hub_name("Endgame Gear OP1 8k") == "Endgame Gear OP1 8K"
+        assert make_device_slug("ARTISAN 零 Soft") == "artisan-zero"
+        assert make_device_slug("ARTISAN 99式") == "artisan-type-99"
 
     # 4. 表記統一辞書 (data/glossary.csv) のテスト（URL保護・英語原文保護含む）
     if GLOSSARY_FILE.exists():
