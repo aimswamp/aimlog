@@ -33,7 +33,11 @@
   <meta property="og:title" content="初めてのガラスマウスパッドでエイムが重く感じる原因と対策 | エイム沼の海外ログ">
   <meta property="og:description" content="布製パッドからガラスパッドに移行した際、マウスが重く感じたりエイムが低調になる理由についての議論。摩擦の少なさによる緊張の変化や、パッドの性能差が原因として挙げられています。 ガラスパッドは摩擦が極めて少ないため、布製パッドのような摩擦のストッピングパワーに頼れず、自分の腕の力やマウスコントロールで止める必…">
   <meta property="og:url" content="https://aimswamp.github.io/aimlog/articles/1xo8pt8.html">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://aimswamp.github.io/aimlog/ogp/ogp-mousepad.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.github.io/aimlog/ogp/ogp-mousepad.png">
   <meta name="twitter:site" content="@aimswamp">
   <meta name="twitter:title" content="初めてのガラスマウスパッドでエイムが重く感じる原因と対策 | エイム沼の海外ログ">
   <meta name="twitter:description" content="布製パッドからガラスパッドに移行した際、マウスが重く感じたりエイムが低調になる理由についての議論。摩擦の少なさによる緊張の変化や、パッドの性能差が原因として挙げられています。 ガラスパッドは摩擦が極めて少ないため、布製パッドのような摩擦のストッピングパワーに頼れず、自分の腕の力やマウスコントロールで止める必…">
@@ -256,7 +260,7 @@
       </div>
       <div class="colophon-mono">
         <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
-        <div>UPDATED: 2026.12.01 · 348 THREADS</div>
+        <div>UPDATED: 2026.12.01 · 353 THREADS</div>
         <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
         <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
       </div>
@@ -265,8 +269,9 @@
   <script>
     function shareToX() {
       const u = window.location.href;
-      const t = document.title;
-      window.open('https://twitter.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
     }
     function copyPageUrl(btn) {
       const u = window.location.href;

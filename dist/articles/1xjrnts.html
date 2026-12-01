@@ -33,7 +33,11 @@
   <meta property="og:title" content="大型エルゴの快適性と軽量対称型の操作性で悩むFPSプレイヤーへの最適解 | エイム沼の海外ログ">
   <meta property="og:description" content="作業用Basiliskの安定感に気づきつつも重さがネックとなり、軽量なVXE R1では手のひらのサポートが足りないと悩むプレイヤー。海外コミュニティからは後部が高めの軽量対称マウスへの乗り換えが提案されています。 親指レスト付きのエルゴノミクス形状で超軽量な選択肢は市場にほぼ存在しない（BasiliskやG…">
   <meta property="og:url" content="https://aimswamp.github.io/aimlog/articles/1xjrnts.html">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://aimswamp.github.io/aimlog/ogp/ogp-mouse.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.github.io/aimlog/ogp/ogp-mouse.png">
   <meta name="twitter:site" content="@aimswamp">
   <meta name="twitter:title" content="大型エルゴの快適性と軽量対称型の操作性で悩むFPSプレイヤーへの最適解 | エイム沼の海外ログ">
   <meta name="twitter:description" content="作業用Basiliskの安定感に気づきつつも重さがネックとなり、軽量なVXE R1では手のひらのサポートが足りないと悩むプレイヤー。海外コミュニティからは後部が高めの軽量対称マウスへの乗り換えが提案されています。 親指レスト付きのエルゴノミクス形状で超軽量な選択肢は市場にほぼ存在しない（BasiliskやG…">
@@ -418,7 +422,7 @@
       </div>
       <div class="colophon-mono">
         <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
-        <div>UPDATED: 2026.12.01 · 348 THREADS</div>
+        <div>UPDATED: 2026.12.01 · 353 THREADS</div>
         <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
         <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
       </div>
@@ -427,8 +431,9 @@
   <script>
     function shareToX() {
       const u = window.location.href;
-      const t = document.title;
-      window.open('https://twitter.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
     }
     function copyPageUrl(btn) {
       const u = window.location.href;

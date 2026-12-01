@@ -33,7 +33,11 @@
   <meta property="og:title" content="他者と比較して落ち込むエイマーへ送る励ましとマインドセット | エイム沼の海外ログ">
   <meta property="og:description" content="エイム上達の過程で周囲と自分を比べて自信を失うプレイヤーへ向けた心構えが語られています。他者との比較をやめ、ゲームへの愛と情熱をモチベーションに変える大切さが共感を呼んでいます。 「比較は喜びを奪う盗人」であり、他人と自分を比べすぎないマインドセットが大切であること エイム練習は継続的なプロセスであり、現在…">
   <meta property="og:url" content="https://aimswamp.github.io/aimlog/articles/1xm9rpt.html">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://aimswamp.github.io/aimlog/ogp/ogp-aim.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.github.io/aimlog/ogp/ogp-aim.png">
   <meta name="twitter:site" content="@aimswamp">
   <meta name="twitter:title" content="他者と比較して落ち込むエイマーへ送る励ましとマインドセット | エイム沼の海外ログ">
   <meta name="twitter:description" content="エイム上達の過程で周囲と自分を比べて自信を失うプレイヤーへ向けた心構えが語られています。他者との比較をやめ、ゲームへの愛と情熱をモチベーションに変える大切さが共感を呼んでいます。 「比較は喜びを奪う盗人」であり、他人と自分を比べすぎないマインドセットが大切であること エイム練習は継続的なプロセスであり、現在…">
@@ -220,7 +224,7 @@
       </div>
       <div class="colophon-mono">
         <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
-        <div>UPDATED: 2026.12.01 · 348 THREADS</div>
+        <div>UPDATED: 2026.12.01 · 353 THREADS</div>
         <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
         <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
       </div>
@@ -229,8 +233,9 @@
   <script>
     function shareToX() {
       const u = window.location.href;
-      const t = document.title;
-      window.open('https://twitter.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
     }
     function copyPageUrl(btn) {
       const u = window.location.href;

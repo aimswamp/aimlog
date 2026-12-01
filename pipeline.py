@@ -19,6 +19,7 @@ import html
 import json
 import os
 import secrets
+import shutil
 import sys
 import time
 import urllib.error
@@ -40,6 +41,7 @@ DATA_DIR = Path("data")
 ARTICLES_FILE = DATA_DIR / "articles.json"
 PRODUCTS_FILE = DATA_DIR / "products.csv"
 GLOSSARY_FILE = DATA_DIR / "glossary.csv"
+OGP_ASSETS_DIR = Path("assets") / "ogp"
 DIST_DIR = Path("dist")
 ENV_FILE = Path(".env")
 
@@ -971,7 +973,7 @@ def summarize_with_gemini(thread: dict[str, Any]) -> dict[str, Any]:
       "comment_ja": "その製品がどう評価・言及されたかの要約（1〜2文。『スレ主が〜』『OPが〜』といった主語は使わず、製品の特徴やユーザーからの評価として記述すること）"
     }
   ],
-  "x_main_post": "Xの本ツイート用テキスト（外部URLは含めず、結論箇条書きで120〜135文字）",
+  "x_main_post": "Xの本ツイート用テキスト（外部URLは含めず、結論・要点が伝わる90〜110文字以内。末尾に記事URLを自動追記して140字以内に収めるため110文字厳守）",
   "x_reply_post": "スレッド全文＆登場デバイス一覧はこちら\\n{{ARTICLE_URL}}",
   "short_script": [
     {"speaker": "zundamon", "text": "導入の疑問・悩み（「〜なのだ！」「〜のだ？」口調、35文字以内）", "caption": "要約テロップ（16文字以内）"},
@@ -1100,10 +1102,109 @@ def summarize_with_gemini(thread: dict[str, Any]) -> dict[str, Any]:
 # 4. X (旧Twitter) ワンクリックIntent URL生成 ＆ OAuth 1.0a ツリー自動連投
 # ============================================================================
 
+X_MAX_WEIGHT = 276  # X公式上限280ウェイト（全角140字）に対する安全バッファ込み上限
+X_URL_WEIGHT = 23   # Xのt.co短縮URLは長さによらず一律23ウェイト
+X_INTENT_SUFFIX_LABEL = "\n\n全訳・詳細はこちら\n"
+_X_URL_RE = re.compile(r"https?://\S+")
+
+
+def _x_char_weight(ch: str) -> int:
+    """X公式ルールに基づく1文字あたりのウェイト（半角系=1、日本語・全角・絵文字=2）を返す。"""
+    o = ord(ch)
+    if (
+        o <= 0x10FF
+        or (0x2000 <= o <= 0x200D)
+        or (0x2010 <= o <= 0x201F)
+        or (0x2032 <= o <= 0x2037)
+    ):
+        return 1
+    return 2
+
+
+def _x_weighted_len(text: str) -> int:
+    """URL（一律23ウェイト）を考慮したX投稿文の合計ウェイトを返す。"""
+    s = str(text or "")
+    total = 0
+    pos = 0
+    for m in _X_URL_RE.finditer(s):
+        for ch in s[pos : m.start()]:
+            total += _x_char_weight(ch)
+        total += X_URL_WEIGHT
+        pos = m.end()
+    for ch in s[pos:]:
+        total += _x_char_weight(ch)
+    return total
+
+
+def _fit_x_post_body(main_post: str, max_weight: int) -> str:
+    """
+    X投稿本文を `max_weight` 以内に自然な日本語として収める。
+    1. Markdown太字等の装飾と余分な連続改行を整理
+    2. 上限内ならそのまま返す
+    3. 超過時は「末尾の箇条書き行を削る → 句点(。！？)で切る → 単語境界で切って『…』を付ける」の順で整形
+    """
+    body = str(main_post or "").replace("\r\n", "\n").replace("\r", "\n").strip()
+    body = re.sub(r"\*\*(.+?)\*\*", r"\1", body)
+    body = re.sub(r"\n{3,}", "\n\n", body)
+    if _x_weighted_len(body) <= max_weight:
+        return body
+
+    # 1) 複数行ある場合、末尾の行から落として自然に収まる位置を探す
+    lines = [ln.rstrip() for ln in body.split("\n")]
+    min_line_keep = int(max_weight * 0.45)
+    for cut_n in range(len(lines) - 1, 0, -1):
+        cand = "\n".join(lines[:cut_n]).strip()
+        # 末尾に「：」「!」なしの箇条書き見出しだけ残るケースを避けつつ十分長ければ採用
+        if cand and _x_weighted_len(cand) <= max_weight and _x_weighted_len(cand) >= min_line_keep:
+            if not cand.endswith(("：", ":", "、", ",")):
+                return cand
+
+    # 2) 上限以内の最後の句点・感嘆符・疑問符で文を閉じる
+    min_sent_keep = int(max_weight * 0.55)
+    last_sent_idx = -1
+    cur_w = 0
+    for idx, ch in enumerate(body):
+        cur_w += _x_char_weight(ch)
+        if cur_w > max_weight:
+            break
+        if ch in ("。", "！", "？", "!", "?"):
+            last_sent_idx = idx
+    if last_sent_idx >= 0:
+        sent_cand = body[: last_sent_idx + 1].strip()
+        if _x_weighted_len(sent_cand) >= min_sent_keep and _x_weighted_len(sent_cand) <= max_weight:
+            return sent_cand
+
+    # 3) 上限 - 2（'…' 分）まで切り、末尾の不自然な記号を落として '…' を付与
+    budget = max(2, max_weight - 2)
+    cur_w = 0
+    end_idx = 0
+    for idx, ch in enumerate(body):
+        w = _x_char_weight(ch)
+        if cur_w + w > budget:
+            break
+        cur_w += w
+        end_idx = idx + 1
+    trimmed = body[:end_idx].rstrip(" \t\n、,・/／「『（([:：【")
+    if not trimmed:
+        trimmed = body[:end_idx].rstrip()
+    return f"{trimmed}…"
+
+
+def build_x_intent_text(main_post: str, article_url: str) -> str:
+    """本文＋記事URLがX公式140字（280ウェイト）制限内に必ず収まる投稿テキストを組み立てる。"""
+    url_clean = (article_url or "").strip()
+    if url_clean:
+        suffix_w = _x_weighted_len(X_INTENT_SUFFIX_LABEL) + X_URL_WEIGHT
+        body_budget = max(40, X_MAX_WEIGHT - suffix_w)
+        body = _fit_x_post_body(main_post, body_budget)
+        return f"{body}{X_INTENT_SUFFIX_LABEL}{url_clean}"
+    return _fit_x_post_body(main_post, X_MAX_WEIGHT)
+
+
 def build_x_intent_url(main_post: str, article_url: str) -> str:
     """スプレッドシートから1クリックでXの投稿画面を開くIntent URLを生成する。"""
-    text = f"{main_post}\n\n詳細・登場デバイスまとめ👇\n{article_url}"
-    return f"https://twitter.com/intent/tweet?text={urllib.parse.quote(text)}"
+    text = build_x_intent_text(main_post, article_url)
+    return f"https://x.com/intent/tweet?text={urllib.parse.quote(text)}"
 
 
 def _oauth1_header(
@@ -1820,6 +1921,11 @@ def build_site(
     articles_dir.mkdir(parents=True, exist_ok=True)
     devices_dir = out_dir / "devices"
     devices_dir.mkdir(parents=True, exist_ok=True)
+    ogp_dir = out_dir / "ogp"
+    if OGP_ASSETS_DIR.exists():
+        ogp_dir.mkdir(parents=True, exist_ok=True)
+        for png_file in OGP_ASSETS_DIR.glob("*.png"):
+            shutil.copy2(png_file, ogp_dir / png_file.name)
     published = [a for a in articles if a.get("status") == "published"]
     if not published and articles:
         published = list(articles)
@@ -1838,6 +1944,30 @@ def build_site(
 
     cfg = env if env is not None else os.environ
     site_base_url = (cfg.get("SITE_BASE_URL") or "https://aimswamp.github.io/aimlog").strip().rstrip("/")
+    ogp_sub_files = {
+        "FPSAimTrainer": "ogp-aim.png",
+        "MouseReview": "ogp-mouse.png",
+        "MousepadReview": "ogp-mousepad.png",
+    }
+
+    def _ogp_meta_tags(filename: str) -> tuple[str, str]:
+        """OGP画像が存在する場合は summary_large_image 用の og:image / twitter:card タグ群を返す。"""
+        if (ogp_dir / filename).exists():
+            img_url = html.escape(f"{site_base_url}/ogp/{filename}")
+            og_img_tags = (
+                f'\n  <meta property="og:image" content="{img_url}">'
+                f'\n  <meta property="og:image:width" content="1200">'
+                f'\n  <meta property="og:image:height" content="630">'
+            )
+            tw_card_tags = (
+                f'<meta name="twitter:card" content="summary_large_image">'
+                f'\n  <meta name="twitter:image" content="{img_url}">'
+            )
+            return og_img_tags, tw_card_tags
+        return "", '<meta name="twitter:card" content="summary">'
+
+    index_og_img_tags, index_tw_card_tags = _ogp_meta_tags("ogp-site.png")
+    devices_og_img_tags, devices_tw_card_tags = _ogp_meta_tags("ogp-devices.png")
     google_verify = (cfg.get("GOOGLE_SITE_VERIFICATION") or "").strip()
     google_verify_tag = f'\n  <meta name="google-site-verification" content="{html.escape(google_verify)}">' if google_verify else ""
     ga_id_raw = (cfg.get("GA_MEASUREMENT_ID") or "G-GVJ6WP67D7").strip()
@@ -3429,6 +3559,7 @@ html.is-filtering #thread-list-section {
         )
         aside_gear_cls = "gear-section gear-section-has-items" if devices_html else "gear-section"
 
+        art_og_img_tags, art_tw_card_tags = _ogp_meta_tags(ogp_sub_files.get(sub_raw, "ogp-site.png"))
         page_html = f"""<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -3443,8 +3574,8 @@ html.is-filtering #thread-list-section {
   <meta property="og:locale" content="ja_JP">
   <meta property="og:title" content="{title} | エイム沼の海外ログ">
   <meta property="og:description" content="{meta_desc_esc}">
-  <meta property="og:url" content="{art_canonical_esc}">
-  <meta name="twitter:card" content="summary">{twitter_site_tag}
+  <meta property="og:url" content="{art_canonical_esc}">{art_og_img_tags}
+  {art_tw_card_tags}{twitter_site_tag}
   <meta name="twitter:title" content="{title} | エイム沼の海外ログ">
   <meta name="twitter:description" content="{meta_desc_esc}">
   <script type="application/ld+json">{json_ld_str}</script>
@@ -3557,8 +3688,9 @@ html.is-filtering #thread-list-section {
   <script>
     function shareToX() {{
       const u = window.location.href;
-      const t = document.title;
-      window.open('https://twitter.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
     }}
     function copyPageUrl(btn) {{
       const u = window.location.href;
@@ -3899,8 +4031,8 @@ html.is-filtering #thread-list-section {
   <meta property="og:locale" content="ja_JP">
   <meta property="og:title" content="{index_title_full}">
   <meta property="og:description" content="{index_desc_esc}">
-  <meta property="og:url" content="{index_canonical_esc}">
-  <meta name="twitter:card" content="summary">{index_twitter_site_tag}
+  <meta property="og:url" content="{index_canonical_esc}">{index_og_img_tags}
+  {index_tw_card_tags}{index_twitter_site_tag}
   <meta name="twitter:title" content="{index_title_full}">
   <meta name="twitter:description" content="{index_desc_esc}">
   <script type="application/ld+json">{index_json_ld_str}</script>
@@ -4012,8 +4144,9 @@ html.is-filtering #thread-list-section {
 
     function shareToX() {{
       const u = window.location.href;
-      const t = document.title;
-      window.open('https://twitter.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
     }}
 
     function copyPageUrl(btn) {{
@@ -4468,8 +4601,8 @@ html.is-filtering #thread-list-section {
   <meta property="og:locale" content="ja_JP">
   <meta property="og:title" content="{archive_title_full}">
   <meta property="og:description" content="{archive_desc_esc}">
-  <meta property="og:url" content="{archive_canonical_esc}">
-  <meta name="twitter:card" content="summary">{index_twitter_site_tag}
+  <meta property="og:url" content="{archive_canonical_esc}">{index_og_img_tags}
+  {index_tw_card_tags}{index_twitter_site_tag}
   <meta name="twitter:title" content="{archive_title_full}">
   <meta name="twitter:description" content="{archive_desc_esc}">
   <script type="application/ld+json">{archive_json_ld_str}</script>
@@ -4515,8 +4648,9 @@ html.is-filtering #thread-list-section {
   <script>
     function shareToX() {{
       const u = window.location.href;
-      const t = document.title;
-      window.open('https://twitter.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
     }}
     function copyPageUrl(btn) {{
       const u = window.location.href;
@@ -4748,8 +4882,8 @@ html.is-filtering #thread-list-section {
   <meta property="og:locale" content="ja_JP">
   <meta property="og:title" content="{hub_title_full}">
   <meta property="og:description" content="{hub_desc_esc}">
-  <meta property="og:url" content="{hub_canonical_esc}">
-  <meta name="twitter:card" content="summary">{index_twitter_site_tag}
+  <meta property="og:url" content="{hub_canonical_esc}">{devices_og_img_tags}
+  {devices_tw_card_tags}{index_twitter_site_tag}
   <meta name="twitter:title" content="{hub_title_full}">
   <meta name="twitter:description" content="{hub_desc_esc}">
   <script type="application/ld+json">{hub_json_ld_str}</script>
@@ -4865,8 +4999,9 @@ html.is-filtering #thread-list-section {
   <script>
     function shareToX() {{
       const u = window.location.href;
-      const t = document.title;
-      window.open('https://twitter.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
     }}
     function copyPageUrl(btn) {{
       const u = window.location.href;
@@ -4992,8 +5127,8 @@ html.is-filtering #thread-list-section {
   <meta property="og:locale" content="ja_JP">
   <meta property="og:title" content="{dev_idx_title}">
   <meta property="og:description" content="{dev_idx_desc_esc}">
-  <meta property="og:url" content="{dev_idx_canonical_esc}">
-  <meta name="twitter:card" content="summary">{index_twitter_site_tag}
+  <meta property="og:url" content="{dev_idx_canonical_esc}">{devices_og_img_tags}
+  {devices_tw_card_tags}{index_twitter_site_tag}
   <meta name="twitter:title" content="{dev_idx_title}">
   <meta name="twitter:description" content="{dev_idx_desc_esc}">
   <script type="application/ld+json">{dev_idx_json_ld_str}</script>
@@ -5039,8 +5174,9 @@ html.is-filtering #thread-list-section {
   <script>
     function shareToX() {{
       const u = window.location.href;
-      const t = document.title;
-      window.open('https://twitter.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
     }}
     function copyPageUrl(btn) {{
       const u = window.location.href;
@@ -5401,6 +5537,31 @@ def self_test() -> None:
         assert "https://aimswamp.github.io/aimlog/archive.html" in sitemap_txt_content
         assert "https://aimswamp.github.io/aimlog/devices/" in sitemap_txt_content
         assert "Sitemap: https://aimswamp.github.io/aimlog/sitemap.xml" in robots_content
+        if OGP_ASSETS_DIR.exists():
+            assert (tmp_path / "ogp" / "ogp-site.png").exists()
+            assert '<meta name="twitter:card" content="summary_large_image">' in index_content
+            assert 'https://aimswamp.github.io/aimlog/ogp/ogp-site.png' in index_content
+            assert 'https://aimswamp.github.io/aimlog/ogp/ogp-site.png' in archive_content
+            assert 'https://aimswamp.github.io/aimlog/ogp/ogp-aim.png' in article_content
+            assert 'https://aimswamp.github.io/aimlog/ogp/ogp-devices.png' in devices_idx_content
+
+    # 3c. X投稿140字（280ウェイト）自動収めテスト
+    assert _x_weighted_len("abc https://aimswamp.github.io/aimlog/articles/demo1.html") == 4 + 23
+    long_x_body = (
+        "【海外Redditの議論】テスト用の非常に長いX投稿本文です！\n"
+        "・1つ目の重要ポイントはとても分かりやすい結論です\n"
+        "・2つ目のポイントでは具体的なマウスやソールの比較が語られています\n"
+        "・3つ目のポイントまで全部入れると確実に140文字制限を大きくオーバーしてしまいます"
+    )
+    intent_u = build_x_intent_url(long_x_body, "https://aimswamp.github.io/aimlog/articles/demo1.html")
+    assert intent_u.startswith("https://x.com/intent/tweet?text=")
+    decoded_q = urllib.parse.unquote(intent_u.split("text=", 1)[1])
+    assert _x_weighted_len(decoded_q) <= 280
+    assert "https://aimswamp.github.io/aimlog/articles/demo1.html" in decoded_q
+    short_x_body = "短い結論テストです。"
+    short_intent_u = build_x_intent_url(short_x_body, "https://aimswamp.github.io/aimlog/articles/demo1.html")
+    short_decoded = urllib.parse.unquote(short_intent_u.split("text=", 1)[1])
+    assert short_x_body in short_decoded and _x_weighted_len(short_decoded) <= 280
 
     # 3b. トップページ10件SSR上限 ＆ デバイス別ハブ統合テスト（12件）
     multi_articles: list[dict[str, Any]] = []

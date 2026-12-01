@@ -33,7 +33,11 @@
   <meta property="og:title" content="ARTISAN 零と99式、どちらを選ぶべき？中高感度ユーザーの悩み | エイム沼の海外ログ">
   <meta property="og:description" content="FPSプレイヤーから絶大な信頼を得るARTISAN製マウスパッドの二択について、止めの強さと操作性を軸に比較する。 99式は零よりも止め性能（ストッピングパワー）に優れる マウスパッドの選択はプレイするゲームと自身の感度・プレイスタイルに依存する 登場デバイス: ARTISAN 零 / ARTISAN 99…">
   <meta property="og:url" content="https://aimswamp.github.io/aimlog/articles/1xuz0zb.html">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://aimswamp.github.io/aimlog/ogp/ogp-mousepad.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.github.io/aimlog/ogp/ogp-mousepad.png">
   <meta name="twitter:site" content="@aimswamp">
   <meta name="twitter:title" content="ARTISAN 零と99式、どちらを選ぶべき？中高感度ユーザーの悩み | エイム沼の海外ログ">
   <meta name="twitter:description" content="FPSプレイヤーから絶大な信頼を得るARTISAN製マウスパッドの二択について、止めの強さと操作性を軸に比較する。 99式は零よりも止め性能（ストッピングパワー）に優れる マウスパッドの選択はプレイするゲームと自身の感度・プレイスタイルに依存する 登場デバイス: ARTISAN 零 / ARTISAN 99…">
@@ -116,7 +120,7 @@
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../devices/razer-viper-v3-pro.html">Razer Viper V3 Pro</a></h3>
               <p class="gear-desc">中〜高感度プレイヤーが購入を検討している最新のマウスとして言及。</p>
-              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/razer-viper-v3-pro.html">海外評判まとめ（20スレッド集計） →</a></div>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/razer-viper-v3-pro.html">海外評判まとめ（21スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" data-item-name="Razer Viper V3 Pro" href="https://www.amazon.co.jp/s?k=Razer+Viper+V3+Pro&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" data-item-name="Razer Viper V3 Pro" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRazer%2520Viper%2520V3%2520Pro%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -240,7 +244,7 @@
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../devices/razer-viper-v3-pro.html">Razer Viper V3 Pro</a></h3>
               <p class="gear-desc">中〜高感度プレイヤーが購入を検討している最新のマウスとして言及。</p>
-              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/razer-viper-v3-pro.html">海外評判まとめ（20スレッド集計） →</a></div>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/razer-viper-v3-pro.html">海外評判まとめ（21スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" data-item-name="Razer Viper V3 Pro" href="https://www.amazon.co.jp/s?k=Razer+Viper+V3+Pro&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" data-item-name="Razer Viper V3 Pro" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRazer%2520Viper%2520V3%2520Pro%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -298,7 +302,7 @@
       </div>
       <div class="colophon-mono">
         <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
-        <div>UPDATED: 2026.12.01 · 348 THREADS</div>
+        <div>UPDATED: 2026.12.01 · 353 THREADS</div>
         <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
         <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
       </div>
@@ -307,8 +311,9 @@
   <script>
     function shareToX() {
       const u = window.location.href;
-      const t = document.title;
-      window.open('https://twitter.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
     }
     function copyPageUrl(btn) {
       const u = window.location.href;

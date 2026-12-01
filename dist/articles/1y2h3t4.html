@@ -33,7 +33,11 @@
   <meta property="og:title" content="【過緊張】クリック時やフルオート射撃時に手が震える悩みの原因と解決策 | エイム沼の海外ログ">
   <meta property="og:description" content="マウスのクリック時やリコイルコントロール時に手が震えて置きエイムが安定しないという悩み。海外コミュニティからは、極端な低感度による過度な力み（デスグリップ）や「テンションマネジメント」の欠如が原因であると指摘されています。 超低感度（800DPI 0.16 = 約102cm/360°）によるマウスの力みが震…">
   <meta property="og:url" content="https://aimswamp.github.io/aimlog/articles/1y2h3t4.html">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://aimswamp.github.io/aimlog/ogp/ogp-aim.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.github.io/aimlog/ogp/ogp-aim.png">
   <meta name="twitter:site" content="@aimswamp">
   <meta name="twitter:title" content="【過緊張】クリック時やフルオート射撃時に手が震える悩みの原因と解決策 | エイム沼の海外ログ">
   <meta name="twitter:description" content="マウスのクリック時やリコイルコントロール時に手が震えて置きエイムが安定しないという悩み。海外コミュニティからは、極端な低感度による過度な力み（デスグリップ）や「テンションマネジメント」の欠如が原因であると指摘されています。 超低感度（800DPI 0.16 = 約102cm/360°）によるマウスの力みが震…">
@@ -235,7 +239,7 @@
       </div>
       <div class="colophon-mono">
         <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
-        <div>UPDATED: 2026.12.01 · 348 THREADS</div>
+        <div>UPDATED: 2026.12.01 · 353 THREADS</div>
         <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
         <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
       </div>
@@ -244,8 +248,9 @@
   <script>
     function shareToX() {
       const u = window.location.href;
-      const t = document.title;
-      window.open('https://twitter.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
     }
     function copyPageUrl(btn) {
       const u = window.location.href;

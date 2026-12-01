@@ -33,7 +33,11 @@
   <meta property="og:title" content="ARTISAN 飛燕からの移行先：雷電と疾風乙のどちらを選ぶべきか | エイム沼の海外ログ">
   <meta property="og:description" content="ARTISAN 飛燕のダスト問題や経年劣化による速度低下に悩むユーザーへ向けた、雷電と疾風乙の比較・推奨に関する議論。 疾風乙は飛燕と比較して肌触りがはるかに滑らかだが、独自のテクスチャがありコントロール性に優れる 雷電はシルクのような極上の滑らかさを持ち、飛燕よりもさらに高速な操作が可能 登場デバイス: …">
   <meta property="og:url" content="https://aimswamp.github.io/aimlog/articles/1xhfpqv.html">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://aimswamp.github.io/aimlog/ogp/ogp-mousepad.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.github.io/aimlog/ogp/ogp-mousepad.png">
   <meta name="twitter:site" content="@aimswamp">
   <meta name="twitter:title" content="ARTISAN 飛燕からの移行先：雷電と疾風乙のどちらを選ぶべきか | エイム沼の海外ログ">
   <meta name="twitter:description" content="ARTISAN 飛燕のダスト問題や経年劣化による速度低下に悩むユーザーへ向けた、雷電と疾風乙の比較・推奨に関する議論。 疾風乙は飛燕と比較して肌触りがはるかに滑らかだが、独自のテクスチャがありコントロール性に優れる 雷電はシルクのような極上の滑らかさを持ち、飛燕よりもさらに高速な操作が可能 登場デバイス: …">
@@ -359,7 +363,7 @@
       </div>
       <div class="colophon-mono">
         <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
-        <div>UPDATED: 2026.12.01 · 348 THREADS</div>
+        <div>UPDATED: 2026.12.01 · 353 THREADS</div>
         <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
         <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
       </div>
@@ -368,8 +372,9 @@
   <script>
     function shareToX() {
       const u = window.location.href;
-      const t = document.title;
-      window.open('https://twitter.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
     }
     function copyPageUrl(btn) {
       const u = window.location.href;
