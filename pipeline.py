@@ -3648,7 +3648,7 @@ html.is-filtering #thread-list-section {
           <h2 class="section-title">スレッド・機材検索</h2>
         </div>
         <form class="search-box-wrap" action="../index.html" method="get">
-          <input type="search" name="q" class="search-input" placeholder="マウス名・用語・悩みで検索..." aria-label="スレッド検索">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
         </form>
 
         <section class="{aside_gear_cls}">
@@ -3834,6 +3834,8 @@ html.is-filtering #thread-list-section {
         total_comments, _, _ = _compute_thread_metrics(art)
         dev_objs: list[dict[str, str]] = []
         search_chunks: list[str] = [
+            f"#{idx_num:02d}",
+            f"#{idx_num}",
             str(art.get("title_ja") or ""),
             str(art.get("title_en") or ""),
             str(art.get("hook_ja") or ""),
@@ -4081,7 +4083,7 @@ html.is-filtering #thread-list-section {
           <h2 class="section-title">スレッド・機材検索</h2>
         </div>
         <div class="search-box-wrap">
-          <input type="search" id="thread-search" class="search-input" placeholder="マウス名・用語・悩みで検索..." aria-label="スレッド検索" onfocus="preloadSearchIndex()" oninput="onSearchInput()">
+          <input type="search" id="thread-search" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索" onfocus="preloadSearchIndex()" oninput="onSearchInput()">
           <div id="search-status" class="search-status"></div>
         </div>
 
@@ -4372,13 +4374,28 @@ html.is-filtering #thread-list-section {
         return;
       }}
 
-      const matched = records.filter(rec => {{
-        const matchSub = (currentSub === 'all' || rec.s === currentSub);
-        if (!matchSub) return false;
-        if (keywords.length === 0) return true;
-        const haystack = rec.q || '';
-        return keywords.every(kw => haystack.includes(kw));
-      }});
+      const normQ = rawQ.replace(/[０-９]/g, ch => String.fromCharCode(ch.charCodeAt(0) - 0xFEE0)).trim();
+      const numMatch = normQ.match(/^[#＃]?(\d+)$/);
+      let matched = null;
+      if (numMatch) {{
+        const targetNum = parseInt(numMatch[1], 10);
+        const byNum = records.filter(rec => {{
+          const matchSub = (currentSub === 'all' || rec.s === currentSub);
+          return matchSub && Number(rec.n) === targetNum;
+        }});
+        if (byNum.length > 0) {{
+          matched = byNum;
+        }}
+      }}
+      if (!matched) {{
+        matched = records.filter(rec => {{
+          const matchSub = (currentSub === 'all' || rec.s === currentSub);
+          if (!matchSub) return false;
+          if (keywords.length === 0) return true;
+          const haystack = rec.q || '';
+          return keywords.every(kw => haystack.includes(kw));
+        }});
+      }}
 
       const total = matched.length;
       const totalPages = Math.max(1, Math.ceil(total / PER_PAGE));
@@ -4964,7 +4981,7 @@ html.is-filtering #thread-list-section {
           <h2 class="section-title">スレッド・機材検索</h2>
         </div>
         <form class="search-box-wrap" action="../index.html" method="get">
-          <input type="search" name="q" class="search-input" placeholder="マウス名・用語・悩みで検索..." aria-label="スレッド検索">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
         </form>
 
         {co_devices_html}
@@ -5519,6 +5536,8 @@ def self_test() -> None:
         assert "application/ld+json" in index_content
         assert ":root {" in style_css_content
         assert len(search_idx_data) == 1 and search_idx_data[0]["id"] == "demo1"
+        assert "#01" in search_idx_data[0]["q"]
+        assert "parseInt(numMatch[1]" in index_content
         assert "全スレッド索引" in archive_content
         assert 'href="style.css?v=' in archive_content
         assert 'href="articles/demo1.html"' in archive_content

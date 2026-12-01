@@ -848,7 +848,74 @@ def trim_outro_script(script: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return list(script)
 
 
-def build_ass_subtitles(article: dict[str, Any], timed_lines: list[dict[str, Any]], total_sec: float) -> str:
+def build_cta_context(all_articles: list[dict[str, Any]]) -> tuple[dict[str, int], dict[str, dict[str, Any]]]:
+    """
+    Webサイト側（pipeline.py）と同一のルールで記事番号マップ（#01〜#N）と
+    デバイス別まとめハブ辞書（3スレッド以上登場）を算出する。
+    """
+    published = [a for a in all_articles if a.get("status") == "published"]
+    if not published and all_articles:
+        published = list(all_articles)
+    published.sort(key=lambda a: a.get("created_at", ""), reverse=True)
+    total_pub = len(published)
+    art_num_map: dict[str, int] = {
+        str(a.get("id") or ""): total_pub - i
+        for i, a in enumerate(published)
+        if a.get("id")
+    }
+    device_hub_by_key: dict[str, dict[str, Any]] = {}
+    try:
+        import pipeline
+        _, device_hub_by_key = pipeline.aggregate_device_hubs(published)
+    except Exception:
+        device_hub_by_key = {}
+    return art_num_map, device_hub_by_key
+
+
+def resolve_article_cta_info(
+    article: dict[str, Any],
+    art_num_map: dict[str, int],
+    device_hub_by_key: dict[str, dict[str, Any]],
+) -> dict[str, Any]:
+    """1記事分の誘導看板・YouTube概要欄用の記事番号および関連デバイスハブ情報を解決する。"""
+    aid = str(article.get("id") or "")
+    art_num = art_num_map.get(aid)
+    matched_hubs: list[dict[str, Any]] = []
+    seen_slugs: set[str] = set()
+    try:
+        import pipeline
+        canon_fn = pipeline._canonical_device_key
+    except Exception:
+        canon_fn = lambda s: re.sub(r"\s+", " ", str(s or "")).strip().lower()
+
+    for dev in article.get("devices") or []:
+        d_name = str(dev.get("name") or "").strip()
+        if not d_name:
+            continue
+        hub = device_hub_by_key.get(canon_fn(d_name))
+        if hub and hub["slug"] not in seen_slugs:
+            seen_slugs.add(hub["slug"])
+            matched_hubs.append(hub)
+
+    matched_hubs.sort(key=lambda h: (int(h.get("mentions", 0)), int(h.get("positive", 0))), reverse=True)
+    top_hub = matched_hubs[0] if matched_hubs else None
+    hub_links = [
+        {"name": h["name"], "slug": h["slug"], "mentions": int(h.get("mentions", 0))}
+        for h in matched_hubs[:2]
+    ]
+    return {
+        "article_num": art_num,
+        "top_hub": top_hub,
+        "hub_links": hub_links,
+    }
+
+
+def build_ass_subtitles(
+    article: dict[str, Any],
+    timed_lines: list[dict[str, Any]],
+    total_sec: float,
+    cta_info: dict[str, Any] | None = None,
+) -> str:
     """
     1080x1920 縦型ショート動画用の ASS 字幕を生成する。
     - 上部 (y=80..): 記事タイトル全文を大文字＋半透明の角丸黒座布団（エメラルドグリーン枠）で動画終了まで表示し、
@@ -904,24 +971,43 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         f"Dialogue: 1,0:00:00.00,{end_all},TopTitle,,0,0,0,,{{\\an5\\pos(540,{title_center_y})}}{wrapped_title}",
     ]
 
-    # ラスト2セリフの間（最後の約6〜8秒間）、下部セリフ座布団のすぐ真上（隙間14px）に
-    # ダークブラウン座布団＋極太イエロー枠＋サイト名『エイム沼の海外ログ』入りの2行スリム誘導看板を表示する
+    # ラスト2セリフの間（最後の約6〜8秒間）、下部セリフ座布団の真上・全動画共通の固定位置 (y=1169..1385) に
+    # ダークブラウン座布団＋極太イエロー枠＋サイト名『エイム沼の海外ログ』強調の2行誘導看板を表示する
+    cta_box_bottom = 0
+    cta_start_idx = len(timed_lines)
     if len(timed_lines) >= 2:
         cta_start_idx = max(1, len(timed_lines) - 2)
         cta_start_time = format_ass_time(timed_lines[cta_start_idx]["start"])
-        max_cta_spoken_lines = max(
-            len(wrap_japanese_telop(t_item["text"], max_chars=13).split(r"\N"))
-            for t_item in timed_lines[cta_start_idx:]
-        )
-        min_sub_top = 1555 - (max_cta_spoken_lines * 86 + 54) // 2
         cta_box_w = 1000
         cta_box_h = 216
         cta_box_x = (1080 - cta_box_w) // 2
-        cta_box_y = min_sub_top - cta_box_h - 14
+        cta_box_y = 1169
+        cta_box_bottom = cta_box_y + cta_box_h
         cta_center_y = cta_box_y + cta_box_h // 2
         cta_rect = _ass_rounded_rect_path(cta_box_w, cta_box_h, radius=26)
         has_devices = bool(article.get("devices"))
-        if has_devices:
+        art_num = (cta_info or {}).get("article_num")
+        top_hub = (cta_info or {}).get("top_hub")
+        if art_num:
+            num_str = f"#{int(art_num):02d}"
+            if top_hub and len(str(top_hub.get("name") or "")) <= 16:
+                hub_name = str(top_hub["name"])
+                hub_mentions = int(top_hub.get("mentions", 0))
+                cta_big_text = (
+                    f"{{\\fs46\\1c&HFFFFFF&}}▼ {hub_name}評判({hub_mentions}件)はプロフの\\N"
+                    f"{{\\fs58\\1c&H30F0FF&}}『エイム沼の海外ログ』{{\\fs48\\1c&HFFFFFF&}}【{num_str}】へ！"
+                )
+            elif has_devices:
+                cta_big_text = (
+                    r"{\fs46\1c&HFFFFFF&}▼ 登場デバイス＆全訳は{\1c&H30F0FF&\fs58}『エイム沼の海外ログ』\N"
+                    + f"{{\\fs50\\1c&H30F0FF&}}プロフのリンク ⇒{{\\fs54\\1c&HFFFFFF&}}【{num_str}】{{\\fs50\\1c&H30F0FF&}}で検索！"
+                )
+            else:
+                cta_big_text = (
+                    r"{\fs46\1c&HFFFFFF&}▼ スレッドの全文翻訳は{\1c&H30F0FF&\fs58}『エイム沼の海外ログ』\N"
+                    + f"{{\\fs50\\1c&H30F0FF&}}プロフのリンク ⇒{{\\fs54\\1c&HFFFFFF&}}【{num_str}】{{\\fs50\\1c&H30F0FF&}}で検索！"
+                )
+        elif has_devices:
             cta_big_text = (
                 r"{\fs50\1c&HFFFFFF&}▼ 登場デバイス＆全訳は{\1c&H30F0FF&\fs62}『エイム沼の海外ログ』\N"
                 r"{\fs54\1c&H30F0FF&}下のアイコン ⇒【プロフィールのリンク】へ！"
@@ -931,7 +1017,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                 r"{\fs50\1c&HFFFFFF&}▼ スレッドの全文翻訳は{\1c&H30F0FF&\fs62}『エイム沼の海外ログ』\N"
                 r"{\fs54\1c&H30F0FF&}下のアイコン ⇒【プロフィールのリンク】へ！"
             )
-        # ダークブラウン座布団 + 極太イエロー枠 (Layer 2 & 3 で下部セリフ枠の真上に密着表示)
+        # ダークブラウン座布団 + 極太イエロー枠 (Layer 2 & 3 で固定位置に表示)
         events.append(
             f"Dialogue: 2,{cta_start_time},{end_all},BoxShape,,0,0,0,,"
             f"{{\\fad(140,0)\\an7\\pos({cta_box_x},{cta_box_y})\\p1\\1c&H061C2E&\\1a&H10&\\3c&H30F0FF&\\3a&H00&\\bord7}}{cta_rect}{{\\p0}}"
@@ -955,17 +1041,44 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         is_zunda = item["speaker"] == "zundamon"
         main_style = "ZundaMain" if is_zunda else "TsumugiMain"
 
-        # メインセリフの折り返し（フォントサイズ68ptに合わせて1行あたり全角13文字幅）
-        wrapped_spoken = wrap_japanese_telop(item["text"], max_chars=13)
+        # メインセリフの折り返し（基本はフォント68pt・1行13文字幅。CTA表示中の長文セリフ時は看板と被らないよう自動調整）
+        in_cta_window = bool(cta_box_bottom and line_idx >= cta_start_idx)
+        sub_min_top = (cta_box_bottom + 14) if in_cta_window else 1340
+        sub_max_bottom = 1860
+        sub_fs = 68
+        wrap_chars = 13
+        line_h = 86
+        pad_h = 54
+
+        wrapped_spoken = wrap_japanese_telop(item["text"], max_chars=wrap_chars)
         spoken_lines = wrapped_spoken.split(r"\N")
         n_spoken_lines = len(spoken_lines)
-
-        # 下部セリフ座布団のサイズ・位置計算（中心Y=1555付近に配置し、直上のCTA看板 y=1072..1336 と綺麗に分離）
-        sub_box_w = 1000
-        sub_box_h = n_spoken_lines * 86 + 54
-        sub_box_x = (1080 - sub_box_w) // 2
+        sub_box_h = n_spoken_lines * line_h + pad_h
         sub_center_y = 1555
         sub_box_y = sub_center_y - sub_box_h // 2
+
+        if in_cta_window and sub_box_y < sub_min_top:
+            # 看板を動かさずに、セリフ枠側を下へ寄せて重なりをゼロにする
+            sub_box_y = sub_min_top
+            if sub_box_y + sub_box_h > sub_max_bottom:
+                # 5〜6行などの超長文セリフ時は画面下端からはみ出さないよう折り返し幅とフォントを軽く調整
+                for cand_fs, cand_wrap, cand_lh, cand_pad in (
+                    (60, 15, 76, 48),
+                    (54, 17, 68, 44),
+                    (48, 19, 60, 40),
+                ):
+                    cand_wrapped = wrap_japanese_telop(item["text"], max_chars=cand_wrap)
+                    cand_n = len(cand_wrapped.split(r"\N"))
+                    cand_h = cand_n * cand_lh + cand_pad
+                    if sub_min_top + cand_h <= sub_max_bottom or cand_fs == 48:
+                        sub_fs = cand_fs
+                        wrapped_spoken = cand_wrapped
+                        sub_box_h = cand_h
+                        break
+            sub_center_y = sub_box_y + sub_box_h // 2
+
+        sub_box_w = 1000
+        sub_box_x = (1080 - sub_box_w) // 2
         sub_rect = _ass_rounded_rect_path(sub_box_w, sub_box_h, radius=28)
 
         # 話者ごとの座布団枠線カラー（ずんだもん＝グリーン、春日部つむぎ＝アンバーゴールド）
@@ -975,9 +1088,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             f"Dialogue: 0,{st},{et},BoxShape,,0,0,0,,"
             f"{{\\an7\\pos({sub_box_x},{sub_box_y})\\p1\\1c&H120E0B&\\1a&H26&\\3c{border_col}\\3a&H20&\\bord4}}{sub_rect}{{\\p0}}"
         )
+        fs_override = f"\\fs{sub_fs}" if sub_fs != 68 else ""
         events.append(
             f"Dialogue: 1,{st},{et},{main_style},,0,0,0,,"
-            f"{{\\an5\\pos(540,{sub_center_y})}}{wrapped_spoken}"
+            f"{{\\an5\\pos(540,{sub_center_y}){fs_override}}}{wrapped_spoken}"
         )
 
         # 登場デバイスバッジがある行は上部サブ枠にポップアップ表示
@@ -1001,6 +1115,7 @@ def build_short_for_article(
     bgm_path: Path,
     se_paths: dict[str, Path],
     out_mp4: Path,
+    cta_info: dict[str, Any] | None = None,
 ) -> None:
     """1記事分のショート動画 (1080x1920 MP4) を合成する。"""
     raw_script = article.get("short_script") or []
@@ -1055,7 +1170,7 @@ def build_short_for_article(
         assign_device_overlays(article, timed_lines)
         build_se_track_wav(timed_lines, total_sec, se_paths, se_track_path)
 
-        ass_content = build_ass_subtitles(article, timed_lines, total_sec)
+        ass_content = build_ass_subtitles(article, timed_lines, total_sec, cta_info=cta_info)
         ass_path.write_text(ass_content, encoding="utf-8-sig")
         concat_list_path.write_text("\n".join(concat_lines), encoding="utf-8")
 
@@ -1533,7 +1648,10 @@ def get_youtube_access_token() -> str | None:
     return None
 
 
-def build_youtube_metadata(article: dict[str, Any]) -> tuple[str, str, list[str]]:
+def build_youtube_metadata(
+    article: dict[str, Any],
+    cta_info: dict[str, Any] | None = None,
+) -> tuple[str, str, list[str]]:
     """
     記事データから YouTube Shorts 用の (タイトル, 概要欄テキスト, タグ配列) を生成する。
     - タイトルは 100 文字制限内に収め、末尾に `#Shorts` を付与
@@ -1557,10 +1675,23 @@ def build_youtube_metadata(article: dict[str, Any]) -> tuple[str, str, list[str]
     points = article.get("consensus_points") or []
     article_url = (article.get("article_url") or "https://aimswamp.github.io/aimlog/").strip()
     subreddit = (article.get("subreddit") or "FPSAimTrainer").strip()
+    site_base_url = re.sub(r"/articles/.*$", "", article_url).rstrip("/")
+    if not site_base_url:
+        site_base_url = (os.environ.get("SITE_BASE_URL") or "https://aimswamp.github.io/aimlog").strip().rstrip("/")
+
+    art_num = (cta_info or {}).get("article_num")
+    if art_num:
+        mobile_guide_line = (
+            f"📱 スマホの方：チャンネルアイコン ➔ プロフ『エイム沼の海外ログ』で【#{int(art_num):02d}】を検索！"
+        )
+    else:
+        mobile_guide_line = (
+            "📱 スマホの方：チャンネルアイコンをタップ ➔ プロフィールのリンク『エイム沼の海外ログ』から1タップで開けます！"
+        )
 
     desc_lines: list[str] = [
         "▼ スレッド全訳・登場デバイスの詳細（Amazon/楽天）はこちら",
-        "📱 スマホの方：チャンネルアイコンをタップ ➔ プロフィールのリンク『エイム沼の海外ログ』から1タップで開けます！",
+        mobile_guide_line,
         f"💻 PC・ブラウザの方：{article_url} （または『エイム沼の海外ログ』で検索）",
         "",
     ]
@@ -1577,6 +1708,15 @@ def build_youtube_metadata(article: dict[str, Any]) -> tuple[str, str, list[str]
     dev_names = [str(d.get("name") or "").strip() for d in devices if d.get("name")]
     if dev_names:
         desc_lines.append(f"【登場デバイス】{', '.join(dev_names[:6])}")
+        desc_lines.append("")
+
+    hub_links = (cta_info or {}).get("hub_links") or []
+    if hub_links:
+        desc_lines.append("【機種別の海外評判まとめ】")
+        for hl in hub_links[:2]:
+            desc_lines.append(
+                f"・{hl['name']}（{hl['mentions']}スレ集計）: {site_base_url}/devices/{hl['slug']}.html"
+            )
         desc_lines.append("")
 
     desc_lines.extend([
@@ -1712,13 +1852,14 @@ def upload_video_to_youtube(
     access_token: str,
     privacy_status: str = "public",
     publish_at: str | None = None,
+    cta_info: dict[str, Any] | None = None,
 ) -> str:
     """
     YouTube Data API v3 の Resumable Upload プロトコルを用いて MP4 動画をアップロードし、
     発行された YouTube Video ID を返す（標準ライブラリのみ）。
     `publish_at` (ISO 8601 UTC文字列) が指定された場合はスケジュール予約公開 (`private` + `publishAt`) として登録する。
     """
-    title, description, tags = build_youtube_metadata(article)
+    title, description, tags = build_youtube_metadata(article, cta_info=cta_info)
     file_size = mp4_path.stat().st_size
 
     status_block: dict[str, Any] = {
@@ -2128,6 +2269,7 @@ def main() -> None:
     keep_mp4 = "--keep-mp4" in sys.argv or (os.environ.get("YOUTUBE_KEEP_MP4") or "").strip().lower() in ("1", "true", "yes")
     privacy_status = (os.environ.get("YOUTUBE_PRIVACY_STATUS") or "public").strip() or "public"
     max_uploads = _parse_max_uploads_arg(sys.argv)
+    art_num_map, device_hub_by_key = build_cta_context(articles)
 
     # --- Step 1: 未生成記事のショート動画生成（一度生成した記事はMP4を消しても再生成しない） ---
     generated_count = 0
@@ -2195,7 +2337,8 @@ def main() -> None:
                 print(f"\n[INFO] ({idx + 1}/{len(need_gen_articles)}) ショート動画生成開始: [{aid}] {art.get('title_ja')}")
                 if bg:
                     print(f"  -> 使用する背景動画: {bg.name}")
-                build_short_for_article(art, bg, bgm_path, se_paths, out_mp4)
+                cta_info = resolve_article_cta_info(art, art_num_map, device_hub_by_key)
+                build_short_for_article(art, bg, bgm_path, se_paths, out_mp4, cta_info=cta_info)
                 if out_mp4.exists():
                     now_iso = dt.datetime.now(dt.timezone.utc).isoformat()
                     art["short_generated"] = True
@@ -2273,12 +2416,14 @@ def main() -> None:
                     pub_label = format_publish_at_jst_label(pub_at)
                     print(f"  -> ({idx}/{len(to_upload)}) アップロード中 [{pub_label}]: [{aid}] {art.get('title_ja')} ...")
                     try:
+                        cta_info = resolve_article_cta_info(art, art_num_map, device_hub_by_key)
                         video_id = upload_video_to_youtube(
                             mp4_path,
                             art,
                             access_token,
                             privacy_status=privacy_status,
                             publish_at=pub_at,
+                            cta_info=cta_info,
                         )
                         yt_url = f"https://youtube.com/shorts/{video_id}"
                         now_iso = dt.datetime.now(dt.timezone.utc).isoformat()

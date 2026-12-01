@@ -516,7 +516,7 @@
           <h2 class="section-title">スレッド・機材検索</h2>
         </div>
         <div class="search-box-wrap">
-          <input type="search" id="thread-search" class="search-input" placeholder="マウス名・用語・悩みで検索..." aria-label="スレッド検索" onfocus="preloadSearchIndex()" oninput="onSearchInput()">
+          <input type="search" id="thread-search" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索" onfocus="preloadSearchIndex()" oninput="onSearchInput()">
           <div id="search-status" class="search-status"></div>
         </div>
 
@@ -688,7 +688,7 @@
   <script>
     const PER_PAGE = 10;
     const INITIAL_TOTAL = 353;
-    const SEARCH_INDEX_URL = 'search-index.json?v=7264b9f4';
+    const SEARCH_INDEX_URL = 'search-index.json?v=f4825acf';
     const SUB_LABELS = {"FPSAimTrainer": "AIM練習・理論", "MouseReview": "マウス", "MousepadReview": "マウスパッド・ソール"};
     let currentSub = 'all';
     let currentPage = 1;
@@ -937,13 +937,28 @@
         return;
       }
 
-      const matched = records.filter(rec => {
-        const matchSub = (currentSub === 'all' || rec.s === currentSub);
-        if (!matchSub) return false;
-        if (keywords.length === 0) return true;
-        const haystack = rec.q || '';
-        return keywords.every(kw => haystack.includes(kw));
-      });
+      const normQ = rawQ.replace(/[０-９]/g, ch => String.fromCharCode(ch.charCodeAt(0) - 0xFEE0)).trim();
+      const numMatch = normQ.match(/^[#＃]?(\d+)$/);
+      let matched = null;
+      if (numMatch) {
+        const targetNum = parseInt(numMatch[1], 10);
+        const byNum = records.filter(rec => {
+          const matchSub = (currentSub === 'all' || rec.s === currentSub);
+          return matchSub && Number(rec.n) === targetNum;
+        });
+        if (byNum.length > 0) {
+          matched = byNum;
+        }
+      }
+      if (!matched) {
+        matched = records.filter(rec => {
+          const matchSub = (currentSub === 'all' || rec.s === currentSub);
+          if (!matchSub) return false;
+          if (keywords.length === 0) return true;
+          const haystack = rec.q || '';
+          return keywords.every(kw => haystack.includes(kw));
+        });
+      }
 
       const total = matched.length;
       const totalPages = Math.max(1, Math.ceil(total / PER_PAGE));
