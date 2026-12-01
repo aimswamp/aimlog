@@ -920,21 +920,17 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         cta_box_y = min_sub_top - cta_box_h - 14
         cta_center_y = cta_box_y + cta_box_h // 2
         cta_rect = _ass_rounded_rect_path(cta_box_w, cta_box_h, radius=26)
-        devices_list = [d for d in (article.get("devices") or []) if isinstance(d, dict) and d.get("name")]
-        d_cnt = len(devices_list)
-        c_cnt = len(article.get("comment_tree") or []) or int(article.get("num_comments") or 0)
-        if d_cnt > 0 and c_cnt >= 5:
-            cta_lead = f"▼ 全{c_cnt}件＆{d_cnt}機種詳細"
-        elif d_cnt > 0:
-            cta_lead = "▼ 登場デバイス＆全訳は"
-        elif c_cnt >= 5:
-            cta_lead = f"▼ 海外コメ全{c_cnt}件は"
+        has_devices = bool(article.get("devices"))
+        if has_devices:
+            cta_big_text = (
+                r"{\fs50\1c&HFFFFFF&}▼ 登場デバイス＆全訳は{\1c&H30F0FF&\fs62}『エイム沼の海外ログ』\N"
+                r"{\fs54\1c&H30F0FF&}下のアイコン ⇒【プロフィールのリンク】へ！"
+            )
         else:
-            cta_lead = "▼ スレッドの全文翻訳は"
-        cta_big_text = (
-            rf"{{\fs48\1c&HFFFFFF&}}{cta_lead}{{\1c&H30F0FF&\fs60}}『エイム沼の海外ログ』\N"
-            r"{\fs52\1c&H30F0FF&}下のアイコン ⇒【プロフィールのリンク】へ！"
-        )
+            cta_big_text = (
+                r"{\fs50\1c&HFFFFFF&}▼ スレッドの全文翻訳は{\1c&H30F0FF&\fs62}『エイム沼の海外ログ』\N"
+                r"{\fs54\1c&H30F0FF&}下のアイコン ⇒【プロフィールのリンク】へ！"
+            )
         # ダークブラウン座布団 + 極太イエロー枠 (Layer 2 & 3 で下部セリフ枠の真上に密着表示)
         events.append(
             f"Dialogue: 2,{cta_start_time},{end_all},BoxShape,,0,0,0,,"
@@ -1581,24 +1577,6 @@ def build_youtube_metadata(article: dict[str, Any]) -> tuple[str, str, list[str]
     dev_names = [str(d.get("name") or "").strip() for d in devices if d.get("name")]
     if dev_names:
         desc_lines.append(f"【登場デバイス】{', '.join(dev_names[:6])}")
-        # 専用「デバイス別海外評価まとめページ」が存在する場合は概要欄へ直リンクを掲載
-        base_url = (os.environ.get("SITE_BASE_URL") or "https://aimswamp.github.io/aimlog").strip().rstrip("/")
-        dev_hub_links: list[str] = []
-        try:
-            import pipeline as _pl
-            seen_slugs: set[str] = set()
-            for dn in dev_names[:4]:
-                hub_n = _pl.canonical_device_hub_name(dn)
-                slug = _pl.make_device_slug(hub_n)
-                if slug and slug not in seen_slugs and (Path("dist/devices") / f"{slug}.html").exists():
-                    seen_slugs.add(slug)
-                    dev_hub_links.append(f"・{hub_n} の海外評価まとめ：{base_url}/devices/{slug}.html")
-        except Exception:
-            pass
-        if dev_hub_links:
-            desc_lines.append("")
-            desc_lines.append("【機種別の海外評価まとめ（複数スレ集計）】")
-            desc_lines.extend(dev_hub_links)
         desc_lines.append("")
 
     desc_lines.extend([

@@ -17,8 +17,8 @@
       var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
       if (!a || typeof gtag !== 'function') return;
       var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
-      var card = a.closest('.gear-row, .rank-row, .device-summary-sheet, .device-dir-row');
-      var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hub-name, .device-dir-name') : null;
+      var card = a.closest('.gear-row, .rank-row');
+      var nameEl = card ? card.querySelector('.gear-title, .rank-name') : null;
       var itemName = nameEl ? nameEl.textContent.trim() : '';
       gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
     });
@@ -1130,208 +1130,6 @@ a.gear-chip:hover {
     grid-column: auto;
   }
 }
-
-/* デバイス別・海外評価まとめページ (/devices/) */
-.filter-tab-link {
-  display: inline-flex;
-  align-items: center;
-  margin-left: auto;
-  text-decoration: none;
-  border-left: 1px solid var(--color-rule);
-  border-right: none;
-  color: var(--color-accent);
-  font-weight: 700;
-}
-.filter-tab-link:hover {
-  background-color: var(--color-paper-3);
-  color: var(--color-accent-hover);
-}
-.rank-name-link {
-  text-decoration: none;
-  color: var(--color-ink);
-}
-.rank-name-link:hover {
-  color: var(--color-accent);
-  text-decoration: underline;
-}
-.gear-hub-link {
-  display: inline-block;
-  margin-top: 0.25rem;
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  color: var(--color-accent);
-  text-decoration: none;
-}
-.gear-hub-link:hover {
-  text-decoration: underline;
-}
-.device-summary-sheet {
-  border-top: 2px solid var(--color-ink);
-  border-bottom: 1px solid var(--color-rule-strong);
-  background-color: var(--color-paper-2);
-  padding: var(--space-lg);
-  margin: var(--space-lg) 0 var(--space-xl);
-}
-.device-hub-name {
-  display: none;
-}
-.sentiment-metrics {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 1.25rem;
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
-  font-variant-numeric: tabular-nums;
-  margin-bottom: 0.75rem;
-}
-.sent-stat-pos { color: var(--color-pos); font-weight: 700; }
-.sent-stat-neu { color: var(--color-neu); font-weight: 700; }
-.sent-stat-neg { color: var(--color-neg); font-weight: 700; }
-.sentiment-bar {
-  display: flex;
-  width: 100%;
-  height: 8px;
-  background-color: var(--color-paper-3);
-  overflow: hidden;
-  margin-bottom: var(--space-md);
-}
-.sentiment-seg-pos { background-color: var(--color-pos); }
-.sentiment-seg-neu { background-color: var(--color-rule-strong); }
-.sentiment-seg-neg { background-color: var(--color-neg); }
-.device-variants-line {
-  font-family: var(--font-mono);
-  font-size: 0.76rem;
-  color: var(--color-ink-muted);
-  margin: 0 0 var(--space-md);
-}
-.sent-filter-bar {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  margin-bottom: var(--space-md);
-}
-.sent-filter-btn {
-  appearance: none;
-  background-color: var(--color-paper-2);
-  border: 1px solid var(--color-rule-strong);
-  padding: 0.3rem 0.7rem;
-  font-family: var(--font-sans);
-  font-size: 0.8rem;
-  font-weight: 700;
-  color: var(--color-ink-2);
-  cursor: pointer;
-}
-.sent-filter-btn:hover {
-  background-color: var(--color-paper-3);
-}
-.sent-filter-btn.active {
-  background-color: var(--color-ink);
-  color: var(--color-paper);
-  border-color: var(--color-ink);
-}
-.device-review-row {
-  padding: var(--space-md) 0;
-  border-bottom: 1px solid var(--color-rule);
-}
-.device-review-quote {
-  margin: 0.45rem 0 0.5rem;
-  padding: 0.65rem 0.9rem;
-  border-left: 3px solid var(--color-rule-strong);
-  background-color: var(--color-paper-2);
-  font-size: 0.95rem;
-  color: var(--color-ink);
-  line-height: 1.75;
-}
-.device-review-row[data-sent="positive"] .device-review-quote {
-  border-left-color: var(--color-pos);
-}
-.device-review-row[data-sent="negative"] .device-review-quote {
-  border-left-color: var(--color-neg);
-}
-.device-review-thread-title {
-  margin: 0.35rem 0 0.25rem;
-  font-size: 1.05rem;
-  line-height: 1.45;
-}
-.device-review-thread-title a {
-  text-decoration: none;
-}
-.device-review-thread-title a:hover {
-  color: var(--color-accent);
-  text-decoration: underline;
-}
-.co-gear-list {
-  list-style: none;
-  margin: 0 0 var(--space-lg);
-  padding: 0;
-}
-.co-gear-item {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 0.5rem;
-  padding: 0.45rem 0;
-  border-bottom: 1px solid var(--color-rule);
-  font-size: 0.86rem;
-}
-.co-gear-count {
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  color: var(--color-ink-muted);
-  white-space: nowrap;
-}
-.device-dir-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-md);
-}
-@media (max-width: 720px) {
-  .device-dir-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
-.device-dir-row {
-  border: 1px solid var(--color-rule-strong);
-  background-color: var(--color-paper-2);
-  padding: var(--space-md);
-  display: flex;
-  flex-direction: column;
-  gap: 0.45rem;
-}
-.device-dir-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 0.5rem;
-}
-.device-dir-name {
-  font-family: var(--font-display);
-  font-size: 1.05rem;
-  font-weight: 700;
-  margin: 0;
-}
-.device-dir-name a {
-  text-decoration: none;
-}
-.device-dir-name a:hover {
-  color: var(--color-accent);
-  text-decoration: underline;
-}
-.device-dir-excerpt {
-  margin: 0;
-  font-size: 0.84rem;
-  color: var(--color-ink-2);
-  line-height: 1.6;
-}
-.device-dir-foot {
-  margin-top: auto;
-  padding-top: 0.35rem;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 0.4rem;
-}
 </style>
 </head>
 <body id="top">
@@ -1379,7 +1177,6 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Pulsar%20ZywOo%20Gen.3%20Mini">Pulsar ZywOo Gen.3 Mini</a></h3>
               <p class="gear-desc">57gの小型エルゴマウス。Outset AXのミニ版のようなサイズ感で、重量バランスが良く体感は数値より軽く感じる一方、つかみ持ちではやや斜めに傾けて握る独特のフィット感を持つと評価されている。</p>
-              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Pulsar+ZywOo+Gen.3+Mini&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FPulsar%2520ZywOo%2520Gen.3%2520Mini%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1393,7 +1190,6 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Pulsar%20ZywOo%20Gen.3%20Medium">Pulsar ZywOo Gen.3 Medium</a></h3>
               <p class="gear-desc">62gの中型エルゴマウス。VAXEE Outset AXに酷似した高いバックハンプを持ち、かぶせ持ちやつかみ持ちに自然にフィットし、重心バランスの良さが絶賛されている。</p>
-              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Pulsar+ZywOo+Gen.3+Medium&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FPulsar%2520ZywOo%2520Gen.3%2520Medium%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1407,7 +1203,6 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=VAXEE%20OUTSET%20AX%20Wireless">VAXEE OUTSET AX Wireless</a></h3>
               <p class="gear-desc">ZywOo Gen.3 Mediumの形状比較対象として挙げられ、フロントの幅やエルゴの傾斜角度にわずかな差があるものの、全体的なフィーリングが極めて酷似していると言及されている。</p>
-              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=VAXEE+OUTSET+AX+Wireless&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FVAXEE%2520OUTSET%2520AX%2520Wireless%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1421,7 +1216,6 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Endgame%20Gear%20OP1">Endgame Gear OP1</a></h3>
               <p class="gear-desc">レビュアーのお気に入りマウスおよび別ユーザーが日常的に愛用している比較基準として言及されている。</p>
-              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Endgame+Gear+OP1&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FEndgame%2520Gear%2520OP1%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1435,7 +1229,6 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Ninjutso%20Sora">Ninjutso Sora</a></h3>
               <p class="gear-desc">レビュアーがお気に入りのマウスの一つとして挙げられている。</p>
-              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Ninjutso+Sora&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FNinjutso%2520Sora%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1449,7 +1242,6 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=VAXEE%20ZYGEN%20NP-01S%20Wireless">VAXEE ZYGEN NP-01S Wireless</a></h3>
               <p class="gear-desc">ユーザーが普段適応して問題なく使いこなせている左右非対称・ハイブリッド形状の代表例として言及されている。</p>
-              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=VAXEE+ZYGEN+NP-01S+Wireless&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FVAXEE%2520ZYGEN%2520NP-01S%2520Wireless%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1521,7 +1313,6 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Pulsar%20ZywOo%20Gen.3%20Mini">Pulsar ZywOo Gen.3 Mini</a></h3>
               <p class="gear-desc">57gの小型エルゴマウス。Outset AXのミニ版のようなサイズ感で、重量バランスが良く体感は数値より軽く感じる一方、つかみ持ちではやや斜めに傾けて握る独特のフィット感を持つと評価されている。</p>
-              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Pulsar+ZywOo+Gen.3+Mini&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FPulsar%2520ZywOo%2520Gen.3%2520Mini%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1535,7 +1326,6 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Pulsar%20ZywOo%20Gen.3%20Medium">Pulsar ZywOo Gen.3 Medium</a></h3>
               <p class="gear-desc">62gの中型エルゴマウス。VAXEE Outset AXに酷似した高いバックハンプを持ち、かぶせ持ちやつかみ持ちに自然にフィットし、重心バランスの良さが絶賛されている。</p>
-              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Pulsar+ZywOo+Gen.3+Medium&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FPulsar%2520ZywOo%2520Gen.3%2520Medium%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1549,7 +1339,6 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=VAXEE%20OUTSET%20AX%20Wireless">VAXEE OUTSET AX Wireless</a></h3>
               <p class="gear-desc">ZywOo Gen.3 Mediumの形状比較対象として挙げられ、フロントの幅やエルゴの傾斜角度にわずかな差があるものの、全体的なフィーリングが極めて酷似していると言及されている。</p>
-              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=VAXEE+OUTSET+AX+Wireless&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FVAXEE%2520OUTSET%2520AX%2520Wireless%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1563,7 +1352,6 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Endgame%20Gear%20OP1">Endgame Gear OP1</a></h3>
               <p class="gear-desc">レビュアーのお気に入りマウスおよび別ユーザーが日常的に愛用している比較基準として言及されている。</p>
-              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Endgame+Gear+OP1&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FEndgame%2520Gear%2520OP1%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1577,7 +1365,6 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Ninjutso%20Sora">Ninjutso Sora</a></h3>
               <p class="gear-desc">レビュアーがお気に入りのマウスの一つとして挙げられている。</p>
-              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Ninjutso+Sora&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FNinjutso%2520Sora%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1591,7 +1378,6 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=VAXEE%20ZYGEN%20NP-01S%20Wireless">VAXEE ZYGEN NP-01S Wireless</a></h3>
               <p class="gear-desc">ユーザーが普段適応して問題なく使いこなせている左右非対称・ハイブリッド形状の代表例として言及されている。</p>
-              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=VAXEE+ZYGEN+NP-01S+Wireless&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FVAXEE%2520ZYGEN%2520NP-01S%2520Wireless%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1621,8 +1407,8 @@ a.gear-chip:hover {
       </div>
       <div class="colophon-mono">
         <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
-        <div>UPDATED: 2026.12.01 · 348 THREADS</div>
-        <div>INDEX: <a href="../archive.html">全スレッド索引</a> · <a href="../devices/index.html">デバイス別評価</a></div>
+        <div>UPDATED: 2026.11.30 · 348 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a></div>
         <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
       </div>
     </div>

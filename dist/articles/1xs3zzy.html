@@ -17,8 +17,8 @@
       var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
       if (!a || typeof gtag !== 'function') return;
       var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
-      var card = a.closest('.gear-row, .rank-row, .device-summary-sheet, .device-dir-row');
-      var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hub-name, .device-dir-name') : null;
+      var card = a.closest('.gear-row, .rank-row');
+      var nameEl = card ? card.querySelector('.gear-title, .rank-name') : null;
       var itemName = nameEl ? nameEl.textContent.trim() : '';
       gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
     });
@@ -1130,208 +1130,6 @@ a.gear-chip:hover {
     grid-column: auto;
   }
 }
-
-/* デバイス別・海外評価まとめページ (/devices/) */
-.filter-tab-link {
-  display: inline-flex;
-  align-items: center;
-  margin-left: auto;
-  text-decoration: none;
-  border-left: 1px solid var(--color-rule);
-  border-right: none;
-  color: var(--color-accent);
-  font-weight: 700;
-}
-.filter-tab-link:hover {
-  background-color: var(--color-paper-3);
-  color: var(--color-accent-hover);
-}
-.rank-name-link {
-  text-decoration: none;
-  color: var(--color-ink);
-}
-.rank-name-link:hover {
-  color: var(--color-accent);
-  text-decoration: underline;
-}
-.gear-hub-link {
-  display: inline-block;
-  margin-top: 0.25rem;
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  color: var(--color-accent);
-  text-decoration: none;
-}
-.gear-hub-link:hover {
-  text-decoration: underline;
-}
-.device-summary-sheet {
-  border-top: 2px solid var(--color-ink);
-  border-bottom: 1px solid var(--color-rule-strong);
-  background-color: var(--color-paper-2);
-  padding: var(--space-lg);
-  margin: var(--space-lg) 0 var(--space-xl);
-}
-.device-hub-name {
-  display: none;
-}
-.sentiment-metrics {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 1.25rem;
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
-  font-variant-numeric: tabular-nums;
-  margin-bottom: 0.75rem;
-}
-.sent-stat-pos { color: var(--color-pos); font-weight: 700; }
-.sent-stat-neu { color: var(--color-neu); font-weight: 700; }
-.sent-stat-neg { color: var(--color-neg); font-weight: 700; }
-.sentiment-bar {
-  display: flex;
-  width: 100%;
-  height: 8px;
-  background-color: var(--color-paper-3);
-  overflow: hidden;
-  margin-bottom: var(--space-md);
-}
-.sentiment-seg-pos { background-color: var(--color-pos); }
-.sentiment-seg-neu { background-color: var(--color-rule-strong); }
-.sentiment-seg-neg { background-color: var(--color-neg); }
-.device-variants-line {
-  font-family: var(--font-mono);
-  font-size: 0.76rem;
-  color: var(--color-ink-muted);
-  margin: 0 0 var(--space-md);
-}
-.sent-filter-bar {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  margin-bottom: var(--space-md);
-}
-.sent-filter-btn {
-  appearance: none;
-  background-color: var(--color-paper-2);
-  border: 1px solid var(--color-rule-strong);
-  padding: 0.3rem 0.7rem;
-  font-family: var(--font-sans);
-  font-size: 0.8rem;
-  font-weight: 700;
-  color: var(--color-ink-2);
-  cursor: pointer;
-}
-.sent-filter-btn:hover {
-  background-color: var(--color-paper-3);
-}
-.sent-filter-btn.active {
-  background-color: var(--color-ink);
-  color: var(--color-paper);
-  border-color: var(--color-ink);
-}
-.device-review-row {
-  padding: var(--space-md) 0;
-  border-bottom: 1px solid var(--color-rule);
-}
-.device-review-quote {
-  margin: 0.45rem 0 0.5rem;
-  padding: 0.65rem 0.9rem;
-  border-left: 3px solid var(--color-rule-strong);
-  background-color: var(--color-paper-2);
-  font-size: 0.95rem;
-  color: var(--color-ink);
-  line-height: 1.75;
-}
-.device-review-row[data-sent="positive"] .device-review-quote {
-  border-left-color: var(--color-pos);
-}
-.device-review-row[data-sent="negative"] .device-review-quote {
-  border-left-color: var(--color-neg);
-}
-.device-review-thread-title {
-  margin: 0.35rem 0 0.25rem;
-  font-size: 1.05rem;
-  line-height: 1.45;
-}
-.device-review-thread-title a {
-  text-decoration: none;
-}
-.device-review-thread-title a:hover {
-  color: var(--color-accent);
-  text-decoration: underline;
-}
-.co-gear-list {
-  list-style: none;
-  margin: 0 0 var(--space-lg);
-  padding: 0;
-}
-.co-gear-item {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 0.5rem;
-  padding: 0.45rem 0;
-  border-bottom: 1px solid var(--color-rule);
-  font-size: 0.86rem;
-}
-.co-gear-count {
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  color: var(--color-ink-muted);
-  white-space: nowrap;
-}
-.device-dir-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-md);
-}
-@media (max-width: 720px) {
-  .device-dir-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
-.device-dir-row {
-  border: 1px solid var(--color-rule-strong);
-  background-color: var(--color-paper-2);
-  padding: var(--space-md);
-  display: flex;
-  flex-direction: column;
-  gap: 0.45rem;
-}
-.device-dir-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 0.5rem;
-}
-.device-dir-name {
-  font-family: var(--font-display);
-  font-size: 1.05rem;
-  font-weight: 700;
-  margin: 0;
-}
-.device-dir-name a {
-  text-decoration: none;
-}
-.device-dir-name a:hover {
-  color: var(--color-accent);
-  text-decoration: underline;
-}
-.device-dir-excerpt {
-  margin: 0;
-  font-size: 0.84rem;
-  color: var(--color-ink-2);
-  line-height: 1.6;
-}
-.device-dir-foot {
-  margin-top: auto;
-  padding-top: 0.35rem;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 0.4rem;
-}
 </style>
 </head>
 <body id="top">
@@ -1377,9 +1175,8 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウスパッド</span>
                 <span class="status-tag status-neu">比較・言及</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../devices/wallhack-sp-004.html">Wallhack SP-004</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Wallhack%20SP-004">Wallhack SP-004</a></h3>
               <p class="gear-desc">高速な滑りをもたらすガラスパッドであり、トラッキングには有利な一方でクリックやフリックの難易度を上げる要因として言及されている。</p>
-              <div><a class="gear-hub-link" href="../devices/wallhack-sp-004.html">海外評価まとめ（21スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Wallhack+SP-004&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWallhack%2520SP-004%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1391,9 +1188,8 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウス</span>
                 <span class="status-tag status-neu">比較・言及</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../devices/endgame-gear-op1-8k.html">Endgame Gear OP1 8K</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Endgame%20Gear%20OP1%208K">Endgame Gear OP1 8K</a></h3>
               <p class="gear-desc">標準ソールを装着した状態で使用されており、ガラスパッドとの組み合わせでスピード重視の環境を構築している。</p>
-              <div><a class="gear-hub-link" href="../devices/endgame-gear-op1-8k.html">海外評価まとめ（17スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Endgame+Gear+OP1+8K&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FEndgame%2520Gear%2520OP1%25208K%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1458,7 +1254,7 @@ a.gear-chip:hover {
             <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
           </div>
           <ul class="related-list">
-            <li class="related-item"><a class="related-link" href="1xs3k81.html">KovaaK&#x27;sの難関ベンチマークで鼻を折られた……ハイセンシ（28cm/360）は micro 練習に向いているのか？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 5件</div></li><li class="related-item"><a class="related-link" href="1xrlsc9.html">【CS2】滑りすぎと腕の力みに悩む猛者が選ぶ「最高のコントロール系マウスパッド」議論</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MousepadReview">マウスパッド・ソール</a> · コメント 29件</div></li><li class="related-item"><a class="related-link" href="1y67hbz.html">【ガラスvs布】トラッキング系とタックシューターで感度やマウスパッドを統一すべきか？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 4件</div></li><li class="related-item"><a class="related-link" href="1xzt81k.html">【エイム練習】CS2極低感度（80cm）でトラッキングを高感度練習する意味はあるのか？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 17件</div></li><li class="related-item"><a class="related-link" href="1xewgwe.html">手頃な価格帯で買える軽量エルゴノミクス無線マウスのすすめ</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 5件</div></li>
+            <li class="related-item"><a class="related-link" href="1xs3k81.html">KovaaK&#x27;sの難関ベンチマークで鼻を折られた……ハイセンシ（28cm/360）は micro 練習に向いているのか？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 5件</div></li><li class="related-item"><a class="related-link" href="1xrlsc9.html">【CS2】滑りすぎと腕の力みに悩む猛者が選ぶ「最高のコントロール系マウスパッド」議論</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MousepadReview">マウスパッド・ソール</a> · コメント 29件</div></li><li class="related-item"><a class="related-link" href="1xzt81k.html">【エイム練習】CS2極低感度（80cm）でトラッキングを高感度練習する意味はあるのか？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 17件</div></li><li class="related-item"><a class="related-link" href="1xewgwe.html">手頃な価格帯で買える軽量エルゴノミクス無線マウスのすすめ</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 5件</div></li><li class="related-item"><a class="related-link" href="1y6ogb5.html">アニメ絵なしの無地で超高速なガラスパッドの代わりを探す</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MousepadReview">マウスパッド・ソール</a> · コメント 30件</div></li>
           </ul>
         </nav>
       </div>
@@ -1481,9 +1277,8 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウスパッド</span>
                 <span class="status-tag status-neu">比較・言及</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../devices/wallhack-sp-004.html">Wallhack SP-004</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Wallhack%20SP-004">Wallhack SP-004</a></h3>
               <p class="gear-desc">高速な滑りをもたらすガラスパッドであり、トラッキングには有利な一方でクリックやフリックの難易度を上げる要因として言及されている。</p>
-              <div><a class="gear-hub-link" href="../devices/wallhack-sp-004.html">海外評価まとめ（21スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Wallhack+SP-004&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWallhack%2520SP-004%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1495,9 +1290,8 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウス</span>
                 <span class="status-tag status-neu">比較・言及</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../devices/endgame-gear-op1-8k.html">Endgame Gear OP1 8K</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Endgame%20Gear%20OP1%208K">Endgame Gear OP1 8K</a></h3>
               <p class="gear-desc">標準ソールを装着した状態で使用されており、ガラスパッドとの組み合わせでスピード重視の環境を構築している。</p>
-              <div><a class="gear-hub-link" href="../devices/endgame-gear-op1-8k.html">海外評価まとめ（17スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Endgame+Gear+OP1+8K&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FEndgame%2520Gear%2520OP1%25208K%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1527,8 +1321,8 @@ a.gear-chip:hover {
       </div>
       <div class="colophon-mono">
         <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
-        <div>UPDATED: 2026.12.01 · 348 THREADS</div>
-        <div>INDEX: <a href="../archive.html">全スレッド索引</a> · <a href="../devices/index.html">デバイス別評価</a></div>
+        <div>UPDATED: 2026.11.30 · 348 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a></div>
         <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
       </div>
     </div>
