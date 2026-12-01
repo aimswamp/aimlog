@@ -17,8 +17,8 @@
       var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
       if (!a || typeof gtag !== 'function') return;
       var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
-      var card = a.closest('.gear-row, .rank-row');
-      var nameEl = card ? card.querySelector('.gear-title, .rank-name') : null;
+      var card = a.closest('.gear-row, .rank-row, .device-summary-sheet, .device-dir-row');
+      var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hub-name, .device-dir-name') : null;
       var itemName = nameEl ? nameEl.textContent.trim() : '';
       gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
     });
@@ -1130,6 +1130,208 @@ a.gear-chip:hover {
     grid-column: auto;
   }
 }
+
+/* デバイス別・海外評価まとめページ (/devices/) */
+.filter-tab-link {
+  display: inline-flex;
+  align-items: center;
+  margin-left: auto;
+  text-decoration: none;
+  border-left: 1px solid var(--color-rule);
+  border-right: none;
+  color: var(--color-accent);
+  font-weight: 700;
+}
+.filter-tab-link:hover {
+  background-color: var(--color-paper-3);
+  color: var(--color-accent-hover);
+}
+.rank-name-link {
+  text-decoration: none;
+  color: var(--color-ink);
+}
+.rank-name-link:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+.gear-hub-link {
+  display: inline-block;
+  margin-top: 0.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--color-accent);
+  text-decoration: none;
+}
+.gear-hub-link:hover {
+  text-decoration: underline;
+}
+.device-summary-sheet {
+  border-top: 2px solid var(--color-ink);
+  border-bottom: 1px solid var(--color-rule-strong);
+  background-color: var(--color-paper-2);
+  padding: var(--space-lg);
+  margin: var(--space-lg) 0 var(--space-xl);
+}
+.device-hub-name {
+  display: none;
+}
+.sentiment-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 0.75rem;
+}
+.sent-stat-pos { color: var(--color-pos); font-weight: 700; }
+.sent-stat-neu { color: var(--color-neu); font-weight: 700; }
+.sent-stat-neg { color: var(--color-neg); font-weight: 700; }
+.sentiment-bar {
+  display: flex;
+  width: 100%;
+  height: 8px;
+  background-color: var(--color-paper-3);
+  overflow: hidden;
+  margin-bottom: var(--space-md);
+}
+.sentiment-seg-pos { background-color: var(--color-pos); }
+.sentiment-seg-neu { background-color: var(--color-rule-strong); }
+.sentiment-seg-neg { background-color: var(--color-neg); }
+.device-variants-line {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--color-ink-muted);
+  margin: 0 0 var(--space-md);
+}
+.sent-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: var(--space-md);
+}
+.sent-filter-btn {
+  appearance: none;
+  background-color: var(--color-paper-2);
+  border: 1px solid var(--color-rule-strong);
+  padding: 0.3rem 0.7rem;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-ink-2);
+  cursor: pointer;
+}
+.sent-filter-btn:hover {
+  background-color: var(--color-paper-3);
+}
+.sent-filter-btn.active {
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+  border-color: var(--color-ink);
+}
+.device-review-row {
+  padding: var(--space-md) 0;
+  border-bottom: 1px solid var(--color-rule);
+}
+.device-review-quote {
+  margin: 0.45rem 0 0.5rem;
+  padding: 0.65rem 0.9rem;
+  border-left: 3px solid var(--color-rule-strong);
+  background-color: var(--color-paper-2);
+  font-size: 0.95rem;
+  color: var(--color-ink);
+  line-height: 1.75;
+}
+.device-review-row[data-sent="positive"] .device-review-quote {
+  border-left-color: var(--color-pos);
+}
+.device-review-row[data-sent="negative"] .device-review-quote {
+  border-left-color: var(--color-neg);
+}
+.device-review-thread-title {
+  margin: 0.35rem 0 0.25rem;
+  font-size: 1.05rem;
+  line-height: 1.45;
+}
+.device-review-thread-title a {
+  text-decoration: none;
+}
+.device-review-thread-title a:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+.co-gear-list {
+  list-style: none;
+  margin: 0 0 var(--space-lg);
+  padding: 0;
+}
+.co-gear-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--color-rule);
+  font-size: 0.86rem;
+}
+.co-gear-count {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--color-ink-muted);
+  white-space: nowrap;
+}
+.device-dir-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-md);
+}
+@media (max-width: 720px) {
+  .device-dir-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.device-dir-row {
+  border: 1px solid var(--color-rule-strong);
+  background-color: var(--color-paper-2);
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+.device-dir-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+.device-dir-name {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 0;
+}
+.device-dir-name a {
+  text-decoration: none;
+}
+.device-dir-name a:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+.device-dir-excerpt {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--color-ink-2);
+  line-height: 1.6;
+}
+.device-dir-foot {
+  margin-top: auto;
+  padding-top: 0.35rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.4rem;
+}
 </style>
 </head>
 <body id="top">
@@ -1177,6 +1379,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=ASUS%20ROG%20Gladius%20III%20Wireless%20AimPoint">ASUS ROG Gladius III Wireless AimPoint</a></h3>
               <p class="gear-desc">大型の手向けに優れた快適性と丸みを帯びたエルゴノミクス形状を持ち、前腕の負担軽減に効果的と評価されている。最新ファームウェアではWeb設定ツールにも対応している。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=ASUS+ROG+Gladius+III+Wireless+AimPoint&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FASUS%2520ROG%2520Gladius%2520III%2520Wireless%2520AimPoint%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1188,8 +1391,9 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウス</span>
                 <span class="status-tag status-neu">比較・言及</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Razer%20DeathAdder%20V3%20Pro">Razer DeathAdder V3 Pro</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/razer-deathadder-v3-pro.html">Razer DeathAdder V3 Pro</a></h3>
               <p class="gear-desc">長年愛用される定番エルゴノミクス形状だが、右前角の突起が人によって指に干渉することや耐久性の個体差が指摘されている。</p>
+              <div><a class="gear-hub-link" href="../devices/razer-deathadder-v3-pro.html">海外評価まとめ（11スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Razer+DeathAdder+V3+Pro&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRazer%2520DeathAdder%2520V3%2520Pro%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1201,8 +1405,9 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウス</span>
                 <span class="status-tag status-neu">比較・言及</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Razer%20Viper%20V3%20Pro">Razer Viper V3 Pro</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/razer-viper-v3-pro.html">Razer Viper V3 Pro</a></h3>
               <p class="gear-desc">エイム性能は極めて高いものの、人によっては長時間の使用で手首や前腕に疲労・痛みが残る形状とされる。</p>
+              <div><a class="gear-hub-link" href="../devices/razer-viper-v3-pro.html">海外評価まとめ（20スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Razer+Viper+V3+Pro&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRazer%2520Viper%2520V3%2520Pro%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1214,8 +1419,9 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウス</span>
                 <span class="status-tag status-neu">比較・言及</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Logicool%20G%20PRO%20X%20SUPERLIGHT">Logicool G PRO X SUPERLIGHT</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/logicool-g-pro-x-superlight.html">Logicool G PRO X SUPERLIGHT</a></h3>
               <p class="gear-desc">エイムに特化した形状として挙げられているが、長期的な持ちやすさや手首の健康面では大型エルゴ形状に劣るという比較がなされている。</p>
+              <div><a class="gear-hub-link" href="../devices/logicool-g-pro-x-superlight.html">海外評価まとめ（17スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Logicool+G+PRO+X+SUPERLIGHT&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G%2520PRO%2520X%2520SUPERLIGHT%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1229,6 +1435,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Endgame%20Gear%20XM1r">Endgame Gear XM1r</a></h3>
               <p class="gear-desc">優れたエイム特化型マウスとして言及されたが、長時間の快適性重視のエルゴノミクス用途とは異なるポジションとされている。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Endgame+Gear+XM1r&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FEndgame%2520Gear%2520XM1r%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1242,6 +1449,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=ASUS%20ROG%20Keris%20II%20Ace">ASUS ROG Keris II Ace</a></h3>
               <p class="gear-desc">持ちやすさと手にフィットするエルゴノミクス形状が高く評価されているASUSの軽量ワイヤレスマウス。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=ASUS+ROG+Keris+II+Ace&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FASUS%2520ROG%2520Keris%2520II%2520Ace%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1255,6 +1463,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=BenQ%20ZOWIE%20EC1-CW">BenQ ZOWIE EC1-CW</a></h3>
               <p class="gear-desc">大型エルゴノミクスの代表格として、手の大きいユーザー向けに確実な選択肢として推奨されている。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=BenQ+ZOWIE+EC1-CW&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FBenQ%2520ZOWIE%2520EC1-CW%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1268,6 +1477,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=MCHOSE%20V7">MCHOSE V7</a></h3>
               <p class="gear-desc">DeathAdder V2の形状を模した安価なクローン機で、トライモード接続（有線/2.4GHz/Bluetooth）に対応している選択肢として挙げられている。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=MCHOSE+V7&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FMCHOSE%2520V7%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1362,6 +1572,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=ASUS%20ROG%20Gladius%20III%20Wireless%20AimPoint">ASUS ROG Gladius III Wireless AimPoint</a></h3>
               <p class="gear-desc">大型の手向けに優れた快適性と丸みを帯びたエルゴノミクス形状を持ち、前腕の負担軽減に効果的と評価されている。最新ファームウェアではWeb設定ツールにも対応している。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=ASUS+ROG+Gladius+III+Wireless+AimPoint&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FASUS%2520ROG%2520Gladius%2520III%2520Wireless%2520AimPoint%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1373,8 +1584,9 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウス</span>
                 <span class="status-tag status-neu">比較・言及</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Razer%20DeathAdder%20V3%20Pro">Razer DeathAdder V3 Pro</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/razer-deathadder-v3-pro.html">Razer DeathAdder V3 Pro</a></h3>
               <p class="gear-desc">長年愛用される定番エルゴノミクス形状だが、右前角の突起が人によって指に干渉することや耐久性の個体差が指摘されている。</p>
+              <div><a class="gear-hub-link" href="../devices/razer-deathadder-v3-pro.html">海外評価まとめ（11スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Razer+DeathAdder+V3+Pro&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRazer%2520DeathAdder%2520V3%2520Pro%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1386,8 +1598,9 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウス</span>
                 <span class="status-tag status-neu">比較・言及</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Razer%20Viper%20V3%20Pro">Razer Viper V3 Pro</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/razer-viper-v3-pro.html">Razer Viper V3 Pro</a></h3>
               <p class="gear-desc">エイム性能は極めて高いものの、人によっては長時間の使用で手首や前腕に疲労・痛みが残る形状とされる。</p>
+              <div><a class="gear-hub-link" href="../devices/razer-viper-v3-pro.html">海外評価まとめ（20スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Razer+Viper+V3+Pro&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRazer%2520Viper%2520V3%2520Pro%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1399,8 +1612,9 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウス</span>
                 <span class="status-tag status-neu">比較・言及</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Logicool%20G%20PRO%20X%20SUPERLIGHT">Logicool G PRO X SUPERLIGHT</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/logicool-g-pro-x-superlight.html">Logicool G PRO X SUPERLIGHT</a></h3>
               <p class="gear-desc">エイムに特化した形状として挙げられているが、長期的な持ちやすさや手首の健康面では大型エルゴ形状に劣るという比較がなされている。</p>
+              <div><a class="gear-hub-link" href="../devices/logicool-g-pro-x-superlight.html">海外評価まとめ（17スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Logicool+G+PRO+X+SUPERLIGHT&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G%2520PRO%2520X%2520SUPERLIGHT%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1414,6 +1628,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Endgame%20Gear%20XM1r">Endgame Gear XM1r</a></h3>
               <p class="gear-desc">優れたエイム特化型マウスとして言及されたが、長時間の快適性重視のエルゴノミクス用途とは異なるポジションとされている。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Endgame+Gear+XM1r&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FEndgame%2520Gear%2520XM1r%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1427,6 +1642,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=ASUS%20ROG%20Keris%20II%20Ace">ASUS ROG Keris II Ace</a></h3>
               <p class="gear-desc">持ちやすさと手にフィットするエルゴノミクス形状が高く評価されているASUSの軽量ワイヤレスマウス。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=ASUS+ROG+Keris+II+Ace&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FASUS%2520ROG%2520Keris%2520II%2520Ace%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1440,6 +1656,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=BenQ%20ZOWIE%20EC1-CW">BenQ ZOWIE EC1-CW</a></h3>
               <p class="gear-desc">大型エルゴノミクスの代表格として、手の大きいユーザー向けに確実な選択肢として推奨されている。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=BenQ+ZOWIE+EC1-CW&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FBenQ%2520ZOWIE%2520EC1-CW%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1453,6 +1670,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=MCHOSE%20V7">MCHOSE V7</a></h3>
               <p class="gear-desc">DeathAdder V2の形状を模した安価なクローン機で、トライモード接続（有線/2.4GHz/Bluetooth）に対応している選択肢として挙げられている。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=MCHOSE+V7&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FMCHOSE%2520V7%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1482,8 +1700,8 @@ a.gear-chip:hover {
       </div>
       <div class="colophon-mono">
         <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
-        <div>UPDATED: 2026.11.30 · 348 THREADS</div>
-        <div>INDEX: <a href="../archive.html">全スレッド索引</a></div>
+        <div>UPDATED: 2026.12.01 · 348 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> · <a href="../devices/index.html">デバイス別評価</a></div>
         <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
       </div>
     </div>

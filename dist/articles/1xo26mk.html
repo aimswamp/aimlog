@@ -17,8 +17,8 @@
       var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
       if (!a || typeof gtag !== 'function') return;
       var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
-      var card = a.closest('.gear-row, .rank-row');
-      var nameEl = card ? card.querySelector('.gear-title, .rank-name') : null;
+      var card = a.closest('.gear-row, .rank-row, .device-summary-sheet, .device-dir-row');
+      var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hub-name, .device-dir-name') : null;
       var itemName = nameEl ? nameEl.textContent.trim() : '';
       gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
     });
@@ -34,7 +34,7 @@
   <meta name="twitter:site" content="@aimswamp">
   <meta name="twitter:title" content="ゲーミングマウス沼にハマった海外ユーザーの総額1500ドル超えコレクションと治療法 | エイム沼の海外ログ">
   <meta name="twitter:description" content="高額な軽量マウスやカスタムマウスを買い集め、合計1,500ドル（約22万円）に達したコレクターが自身の沼を紹介。コミュニティからは消費主義へのツッコミや、お気に入りデバイスについての質問が寄せられています。 マウス収集沼（過度な消費主義）は多くのコレクターが共感しつつも「もはやゲームではなくエイムトレーナー…">
-  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "ゲーミングマウス沼にハマった海外ユーザーの総額1500ドル超えコレクションと治療法", "description": "高額な軽量マウスやカスタムマウスを買い集め、合計1,500ドル（約22万円）に達したコレクターが自身の沼を紹介。コミュニティからは消費主義へのツッコミや、お気に入りデバイスについての質問が寄せられています。 マウス収集沼（過度な消費主義）は多くのコレクターが共感しつつも「もはやゲームではなくエイムトレーナー…", "inLanguage": "ja", "url": "https://aimswamp.github.io/aimlog/articles/1xo26mk.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.github.io/aimlog/articles/1xo26mk.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.github.io/aimlog/"}, "commentCount": 30, "articleSection": "マウス", "datePublished": "2026-11-05T22:47:15.418409+00:00", "dateModified": "2026-11-05T22:47:15.418409+00:00", "keywords": "Logicool G PRO X SUPERLIGHT 2, Razer Viper V3 Pro, Endgame Gear OP1 8k, Finalmouse Starlight-12, Zaunkoenig M2K, ARTISAN 疾風乙女, ARTISAN 疾風", "isBasedOn": "https://www.reddit.com/r/MouseReview/comments/1xo26mk/my_addiction_is_getting_worse/"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.github.io/aimlog/"}, {"@type": "ListItem", "position": 2, "name": "マウス", "item": "https://aimswamp.github.io/aimlog/index.html?sub=MouseReview"}, {"@type": "ListItem", "position": 3, "name": "ゲーミングマウス沼にハマった海外ユーザーの総額1500ドル超えコレクションと治療法", "item": "https://aimswamp.github.io/aimlog/articles/1xo26mk.html"}]}]</script>
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "ゲーミングマウス沼にハマった海外ユーザーの総額1500ドル超えコレクションと治療法", "description": "高額な軽量マウスやカスタムマウスを買い集め、合計1,500ドル（約22万円）に達したコレクターが自身の沼を紹介。コミュニティからは消費主義へのツッコミや、お気に入りデバイスについての質問が寄せられています。 マウス収集沼（過度な消費主義）は多くのコレクターが共感しつつも「もはやゲームではなくエイムトレーナー…", "inLanguage": "ja", "url": "https://aimswamp.github.io/aimlog/articles/1xo26mk.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.github.io/aimlog/articles/1xo26mk.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.github.io/aimlog/"}, "commentCount": 30, "articleSection": "マウス", "datePublished": "2026-11-05T22:47:15.418409+00:00", "dateModified": "2026-11-05T22:47:15.418409+00:00", "keywords": "Logicool G PRO X SUPERLIGHT 2, Razer Viper V3 Pro, Endgame Gear OP1 8K, Finalmouse Starlight-12, Zaunkoenig M2K, ARTISAN 疾風乙女, ARTISAN 疾風", "isBasedOn": "https://www.reddit.com/r/MouseReview/comments/1xo26mk/my_addiction_is_getting_worse/"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.github.io/aimlog/"}, {"@type": "ListItem", "position": 2, "name": "マウス", "item": "https://aimswamp.github.io/aimlog/index.html?sub=MouseReview"}, {"@type": "ListItem", "position": 3, "name": "ゲーミングマウス沼にハマった海外ユーザーの総額1500ドル超えコレクションと治療法", "item": "https://aimswamp.github.io/aimlog/articles/1xo26mk.html"}]}]</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=JetBrains+Mono:wght@400;600;700&family=Shippori+Mincho+B1:wght@600;700;800&display=swap" rel="stylesheet">
@@ -1130,6 +1130,208 @@ a.gear-chip:hover {
     grid-column: auto;
   }
 }
+
+/* デバイス別・海外評価まとめページ (/devices/) */
+.filter-tab-link {
+  display: inline-flex;
+  align-items: center;
+  margin-left: auto;
+  text-decoration: none;
+  border-left: 1px solid var(--color-rule);
+  border-right: none;
+  color: var(--color-accent);
+  font-weight: 700;
+}
+.filter-tab-link:hover {
+  background-color: var(--color-paper-3);
+  color: var(--color-accent-hover);
+}
+.rank-name-link {
+  text-decoration: none;
+  color: var(--color-ink);
+}
+.rank-name-link:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+.gear-hub-link {
+  display: inline-block;
+  margin-top: 0.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--color-accent);
+  text-decoration: none;
+}
+.gear-hub-link:hover {
+  text-decoration: underline;
+}
+.device-summary-sheet {
+  border-top: 2px solid var(--color-ink);
+  border-bottom: 1px solid var(--color-rule-strong);
+  background-color: var(--color-paper-2);
+  padding: var(--space-lg);
+  margin: var(--space-lg) 0 var(--space-xl);
+}
+.device-hub-name {
+  display: none;
+}
+.sentiment-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 0.75rem;
+}
+.sent-stat-pos { color: var(--color-pos); font-weight: 700; }
+.sent-stat-neu { color: var(--color-neu); font-weight: 700; }
+.sent-stat-neg { color: var(--color-neg); font-weight: 700; }
+.sentiment-bar {
+  display: flex;
+  width: 100%;
+  height: 8px;
+  background-color: var(--color-paper-3);
+  overflow: hidden;
+  margin-bottom: var(--space-md);
+}
+.sentiment-seg-pos { background-color: var(--color-pos); }
+.sentiment-seg-neu { background-color: var(--color-rule-strong); }
+.sentiment-seg-neg { background-color: var(--color-neg); }
+.device-variants-line {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--color-ink-muted);
+  margin: 0 0 var(--space-md);
+}
+.sent-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: var(--space-md);
+}
+.sent-filter-btn {
+  appearance: none;
+  background-color: var(--color-paper-2);
+  border: 1px solid var(--color-rule-strong);
+  padding: 0.3rem 0.7rem;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-ink-2);
+  cursor: pointer;
+}
+.sent-filter-btn:hover {
+  background-color: var(--color-paper-3);
+}
+.sent-filter-btn.active {
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+  border-color: var(--color-ink);
+}
+.device-review-row {
+  padding: var(--space-md) 0;
+  border-bottom: 1px solid var(--color-rule);
+}
+.device-review-quote {
+  margin: 0.45rem 0 0.5rem;
+  padding: 0.65rem 0.9rem;
+  border-left: 3px solid var(--color-rule-strong);
+  background-color: var(--color-paper-2);
+  font-size: 0.95rem;
+  color: var(--color-ink);
+  line-height: 1.75;
+}
+.device-review-row[data-sent="positive"] .device-review-quote {
+  border-left-color: var(--color-pos);
+}
+.device-review-row[data-sent="negative"] .device-review-quote {
+  border-left-color: var(--color-neg);
+}
+.device-review-thread-title {
+  margin: 0.35rem 0 0.25rem;
+  font-size: 1.05rem;
+  line-height: 1.45;
+}
+.device-review-thread-title a {
+  text-decoration: none;
+}
+.device-review-thread-title a:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+.co-gear-list {
+  list-style: none;
+  margin: 0 0 var(--space-lg);
+  padding: 0;
+}
+.co-gear-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--color-rule);
+  font-size: 0.86rem;
+}
+.co-gear-count {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--color-ink-muted);
+  white-space: nowrap;
+}
+.device-dir-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-md);
+}
+@media (max-width: 720px) {
+  .device-dir-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.device-dir-row {
+  border: 1px solid var(--color-rule-strong);
+  background-color: var(--color-paper-2);
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+.device-dir-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+.device-dir-name {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 0;
+}
+.device-dir-name a {
+  text-decoration: none;
+}
+.device-dir-name a:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+.device-dir-excerpt {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--color-ink-2);
+  line-height: 1.6;
+}
+.device-dir-foot {
+  margin-top: auto;
+  padding-top: 0.35rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.4rem;
+}
 </style>
 </head>
 <body id="top">
@@ -1175,8 +1377,9 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウス</span>
                 <span class="status-tag status-pos">高評価</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Logicool%20G%20PRO%20X%20SUPERLIGHT%202">Logicool G PRO X SUPERLIGHT 2</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/logicool-g-pro-x-superlight-2.html">Logicool G PRO X SUPERLIGHT 2</a></h3>
               <p class="gear-desc">多数のコレクションの中で「1つしか残せないならこれを選ぶ」と最高評価を受けている。</p>
+              <div><a class="gear-hub-link" href="../devices/logicool-g-pro-x-superlight-2.html">海外評価まとめ（27スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Logicool+G+PRO+X+SUPERLIGHT+2&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G%2520PRO%2520X%2520SUPERLIGHT%25202%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1188,8 +1391,9 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウス</span>
                 <span class="status-tag status-pos">高評価</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Razer%20Viper%20V3%20Pro">Razer Viper V3 Pro</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/razer-viper-v3-pro.html">Razer Viper V3 Pro</a></h3>
               <p class="gear-desc">3Dプリント製のつまみ持ち専用シェルにカスタムして愛用されている。</p>
+              <div><a class="gear-hub-link" href="../devices/razer-viper-v3-pro.html">海外評価まとめ（20スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Razer+Viper+V3+Pro&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRazer%2520Viper%2520V3%2520Pro%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1201,11 +1405,12 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウス</span>
                 <span class="status-tag status-neu">比較・言及</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Endgame%20Gear%20OP1%208k">Endgame Gear OP1 8k</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/endgame-gear-op1-8k.html">Endgame Gear OP1 8K</a></h3>
               <p class="gear-desc">超低遅延を誇る有線マウスとしてコレクションに引き入れられている。</p>
+              <div><a class="gear-hub-link" href="../devices/endgame-gear-op1-8k.html">海外評価まとめ（17スレッド集計） →</a></div>
               <div class="shop-actions">
-                <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Endgame+Gear+OP1+8k&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
-                <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FEndgame%2520Gear%2520OP1%25208k%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+                <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Endgame+Gear+OP1+8K&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FEndgame%2520Gear%2520OP1%25208K%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
               </div>
             </div>
             
@@ -1216,6 +1421,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Finalmouse%20Starlight-12">Finalmouse Starlight-12</a></h3>
               <p class="gear-desc">デザインの美しさやサイズ違い（Medium/Small）で複数所有されている。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Finalmouse+Starlight-12&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FFinalmouse%2520Starlight-12%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1229,6 +1435,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Zaunkoenig%20M2K">Zaunkoenig M2K</a></h3>
               <p class="gear-desc">超軽量なカーボン製つまみ持ち専用マウスとして所有されている。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Zaunkoenig+M2K&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FZaunkoenig%2520M2K%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1242,6 +1449,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=ARTISAN%20%E7%96%BE%E9%A2%A8%E4%B9%99%E5%A5%B3">ARTISAN 疾風乙女</a></h3>
               <p class="gear-desc">ワインレッドカラーの美しい見た目と高い滑走性能で非常にお気に入りとして挙げられている。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=ARTISAN+%E7%96%BE%E9%A2%A8%E4%B9%99%E5%A5%B3&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FARTISAN%2520%25E7%2596%25BE%25E9%25A2%25A8%25E4%25B9%2599%25E5%25A5%25B3%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1255,6 +1463,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=ARTISAN%20%E7%96%BE%E9%A2%A8">ARTISAN 疾風</a></h3>
               <p class="gear-desc">スピード系マウスパッドの最高峰（神パッド）として高く評価されている。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=ARTISAN+%E7%96%BE%E9%A2%A8&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FARTISAN%2520%25E7%2596%25BE%25E9%25A2%25A8%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1340,7 +1549,7 @@ a.gear-chip:hover {
             <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
           </div>
           <ul class="related-list">
-            <li class="related-item"><a class="related-link" href="1xo0zcw.html">Sony INZONE M2（$50）は買い？スクロールホイールの耐久性とコストパフォーマンスの評価</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 9件</div></li><li class="related-item"><a class="related-link" href="1xnzw92.html">PCのスペック不足でFPSが遊べない！数ヶ月KovaaK&#x27;s漬けは上達に意味があるのか？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 26件</div></li><li class="related-item"><a class="related-link" href="1y5qvm2.html">G203から乗り換えるなら？サイドボタンが押しにくい持ち方に合うマウスを海外勢が徹底提案</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 10件</div></li><li class="related-item"><a class="related-link" href="1xywxx8.html">白くて軽くてチャタリングしない、おすすめのゲーミングマウスはある？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 8件</div></li><li class="related-item"><a class="related-link" href="1xqtf5l.html">【静音】うるさくないワイヤレスゲーミングマウスのおすすめは？GPX2のクリック音に激怒したゲーマーの最適解</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 9件</div></li>
+            <li class="related-item"><a class="related-link" href="1xo0zcw.html">Sony INZONE M2（$50）は買い？スクロールホイールの耐久性とコストパフォーマンスの評価</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 9件</div></li><li class="related-item"><a class="related-link" href="1xnzw92.html">PCのスペック不足でFPSが遊べない！数ヶ月KovaaK&#x27;s漬けは上達に意味があるのか？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 26件</div></li><li class="related-item"><a class="related-link" href="1xywxx8.html">白くて軽くてチャタリングしない、おすすめのゲーミングマウスはある？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 8件</div></li><li class="related-item"><a class="related-link" href="1xewgwe.html">手頃な価格帯で買える軽量エルゴノミクス無線マウスのすすめ</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 5件</div></li><li class="related-item"><a class="related-link" href="1y5qvm2.html">G203から乗り換えるなら？サイドボタンが押しにくい持ち方に合うマウスを海外勢が徹底提案</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 10件</div></li>
           </ul>
         </nav>
       </div>
@@ -1363,8 +1572,9 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウス</span>
                 <span class="status-tag status-pos">高評価</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Logicool%20G%20PRO%20X%20SUPERLIGHT%202">Logicool G PRO X SUPERLIGHT 2</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/logicool-g-pro-x-superlight-2.html">Logicool G PRO X SUPERLIGHT 2</a></h3>
               <p class="gear-desc">多数のコレクションの中で「1つしか残せないならこれを選ぶ」と最高評価を受けている。</p>
+              <div><a class="gear-hub-link" href="../devices/logicool-g-pro-x-superlight-2.html">海外評価まとめ（27スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Logicool+G+PRO+X+SUPERLIGHT+2&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G%2520PRO%2520X%2520SUPERLIGHT%25202%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1376,8 +1586,9 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウス</span>
                 <span class="status-tag status-pos">高評価</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Razer%20Viper%20V3%20Pro">Razer Viper V3 Pro</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/razer-viper-v3-pro.html">Razer Viper V3 Pro</a></h3>
               <p class="gear-desc">3Dプリント製のつまみ持ち専用シェルにカスタムして愛用されている。</p>
+              <div><a class="gear-hub-link" href="../devices/razer-viper-v3-pro.html">海外評価まとめ（20スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Razer+Viper+V3+Pro&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRazer%2520Viper%2520V3%2520Pro%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1389,11 +1600,12 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウス</span>
                 <span class="status-tag status-neu">比較・言及</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Endgame%20Gear%20OP1%208k">Endgame Gear OP1 8k</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/endgame-gear-op1-8k.html">Endgame Gear OP1 8K</a></h3>
               <p class="gear-desc">超低遅延を誇る有線マウスとしてコレクションに引き入れられている。</p>
+              <div><a class="gear-hub-link" href="../devices/endgame-gear-op1-8k.html">海外評価まとめ（17スレッド集計） →</a></div>
               <div class="shop-actions">
-                <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Endgame+Gear+OP1+8k&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
-                <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FEndgame%2520Gear%2520OP1%25208k%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+                <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Endgame+Gear+OP1+8K&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FEndgame%2520Gear%2520OP1%25208K%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
               </div>
             </div>
             
@@ -1404,6 +1616,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Finalmouse%20Starlight-12">Finalmouse Starlight-12</a></h3>
               <p class="gear-desc">デザインの美しさやサイズ違い（Medium/Small）で複数所有されている。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Finalmouse+Starlight-12&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FFinalmouse%2520Starlight-12%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1417,6 +1630,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Zaunkoenig%20M2K">Zaunkoenig M2K</a></h3>
               <p class="gear-desc">超軽量なカーボン製つまみ持ち専用マウスとして所有されている。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Zaunkoenig+M2K&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FZaunkoenig%2520M2K%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1430,6 +1644,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=ARTISAN%20%E7%96%BE%E9%A2%A8%E4%B9%99%E5%A5%B3">ARTISAN 疾風乙女</a></h3>
               <p class="gear-desc">ワインレッドカラーの美しい見た目と高い滑走性能で非常にお気に入りとして挙げられている。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=ARTISAN+%E7%96%BE%E9%A2%A8%E4%B9%99%E5%A5%B3&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FARTISAN%2520%25E7%2596%25BE%25E9%25A2%25A8%25E4%25B9%2599%25E5%25A5%25B3%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1443,6 +1658,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=ARTISAN%20%E7%96%BE%E9%A2%A8">ARTISAN 疾風</a></h3>
               <p class="gear-desc">スピード系マウスパッドの最高峰（神パッド）として高く評価されている。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=ARTISAN+%E7%96%BE%E9%A2%A8&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FARTISAN%2520%25E7%2596%25BE%25E9%25A2%25A8%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1472,8 +1688,8 @@ a.gear-chip:hover {
       </div>
       <div class="colophon-mono">
         <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
-        <div>UPDATED: 2026.11.30 · 348 THREADS</div>
-        <div>INDEX: <a href="../archive.html">全スレッド索引</a></div>
+        <div>UPDATED: 2026.12.01 · 348 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> · <a href="../devices/index.html">デバイス別評価</a></div>
         <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
       </div>
     </div>

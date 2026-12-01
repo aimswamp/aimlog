@@ -17,8 +17,8 @@
       var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
       if (!a || typeof gtag !== 'function') return;
       var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
-      var card = a.closest('.gear-row, .rank-row');
-      var nameEl = card ? card.querySelector('.gear-title, .rank-name') : null;
+      var card = a.closest('.gear-row, .rank-row, .device-summary-sheet, .device-dir-row');
+      var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hub-name, .device-dir-name') : null;
       var itemName = nameEl ? nameEl.textContent.trim() : '';
       gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
     });
@@ -1130,6 +1130,208 @@ a.gear-chip:hover {
     grid-column: auto;
   }
 }
+
+/* デバイス別・海外評価まとめページ (/devices/) */
+.filter-tab-link {
+  display: inline-flex;
+  align-items: center;
+  margin-left: auto;
+  text-decoration: none;
+  border-left: 1px solid var(--color-rule);
+  border-right: none;
+  color: var(--color-accent);
+  font-weight: 700;
+}
+.filter-tab-link:hover {
+  background-color: var(--color-paper-3);
+  color: var(--color-accent-hover);
+}
+.rank-name-link {
+  text-decoration: none;
+  color: var(--color-ink);
+}
+.rank-name-link:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+.gear-hub-link {
+  display: inline-block;
+  margin-top: 0.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--color-accent);
+  text-decoration: none;
+}
+.gear-hub-link:hover {
+  text-decoration: underline;
+}
+.device-summary-sheet {
+  border-top: 2px solid var(--color-ink);
+  border-bottom: 1px solid var(--color-rule-strong);
+  background-color: var(--color-paper-2);
+  padding: var(--space-lg);
+  margin: var(--space-lg) 0 var(--space-xl);
+}
+.device-hub-name {
+  display: none;
+}
+.sentiment-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 0.75rem;
+}
+.sent-stat-pos { color: var(--color-pos); font-weight: 700; }
+.sent-stat-neu { color: var(--color-neu); font-weight: 700; }
+.sent-stat-neg { color: var(--color-neg); font-weight: 700; }
+.sentiment-bar {
+  display: flex;
+  width: 100%;
+  height: 8px;
+  background-color: var(--color-paper-3);
+  overflow: hidden;
+  margin-bottom: var(--space-md);
+}
+.sentiment-seg-pos { background-color: var(--color-pos); }
+.sentiment-seg-neu { background-color: var(--color-rule-strong); }
+.sentiment-seg-neg { background-color: var(--color-neg); }
+.device-variants-line {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--color-ink-muted);
+  margin: 0 0 var(--space-md);
+}
+.sent-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: var(--space-md);
+}
+.sent-filter-btn {
+  appearance: none;
+  background-color: var(--color-paper-2);
+  border: 1px solid var(--color-rule-strong);
+  padding: 0.3rem 0.7rem;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-ink-2);
+  cursor: pointer;
+}
+.sent-filter-btn:hover {
+  background-color: var(--color-paper-3);
+}
+.sent-filter-btn.active {
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+  border-color: var(--color-ink);
+}
+.device-review-row {
+  padding: var(--space-md) 0;
+  border-bottom: 1px solid var(--color-rule);
+}
+.device-review-quote {
+  margin: 0.45rem 0 0.5rem;
+  padding: 0.65rem 0.9rem;
+  border-left: 3px solid var(--color-rule-strong);
+  background-color: var(--color-paper-2);
+  font-size: 0.95rem;
+  color: var(--color-ink);
+  line-height: 1.75;
+}
+.device-review-row[data-sent="positive"] .device-review-quote {
+  border-left-color: var(--color-pos);
+}
+.device-review-row[data-sent="negative"] .device-review-quote {
+  border-left-color: var(--color-neg);
+}
+.device-review-thread-title {
+  margin: 0.35rem 0 0.25rem;
+  font-size: 1.05rem;
+  line-height: 1.45;
+}
+.device-review-thread-title a {
+  text-decoration: none;
+}
+.device-review-thread-title a:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+.co-gear-list {
+  list-style: none;
+  margin: 0 0 var(--space-lg);
+  padding: 0;
+}
+.co-gear-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--color-rule);
+  font-size: 0.86rem;
+}
+.co-gear-count {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--color-ink-muted);
+  white-space: nowrap;
+}
+.device-dir-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-md);
+}
+@media (max-width: 720px) {
+  .device-dir-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.device-dir-row {
+  border: 1px solid var(--color-rule-strong);
+  background-color: var(--color-paper-2);
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+.device-dir-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+.device-dir-name {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 0;
+}
+.device-dir-name a {
+  text-decoration: none;
+}
+.device-dir-name a:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+.device-dir-excerpt {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--color-ink-2);
+  line-height: 1.6;
+}
+.device-dir-foot {
+  margin-top: auto;
+  padding-top: 0.35rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.4rem;
+}
 </style>
 </head>
 <body id="top">
@@ -1175,8 +1377,9 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウスパッド</span>
                 <span class="status-tag status-pos">高評価</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=BenQ%20ZOWIE%20G-SR">BenQ ZOWIE G-SR</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/zowie-g-sr.html">BenQ ZOWIE G-SR</a></h3>
               <p class="gear-desc">現在でも最高峰のコントロールパッドの一つと評されるクラシックな名機。</p>
+              <div><a class="gear-hub-link" href="../devices/zowie-g-sr.html">海外評価まとめ（5スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=BenQ+ZOWIE+G-SR&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FBenQ%2520ZOWIE%2520G-SR%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1190,6 +1393,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=BenQ%20ZOWIE%20G-SR%20III">BenQ ZOWIE G-SR III</a></h3>
               <p class="gear-desc">G-SR愛用者の順当な移行先とされる一方、初代やQcK+の感触とは異なりG-SR-SE Rogueに似ているという指摘もある。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=BenQ+ZOWIE+G-SR+III&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FBenQ%2520ZOWIE%2520G-SR%2520III%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1203,6 +1407,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=BenQ%20ZOWIE%20H-TR">BenQ ZOWIE H-TR</a></h3>
               <p class="gear-desc">箱出し直後は高速だが使い込むほどにコントロール性が増し、縦横の滑走差が少なく万能に使えると好評。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=BenQ+ZOWIE+H-TR&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FBenQ%2520ZOWIE%2520H-TR%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1216,6 +1421,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=BenQ%20ZOWIE%20G-SR-SE%20Rogue">BenQ ZOWIE G-SR-SE Rogue</a></h3>
               <p class="gear-desc">比較対象として挙げられ、G-SR IIIの滑走感と同等に感じられると言及されている。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=BenQ+ZOWIE+G-SR-SE+Rogue&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FBenQ%2520ZOWIE%2520G-SR-SE%2520Rogue%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1227,8 +1433,9 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウスパッド</span>
                 <span class="status-tag status-pos">高評価</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=SteelSeries%20QcK%2B">SteelSeries QcK+</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/steelseries-qck-plus.html">SteelSeries QcK+</a></h3>
               <p class="gear-desc">クラシックな止め感を備えた基準のパッドとして引き合いに出されている。</p>
+              <div><a class="gear-hub-link" href="../devices/steelseries-qck-plus.html">海外評価まとめ（3スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=SteelSeries+QcK%2B&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSteelSeries%2520QcK%252B%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1242,6 +1449,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=LGG%20Jupiter%20Pro">LGG Jupiter Pro</a></h3>
               <p class="gear-desc">G-SRからの派生先・乗り換え先のコントロールパッド候補として推奨されている。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=LGG+Jupiter+Pro&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLGG%2520Jupiter%2520Pro%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1255,6 +1463,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=LGG%20Saturn%20Pro">LGG Saturn Pro</a></h3>
               <p class="gear-desc">初代G-SRのような操作感を求めるユーザーへの乗り換え候補として推奨されている。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=LGG+Saturn+Pro&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLGG%2520Saturn%2520Pro%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1266,8 +1475,9 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウスパッド</span>
                 <span class="status-tag status-pos">高評価</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=ARTISAN%2099%E5%BC%8F">ARTISAN 99式</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/artisan-type-99.html">ARTISAN 99式</a></h3>
               <p class="gear-desc">強力なコントロール性能を求めるユーザーの乗り換え先として高く推奨されている。</p>
+              <div><a class="gear-hub-link" href="../devices/artisan-type-99.html">海外評価まとめ（16スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=ARTISAN+99%E5%BC%8F&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FARTISAN%252099%25E5%25BC%258F%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1279,8 +1489,9 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウスパッド</span>
                 <span class="status-tag status-pos">高評価</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=ARTISAN%20%E9%9B%B6">ARTISAN 零</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/artisan-zero.html">ARTISAN 零</a></h3>
               <p class="gear-desc">他社製へのステップアップ候補の一つとして挙げられている。</p>
+              <div><a class="gear-hub-link" href="../devices/artisan-zero.html">海外評価まとめ（41スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=ARTISAN+%E9%9B%B6&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FARTISAN%2520%25E9%259B%25B6%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1292,8 +1503,9 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウス</span>
                 <span class="status-tag status-neu">比較・言及</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Logicool%20G%20PRO%20X%20SUPERLIGHT%202">Logicool G PRO X SUPERLIGHT 2</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/logicool-g-pro-x-superlight-2.html">Logicool G PRO X SUPERLIGHT 2</a></h3>
               <p class="gear-desc">使用マウスとして文脈内で言及されている（原文表記: PRO X3 SUPERSTRIKE）。</p>
+              <div><a class="gear-hub-link" href="../devices/logicool-g-pro-x-superlight-2.html">海外評価まとめ（27スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Logicool+G+PRO+X+SUPERLIGHT+2&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G%2520PRO%2520X%2520SUPERLIGHT%25202%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1357,8 +1569,9 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウスパッド</span>
                 <span class="status-tag status-pos">高評価</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=BenQ%20ZOWIE%20G-SR">BenQ ZOWIE G-SR</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/zowie-g-sr.html">BenQ ZOWIE G-SR</a></h3>
               <p class="gear-desc">現在でも最高峰のコントロールパッドの一つと評されるクラシックな名機。</p>
+              <div><a class="gear-hub-link" href="../devices/zowie-g-sr.html">海外評価まとめ（5スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=BenQ+ZOWIE+G-SR&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FBenQ%2520ZOWIE%2520G-SR%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1372,6 +1585,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=BenQ%20ZOWIE%20G-SR%20III">BenQ ZOWIE G-SR III</a></h3>
               <p class="gear-desc">G-SR愛用者の順当な移行先とされる一方、初代やQcK+の感触とは異なりG-SR-SE Rogueに似ているという指摘もある。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=BenQ+ZOWIE+G-SR+III&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FBenQ%2520ZOWIE%2520G-SR%2520III%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1385,6 +1599,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=BenQ%20ZOWIE%20H-TR">BenQ ZOWIE H-TR</a></h3>
               <p class="gear-desc">箱出し直後は高速だが使い込むほどにコントロール性が増し、縦横の滑走差が少なく万能に使えると好評。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=BenQ+ZOWIE+H-TR&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FBenQ%2520ZOWIE%2520H-TR%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1398,6 +1613,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=BenQ%20ZOWIE%20G-SR-SE%20Rogue">BenQ ZOWIE G-SR-SE Rogue</a></h3>
               <p class="gear-desc">比較対象として挙げられ、G-SR IIIの滑走感と同等に感じられると言及されている。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=BenQ+ZOWIE+G-SR-SE+Rogue&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FBenQ%2520ZOWIE%2520G-SR-SE%2520Rogue%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1409,8 +1625,9 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウスパッド</span>
                 <span class="status-tag status-pos">高評価</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=SteelSeries%20QcK%2B">SteelSeries QcK+</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/steelseries-qck-plus.html">SteelSeries QcK+</a></h3>
               <p class="gear-desc">クラシックな止め感を備えた基準のパッドとして引き合いに出されている。</p>
+              <div><a class="gear-hub-link" href="../devices/steelseries-qck-plus.html">海外評価まとめ（3スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=SteelSeries+QcK%2B&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSteelSeries%2520QcK%252B%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1424,6 +1641,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=LGG%20Jupiter%20Pro">LGG Jupiter Pro</a></h3>
               <p class="gear-desc">G-SRからの派生先・乗り換え先のコントロールパッド候補として推奨されている。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=LGG+Jupiter+Pro&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLGG%2520Jupiter%2520Pro%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1437,6 +1655,7 @@ a.gear-chip:hover {
               </div>
               <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=LGG%20Saturn%20Pro">LGG Saturn Pro</a></h3>
               <p class="gear-desc">初代G-SRのような操作感を求めるユーザーへの乗り換え候補として推奨されている。</p>
+              
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=LGG+Saturn+Pro&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLGG%2520Saturn%2520Pro%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1448,8 +1667,9 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウスパッド</span>
                 <span class="status-tag status-pos">高評価</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=ARTISAN%2099%E5%BC%8F">ARTISAN 99式</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/artisan-type-99.html">ARTISAN 99式</a></h3>
               <p class="gear-desc">強力なコントロール性能を求めるユーザーの乗り換え先として高く推奨されている。</p>
+              <div><a class="gear-hub-link" href="../devices/artisan-type-99.html">海外評価まとめ（16スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=ARTISAN+99%E5%BC%8F&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FARTISAN%252099%25E5%25BC%258F%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1461,8 +1681,9 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウスパッド</span>
                 <span class="status-tag status-pos">高評価</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=ARTISAN%20%E9%9B%B6">ARTISAN 零</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/artisan-zero.html">ARTISAN 零</a></h3>
               <p class="gear-desc">他社製へのステップアップ候補の一つとして挙げられている。</p>
+              <div><a class="gear-hub-link" href="../devices/artisan-zero.html">海外評価まとめ（41スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=ARTISAN+%E9%9B%B6&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FARTISAN%2520%25E9%259B%25B6%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1474,8 +1695,9 @@ a.gear-chip:hover {
                 <span class="gear-cat-code">マウス</span>
                 <span class="status-tag status-neu">比較・言及</span>
               </div>
-              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Logicool%20G%20PRO%20X%20SUPERLIGHT%202">Logicool G PRO X SUPERLIGHT 2</a></h3>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/logicool-g-pro-x-superlight-2.html">Logicool G PRO X SUPERLIGHT 2</a></h3>
               <p class="gear-desc">使用マウスとして文脈内で言及されている（原文表記: PRO X3 SUPERSTRIKE）。</p>
+              <div><a class="gear-hub-link" href="../devices/logicool-g-pro-x-superlight-2.html">海外評価まとめ（27スレッド集計） →</a></div>
               <div class="shop-actions">
                 <a class="shop-btn shop-btn-amzn" href="https://www.amazon.co.jp/s?k=Logicool+G+PRO+X+SUPERLIGHT+2&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
                 <a class="shop-btn shop-btn-rktn" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G%2520PRO%2520X%2520SUPERLIGHT%25202%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
@@ -1505,8 +1727,8 @@ a.gear-chip:hover {
       </div>
       <div class="colophon-mono">
         <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
-        <div>UPDATED: 2026.11.30 · 348 THREADS</div>
-        <div>INDEX: <a href="../archive.html">全スレッド索引</a></div>
+        <div>UPDATED: 2026.12.01 · 348 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> · <a href="../devices/index.html">デバイス別評価</a></div>
         <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
       </div>
     </div>
