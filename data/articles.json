@@ -117698,7 +117698,7 @@
         "score": 1,
         "body_en": "So factorial  20! = 2,432,902,008,176,640,000\n\nSo its one to two quintillion, four hundred thirty-two quadrillion, nine hundred two trillion, eight billion, one hundred seventy-six million, six hundred forty thousand and its pretty impressive  /s",
         "depth": 1,
-        "body_ja": "つまり階乗で 20! = 2,432,902,008,176,640,000 だから、240京分の1ってことだな、かなりすごいぞ /s"
+        "body_ja": "つまり階乗で 20! = 2,432,902,008,176,640,000 ってことだから、200京分の1ってわけだ。かなりすごいね /s"
       },
       {
         "id": "19tafne22cx4z",
@@ -117709,7 +117709,7 @@
         "score": 1,
         "body_en": "Honestly I was never good at math so I'm a little bit confused but yes, maybe... probably!",
         "depth": 2,
-        "body_ja": "正直数学は得意じゃないからちょっと混乱したけど、まあ、そうだな……おそらくね！"
+        "body_ja": "正直数学は得意じゃないからちょっと混乱したけど、まあ、そうなんだろうね…おそらく！"
       },
       {
         "id": "19t8r6av4gnuq",
@@ -117720,20 +117720,19 @@
         "score": 5,
         "body_en": "Sell it and you'll receive a real gold",
         "depth": 0,
-        "body_ja": "それを売れば本物の金が手に入るぞ"
+        "body_ja": "売れば本物の金が手に入るぞ"
       }
     ],
     "title_ja": "黄金の「X3 Superstrike」が当選！これってレアなの？海外の反応",
     "hook_ja": "海外掲示板r/MouseReviewにて、黄金カラーの「X3 Superstrike」が当選したユーザーの投稿が話題に。20分の1の確率という希少性や、数学ジョークを交えた祝福の声が集まっています。",
-    "op_post_ja": "",
+    "op_post_ja": "（本文なし）",
     "consensus_points": [
-      "ゴールド仕様のX3 Superstrikeが当選したことに対する驚きと祝福",
-      "確率に関する冗談交じりのやり取り",
-      "実物のゴールドとして売却することを勧める意見"
+      "20分の1の確率で当たるとされる非常にレアなアイテムであること",
+      "売却すれば実物のゴールド（金）が手に入ると冗談まじりに推奨されていること"
     ],
-    "detailed_analysis_ja": "【1. スレッドの概要】本スレッドでは、ゴールド仕様のX3 Superstrikeに当選したという報告に対し、コミュニティメンバーが驚きやユーモアをもって反応している。製品の希少性や、もし手に入れた場合の扱いに焦点を当てたカジュアルなやり取りが行われている。【2. 確率に関するユーモア】コメント内では「20分の1の確率」という表現に対して数学的な冗談が返されるなど、Redditらしいユーモアに満ちた会話が展開されている。ガジェットコミュニティならではの軽妙なノリが特徴的である。【3. デバイス市場におけるレアカラー】通常のブラックやホワイトといったカラーバリエーションとは異なり、こうした特別な記念モデルや限定カラーはコレクターズアイテムとして扱われることが多く、実用性よりもコレクション価値や売却時の価値に関心が集まりやすい傾向がある。",
+    "detailed_analysis_ja": "【1. レアモデルの当選確率について】海外コミュニティでは、一部の特別な製品やカラーバリエーションが限定生産されることがあり、今回の金色モデルもその一つとして「20分の1」の確率で当選したと伝えられています。こうした限定品はコレクターズアイテムとしての側面が強く、所有欲を満たすゲーミングデバイスとして話題になります。【2. コミュニティのユーモアと換金のジョーク】コメント欄では、数学的な確率計算をジョーク交じりにツッコミを入れるやり取りや、「売却して本物の金に変えよう」といったユーモア溢れるアドバイスが見られ、海外のゲーミングデバイスフォーラム特有のフランクな雰囲気が表れています。",
     "devices": [],
-    "x_main_post": "ゴールド仕様のX3 Superstrike当選を巡り、そのレア度や売却に関するジョーク混じりのコメントが寄せられたスレッド。",
+    "x_main_post": "金色の特別なX3 Superstrikeが当たる確率は20分の1！？海外コミュニティでのレアモデルを巡る反応。",
     "x_reply_post": "スレッド全文＆登場デバイス一覧はこちら\n{{ARTICLE_URL}}",
     "short_script": [
       {
@@ -117806,7 +117805,7 @@
         "flair": "",
         "is_op": false,
         "score": 1,
-        "text": "つまり階乗で 20! = 2,432,902,008,176,640,000 だから、240京分の1ってことだな、かなりすごいぞ /s"
+        "text": "つまり階乗で 20! = 2,432,902,008,176,640,000 ってことだから、200京分の1ってわけだ。かなりすごいね /s"
       },
       {
         "id": "19tafne22cx4z",
@@ -117816,7 +117815,7 @@
         "flair": "",
         "is_op": false,
         "score": 1,
-        "text": "正直数学は得意じゃないからちょっと混乱したけど、まあ、そうだな……おそらくね！"
+        "text": "正直数学は得意じゃないからちょっと混乱したけど、まあ、そうなんだろうね…おそらく！"
       },
       {
         "id": "19t8r6av4gnuq",
@@ -117826,13 +117825,13 @@
         "flair": "Razer Viper Mini V4 Wired 8khz pls",
         "is_op": false,
         "score": 5,
-        "text": "それを売れば本物の金が手に入るぞ"
+        "text": "売れば本物の金が手に入るぞ"
       }
     ],
     "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1y66d01.html",
-    "x_intent_url": "https://x.com/intent/tweet?text=%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%89%E4%BB%95%E6%A7%98%E3%81%AEX3%20Superstrike%E5%BD%93%E9%81%B8%E3%82%92%E5%B7%A1%E3%82%8A%E3%80%81%E3%81%9D%E3%81%AE%E3%83%AC%E3%82%A2%E5%BA%A6%E3%82%84%E5%A3%B2%E5%8D%B4%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%AF%E6%B7%B7%E3%81%98%E3%82%8A%E3%81%AE%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E3%81%8C%E5%AF%84%E3%81%9B%E3%82%89%E3%82%8C%E3%81%9F%E3%82%B9%E3%83%AC%E3%83%83%E3%83%89%E3%80%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1y66d01.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E9%87%91%E8%89%B2%E3%81%AE%E7%89%B9%E5%88%A5%E3%81%AAX3%20Superstrike%E3%81%8C%E5%BD%93%E3%81%9F%E3%82%8B%E7%A2%BA%E7%8E%87%E3%81%AF20%E5%88%86%E3%81%AE1%EF%BC%81%EF%BC%9F%E6%B5%B7%E5%A4%96%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%81%A7%E3%81%AE%E3%83%AC%E3%82%A2%E3%83%A2%E3%83%87%E3%83%AB%E3%82%92%E5%B7%A1%E3%82%8B%E5%8F%8D%E5%BF%9C%E3%80%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1y66d01.html",
     "created_at": "2026-11-28T17:21:33.269868+00:00"
   },
   {
@@ -125465,7 +125464,7 @@
         "text": "素晴らしい成長だね！🔥🔥"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1y9300o.html",
     "x_intent_url": "https://x.com/intent/tweet?text=Voltaic%E3%81%AE%E3%83%99%E3%83%B3%E3%83%81%E3%83%9E%E3%83%BC%E3%82%AF%E3%80%8CJade%20Palace%E3%80%8D%E3%81%A7GM%E9%81%94%E6%88%90%EF%BC%81%E3%81%95%E3%82%89%E3%81%AA%E3%82%8BGM%20Complete%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%99%E3%81%9F%E3%82%81%E3%81%AE%E7%B7%B4%E7%BF%92%E3%81%AE%E7%A7%98%E8%A8%A3%E3%81%A8%E3%80%81%E6%B5%B7%E5%A4%96%E7%8C%9B%E8%80%85%E3%81%8B%E3%82%89%E3%81%AE%E3%82%A2%E3%83%89%E3%83%90%E3%82%A4%E3%82%B9%E3%82%92%E5%85%B1%E6%9C%89%E3%80%82%E3%82%A8%E3%82%A4%E3%83%A0%E5%90%91%E4%B8%8A%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%99%E5%85%A8%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC%E5%BF%85%E8%A6%8B%EF%BC%81%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1y9300o.html",
@@ -125696,7 +125695,7 @@
         "text": "本当にありがとう、マジで感謝するわ。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1y8zee1.html",
     "x_intent_url": "https://x.com/intent/tweet?text=PC%E7%A7%BB%E8%A1%8C2%E3%83%B6%E6%9C%88%E7%9B%AE%E3%81%A7%E8%BF%91%E8%B7%9D%E9%9B%A2%E3%82%A8%E3%82%A4%E3%83%A0%E3%81%A8%E3%83%88%E3%83%A9%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E3%81%AB%E6%82%A9%E3%82%80%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC%E3%81%B8%E3%81%AE%E6%B5%B7%E5%A4%96%E3%82%A2%E3%83%89%E3%83%90%E3%82%A4%E3%82%B9%E3%80%82%E6%84%9F%E5%BA%A6%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97%E3%82%84KovaaK%27s%E3%81%AE%E3%83%88%E3%83%A9%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA%E6%B4%BB%E7%94%A8%E3%81%8C%E9%87%8D%E8%A6%81%E8%A6%96%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1y8zee1.html",
@@ -126015,7 +126014,7 @@
         "text": "なんて中身のないレビューだ。投稿者はこのクソみたいなマウスでまともにプレイすらしてないじゃん、笑えるわ。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1y9203o.html",
     "x_intent_url": "https://x.com/intent/tweet?text=Finalmouse%E8%A3%BD%E3%83%9E%E3%82%A6%E3%82%B9%E3%80%8CSLX%20Achilles%E3%80%8D%E3%81%AE%E3%83%95%E3%82%A1%E3%83%BC%E3%82%B9%E3%83%88%E3%82%A4%E3%83%B3%E3%83%97%E3%83%AC%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%EF%BC%81GPX%E3%81%A8Viper%E3%81%AE%E8%89%AF%E3%81%84%E3%81%A8%E3%81%93%E5%8F%96%E3%82%8A%E3%82%92%E3%81%97%E3%81%9F%E5%BD%A2%E7%8A%B6%E3%81%8C%E9%AB%98%E8%A9%95%E4%BE%A1%E3%80%82%7B%7BARTICLE_URL%7D%7D%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1y9203o.html",
@@ -126263,10 +126262,1940 @@
         "text": "とても素晴らしい洞察に満ちた返信をありがとう、本当に感謝するよ。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1y9wmwu.html",
     "x_intent_url": "https://x.com/intent/tweet?text=Razer%20Gigantus%20V2%20Pro%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9%E7%89%88%E3%81%A7%E6%84%9F%E3%81%98%E3%82%8B%E6%BB%91%E3%82%8A%E3%81%AE%E9%87%8D%E3%81%95%E3%82%84%E5%BC%B5%E3%82%8A%E4%BB%98%E3%81%8D%E6%84%9F%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%B5%B7%E5%A4%96%E3%81%A7%E8%AD%B0%E8%AB%96%EF%BC%81%E3%82%B9%E3%83%94%E3%83%BC%E3%83%89%E7%89%88%E3%81%A8%E3%81%AE%E9%81%95%E3%81%84%E3%81%A8%E3%81%AF%EF%BC%9F%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1y9wmwu.html",
     "created_at": "2026-12-01T10:40:45.698669+00:00"
+  },
+  {
+    "id": "1y9lmtm",
+    "subreddit": "FPSAimTrainer",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Smooth Tracking and Fast Switching Advice for Newbies",
+    "selftext_en": "I dont really have advice for veterans in aiming but for newbies like me (got Kovaak’s like 5 days ago), one thing i noticed that made my aim smoother (not necessarily perfect on the target but just smooth in general) was to relax my bicep and tricep. Just consciously relaxing my bicep and tricep made my aiming alot more smooth for tracking and for the fast switching maps eg tile frenzy, i would allow myself to use my biceps and triceps as they allowed me to twitch fast to the next target. \n\nThis is just something i wanted to add to help anyone that has my problem",
+    "image_urls": [],
+    "score": 3,
+    "num_comments": 7,
+    "permalink": "https://www.reddit.com/r/FPSAimTrainer/comments/1y9lmtm/smooth_tracking_and_fast_switching_advice_for/",
+    "comments": [
+      "[+1] There's a reason people don't give \"relax your arm\" as a general tip - tension is a useful and necessary tool for speed and control. Maybe don't give advice if you've been doing this for less than a week and listen to other people instead?",
+      "[+0] true",
+      "[+1] The relax your arm shit has been confusing the fuck outa me I don’t understand tension at all tbh",
+      "[+2] You just want to move with least tension required.\n\nTo speed match a bot or to flick with a certain speed, you don't need to grip your mouse hard or have any strain in doing it.\n\nYou'll have more precision and controlled speed, freedom of movement with as less tension as you need to do something.\n\nTry to move your arm physically (doesn't matter where), while flexing everything, and then doing the same normally. You'll see the difference",
+      "[+2] >the fast switching maps eg tile frenzy\n\nPlease switch to using Voltaic VDIM or Viscose benchmarks.",
+      "[+1] okay thank you🫡",
+      "[+1] same here, once i stopped death-gripping the mouse and let my forearm do more of the work my tracking got way less jittery. agree some tension is needed for control tho, it's more about not locking up"
+    ],
+    "comment_tree": [
+      {
+        "id": "19tfqq8jkx2de",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "There's a reason people don't give \"relax your arm\" as a general tip - tension is a useful and necessary tool for speed and control. Maybe don't give advice if you've been doing this for less than a week and listen to other people instead?",
+        "depth": 0,
+        "body_ja": "「腕の力を抜け」というのが一般的なアドバイスとして好まれないのには理由がある。緊張はスピードとコントロールのために有用で必要なツールだからだ。これを始めて1週間も経っていないなら、アドバイスなんてしないで他の人の意見を聞いたほうがいいんじゃないか？"
+      },
+      {
+        "id": "19tfqr62v3cqq",
+        "parent_id": "19tfqq8jkx2de",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 0,
+        "body_en": "true",
+        "depth": 1,
+        "body_ja": "たしかに"
+      },
+      {
+        "id": "19tfs8koq38zl",
+        "parent_id": "19tfqq8jkx2de",
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "The relax your arm shit has been confusing the fuck outa me I don’t understand tension at all tbh",
+        "depth": 1,
+        "body_ja": "「腕の力を抜け」っていうクソみたいなアドバイスにはずっと混乱させられてるんだよな。正直、緊張（テンション）ってものが全然わからないわ"
+      },
+      {
+        "id": "19tfvknkg2s00",
+        "parent_id": "19tfs8koq38zl",
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "You just want to move with least tension required.\n\nTo speed match a bot or to flick with a certain speed, you don't need to grip your mouse hard or have any strain in doing it.\n\nYou'll have more precision and controlled speed, freedom of movement with as less tension as you need to do something.\n\nTry to move your arm physically (doesn't matter where), while flexing everything, and then doing the same normally. You'll see the difference",
+        "depth": 2,
+        "body_ja": "動作に必要な最小限のテンションだけで動かしたいんだよ。\n\nボットのスピードに合わせたり、特定のスピードでフリックしたりするのに、マウスを強く握りしめたり、余計な負荷をかけたりする必要はない。\n\n必要な最小限のテンションで動かせば、より高い精度とコントロールされたスピード、そして自由な動きが手に入る。\nネームプレートの場所はどこでもいいから、全身に力を入れた状態と、普段通りに腕を物理的に動かして比べてみなよ。違いがわかるはずだ"
+      },
+      {
+        "id": "19tfx549upi68",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": ">the fast switching maps eg tile frenzy\n\nPlease switch to using Voltaic VDIM or Viscose benchmarks.",
+        "depth": 0,
+        "body_ja": ">tile frenzyのようなfast Switchingのマップ\n\nVoltaic VDIMかViscoseのベンチマークを使うように切り替えてくれ。"
+      },
+      {
+        "id": "19tfx6o7l3nep",
+        "parent_id": "19tfx549upi68",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "okay thank you🫡",
+        "depth": 1,
+        "body_ja": "わかりました、ありがとうございます🫡"
+      },
+      {
+        "id": "19tg8rfyrf876",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "same here, once i stopped death-gripping the mouse and let my forearm do more of the work my tracking got way less jittery. agree some tension is needed for control tho, it's more about not locking up",
+        "depth": 0,
+        "body_ja": "自分もまったく同じだわ。マウスを強く握りしめるのをやめて、前腕にもっと仕事をさせるようにしたら、トラッキングのブレが劇的に減った。コントロールのためにある程度の緊張は必要っていうのも同意だけど、要は固めすぎないことだな"
+      }
+    ],
+    "title_ja": "初心者が陥りがちなエイム時の腕の力み、脱力と適度な緊張のバランスとは",
+    "hook_ja": "KovaaK'sを始めたばかりの初心者が気づいた「腕の脱力」について議論が展開されています。脱力の重要性と、スピードやコントロールに必要な適度な緊張のバランスが焦点となりました。",
+    "op_post_ja": "エイムのベテラン向けのアドバイスではないけれど、5日前にKovaaK'sを始めたばかりの私のような初心者に向けて。エイムをよりスムーズにする（必ずしも完璧に的に当たるわけではないけれど、全体的に滑らかになる）ために気づいたことの一つが、上腕二頭筋と上腕三頭筋の力を抜くことだった。意識的に上腕二頭筋と上腕三頭筋をリラックスさせるだけで、Smooth Trackingでのエイムがすごくスムーズになった。そして、Tile FrenzyのようなFast Switchingのシナリオでは、次のターゲットへ素早く反応するために、あえて上腕二頭筋や上腕三頭筋の力を使うようにしていた。\n\nこれは、私と同じ問題を抱えている誰かの助けになればと思ってシェアしたかったことなんだ。",
+    "consensus_points": [
+      "エイム時の過剰な力み（デスグリップなど）はトラッキングのブレやぎこちなさの原因になる",
+      "一方で、スピードやコントロールを維持するためには適度な緊張も必要である",
+      "Tile Frenzyのような古いシナリオではなく、Voltaic VDIMやViscoseのベンチマークを使うべき"
+    ],
+    "detailed_analysis_ja": "【1. エイムにおける「脱力」と「緊張」のジレンマ】\nエイムトレーナー（KovaaK's / Aimlabs）を始めたばかりの初心者が直面しやすいのが、腕や手首、マウスの持ち方に余計な力が入ってしまう問題です。スレ主は上腕二頭筋と上腕三頭筋を意識的にリラックスさせることで、Smooth Trackingでの滑らかさが向上したと報告しています。しかし、コメント欄では「力を抜け」というアドバイスが必ずしも万能ではないと指摘されています。\n\n【2. 必要最低限のテンション（最小限の力み）の重要性】\nコミュニティの議論では、完全に力を抜くことよりも「動作に必要な最小限のテンションで動かすこと」が重要視されます。マウスを強く握りしめたり（デスグリップ）、腕全体を硬直させたりすると、微調整が利きにくくなり、ターゲットへの追従が不安定になります。一方で、スピードを出す局面やストッピングを伴う制御には、適度な筋肉の張りが不可欠です。\n\n【3. 効率的なトレーニング環境の選択】\nスレ主が言及した「Tile Frenzy」のような古いシナリオは、現在の競技シーンや効率的な上達の観点からは推奨されません。コメントでは、体系的な上達が可能な「Voltaic VDIM」や「Viscose benchmarks」といった現代的なルーティンやシナリオに切り替えることが推奨されています。",
+    "devices": [],
+    "x_main_post": "初心者が陥りがちなエイム時の腕の力み。脱力の重要性と適度な緊張のバランスについて海外コミュニティで議論。記事で詳細をチェック！",
+    "x_reply_post": "スレッド全文＆登場デバイス一覧はこちら\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "エイムするとき腕が力んじゃうのだ！",
+        "caption": "腕の力み問題"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "必要最小限の力で動かすのが大事なんだよね！",
+        "caption": "最小限の力で"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "完全に力を抜けばいいわけじゃないの？",
+        "caption": "完全な脱力？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "スピードとコントロールには適度な緊張も必要なんだよ！",
+        "caption": "適度な緊張"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "マウスを強く握りしめないのがコツだよ！",
+        "caption": "デスグリップ厳禁"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "トラッキングのブレが減りそうなのだ！",
+        "caption": "ブレが減少"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "練習メニューも見直してみるといいよ！",
+        "caption": "メニューの見直し"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19tfqq8jkx2de",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "「腕の力を抜け」というのが一般的なアドバイスとして好まれないのには理由がある。緊張はスピードとコントロールのために有用で必要なツールだからだ。これを始めて1週間も経っていないなら、アドバイスなんてしないで他の人の意見を聞いたほうがいいんじゃないか？"
+      },
+      {
+        "id": "19tfqr62v3cqq",
+        "parent_id": "19tfqq8jkx2de",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 0,
+        "text": "たしかに"
+      },
+      {
+        "id": "19tfs8koq38zl",
+        "parent_id": "19tfqq8jkx2de",
+        "depth": 1,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "「腕の力を抜け」っていうクソみたいなアドバイスにはずっと混乱させられてるんだよな。正直、緊張（テンション）ってものが全然わからないわ"
+      },
+      {
+        "id": "19tfvknkg2s00",
+        "parent_id": "19tfs8koq38zl",
+        "depth": 2,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "動作に必要な最小限のテンションだけで動かしたいんだよ。\n\nボットのスピードに合わせたり、特定のスピードでフリックしたりするのに、マウスを強く握りしめたり、余計な負荷をかけたりする必要はない。\n\n必要な最小限のテンションで動かせば、より高い精度とコントロールされたスピード、そして自由な動きが手に入る。\nネームプレートの場所はどこでもいいから、全身に力を入れた状態と、普段通りに腕を物理的に動かして比べてみなよ。違いがわかるはずだ"
+      },
+      {
+        "id": "19tfx549upi68",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": ">tile frenzyのようなfast Switchingのマップ\n\nVoltaic VDIMかViscoseのベンチマークを使うように切り替えてくれ。"
+      },
+      {
+        "id": "19tfx6o7l3nep",
+        "parent_id": "19tfx549upi68",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "わかりました、ありがとうございます🫡"
+      },
+      {
+        "id": "19tg8rfyrf876",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "自分もまったく同じだわ。マウスを強く握りしめるのをやめて、前腕にもっと仕事をさせるようにしたら、トラッキングのブレが劇的に減った。コントロールのためにある程度の緊張は必要っていうのも同意だけど、要は固めすぎないことだな"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1y9lmtm.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E5%88%9D%E5%BF%83%E8%80%85%E3%81%8C%E9%99%A5%E3%82%8A%E3%81%8C%E3%81%A1%E3%81%AA%E3%82%A8%E3%82%A4%E3%83%A0%E6%99%82%E3%81%AE%E8%85%95%E3%81%AE%E5%8A%9B%E3%81%BF%E3%80%82%E8%84%B1%E5%8A%9B%E3%81%AE%E9%87%8D%E8%A6%81%E6%80%A7%E3%81%A8%E9%81%A9%E5%BA%A6%E3%81%AA%E7%B7%8A%E5%BC%B5%E3%81%AE%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%B5%B7%E5%A4%96%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%81%A7%E8%AD%B0%E8%AB%96%E3%80%82%E8%A8%98%E4%BA%8B%E3%81%A7%E8%A9%B3%E7%B4%B0%E3%82%92%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%EF%BC%81%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1y9lmtm.html",
+    "created_at": "2026-12-02T06:20:49.015765+00:00"
+  },
+  {
+    "id": "1y9l9dh",
+    "subreddit": "FPSAimTrainer",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "1w3ts master",
+    "selftext_en": "65cm\n\n  \nthank you so much lemon+ for making the lemon+ static s2 benchmarks, without you i would still be jade on this",
+    "image_urls": [
+      "https://v.redd.it/xytx0a62ot4i1"
+    ],
+    "score": 4,
+    "num_comments": 5,
+    "permalink": "https://www.reddit.com/r/FPSAimTrainer/comments/1y9l9dh/1w3ts_master/",
+    "comments": [
+      "[+0] Lemon+ ? another benchmark or you mean regular lemon s2 bemchmark?\n\ndid you play intermediate to get master or both,",
+      "[+0] On evil I believe it’s called lemon+ static s2. It’s because lemon+ is the creator and the + is because they’re part of aimerz+",
+      "[+1] i actually did the same thing. i had master complete on everything but the static scenarios and was just platinum on 1w3t and ww5t. trying to push the static scores put my arm/shoulder/hand/wrist/fingers under too much stress, so i practiced lemon's benchmarks to about cherry and then was able to get master complete on the static scenarios after about 2-3 weeks of specialized static training.",
+      "[+1] 6 sphere hipfire small easy on cherry? barley made berry there while overall score is hela 358 energy",
+      "[+1] [yes, my score there is 1673.49.](https://evxl.app/u/76561198148038644/Lemon%20Static%20S2/Intermediate?tab=charts) these benchmarks tremendously helped my static in a short amount of time."
+    ],
+    "comment_tree": [
+      {
+        "id": "19tgs6md8l31e",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "body_en": "Lemon+ ? another benchmark or you mean regular lemon s2 bemchmark?\n\ndid you play intermediate to get master or both,",
+        "depth": 0,
+        "body_ja": "Lemon+？別のベンチマークなのかな、それとも通常のlemon s2ベンチマークのこと？マスターに到達するためにインタミディエイトをやったの、それとも両方？"
+      },
+      {
+        "id": "19tgwrj7azv6p",
+        "parent_id": "19tgs6md8l31e",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 0,
+        "body_en": "On evil I believe it’s called lemon+ static s2. It’s because lemon+ is the creator and the + is because they’re part of aimerz+",
+        "depth": 1,
+        "body_ja": "Evil（プラットフォーム名）では確か lemon+ Static s2って呼ばれてるよ。作成者がlemon+で、aimerz+の一員だから「+」がついてるんだ。"
+      },
+      {
+        "id": "19tgz46fmzpnp",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "i actually did the same thing. i had master complete on everything but the static scenarios and was just platinum on 1w3t and ww5t. trying to push the static scores put my arm/shoulder/hand/wrist/fingers under too much stress, so i practiced lemon's benchmarks to about cherry and then was able to get master complete on the static scenarios after about 2-3 weeks of specialized static training.",
+        "depth": 0,
+        "body_ja": "僕も実は全く同じことをやったよ。他は全部マスターコンプリートしてたんだけど、Staticシナリオだけは1w3tもww5tもプラチナ止まりだったんだ。Staticのスコアを無理に伸ばそうとすると腕や肩、手、手首、指にめちゃくちゃ負担がかかるから、lemonのベンチマークをチェリーくらいまで練習してみたら、2〜3週間の特化練習のあとでStaticシナリオをマスターコンプリートできたんだよね。"
+      },
+      {
+        "id": "19tgzx7l7j8v4",
+        "parent_id": "19tgz46fmzpnp",
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "6 sphere hipfire small easy on cherry? barley made berry there while overall score is hela 358 energy",
+        "depth": 1,
+        "body_ja": "チェリーの「6 sphere hipfire small easy」って難しくない？総合スコアはめちゃ高いのに、そこではベリー（ランク名）ギリギリだったんだけど。"
+      },
+      {
+        "id": "19th5h4ibpp5t",
+        "parent_id": "19tgzx7l7j8v4",
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "[yes, my score there is 1673.49.](https://evxl.app/u/76561198148038644/Lemon%20Static%20S2/Intermediate?tab=charts) these benchmarks tremendously helped my static in a short amount of time.",
+        "depth": 2,
+        "body_ja": "うん、あそこのスコアは1673.49だよ。このベンチマークのおかげで、短期間ですごくStaticが上達したんだ。"
+      }
+    ],
+    "title_ja": "ローセンシでのStaticマスター到達！特化型ベンチマークの効果と検証",
+    "hook_ja": "ローセンシ環境でStaticシナリオに苦戦していたプレイヤーが、特化型ベンチマークを活用してマスターランクを達成した体験談。身体への負担を抑えつつ効率的にスコアを伸ばす方法が議論されています。",
+    "op_post_ja": "65cm\n\nlemon+、lemon+ Static s2ベンチマークを作ってくれて本当にありがとう。あなたがいなければ、私はまだこのランクでジェイドのままだっただろう。",
+    "consensus_points": [
+      "lemon+が作成したStatic特化型のベンチマーク（lemon+ Static s2）が特定の弱点克服に非常に有効であること",
+      "通常のベンチマークでプラチナやジェイド停滞していたStaticシナリオ（1w3tやww5tなど）の突破口になること",
+      "特化型の練習を取り入れることで、腕や手首への過度な負担を避けながら2〜3週間程度でマスターを達成できること"
+    ],
+    "detailed_analysis_ja": "【1. Static Clickingにおけるローセンシの課題】\nエイムトレーナーのStaticカテゴリにおいて、超ローセンシ（今回は65cm/360度などの極端な低感度）でのプレイは、広範囲の移動において腕や肩への負担が大きくなりやすい傾向があります。特に高難易度シナリオでは、正確性と速度の両立が難しくなり、プラチナやジェイド帯で頭打ちになるプレイヤー少なくありません。\n\n【2. 特化型ベンチマークの活用】\n今回のスレッドで話題の中心となっている「lemon+ Static s2」などの特化型ベンチマークは、特定のカテゴリや弱点を集中的に鍛えるために設計されています。通常の総合ベンチマークとは異なり、苦手なサブカテゴリの動きや指・手首の使い方のステップアップを細かく刻むことができるため、短期間でのスコアメイクに直結しやすいというメリットがあります。\n\n【3. 効率的なランクアップのアプローチ】\n全体を漫然とプレイするのではなく、自身のボトルネックとなっているシナリオ（例：1w3tなど）に対して専用の練習メニューを2〜3週間ほど導入することで、身体への過度なストレスを防ぎながら効率よくマスター達成へとつなげることができる実例として評価されています。",
+    "devices": [],
+    "x_main_post": "ローセンシでStaticに苦戦する人必見！特化型ベンチマーク活用でマスター達成した練習法と海外の反応を徹底解説！",
+    "x_reply_post": "スレッド全文＆登場デバイス一覧はこちら\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "ローセンシでStaticのスコアが伸び悩んでるのだ…どうすればいいのだ？",
+        "caption": "Staticの悩み"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "特化型のベンチマークを使うのがすごくおすすめだよ！",
+        "caption": "特化型が効果的"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "特化型ベンチマークって普通のとなにが違うのだ？",
+        "caption": "普通との違いは？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "苦手なカテゴリを集中的にステップアップできるからなんだよね！",
+        "caption": "集中的に練習"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "腕や手首の負担を減らしながら短期間でマスターに到達できるんだよ！",
+        "caption": "短期間で上達"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "無理なくランクアップできるのはめちゃくちゃ嬉しいのだ！",
+        "caption": "目からウロコ！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "身体を痛めないようにメニューを調整しながら試してみてね！",
+        "caption": "注意点"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19tgs6md8l31e",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "text": "Lemon+？別のベンチマークなのかな、それとも通常のlemon s2ベンチマークのこと？マスターに到達するためにインタミディエイトをやったの、それとも両方？"
+      },
+      {
+        "id": "19tgwrj7azv6p",
+        "parent_id": "19tgs6md8l31e",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 0,
+        "text": "Evil（プラットフォーム名）では確か lemon+ Static s2って呼ばれてるよ。作成者がlemon+で、aimerz+の一員だから「+」がついてるんだ。"
+      },
+      {
+        "id": "19tgz46fmzpnp",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "僕も実は全く同じことをやったよ。他は全部マスターコンプリートしてたんだけど、Staticシナリオだけは1w3tもww5tもプラチナ止まりだったんだ。Staticのスコアを無理に伸ばそうとすると腕や肩、手、手首、指にめちゃくちゃ負担がかかるから、lemonのベンチマークをチェリーくらいまで練習してみたら、2〜3週間の特化練習のあとでStaticシナリオをマスターコンプリートできたんだよね。"
+      },
+      {
+        "id": "19tgzx7l7j8v4",
+        "parent_id": "19tgz46fmzpnp",
+        "depth": 1,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "チェリーの「6 sphere hipfire small easy」って難しくない？総合スコアはめちゃ高いのに、そこではベリー（ランク名）ギリギリだったんだけど。"
+      },
+      {
+        "id": "19th5h4ibpp5t",
+        "parent_id": "19tgzx7l7j8v4",
+        "depth": 2,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "うん、あそこのスコアは1673.49だよ。このベンチマークのおかげで、短期間ですごくStaticが上達したんだ。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1y9l9dh.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E3%83%AD%E3%83%BC%E3%82%BB%E3%83%B3%E3%82%B7%E3%81%A7Static%E3%81%AB%E8%8B%A6%E6%88%A6%E3%81%99%E3%82%8B%E4%BA%BA%E5%BF%85%E8%A6%8B%EF%BC%81%E7%89%B9%E5%8C%96%E5%9E%8B%E3%83%99%E3%83%B3%E3%83%81%E3%83%9E%E3%83%BC%E3%82%AF%E6%B4%BB%E7%94%A8%E3%81%A7%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC%E9%81%94%E6%88%90%E3%81%97%E3%81%9F%E7%B7%B4%E7%BF%92%E6%B3%95%E3%81%A8%E6%B5%B7%E5%A4%96%E3%81%AE%E5%8F%8D%E5%BF%9C%E3%82%92%E5%BE%B9%E5%BA%95%E8%A7%A3%E8%AA%AC%EF%BC%81%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1y9l9dh.html",
+    "created_at": "2026-12-02T06:21:15.621457+00:00"
+  },
+  {
+    "id": "1y9v6tm",
+    "subreddit": "MouseReview",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "I don't know why I bought this, I already have 4 mice...",
+    "selftext_en": "",
+    "image_urls": [
+      "https://i.redd.it/vru5vrzcyv4i1.jpeg"
+    ],
+    "score": 83,
+    "num_comments": 35,
+    "permalink": "https://www.reddit.com/r/MouseReview/comments/1y9v6tm/i_dont_know_why_i_bought_this_i_already_have_4/",
+    "comments": [
+      "[+6] Maybe because it is a fein mouse.",
+      "[+3] Fein indeed",
+      "[+58] By this sub's standards, you're perfectly normal.",
+      "[+21] An addict never stop at just one sip.",
+      "[+12] those colors remind me of bathroom tiles",
+      "[+10] It's unironically the colour of my colgate toothpaste",
+      "[+3] what's the mint green one?",
+      "[+4] It's an ATK Blazing Sky F1 V3 Ultimate+",
+      "[+2] I have the exact same one. Best mouse I've used and my current main.",
+      "[+2] the answer to your question is - Yes",
+      "[+3] Because chocolate and coffee go well with mint",
+      "[+3] After Eight ❤️",
+      "[+2] I mean it's such a different mouse i can see the appeal to try it for some people. What do you make of it so far?",
+      "[+2] I wouldve liked a normal look more tbh. Or a hand warmer edition instead. I have nerve problems and my Hands are always ice cold on the pc.",
+      "[+2] *One of us, one of us, one of us*",
+      "[+3] I have around 17, you're good.",
+      "[+1] Wait until you get into the 100s like I unfortunately have. It's a slippery slope.",
+      "[+2] I got a wardrobe draw just full of gaming mice",
+      "[+2] 👍",
+      "[+3] 5 mice... for the people in this sub (including me), you still have ways to go",
+      "[+2] You were a fan of the design",
+      "[+2] Hot hand dream",
+      "[+3] You might be addicted to consumerism.",
+      "[+2] Something something rookie numbers",
+      "[+2] The MCHOSE g3 Ultra is peak and I will die on that hill.",
+      "[+2] It is my favorite mouse currently and I have been using it since day 1. I don't care about the weight and just enjoy using it.",
+      "[+4] Only 4?",
+      "[+2] I'm at 27..",
+      "[+3] Mchose G3, ATK F1 v3 ultimate, Scyrox v6, Lamzu Thorn v1 (?) and of course Pulsar Feinmann (v2)",
+      "[+1] Yes, all correct!",
+      "[+1] bros the mouse whisperer",
+      "[+2] It never ends."
+    ],
+    "comment_tree": [
+      {
+        "id": "19tga7d02kch1",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 6,
+        "body_en": "Maybe because it is a fein mouse.",
+        "depth": 0,
+        "body_ja": "たぶん、フェイン（Fein）なマウスだからだろうね。"
+      },
+      {
+        "id": "19tgok7zl8rhc",
+        "parent_id": "19tga7d02kch1",
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "Fein indeed",
+        "depth": 1,
+        "body_ja": "本当にフェインだね。"
+      },
+      {
+        "id": "19tgb34davvad",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 58,
+        "body_en": "By this sub's standards, you're perfectly normal.",
+        "depth": 0,
+        "body_ja": "このサブレディットの基準からすれば、あなたは完全に正常だよ。"
+      },
+      {
+        "id": "19tgb8qzvm52c",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "Keychron M7",
+        "is_op": false,
+        "score": 21,
+        "body_en": "An addict never stop at just one sip.",
+        "depth": 0,
+        "body_ja": "中毒者が一口だけで満足することなんて絶対にないんだ。"
+      },
+      {
+        "id": "19tgch4xazn6r",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 12,
+        "body_en": "those colors remind me of bathroom tiles",
+        "depth": 0,
+        "body_ja": "その色を見ていると、バスルームのタイルを思い出してしまうよ。"
+      },
+      {
+        "id": "19tgdax3lhpuo",
+        "parent_id": "19tgch4xazn6r",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 10,
+        "body_en": "It's unironically the colour of my colgate toothpaste",
+        "depth": 1,
+        "body_ja": "皮肉抜きで、コルゲートの歯磨き粉の色そのものだよ。"
+      },
+      {
+        "id": "19tge6vjogap1",
+        "parent_id": null,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "what's the mint green one?",
+        "depth": 0,
+        "body_ja": "ミントグリーンのやつは何なの？"
+      },
+      {
+        "id": "19tgeil2wl6w0",
+        "parent_id": "19tge6vjogap1",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 4,
+        "body_en": "It's an ATK Blazing Sky F1 V3 Ultimate+",
+        "depth": 1,
+        "body_ja": "ATK Blazing Sky F1 V3 Ultimate+だよ。"
+      },
+      {
+        "id": "19th92xdjahid",
+        "parent_id": "19tgeil2wl6w0",
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "I have the exact same one. Best mouse I've used and my current main.",
+        "depth": 2,
+        "body_ja": "全く同じやつを持っているよ。今まで使った中で最高のマウスだし、今のメイン機だ。"
+      },
+      {
+        "id": "19tgen1xcgkyr",
+        "parent_id": null,
+        "author": "海外ユーザー8",
+        "flair": "VXE R1 SE+|Attack Shark V3 & X11 SE|ATK A9 v2.0|Kysona Mars SE",
+        "is_op": false,
+        "score": 2,
+        "body_en": "the answer to your question is - Yes",
+        "depth": 0,
+        "body_ja": "その質問に対する答えは「Yes」だね。"
+      },
+      {
+        "id": "19tgjbstfcco5",
+        "parent_id": null,
+        "author": "海外ユーザー9",
+        "flair": "Fenrir Asym, Swiftpoint ProPoint, Pulsar X2F",
+        "is_op": false,
+        "score": 3,
+        "body_en": "Because chocolate and coffee go well with mint",
+        "depth": 0,
+        "body_ja": "チョコレートとコーヒーはミントによく合うからね。"
+      },
+      {
+        "id": "19tgr2xglvaxx",
+        "parent_id": "19tgjbstfcco5",
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "After Eight ❤️",
+        "depth": 1,
+        "body_ja": "アフターエイト ❤️"
+      },
+      {
+        "id": "19tgobsreq9t0",
+        "parent_id": null,
+        "author": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "I mean it's such a different mouse i can see the appeal to try it for some people. What do you make of it so far?",
+        "depth": 0,
+        "body_ja": "つまり、すごく変わったマウスだから、何人かの人が試したくなる気持ちは分かるよ。ここまで使ってみてどう？"
+      },
+      {
+        "id": "19tgojn3nt4bl",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "I wouldve liked a normal look more tbh. Or a hand warmer edition instead. I have nerve problems and my Hands are always ice cold on the pc.",
+        "depth": 0,
+        "body_ja": "個人的には普通の見た目のほうが好みだったかな。あるいはハンドウォーマーエディションのほうがよかったかも。神経障害があって、PC作業中いつも手が氷のように冷たいんだよね。"
+      },
+      {
+        "id": "19tgr57bgby8y",
+        "parent_id": null,
+        "author": "海外ユーザー11",
+        "flair": "Sora V3, Ying MG, Strider, GPX2, 2c, XM2w, OP1w",
+        "is_op": false,
+        "score": 2,
+        "body_en": "*One of us, one of us, one of us*",
+        "depth": 0,
+        "body_ja": "私たちの一員だ、仲間入りだね。"
+      },
+      {
+        "id": "19tgrivs0fcpt",
+        "parent_id": null,
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "I have around 17, you're good.",
+        "depth": 0,
+        "body_ja": "僕は17個くらい持っているから、君はまだ大丈夫だよ。"
+      },
+      {
+        "id": "19tht4iqsb481",
+        "parent_id": "19tgrivs0fcpt",
+        "author": "海外ユーザー13",
+        "flair": "BasiliskXH, GPXSL2C, FK1C, G502, VV3P",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Wait until you get into the 100s like I unfortunately have. It's a slippery slope.",
+        "depth": 1,
+        "body_ja": "残念ながら僕みたいに100個台に突入するまで待つんだな。それは滑りやすい坂道だよ。"
+      },
+      {
+        "id": "19tgy2ez7e71g",
+        "parent_id": null,
+        "author": "海外ユーザー14",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "I got a wardrobe draw just full of gaming mice",
+        "depth": 0,
+        "body_ja": "ゲーミングマウスでいっぱいのワードローブの引き出しがあるよ。"
+      },
+      {
+        "id": "19tgzhfbzuzhe",
+        "parent_id": null,
+        "author": "海外ユーザー15",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "👍",
+        "depth": 0,
+        "body_ja": "👍"
+      },
+      {
+        "id": "19th6nfd1gdnk",
+        "parent_id": null,
+        "author": "海外ユーザー16",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "5 mice... for the people in this sub (including me), you still have ways to go",
+        "depth": 0,
+        "body_ja": "5個のマウスか……このサブレディットの住民（自分も含めて）からすれば、君はまだ道のりが長いやつだな。"
+      },
+      {
+        "id": "19th72lv2pt7l",
+        "parent_id": null,
+        "author": "海外ユーザー17",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "You were a fan of the design",
+        "depth": 0,
+        "body_ja": "デザインのファンだったんだろ。"
+      },
+      {
+        "id": "19th8byudjpr6",
+        "parent_id": null,
+        "author": "海外ユーザー18",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Hot hand dream",
+        "depth": 0,
+        "body_ja": "ホットハンドの夢だな。"
+      },
+      {
+        "id": "19thezc9c94bm",
+        "parent_id": null,
+        "author": "海外ユーザー19",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "You might be addicted to consumerism.",
+        "depth": 0,
+        "body_ja": "君は消費主義中毒にかかっているかもしれないね。"
+      },
+      {
+        "id": "19thgvyrk7sx1",
+        "parent_id": null,
+        "author": "海外ユーザー20",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Something something rookie numbers",
+        "depth": 0,
+        "body_ja": "何というか、それはまだひよっこ（初心者）の数だな。"
+      },
+      {
+        "id": "19thgz6kaidd1",
+        "parent_id": null,
+        "author": "海外ユーザー21",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "The MCHOSE g3 Ultra is peak and I will die on that hill.",
+        "depth": 0,
+        "body_ja": "MCHOSE G3 Ultraは最高峰だし、僕はその主張を曲げるつもりはないよ。"
+      },
+      {
+        "id": "19thhffydlzxc",
+        "parent_id": null,
+        "author": "海外ユーザー22",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "It is my favorite mouse currently and I have been using it since day 1. I don't care about the weight and just enjoy using it.",
+        "depth": 0,
+        "body_ja": "それは現在僕のお気に入りのマウスで、初日からずっと使っているよ。重さなんて気にせず、ただ使うのを楽しんでいるんだ。"
+      },
+      {
+        "id": "19thi6ewsqfqc",
+        "parent_id": null,
+        "author": "海外ユーザー23",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "body_en": "Only 4?",
+        "depth": 0,
+        "body_ja": "たったの4個だけ？"
+      },
+      {
+        "id": "19thjjn8l5bfl",
+        "parent_id": null,
+        "author": "海外ユーザー24",
+        "flair": "Zaopin ZPW | Zywoo Mini gen 1 | Beast G med | Kysona Uranus Pro",
+        "is_op": false,
+        "score": 2,
+        "body_en": "I'm at 27..",
+        "depth": 0,
+        "body_ja": "僕は27個だよ……。"
+      },
+      {
+        "id": "19thjr8qywbvn",
+        "parent_id": null,
+        "author": "海外ユーザー24",
+        "flair": "Zaopin ZPW | Zywoo Mini gen 1 | Beast G med | Kysona Uranus Pro",
+        "is_op": false,
+        "score": 3,
+        "body_en": "Mchose G3, ATK F1 v3 ultimate, Scyrox v6, Lamzu Thorn v1 (?) and of course Pulsar Feinmann (v2)",
+        "depth": 0,
+        "body_ja": "MCHOSE G3、ATK Blazing Sky F1 V3 Ultimate、Scyrox V6、Lamzu Thorn v1（？）、そしてもちろんPulsar Feinmann（v2）だね。"
+      },
+      {
+        "id": "19thlttuubggx",
+        "parent_id": "19thjr8qywbvn",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Yes, all correct!",
+        "depth": 1,
+        "body_ja": "そう、全部正解だよ！"
+      }
+    ],
+    "title_ja": "「すでに4個持っているのにまた買ってしまった…」マウス沼の深さを語るスレッド",
+    "hook_ja": "すでに複数のゲーミングマウスを所有していながら、さらに新しいモデルを購入してしまう「マウス沼」の深さと、コミュニティ内での「4個なんて序の口」という共感を語るスレッド。",
+    "op_post_ja": "",
+    "consensus_points": [
+      "マウス愛好家のコミュニティ基準では、所有数が4個程度はむしろ普通であり、まだ序の口である",
+      "次々と新しいゲーミングマウスを買ってしまうのは、デバイス愛好家（中毒者）の性である",
+      "所有しているマウスの数が10個、20個、あるいは100個を超えるコレクターも珍しくない"
+    ],
+    "detailed_analysis_ja": "【1. ゲーミングマウスコミュニティにおける「沼」の文化】\nr/MouseReviewをはじめとするデバイス愛好家のコミュニティでは、複数のゲーミングマウスを所有することは一種の共通言語であり、ステータスや「お約束」として扱われています。すでに手元に十分な数のマウスがあるにもかかわらず、最新のセンサー性能や形状、重量、カラーリングに惹かれて購入してしまう現象は、コミュニティ内では「完全によくあること」として共有されています。\n\n【2. 所有数のインフレとコレクター気質】\nスレッド内では「たった4個？」という反応が多数寄せられており、10個〜20個は当たり前、中には100個以上のマウスを所有しているというヘビーコレクターからのコメントも見受けられます。クローゼットの引き出しがゲーミングマウスで埋め尽くされているというのは、デバイスオタクにとってお馴染みの光景です。\n\n【3. 話題に挙がった個性的なデバイスたち】\n今回のスレッドでは、ミントグリーンや特徴的なカラーリング、デザインを持つモデル（ATK Blazing Sky F1 V3 Ultimate+やPulsar Feinmann、MCHOSE G3 Ultraなど）が話題の中心となりました。性能だけでなく、見た目のユニークさや新しい形状を試すワクワク感が、沼から抜け出せなくなる大きな要因となっています。",
+    "devices": [
+      {
+        "name": "ATK Blazing Sky F1 V3 Ultimate",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "ミントグリーンの歯磨き粉のようなユニークなカラーリングが特徴で、実際に使用したユーザーから今まで使った中で最高のマウスと高く評価されている。"
+      },
+      {
+        "name": "MCHOSE G3 Ultra",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "重量を気にせず純粋に使用感を楽しめる、重厚かつ最高峰のモデルとして熱烈に支持されている。"
+      },
+      {
+        "name": "Scyrox V6",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "マウスコレクターが所有する多数の魅力的な選択肢の一つとして挙げられている。"
+      },
+      {
+        "name": "Lamzu Thorn",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "数あるコレクションや所有マウスのラインナップの一つとして言及されている。"
+      },
+      {
+        "name": "Pulsar Feinmann",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "愛好家の間で話題に上がる特徴的なマウスの一つとして名前が挙げられている。"
+      }
+    ],
+    "x_main_post": "すでに4個持っているのにまたマウスを買ってしまったスレ主に対する海外の反応。4個なんて序の口との声が続出！",
+    "x_reply_post": "スレッド全文＆登場デバイス一覧はこちら\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "すでに4個もマウスがあるのにまた買っちゃったのだ…これって変なのかな？",
+        "caption": "マウスが4個あるのに？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "このサブレディットの基準からしたら4個なんて全然普通だよ！",
+        "caption": "4個なんて序の口！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "どういうことなのだ？",
+        "caption": "どういうこと？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "デバイスオタクの沼では10個や20個持ちは当たり前だからなんだよね",
+        "caption": "沼の住民は大量持ち"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "中には100個以上持っているヘビーコレクターもいるんだよ！",
+        "caption": "100個超えも…！？"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "みんな感覚が麻痺しているのだ…！",
+        "caption": "感覚が麻痺してるのだ"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "新しい形状やカラーを見るとついつい買いたくなっちゃうから気をつけてね！",
+        "caption": "新製品の誘惑"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19tga7d02kch1",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 6,
+        "text": "たぶん、フェイン（Fein）なマウスだからだろうね。"
+      },
+      {
+        "id": "19tgok7zl8rhc",
+        "parent_id": "19tga7d02kch1",
+        "depth": 1,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "本当にフェインだね。"
+      },
+      {
+        "id": "19tgb34davvad",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 58,
+        "text": "このサブレディットの基準からすれば、あなたは完全に正常だよ。"
+      },
+      {
+        "id": "19tgb8qzvm52c",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "Keychron M7",
+        "is_op": false,
+        "score": 21,
+        "text": "中毒者が一口だけで満足することなんて絶対にないんだ。"
+      },
+      {
+        "id": "19tgch4xazn6r",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 12,
+        "text": "その色を見ていると、バスルームのタイルを思い出してしまうよ。"
+      },
+      {
+        "id": "19tgdax3lhpuo",
+        "parent_id": "19tgch4xazn6r",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 10,
+        "text": "皮肉抜きで、コルゲートの歯磨き粉の色そのものだよ。"
+      },
+      {
+        "id": "19tge6vjogap1",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "ミントグリーンのやつは何なの？"
+      },
+      {
+        "id": "19tgeil2wl6w0",
+        "parent_id": "19tge6vjogap1",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 4,
+        "text": "ATK Blazing Sky F1 V3 Ultimate+だよ。"
+      },
+      {
+        "id": "19th92xdjahid",
+        "parent_id": "19tgeil2wl6w0",
+        "depth": 2,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "全く同じやつを持っているよ。今まで使った中で最高のマウスだし、今のメイン機だ。"
+      },
+      {
+        "id": "19tgen1xcgkyr",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "VXE R1 SE+|Attack Shark V3 & X11 SE|ATK A9 v2.0|Kysona Mars SE",
+        "is_op": false,
+        "score": 2,
+        "text": "その質問に対する答えは「Yes」だね。"
+      },
+      {
+        "id": "19tgjbstfcco5",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー9",
+        "flair": "Fenrir Asym, Swiftpoint ProPoint, Pulsar X2F",
+        "is_op": false,
+        "score": 3,
+        "text": "チョコレートとコーヒーはミントによく合うからね。"
+      },
+      {
+        "id": "19tgr2xglvaxx",
+        "parent_id": "19tgjbstfcco5",
+        "depth": 1,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "アフターエイト ❤️"
+      },
+      {
+        "id": "19tgobsreq9t0",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "つまり、すごく変わったマウスだから、何人かの人が試したくなる気持ちは分かるよ。ここまで使ってみてどう？"
+      },
+      {
+        "id": "19tgojn3nt4bl",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "個人的には普通の見た目のほうが好みだったかな。あるいはハンドウォーマーエディションのほうがよかったかも。神経障害があって、PC作業中いつも手が氷のように冷たいんだよね。"
+      },
+      {
+        "id": "19tgr57bgby8y",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー11",
+        "flair": "Sora V3, Ying MG, Strider, GPX2, 2c, XM2w, OP1w",
+        "is_op": false,
+        "score": 2,
+        "text": "私たちの一員だ、仲間入りだね。"
+      },
+      {
+        "id": "19tgrivs0fcpt",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "僕は17個くらい持っているから、君はまだ大丈夫だよ。"
+      },
+      {
+        "id": "19tht4iqsb481",
+        "parent_id": "19tgrivs0fcpt",
+        "depth": 1,
+        "speaker": "海外ユーザー13",
+        "flair": "BasiliskXH, GPXSL2C, FK1C, G502, VV3P",
+        "is_op": false,
+        "score": 1,
+        "text": "残念ながら僕みたいに100個台に突入するまで待つんだな。それは滑りやすい坂道だよ。"
+      },
+      {
+        "id": "19tgy2ez7e71g",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー14",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "ゲーミングマウスでいっぱいのワードローブの引き出しがあるよ。"
+      },
+      {
+        "id": "19tgzhfbzuzhe",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー15",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "👍"
+      },
+      {
+        "id": "19th6nfd1gdnk",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー16",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "5個のマウスか……このサブレディットの住民（自分も含めて）からすれば、君はまだ道のりが長いやつだな。"
+      },
+      {
+        "id": "19th72lv2pt7l",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー17",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "デザインのファンだったんだろ。"
+      },
+      {
+        "id": "19th8byudjpr6",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー18",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "ホットハンドの夢だな。"
+      },
+      {
+        "id": "19thezc9c94bm",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー19",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "君は消費主義中毒にかかっているかもしれないね。"
+      },
+      {
+        "id": "19thgvyrk7sx1",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー20",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "何というか、それはまだひよっこ（初心者）の数だな。"
+      },
+      {
+        "id": "19thgz6kaidd1",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー21",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "MCHOSE G3 Ultraは最高峰だし、僕はその主張を曲げるつもりはないよ。"
+      },
+      {
+        "id": "19thhffydlzxc",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー22",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "それは現在僕のお気に入りのマウスで、初日からずっと使っているよ。重さなんて気にせず、ただ使うのを楽しんでいるんだ。"
+      },
+      {
+        "id": "19thi6ewsqfqc",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー23",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "text": "たったの4個だけ？"
+      },
+      {
+        "id": "19thjjn8l5bfl",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー24",
+        "flair": "Zaopin ZPW | Zywoo Mini gen 1 | Beast G med | Kysona Uranus Pro",
+        "is_op": false,
+        "score": 2,
+        "text": "僕は27個だよ……。"
+      },
+      {
+        "id": "19thjr8qywbvn",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー24",
+        "flair": "Zaopin ZPW | Zywoo Mini gen 1 | Beast G med | Kysona Uranus Pro",
+        "is_op": false,
+        "score": 3,
+        "text": "MCHOSE G3、ATK Blazing Sky F1 V3 Ultimate、Scyrox V6、Lamzu Thorn v1（？）、そしてもちろんPulsar Feinmann（v2）だね。"
+      },
+      {
+        "id": "19thlttuubggx",
+        "parent_id": "19thjr8qywbvn",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "そう、全部正解だよ！"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1y9v6tm.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E3%81%99%E3%81%A7%E3%81%AB4%E5%80%8B%E6%8C%81%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%81%AE%E3%81%AB%E3%81%BE%E3%81%9F%E3%83%9E%E3%82%A6%E3%82%B9%E3%82%92%E8%B2%B7%E3%81%A3%E3%81%A6%E3%81%97%E3%81%BE%E3%81%A3%E3%81%9F%E3%82%B9%E3%83%AC%E4%B8%BB%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E6%B5%B7%E5%A4%96%E3%81%AE%E5%8F%8D%E5%BF%9C%E3%80%824%E5%80%8B%E3%81%AA%E3%82%93%E3%81%A6%E5%BA%8F%E3%81%AE%E5%8F%A3%E3%81%A8%E3%81%AE%E5%A3%B0%E3%81%8C%E7%B6%9A%E5%87%BA%EF%BC%81%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1y9v6tm.html",
+    "created_at": "2026-12-02T06:21:33.519855+00:00"
+  },
+  {
+    "id": "1y9v1tt",
+    "subreddit": "MouseReview",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Pulsar Xlite v3 seems to be on clearance now. This a good buy for medium-sized hands?",
+    "selftext_en": "Been looking for a good ergo that is good fit for the lower end of medium sized. Is this a solid mouse?",
+    "image_urls": [
+      "https://i.redd.it/umazq6fzwv4i1.jpeg"
+    ],
+    "score": 2,
+    "num_comments": 5,
+    "permalink": "https://www.reddit.com/r/MouseReview/comments/1y9v1tt/pulsar_xlite_v3_seems_to_be_on_clearance_now_this/",
+    "comments": [
+      "[+-1] its kind of something you can sleep on for a bit, while not new you can get refurbished units from amazon within the $25-40 range and they have been like that for over 4 months now",
+      "[+1] buying a refurb mouse sounds like a bad idea. quality on mice are already generally pretty iffy. (I have an xlite and it's held up so far, but its only a matter of time before ill need a new mouse because the scroll wheels or buttons start to go)",
+      "[+1] yes its a solid mouse. I even prefer it over the standard ec2 shape. There is a nice little performance uplift if you get the 8k dongle for it too.",
+      "[+1] Thanks I will give this a shot. I’ve heard a lot of good things about that style of shape so I hope it works out 🤞",
+      "[+1] It's a great mouse for that price"
+    ],
+    "comment_tree": [
+      {
+        "id": "19tga23dsai1w",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": -1,
+        "body_en": "its kind of something you can sleep on for a bit, while not new you can get refurbished units from amazon within the $25-40 range and they have been like that for over 4 months now",
+        "depth": 0,
+        "body_ja": "少し様子を見てもいい案件かもね。新品ではないけど、Amazonで25〜40ドルくらいのリファービッシュ品が4ヶ月以上前からずっとその価格で出てるよ。"
+      },
+      {
+        "id": "19thmejd7uggy",
+        "parent_id": "19tga23dsai1w",
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "buying a refurb mouse sounds like a bad idea. quality on mice are already generally pretty iffy. (I have an xlite and it's held up so far, but its only a matter of time before ill need a new mouse because the scroll wheels or buttons start to go)",
+        "depth": 1,
+        "body_ja": "リファービッシュ品のマウスを買うのは悪手に思えるな。マウスの品質ってそもそも結構怪しいものだし。（自分もXliteを持っていて今のところ無事だけど、スクロールホイールやボタンがダメになって新しいマウスが必要になるのは時間の問題だよ）"
+      },
+      {
+        "id": "19tgato8wcs82",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "yes its a solid mouse. I even prefer it over the standard ec2 shape. There is a nice little performance uplift if you get the 8k dongle for it too.",
+        "depth": 0,
+        "body_ja": "うん、堅実ないいマウスだよ。個人的には標準的なEC2の形状よりもこっちの方が好みなくらい。8Kドングルも買えばパフォーマンスも少し上がるしね。"
+      },
+      {
+        "id": "19tgsom2yz7c3",
+        "parent_id": "19tgato8wcs82",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Thanks I will give this a shot. I’ve heard a lot of good things about that style of shape so I hope it works out 🤞",
+        "depth": 1,
+        "body_ja": "ありがとう、試してみるよ。その手の形状については良い評判をたくさん聞いているから、うまく合うといいな🤞"
+      },
+      {
+        "id": "19tgo5sxqsy5e",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "It's a great mouse for that price",
+        "depth": 0,
+        "body_ja": "その価格なら素晴らしいマウスだよ。"
+      }
+    ],
+    "title_ja": "在庫処分中のPulsar Xlite v3、小さめ〜普通の手に合うエルゴマウスとして買い？海外勢の評価",
+    "hook_ja": "在庫処分価格になっているPulsar Xlite v3が、やや小さめの普通サイズの手に合うエルゴマウスとして優秀かどうかを尋ねたスレッドです。海外ユーザーからは堅実な性能とコスパを高く評価する声が集まっています。",
+    "op_post_ja": "普通サイズの中でも小さめな手に合う、良いエルゴノミクスマウスを探しています。これは堅実なマウスでしょうか？",
+    "consensus_points": [
+      "Pulsar Xlite v3は堅実な作りで、割引価格なら非常にコストパフォーマンスが高い",
+      "ZOWIE EC2系のエルゴ形状をベースにしており、本家EC2よりも好むユーザーもいる",
+      "別売りの8Kドングルを追加することでさらなるパフォーマンス向上が見込める",
+      "Amazonのリファービッシュ品は安価だが、マウスの耐久性（ホイールやボタンの劣化）を考えると推奨されない"
+    ],
+    "detailed_analysis_ja": "【1. Pulsar Xlite v3の立ち位置と形状の特徴】\nPulsar Xlite v3は、エルゴノミクスマウスの定番であるZOWIE ECシリーズをベースに軽量化・ワイヤレス化した人気モデルです。サイズ展開が複数（Size 1 / Mini、Size 2 / Medium、Size 3 / Large）用意されているため、スレ主が求めている「普通サイズの中でも小さめな手」にも合わせやすいのが強みです。コメント欄でも、標準的なEC2の形状よりXlite v3の方が好みだという声や、価格に対して非常に優れたマウスであるという肯定的な評価が寄せられています。\n\n【2. 8Kドングルによる拡張性】\nXlite v3は通常1000Hzポーリングレートでの動作となりますが、別売りの8Kドングルを導入することで最大8000Hzに対応します。海外ユーザーからも「8Kドングルを手に入れれば少しパフォーマンスが向上する」と補足されており、後から環境をアップグレードできる点も魅力のひとつです。\n\n【3. リファービッシュ品（整備済み品）の注意点】\nスレッド内では「Amazonで25〜40ドル程度のリファービッシュ品が数ヶ月前から出回っているため、急いで買わなくてもいいのでは」という意見が出ましたが、これに対しては「マウスの品質管理はもともとシビアであり、Xliteもいずれホイールやボタンが劣化するものなので、中古やリファービッシュ品を買うのは悪手だ」という反論がつきました。クリアランス（在庫処分）価格で新品が買えるタイミングであれば、保証の面からも新品を選ぶのが無難と言えます。",
+    "devices": [
+      {
+        "name": "Pulsar Xlite V3",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "堅実な作りのエルゴノミクスマウスとして高く評価されており、割引価格なら非常にコスパが良いと推奨されている。8Kドングルによる拡張性もメリットとして挙げられている。"
+      }
+    ],
+    "x_main_post": "在庫処分中のPulsar Xlite v3、小さめ〜普通の手に合うエルゴマウスとして買い？海外勢からはEC2より好みの形状、その価格なら素晴らしいと高評価！リファービッシュ品は耐久性面で非推奨との声も。",
+    "x_reply_post": "スレッド全文＆登場デバイス一覧はこちら\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "Pulsar Xlite v3が安くなってるけど、買いなのだ？",
+        "caption": "Xlite v3は買い？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "海外勢の結論は「その価格なら間違いなく買い！」だよ！",
+        "caption": "海外猛者の結論"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "おお！どんなところが評価されてるのだ？",
+        "caption": "評価ポイントは？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "定番のEC2形状をベースにしてて、むしろ本家より好みって人もいるんだよね",
+        "caption": "ポイント①形状"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "別売りの8Kドングルを使えばさらに性能が上がるのもポイントだよ！",
+        "caption": "ポイント②8K対応"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "コスパも性能もバッチリなのだ！",
+        "caption": "目からウロコ！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ、安いからってリファービッシュ品を買うのは耐久性の面でおすすめしないってさ！",
+        "caption": "注意点"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19tga23dsai1w",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": -1,
+        "text": "少し様子を見てもいい案件かもね。新品ではないけど、Amazonで25〜40ドルくらいのリファービッシュ品が4ヶ月以上前からずっとその価格で出てるよ。"
+      },
+      {
+        "id": "19thmejd7uggy",
+        "parent_id": "19tga23dsai1w",
+        "depth": 1,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "リファービッシュ品のマウスを買うのは悪手に思えるな。マウスの品質ってそもそも結構怪しいものだし。（自分もXliteを持っていて今のところ無事だけど、スクロールホイールやボタンがダメになって新しいマウスが必要になるのは時間の問題だよ）"
+      },
+      {
+        "id": "19tgato8wcs82",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "うん、堅実ないいマウスだよ。個人的には標準的なEC2の形状よりもこっちの方が好みなくらい。8Kドングルも買えばパフォーマンスも少し上がるしね。"
+      },
+      {
+        "id": "19tgsom2yz7c3",
+        "parent_id": "19tgato8wcs82",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "ありがとう、試してみるよ。その手の形状については良い評判をたくさん聞いているから、うまく合うといいな🤞"
+      },
+      {
+        "id": "19tgo5sxqsy5e",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "その価格なら素晴らしいマウスだよ。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1y9v1tt.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E5%9C%A8%E5%BA%AB%E5%87%A6%E5%88%86%E4%B8%AD%E3%81%AEPulsar%20Xlite%20v3%E3%80%81%E5%B0%8F%E3%81%95%E3%82%81%E3%80%9C%E6%99%AE%E9%80%9A%E3%81%AE%E6%89%8B%E3%81%AB%E5%90%88%E3%81%86%E3%82%A8%E3%83%AB%E3%82%B4%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%A8%E3%81%97%E3%81%A6%E8%B2%B7%E3%81%84%EF%BC%9F%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%8B%E3%82%89%E3%81%AFEC2%E3%82%88%E3%82%8A%E5%A5%BD%E3%81%BF%E3%81%AE%E5%BD%A2%E7%8A%B6%E3%80%81%E3%81%9D%E3%81%AE%E4%BE%A1%E6%A0%BC%E3%81%AA%E3%82%89%E7%B4%A0%E6%99%B4%E3%82%89%E3%81%97%E3%81%84%E3%81%A8%E9%AB%98%E8%A9%95%E4%BE%A1%EF%BC%81%E3%83%AA%E3%83%95%E3%82%A1%E3%83%BC%E3%83%93%E3%83%83%E3%82%B7%E3%83%A5%E5%93%81%E3%81%AF%E8%80%90%E4%B9%85%E6%80%A7%E9%9D%A2%E3%81%A7%E9%9D%9E%E6%8E%A8%E5%A5%A8%E3%81%A8%E3%81%AE%E5%A3%B0%E3%82%82%E3%80%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1y9v1tt.html",
+    "created_at": "2026-12-02T06:22:00.375300+00:00"
+  },
+  {
+    "id": "1y9ub7f",
+    "subreddit": "MousepadReview",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Guys how do I get this to go away?",
+    "selftext_en": "",
+    "image_urls": [
+      "https://i.redd.it/n3ow5638qv4i1.jpeg"
+    ],
+    "score": 202,
+    "num_comments": 22,
+    "permalink": "https://www.reddit.com/r/MousepadReview/comments/1y9ub7f/guys_how_do_i_get_this_to_go_away/",
+    "comments": [
+      "[+45] Call a priest",
+      "[+21] Burn it rn",
+      "[+3] Nuke it from orbit",
+      "[+51] Call an exorcist. \n\nJokes aside, just wash it. \n\nI'd probably not wash it because it looks cool.",
+      "[+7] https://i.redd.it/mh8sbbz3wv4i1.jpeg",
+      "[+6] shii its doomed throw it away before you're cursed for eternity",
+      "[+16] ![gif](giphy|6OEeB9rxvDyzC)",
+      "[+2] I didn't see that was a mouse and thought it was a pool floaty and there was a face in the water and the thing at the bottom of the pic was someone hanging on for dear life.",
+      "[+1] spray clear coat on it",
+      "[+3] That made me laugh. Nice one",
+      "[+4] That's a blessing from the orc lord himself. Do not wash it, or you will never turn into one.",
+      "[+2] That's his mousepad now.",
+      "[+1] Stop fucking Yoda bent over your personal computer",
+      "[+3] Freeze it. Slice it into small pieces. Mix eggs, flour,n milk and the mousepad powder. Make 10 pancakes outta ts and immediately 1) either feed it to da dog  \nOr 2) burn it asap",
+      "[+1] Leave him be",
+      "[+1] Ask politely",
+      "[+1] https://i.redd.it/ddwn22t3415i1.jpeg",
+      "[+1] https://youtu.be/TbuSrZpl83Q?is=jlbPpO3c7fYSUrfm here’s the original for the uneducated",
+      "[+1] How'd you do that lmao, chalk?",
+      "[+1] Clean, You must!",
+      "[+2] Think you need a priest"
+    ],
+    "comment_tree": [
+      {
+        "id": "19tg83ikagwlc",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 45,
+        "body_en": "Call a priest",
+        "depth": 0,
+        "body_ja": "神父を呼べ"
+      },
+      {
+        "id": "19tg87ymfhpmr",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 21,
+        "body_en": "Burn it rn",
+        "depth": 0,
+        "body_ja": "今すぐ焼き払え"
+      },
+      {
+        "id": "19tg88jqol69t",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "Nuke it from orbit",
+        "depth": 0,
+        "body_ja": "軌道上から核攻撃しろ"
+      },
+      {
+        "id": "19tg8s0kcrls5",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 51,
+        "body_en": "Call an exorcist. \n\nJokes aside, just wash it. \n\nI'd probably not wash it because it looks cool.",
+        "depth": 0,
+        "body_ja": "悪魔祓いを呼ぼう。\n\n冗談はさておき、ただ洗えばいい。\n\n見た目がクールだから俺なら洗わないかもしれないけどな。"
+      },
+      {
+        "id": "19tg9ibc71151",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 7,
+        "body_en": "https://i.redd.it/mh8sbbz3wv4i1.jpeg",
+        "depth": 0,
+        "body_ja": "https://i.redd.it/mh8sbbz3wv4i1.jpeg"
+      },
+      {
+        "id": "19tg9wjh1txc1",
+        "parent_id": null,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 6,
+        "body_en": "shii its doomed throw it away before you're cursed for eternity",
+        "depth": 0,
+        "body_ja": "マジで終わってる、永遠に呪われる前に捨てちまえ"
+      },
+      {
+        "id": "19tga0w6k998g",
+        "parent_id": null,
+        "author": "海外ユーザー7",
+        "flair": "Pulsar D4v41(main) I also have most Artisans with all bases.",
+        "is_op": false,
+        "score": 16,
+        "body_en": "![gif](giphy|6OEeB9rxvDyzC)",
+        "depth": 0,
+        "body_ja": "![gif](giphy|6OEeB9rxvDyzC)"
+      },
+      {
+        "id": "19tgaj437f0g3",
+        "parent_id": null,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "I didn't see that was a mouse and thought it was a pool floaty and there was a face in the water and the thing at the bottom of the pic was someone hanging on for dear life.",
+        "depth": 0,
+        "body_ja": "マウスだって気づかなくて、プールのフロートかと思ったわ。水の中に顔があって、下のほうにしがみついて必死に命乞いしてる人がいるのかと。"
+      },
+      {
+        "id": "19tgaruwhh4p0",
+        "parent_id": null,
+        "author": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "spray clear coat on it",
+        "depth": 0,
+        "body_ja": "上からクリアコートスプレーを吹き付けろ"
+      },
+      {
+        "id": "19tgasey3n4si",
+        "parent_id": null,
+        "author": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "That made me laugh. Nice one",
+        "depth": 0,
+        "body_ja": "それには笑わせてもらった。ナイス。"
+      },
+      {
+        "id": "19tgfbrzy6p6r",
+        "parent_id": null,
+        "author": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "body_en": "That's a blessing from the orc lord himself. Do not wash it, or you will never turn into one.",
+        "depth": 0,
+        "body_ja": "それオークの王様自身からの祝福だぞ。洗うなよ、さもないとお前がオークになれなくなるぞ。"
+      },
+      {
+        "id": "19tgo0l6vslj5",
+        "parent_id": null,
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "That's his mousepad now.",
+        "depth": 0,
+        "body_ja": "もうそいつのマウスパッドだな。"
+      },
+      {
+        "id": "19tgu703ydzib",
+        "parent_id": null,
+        "author": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Stop fucking Yoda bent over your personal computer",
+        "depth": 0,
+        "body_ja": "パソコンの前でヨーダの真似して腰曲げて変なことすんのやめろ"
+      },
+      {
+        "id": "19tgwl44qvqpv",
+        "parent_id": null,
+        "author": "海外ユーザー14",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "Freeze it. Slice it into small pieces. Mix eggs, flour,n milk and the mousepad powder. Make 10 pancakes outta ts and immediately 1) either feed it to da dog  \nOr 2) burn it asap",
+        "depth": 0,
+        "body_ja": "冷凍しろ。細かくスライスしろ。卵、小麦粉、牛乳、それとマウスパッドの粉を混ぜろ。それでパンケーキを10枚焼いて、すぐに1)犬に食わせるか、それとも 2)速攻で焼き捨てろ"
+      },
+      {
+        "id": "19th2b91uij2b",
+        "parent_id": null,
+        "author": "海外ユーザー15",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Leave him be",
+        "depth": 0,
+        "body_ja": "そっとしておいてやれ"
+      },
+      {
+        "id": "19thgp8otgd1d",
+        "parent_id": null,
+        "author": "海外ユーザー16",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Ask politely",
+        "depth": 0,
+        "body_ja": "丁寧に頼んでみろ"
+      },
+      {
+        "id": "19thkibkflvr4",
+        "parent_id": null,
+        "author": "海外ユーザー17",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "https://i.redd.it/ddwn22t3415i1.jpeg",
+        "depth": 0,
+        "body_ja": "https://i.redd.it/ddwn22t3415i1.jpeg"
+      },
+      {
+        "id": "19thmlyhkxy4h",
+        "parent_id": null,
+        "author": "海外ユーザー18",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "https://youtu.be/TbuSrZpl83Q?is=jlbPpO3c7fYSUrfm here’s the original for the uneducated",
+        "depth": 0,
+        "body_ja": "https://youtu.be/TbuSrZpl83Q?is=jlbPpO3c7fYSUrfm 無知なやつのために元ネタを貼っとくわ"
+      },
+      {
+        "id": "19thonjp754w0",
+        "parent_id": null,
+        "author": "海外ユーザー19",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "How'd you do that lmao, chalk?",
+        "depth": 0,
+        "body_ja": "どうやったらそんなことになんだよw チョークか？"
+      },
+      {
+        "id": "19thq243ry7sy",
+        "parent_id": null,
+        "author": "海外ユーザー20",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Clean, You must!",
+        "depth": 0,
+        "body_ja": "掃除を、するのだ！"
+      },
+      {
+        "id": "19thqgpa7ey2o",
+        "parent_id": null,
+        "author": "海外ユーザー21",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Think you need a priest",
+        "depth": 0,
+        "body_ja": "神父が必要だと思う"
+      }
+    ],
+    "title_ja": "マウスパッドについた謎の汚れやシミをどう落とすべきか海外で話題に",
+    "hook_ja": "マウスパッドに発生した奇妙な汚れやシミに対する海外ユーザーたちのユニークな対処法が話題となっている。ジョーク交じりのコメントが飛び交いつつも、基本的には洗浄することが推奨されている。",
+    "op_post_ja": "",
+    "consensus_points": [
+      "神父や悪魔祓いを呼ぶといった冗談交じりのジョークコメントが多数寄せられた",
+      "実用的なアドバイスとしては、シンプルにマウスパッドを洗浄するのが一番だとされている",
+      "見た目が面白いのであえてそのままにしておくという意見もあった"
+    ],
+    "detailed_analysis_ja": "【1. マウスパッドの汚れに対する海外コミュニティの反応】\n海外のコミュニティサイトでは、機材のメンテナンスや汚れに関するトラブルが度々ネタにされる。今回のスレッドでも、マウスパッドに付着した謎の汚れや模様に対して、神父を呼ぶ、悪魔祓いをする、あるいは焼き払うといったユーモア溢れるジョークコメントが多数投稿されている。\n\n【2. 実用的なメンテナンスの重要性】\nジョークが飛び交う一方で、実用的なアドバイスとして「まずは洗うべきだ」という意見もきちんと存在している。マウスパッドの表面に付着した汚れや皮脂、粉状の物質などは、センサーの読み取りエラーや滑りの悪化を引き起こす原因となるため、定期的な洗浄やメンテナンスが基本となる。\n\n【3. 機材愛とユーモア】\nゲーミングデバイスのコンディションを保つことはエイムの安定性にも直結するが、時にはこうしたユニークな汚れやアクシデントをコミュニティで笑い飛ばす文化が海外フォーラムには根付いている。",
+    "devices": [],
+    "x_main_post": "マウスパッドについた謎の汚れやシミに対する海外ユーザーたちのユニークな対処法が話題に！基本は洗浄がおすすめ。",
+    "x_reply_post": "スレッド全文＆登場デバイス一覧はこちら\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "マウスパッドに変な汚れがついた時はどうすればいいのだ？",
+        "caption": "マウスパッドの汚れ"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "海外では神父を呼べってジョークが飛び交ってるよ！",
+        "caption": "海外の反応は？"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "お祓いが必要なレベルの汚れなのだ？",
+        "caption": "お祓いレベル？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "でも基本はしっかり洗うのが一番おすすめなんだよね",
+        "caption": "基本は洗浄！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "センサーの動作不良を防ぐためにも定期的な手入れが大事だよ！",
+        "caption": "定期的な手入れ"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "なるほど、まずは綺麗に洗うのが大切なんだな！",
+        "caption": "しっかり洗おう"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ素材を痛めないように優しく洗うのには気をつけてね！",
+        "caption": "洗い方に注意"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19tg83ikagwlc",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 45,
+        "text": "神父を呼べ"
+      },
+      {
+        "id": "19tg87ymfhpmr",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 21,
+        "text": "今すぐ焼き払え"
+      },
+      {
+        "id": "19tg88jqol69t",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "軌道上から核攻撃しろ"
+      },
+      {
+        "id": "19tg8s0kcrls5",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 51,
+        "text": "悪魔祓いを呼ぼう。\n\n冗談はさておき、ただ洗えばいい。\n\n見た目がクールだから俺なら洗わないかもしれないけどな。"
+      },
+      {
+        "id": "19tg9ibc71151",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 7,
+        "text": "https://i.redd.it/mh8sbbz3wv4i1.jpeg"
+      },
+      {
+        "id": "19tg9wjh1txc1",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 6,
+        "text": "マジで終わってる、永遠に呪われる前に捨てちまえ"
+      },
+      {
+        "id": "19tga0w6k998g",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "Pulsar D4v41(main) I also have most Artisans with all bases.",
+        "is_op": false,
+        "score": 16,
+        "text": "![gif](giphy|6OEeB9rxvDyzC)"
+      },
+      {
+        "id": "19tgaj437f0g3",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "マウスだって気づかなくて、プールのフロートかと思ったわ。水の中に顔があって、下のほうにしがみついて必死に命乞いしてる人がいるのかと。"
+      },
+      {
+        "id": "19tgaruwhh4p0",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "上からクリアコートスプレーを吹き付けろ"
+      },
+      {
+        "id": "19tgasey3n4si",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "それには笑わせてもらった。ナイス。"
+      },
+      {
+        "id": "19tgfbrzy6p6r",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "text": "それオークの王様自身からの祝福だぞ。洗うなよ、さもないとお前がオークになれなくなるぞ。"
+      },
+      {
+        "id": "19tgo0l6vslj5",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "もうそいつのマウスパッドだな。"
+      },
+      {
+        "id": "19tgu703ydzib",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "パソコンの前でヨーダの真似して腰曲げて変なことすんのやめろ"
+      },
+      {
+        "id": "19tgwl44qvqpv",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー14",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "冷凍しろ。細かくスライスしろ。卵、小麦粉、牛乳、それとマウスパッドの粉を混ぜろ。それでパンケーキを10枚焼いて、すぐに1)犬に食わせるか、それとも 2)速攻で焼き捨てろ"
+      },
+      {
+        "id": "19th2b91uij2b",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー15",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "そっとしておいてやれ"
+      },
+      {
+        "id": "19thgp8otgd1d",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー16",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "丁寧に頼んでみろ"
+      },
+      {
+        "id": "19thkibkflvr4",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー17",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "https://i.redd.it/ddwn22t3415i1.jpeg"
+      },
+      {
+        "id": "19thmlyhkxy4h",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー18",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "https://youtu.be/TbuSrZpl83Q?is=jlbPpO3c7fYSUrfm 無知なやつのために元ネタを貼っとくわ"
+      },
+      {
+        "id": "19thonjp754w0",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー19",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "どうやったらそんなことになんだよw チョークか？"
+      },
+      {
+        "id": "19thq243ry7sy",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー20",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "掃除を、するのだ！"
+      },
+      {
+        "id": "19thqgpa7ey2o",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー21",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "神父が必要だと思う"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1y9ub7f.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E3%83%9E%E3%82%A6%E3%82%B9%E3%83%91%E3%83%83%E3%83%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%9F%E8%AC%8E%E3%81%AE%E6%B1%9A%E3%82%8C%E3%82%84%E3%82%B7%E3%83%9F%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E6%B5%B7%E5%A4%96%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%81%9F%E3%81%A1%E3%81%AE%E3%83%A6%E3%83%8B%E3%83%BC%E3%82%AF%E3%81%AA%E5%AF%BE%E5%87%A6%E6%B3%95%E3%81%8C%E8%A9%B1%E9%A1%8C%E3%81%AB%EF%BC%81%E5%9F%BA%E6%9C%AC%E3%81%AF%E6%B4%97%E6%B5%84%E3%81%8C%E3%81%8A%E3%81%99%E3%81%99%E3%82%81%E3%80%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1y9ub7f.html",
+    "created_at": "2026-12-02T06:22:36.763875+00:00"
   }
 ]
