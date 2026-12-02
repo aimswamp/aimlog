@@ -36,6 +36,7 @@ https://aimswamp.github.io/aimlog/devices/atk-f1-ultimate.html
 https://aimswamp.github.io/aimlog/devices/skypad-3-0.html
 https://aimswamp.github.io/aimlog/devices/razer-atlas.html
 https://aimswamp.github.io/aimlog/devices/pulsar-superglide-glass-mousepad.html
+https://aimswamp.github.io/aimlog/devices/lamzu-thorn.html
 https://aimswamp.github.io/aimlog/devices/keychron-m6.html
 https://aimswamp.github.io/aimlog/devices/elite5-noctis.html
 https://aimswamp.github.io/aimlog/devices/artisan-hayate-otsu.html
@@ -54,7 +55,6 @@ https://aimswamp.github.io/aimlog/devices/artisan-hayate-otsu-soft.html
 https://aimswamp.github.io/aimlog/devices/x-raypad-obsidian-air-skates.html
 https://aimswamp.github.io/aimlog/devices/x-raypad-aqua-control-ii.html
 https://aimswamp.github.io/aimlog/devices/logicool-g502-x-lightspeed.html
-https://aimswamp.github.io/aimlog/devices/lamzu-thorn.html
 https://aimswamp.github.io/aimlog/devices/hitscan-hyperlight.html
 https://aimswamp.github.io/aimlog/devices/g-wolves-htx-mini-asym.html
 https://aimswamp.github.io/aimlog/devices/endgame-gear-op1-8k-v2.html
@@ -67,6 +67,11 @@ https://aimswamp.github.io/aimlog/devices/razer-basilisk-v3-pro.html
 https://aimswamp.github.io/aimlog/devices/zowie-u2.html
 https://aimswamp.github.io/aimlog/devices/razer-deathadder-essential.html
 https://aimswamp.github.io/aimlog/devices/endgame-gear-xm2-8k.html
+https://aimswamp.github.io/aimlog/articles/1y9ub7f.html
+https://aimswamp.github.io/aimlog/articles/1y9v1tt.html
+https://aimswamp.github.io/aimlog/articles/1y9v6tm.html
+https://aimswamp.github.io/aimlog/articles/1y9l9dh.html
+https://aimswamp.github.io/aimlog/articles/1y9lmtm.html
 https://aimswamp.github.io/aimlog/articles/1y9wmwu.html
 https://aimswamp.github.io/aimlog/articles/1y9203o.html
 https://aimswamp.github.io/aimlog/articles/1y8zee1.html
