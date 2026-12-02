@@ -145,6 +145,12 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://aimswamp.github.io/aimlog/devices/atk-f1-ultimate.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://aimswamp.github.io/aimlog/devices/x-raypad-obsidian-skates.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -201,12 +207,6 @@
   <url>
     <loc>https://aimswamp.github.io/aimlog/devices/razer-deathadder-v3.html</loc>
     <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://aimswamp.github.io/aimlog/devices/atk-f1-ultimate.html</loc>
-    <lastmod>2026-11-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>

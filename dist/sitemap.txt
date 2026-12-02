@@ -22,6 +22,7 @@ https://aimswamp.github.io/aimlog/devices/logicool-g305.html
 https://aimswamp.github.io/aimlog/devices/steelseries-qck.html
 https://aimswamp.github.io/aimlog/devices/artisan-hien.html
 https://aimswamp.github.io/aimlog/devices/logicool-g502.html
+https://aimswamp.github.io/aimlog/devices/atk-f1-ultimate.html
 https://aimswamp.github.io/aimlog/devices/x-raypad-obsidian-skates.html
 https://aimswamp.github.io/aimlog/devices/vxe-r1-pro.html
 https://aimswamp.github.io/aimlog/devices/wlmouse-beast-x.html
@@ -32,7 +33,6 @@ https://aimswamp.github.io/aimlog/devices/vxe-r1-se.html
 https://aimswamp.github.io/aimlog/devices/razer-gigantus-v2.html
 https://aimswamp.github.io/aimlog/devices/razer-deathadder-v3-hyperspeed.html
 https://aimswamp.github.io/aimlog/devices/razer-deathadder-v3.html
-https://aimswamp.github.io/aimlog/devices/atk-f1-ultimate.html
 https://aimswamp.github.io/aimlog/devices/skypad-3-0.html
 https://aimswamp.github.io/aimlog/devices/razer-atlas.html
 https://aimswamp.github.io/aimlog/devices/pulsar-superglide-glass-mousepad.html
