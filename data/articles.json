@@ -133090,7 +133090,7 @@
         "score": 9,
         "body_en": "wish it didnt have the tyloo text on the hump otherwise would be super clean",
         "depth": 0,
-        "body_ja": "ハンプ（背面）のTYLOOの文字がなければなあ。それさえなければ超クリーンなデザインなのに。"
+        "body_ja": "背面のコブにTYLOOのテキストさえなければ、めちゃくちゃクリーンだったのに惜しいな。"
       },
       {
         "id": "19tkopgxfvhk3",
@@ -133101,7 +133101,7 @@
         "score": 3,
         "body_en": "Agreed",
         "depth": 1,
-        "body_ja": "同感だ。"
+        "body_ja": "同感。"
       },
       {
         "id": "19tkq2t4rd6ld",
@@ -133112,7 +133112,7 @@
         "score": 2,
         "body_en": "or even just a more muted colour of the font would be better like the gold of the Lamzu branding on the side.",
         "depth": 1,
-        "body_ja": "あるいは、サイドのLamzuのブランドロゴのゴールドみたいに、もっと落ち着いたフォントの色だったらマシだったのにね。"
+        "body_ja": "あるいは、サイドにあるLamzuロゴのゴールドみたいに、もっと落ち着いたフォントカラーにするだけでもずっと良かったはず。"
       },
       {
         "id": "19tkw8mficjvo",
@@ -133123,7 +133123,7 @@
         "score": 1,
         "body_en": "Could've put it right next to the Lamzu logo fr",
         "depth": 1,
-        "body_ja": "マジでLamzuロゴのすぐ隣に配置すればよかったのに。"
+        "body_ja": "マジでLamzuロゴの真隣に配置すればよかったのにね。"
       },
       {
         "id": "19tkwat56nt7n",
@@ -133134,7 +133134,7 @@
         "score": 2,
         "body_en": "yes, or just make it blend in better, i mean the text just pops out like a sore thumb like someone did it in 2 seconds in photoshop",
         "depth": 2,
-        "body_ja": "そう、あるいはもっと馴染むようにするとかさ。あの文字だけ、誰かがPhotoshopで2秒で作ったみたいに悪目立ちしてるんだよね。"
+        "body_ja": "そう、あるいはもっと自然に馴染ませるかだよね。あのテキスト、誰かがPhotoshopで2秒で作って貼り付けたみたいに悪目立ちしすぎてる。"
       },
       {
         "id": "19tkn56tykl2b",
@@ -133145,7 +133145,7 @@
         "score": 2,
         "body_en": "Cool, but do the pros even use gaming mice branded after them??",
         "depth": 0,
-        "body_ja": "かっこいいけど、プロって自分たちの名前がついたゲーミングマウスを実際に使ってるもんなの？？"
+        "body_ja": "かっこいいけど、プロって自分のチームロゴ入りのゲーミングマウスを実際に使うものなの？"
       },
       {
         "id": "19tkq4bxafmhs",
@@ -133156,7 +133156,7 @@
         "score": 1,
         "body_en": "makes sense if thats the model they were already using or if its a mouse built to their own specs like the pulsar pro series mice.",
         "depth": 1,
-        "body_ja": "元々使っていたモデルをベースにしている場合や、PulsarのProシリーズみたいに自分たちのスペックに合わせて作られたマウスなら理にかなってるよ。"
+        "body_ja": "元々そのモデルを使っていたなら普通に使うだろうし、Pulsarのプロシリーズみたいに本人たちの好みのスペックで作られたマウスなら十分あり得るよ。"
       },
       {
         "id": "19tl0lp6hb34w",
@@ -133167,7 +133167,7 @@
         "score": 1,
         "body_en": "A good sized mouse!!",
         "depth": 0,
-        "body_ja": "ちょうどいいサイズのマウスだね！！"
+        "body_ja": "ちょうどいいナイスなサイズ感のマウスだ！！"
       },
       {
         "id": "19tl28w2m0690",
@@ -133178,55 +133178,77 @@
         "score": 1,
         "body_en": "When does it release? can't find it on their website",
         "depth": 0,
-        "body_ja": "これいつ発売なの？公式サイトで見つからないんだけど。"
+        "body_ja": "いつ発売？公式サイト見ても載ってないんだけど。"
       },
       {
-        "id": "19tljycsy2cgz",
-        "parent_id": null,
+        "id": "19tmxclnher34",
+        "parent_id": "19tl28w2m0690",
         "author": "海外ユーザー8",
         "flair": "",
         "is_op": false,
         "score": 1,
-        "body_en": "There's been like 15 mayas",
-        "depth": 0,
-        "body_ja": "Mayaシリーズってもう15種類くらい出てるよね。"
+        "body_en": "Releases on the 7th in China. I don't think it's officially announced globally yet.",
+        "depth": 1,
+        "body_ja": "中国では7日にリリースされるよ。グローバルではまだ公式アナウンスされてないと思う。"
       },
       {
-        "id": "19tlkbyr4c0it",
+        "id": "19tmyy1w6aeg0",
+        "parent_id": "19tmxclnher34",
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Thanks buddy, as a TYLOO fan I might get this, getting tired of my gpx superlight 2",
+        "depth": 2,
+        "body_ja": "教えてくれてありがとう。TYLOOファンだしLogicool G PRO X SUPERLIGHT 2にも飽きてきたから、これ買ってみるかも。"
+      },
+      {
+        "id": "19tljycsy2cgz",
         "parent_id": null,
         "author": "海外ユーザー9",
         "flair": "",
         "is_op": false,
         "score": 1,
+        "body_en": "There's been like 15 mayas",
+        "depth": 0,
+        "body_ja": "Mayaの種類、もう15個くらい出てる気がする。"
+      },
+      {
+        "id": "19tlkbyr4c0it",
+        "parent_id": null,
+        "author": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
         "body_en": "The TYLOO logo looks so cheap, like something you'd find on a knockoff T-shirt.",
         "depth": 0,
-        "body_ja": "TYLOOのロゴがめちゃくちゃ安っぽい。パチモンのTシャツにプリントされてるやつみたいだ。"
+        "body_ja": "TYLOOのロゴが安っぽすぎる。ブートレグのTシャツにプリントされてそうな見た目だわ。"
       }
     ],
     "title_ja": "Lamzu Maya X TYLOOコラボモデル発表への反応：ロゴデザインの評価とラインナップ増加への声",
     "hook_ja": "Lamzuと中国の有名プロチームTYLOOがコラボした「Maya X」のリリースに対し、コミュニティからデザインやフォント配置に関する様々なフィードバックが集まっています。本体形状やサイズ感は高評価を得ているものの、バックシェル上の大きなチームロゴについては賛否が分かれています。",
     "op_post_ja": "",
     "consensus_points": [
-      "マウスの背面（ハンプ）にあるTYLOOのテキストロゴが浮いており、安っぽく見えるという意見が多数",
-      "サイドのLamzuロゴのように控えめな色合いにするか、ロゴの横に配置すればもっとクリーンなデザインになったはず",
-      "プロコラボモデルは選手自身が普段使っている形状や専用スペック（Pulsar Proシリーズなど）であれば実際に使われる意味がある"
+      "「Maya X」のサイズ感自体は手の大きいユーザーやつかみ持ちユーザーから高く評価されている。",
+      "背面の「TYLOO」ロゴのフォントや配置が目立ちすぎて安っぽく見え、クリーンさに欠けるという不満が多い。",
+      "中国先行リリース（7日）とされており、グローバル展開のアナウンスが待たれている。"
     ],
-    "detailed_analysis_ja": "【1. コラボデザインの配置と配色の難しさ】\n今回のスレッドで最も多くの共感を集めたのは、マウス背面（ハンプ）に配置された「TYLOO」の文字に対する不満です。「これがなければ最高にクリーンだったのに」「安っぽい偽物Tシャツのロゴみたい」「Photoshopで2秒で作ったように浮いている」と厳しい評価が並びました。一方で、サイドにあるLamzuのゴールドのロゴのように控えめな色にしたり、Lamzuロゴのすぐ隣に配置したりすれば自然に馴染んだはずだという具体的な改善案も挙げられています。\n\n【2. プロコラボモデルを選手本人は使うのか？】\n「プロチームや選手の名を冠したゲーミングマウスを、当の本人たちは本当に使うのか？」という疑問に対し、スレッド内では「元々その選手が愛用しているモデルをベースにしている場合や、PulsarのProシリーズのように選手自身の希望スペックで設計されているなら理にかなっている」との見解が示されました。単なるカラーリング変更ではなく、実用面での裏付けがあるかどうかが重視されています。\n\n【3. Maya Xのサイズ感とバリエーションの多さ】\n「ちょうどいいサイズのマウスだ！」とMaya Xの形状やサイズ感を純粋に評価する声がある一方で、「Mayaシリーズってもう15種類くらい出てない？」と、立て続けにリリースされるコラボモデルや派生バージョンの多さに少々食傷気味なユーザーの反応も見られました。また、公式サイトにまだ掲載されていないことから、具体的な発売日を気にするコメントも寄せられています。",
+    "detailed_analysis_ja": "【1. Lamzu Maya Xのサイズ展開と背景】\nLamzuの「Maya」シリーズは、左右対称型で癖のないフラットなサイドプロファイルが特徴のワイヤレスゲーミングマウスです。初代Mayaは比較的小型（約119mm）で、つまみ持ちやつかみ持ちのユーザーに絶賛されましたが、手の大きいプレイヤーやかぶせ気味に持ちたい層からは大型版の要望が強く寄せられていました。これに応える形で投入されたのが大型版の「Maya X」です。全長約124mmとLogicool G PRO X SUPERLIGHT 2などに近い標準〜やや大きめのサイズ感となっており、幅広いグリップスタイルに対応します。\n\n【2. 名門esportsチーム「TYLOO」とのコラボレーション】\nTYLOOは中国のカウンターストライク（CS）シーンを長年牽引してきたアジア屈指の強豪チームです。中国ブランドであるLamzuがTYLOOとのコラボエディションを出すこと自体は自然な流れであり、中国国内では7日に先行発売されるスケジュールとなっています。Logicool G PRO X SUPERLIGHT 2に飽きて新しい選択肢を探しているCS系プレイヤーやTYLOOファンから注目を集めています。\n\n【3. コミュニティのデザインに対する賛否】\nr/MouseReviewでの反応の大半は、マウス背面のハンプ部分に堂々と配置された「TYLOO」のロゴテキストに対するものでした。「ロゴがなければ非常にクリーンだった」「Photoshopで2秒で作ったような目立ち方」「ブートレグ（偽物）のTシャツみたいで安っぽい」といった辛口な意見が目立ちます。サイドにあるLamzuロゴのような控えめなゴールドカラーに抑えるか、配置を工夫してマウスのベースカラーに馴染ませてほしかったという声が共通の改善要望として挙げられています。",
     "devices": [
       {
         "name": "Lamzu Maya X",
         "category": "mouse",
         "sentiment": "neutral",
-        "comment_ja": "ちょうどいいサイズ感であると評価される一方、TYLOOコラボモデルの背面ロゴが浮いて安っぽい点や、バリエーションの多さについては厳しい声も上がっている。"
+        "comment_ja": "手頃で使いやすい大型サイズとして形状自体は評価されているものの、TYLOOコラボ仕様の背面ロゴの配置やフォントに関しては安っぽいと批判的な意見が多く見られる。"
       },
       {
-        "name": "Pulsar Proシリーズ",
+        "name": "Logicool G PRO X SUPERLIGHT 2",
         "category": "mouse",
-        "sentiment": "positive",
-        "comment_ja": "プロ選手自身のスペックに合わせて設計されるコラボモデルの好例として挙げられている。"
+        "sentiment": "neutral",
+        "comment_ja": "定番マウスとして使われてきたが、長期間の使用で飽きてきたユーザーからLamzu Maya Xへの乗り換え候補として挙げられている。"
       }
     ],
-    "x_main_post": "Lamzu×TYLOOコラボのMaya X V2が話題に！サイズ感は好評なものの、背面に入ったTYLOOのロゴが「安っぽい」「浮いている」と海外勢から酷評が集中しています。コラボモデルをプロは使うのかという議論も。",
+    "x_main_post": "Lamzu×TYLOOのコラボモデル「Maya X V2」が海外で話題に！大型化されたシェルのサイズ感は好評なものの、背面にドカンと入ったチームロゴには「安っぽく見える」「サイドに馴染ませてほしかった」と賛否両論です。",
     "x_reply_post": "スレッド全文＆登場デバイス一覧はこちら\n{{ARTICLE_URL}}",
     "short_script": [
       {
@@ -133279,7 +133301,7 @@
         "flair": "gearz.gg/xz",
         "is_op": false,
         "score": 9,
-        "text": "ハンプ（背面）のTYLOOの文字がなければなあ。それさえなければ超クリーンなデザインなのに。"
+        "text": "背面のコブにTYLOOのテキストさえなければ、めちゃくちゃクリーンだったのに惜しいな。"
       },
       {
         "id": "19tkopgxfvhk3",
@@ -133289,7 +133311,7 @@
         "flair": "VAXEE SAVED MY LIFE",
         "is_op": false,
         "score": 3,
-        "text": "同感だ。"
+        "text": "同感。"
       },
       {
         "id": "19tkq2t4rd6ld",
@@ -133299,7 +133321,7 @@
         "flair": "",
         "is_op": false,
         "score": 2,
-        "text": "あるいは、サイドのLamzuのブランドロゴのゴールドみたいに、もっと落ち着いたフォントの色だったらマシだったのにね。"
+        "text": "あるいは、サイドにあるLamzuロゴのゴールドみたいに、もっと落ち着いたフォントカラーにするだけでもずっと良かったはず。"
       },
       {
         "id": "19tkw8mficjvo",
@@ -133309,7 +133331,7 @@
         "flair": "21x11 Vancer Gretxa, Aeperion Chrysolite",
         "is_op": false,
         "score": 1,
-        "text": "マジでLamzuロゴのすぐ隣に配置すればよかったのに。"
+        "text": "マジでLamzuロゴの真隣に配置すればよかったのにね。"
       },
       {
         "id": "19tkwat56nt7n",
@@ -133319,7 +133341,7 @@
         "flair": "gearz.gg/xz",
         "is_op": false,
         "score": 2,
-        "text": "そう、あるいはもっと馴染むようにするとかさ。あの文字だけ、誰かがPhotoshopで2秒で作ったみたいに悪目立ちしてるんだよね。"
+        "text": "そう、あるいはもっと自然に馴染ませるかだよね。あのテキスト、誰かがPhotoshopで2秒で作って貼り付けたみたいに悪目立ちしすぎてる。"
       },
       {
         "id": "19tkn56tykl2b",
@@ -133329,7 +133351,7 @@
         "flair": "Pulsar X2 CL Medium | EGG OP1 8K | Kysona Mercury",
         "is_op": false,
         "score": 2,
-        "text": "かっこいいけど、プロって自分たちの名前がついたゲーミングマウスを実際に使ってるもんなの？？"
+        "text": "かっこいいけど、プロって自分のチームロゴ入りのゲーミングマウスを実際に使うものなの？"
       },
       {
         "id": "19tkq4bxafmhs",
@@ -133339,7 +133361,7 @@
         "flair": "",
         "is_op": false,
         "score": 1,
-        "text": "元々使っていたモデルをベースにしている場合や、PulsarのProシリーズみたいに自分たちのスペックに合わせて作られたマウスなら理にかなってるよ。"
+        "text": "元々そのモデルを使っていたなら普通に使うだろうし、Pulsarのプロシリーズみたいに本人たちの好みのスペックで作られたマウスなら十分あり得るよ。"
       },
       {
         "id": "19tl0lp6hb34w",
@@ -133349,7 +133371,7 @@
         "flair": "",
         "is_op": false,
         "score": 1,
-        "text": "ちょうどいいサイズのマウスだね！！"
+        "text": "ちょうどいいナイスなサイズ感のマウスだ！！"
       },
       {
         "id": "19tl28w2m0690",
@@ -133359,33 +133381,53 @@
         "flair": "",
         "is_op": false,
         "score": 1,
-        "text": "これいつ発売なの？公式サイトで見つからないんだけど。"
+        "text": "いつ発売？公式サイト見ても載ってないんだけど。"
       },
       {
-        "id": "19tljycsy2cgz",
-        "parent_id": null,
-        "depth": 0,
+        "id": "19tmxclnher34",
+        "parent_id": "19tl28w2m0690",
+        "depth": 1,
         "speaker": "海外ユーザー8",
         "flair": "",
         "is_op": false,
         "score": 1,
-        "text": "Mayaシリーズってもう15種類くらい出てるよね。"
+        "text": "中国では7日にリリースされるよ。グローバルではまだ公式アナウンスされてないと思う。"
       },
       {
-        "id": "19tlkbyr4c0it",
+        "id": "19tmyy1w6aeg0",
+        "parent_id": "19tmxclnher34",
+        "depth": 2,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "教えてくれてありがとう。TYLOOファンだしLogicool G PRO X SUPERLIGHT 2にも飽きてきたから、これ買ってみるかも。"
+      },
+      {
+        "id": "19tljycsy2cgz",
         "parent_id": null,
         "depth": 0,
         "speaker": "海外ユーザー9",
         "flair": "",
         "is_op": false,
         "score": 1,
-        "text": "TYLOOのロゴがめちゃくちゃ安っぽい。パチモンのTシャツにプリントされてるやつみたいだ。"
+        "text": "Mayaの種類、もう15個くらい出てる気がする。"
+      },
+      {
+        "id": "19tlkbyr4c0it",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "TYLOOのロゴが安っぽすぎる。ブートレグのTシャツにプリントされてそうな見た目だわ。"
       }
     ],
     "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1ybo1ws.html",
-    "x_intent_url": "https://x.com/intent/tweet?text=Lamzu%C3%97TYLOO%E3%82%B3%E3%83%A9%E3%83%9C%E3%81%AEMaya%20X%20V2%E3%81%8C%E8%A9%B1%E9%A1%8C%E3%81%AB%EF%BC%81%E3%82%B5%E3%82%A4%E3%82%BA%E6%84%9F%E3%81%AF%E5%A5%BD%E8%A9%95%E3%81%AA%E3%82%82%E3%81%AE%E3%81%AE%E3%80%81%E8%83%8C%E9%9D%A2%E3%81%AB%E5%85%A5%E3%81%A3%E3%81%9FTYLOO%E3%81%AE%E3%83%AD%E3%82%B4%E3%81%8C%E3%80%8C%E5%AE%89%E3%81%A3%E3%81%BD%E3%81%84%E3%80%8D%E3%80%8C%E6%B5%AE%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B%E3%80%8D%E3%81%A8%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%8B%E3%82%89%E9%85%B7%E8%A9%95%E3%81%8C%E9%9B%86%E4%B8%AD%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%E3%82%B3%E3%83%A9%E3%83%9C%E3%83%A2%E3%83%87%E3%83%AB%E3%82%92%E3%83%97%E3%83%AD%E3%81%AF%E4%BD%BF%E3%81%86%E3%81%AE%E3%81%8B%E3%81%A8%E3%81%84%E3%81%86%E8%AD%B0%E8%AB%96%E3%82%82%E3%80%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1ybo1ws.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=Lamzu%C3%97TYLOO%E3%81%AE%E3%82%B3%E3%83%A9%E3%83%9C%E3%83%A2%E3%83%87%E3%83%AB%E3%80%8CMaya%20X%20V2%E3%80%8D%E3%81%8C%E6%B5%B7%E5%A4%96%E3%81%A7%E8%A9%B1%E9%A1%8C%E3%81%AB%EF%BC%81%E5%A4%A7%E5%9E%8B%E5%8C%96%E3%81%95%E3%82%8C%E3%81%9F%E3%82%B7%E3%82%A7%E3%83%AB%E3%81%AE%E3%82%B5%E3%82%A4%E3%82%BA%E6%84%9F%E3%81%AF%E5%A5%BD%E8%A9%95%E3%81%AA%E3%82%82%E3%81%AE%E3%81%AE%E3%80%81%E8%83%8C%E9%9D%A2%E3%81%AB%E3%83%89%E3%82%AB%E3%83%B3%E3%81%A8%E5%85%A5%E3%81%A3%E3%81%9F%E3%83%81%E3%83%BC%E3%83%A0%E3%83%AD%E3%82%B4%E3%81%AB%E3%81%AF%E3%80%8C%E5%AE%89%E3%81%A3%E3%81%BD%E3%81%8F%E8%A6%8B%E3%81%88%E3%82%8B%E3%80%8D%E3%80%8C%E3%82%B5%E3%82%A4%E3%83%89%E3%81%AB%E9%A6%B4%E6%9F%93%E3%81%BE%E3%81%9B%E3%81%A6%E3%81%BB%E3%81%97%E3%81%8B%E3%81%A3%E3%81%9F%E3%80%8D%E3%81%A8%E8%B3%9B%E5%90%A6%E4%B8%A1%E8%AB%96%E3%81%A7%E3%81%99%E3%80%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1ybo1ws.html",
     "created_at": "2026-12-04T11:09:47.356020+00:00"
   },
   {
@@ -136601,7 +136643,7 @@
         "text": "🤲"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1yc2hmx.html",
     "x_intent_url": "https://x.com/intent/tweet?text=Voltaic%E3%81%A7Jade%E3%81%AB%E5%88%B0%E9%81%94%E3%81%97%E3%81%9F%E3%82%82%E3%81%AE%E3%81%AE%E3%80%81%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA%E5%91%A8%E5%9B%9E%E3%81%A7%E7%B2%BE%E7%A5%9E%E5%B4%A9%E5%A3%8A%E3%81%97%E3%81%9F%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC%E3%81%B8%E7%8C%9B%E8%80%85%E3%81%8B%E3%82%89%E5%8A%A9%E8%A8%80%E3%80%82%E3%83%99%E3%83%B3%E3%83%81%E3%83%9E%E3%83%BC%E3%82%AF%E3%82%92%E7%B7%B4%E7%BF%92%E4%BB%A3%E3%82%8F%E3%82%8A%E3%81%AB%E5%91%A8%E5%9B%9E%E3%81%99%E3%82%8B%E3%81%A8%E3%82%B9%E3%82%B3%E3%82%A2%E6%85%A3%E3%82%8C%E3%81%8C%E8%B5%B7%E3%81%8D%E7%87%83%E3%81%88%E5%B0%BD%E3%81%8D%E3%81%AE%E5%8E%9F%E5%9B%A0%E3%81%AB%E3%80%82%E6%99%AE%E6%AE%B5%E3%81%AFVDIM%E7%AD%89%E3%81%A7%E5%9F%BA%E7%A4%8E%E3%82%92%E9%8D%9B%E3%81%88%E3%80%81%E6%B8%AC%E5%AE%9A%E3%81%AF%E6%9C%881%E5%9B%9E%E3%81%8C%E7%90%86%E6%83%B3%E3%81%A7%E3%81%99%E3%80%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yc2hmx.html",
@@ -136875,7 +136917,7 @@
         "text": "Waizowl Triainaはかなりロープロファイルだよ。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1ycd5e4.html",
     "x_intent_url": "https://x.com/intent/tweet?text=Lamzu%20Maya%E3%82%84XM2w%E3%81%AB%E8%BF%91%E3%81%84%E3%82%B5%E3%82%A4%E3%82%BA%E6%84%9F%E3%81%A7%E3%80%81%E8%83%8C%E3%81%8C%E4%BD%8E%E3%81%8F55g%E4%BB%A5%E4%B8%8B%E3%81%AE%E3%81%A4%E3%81%BE%E3%81%BF%E6%8C%81%E3%81%A1%E5%90%91%E3%81%91%E3%83%9E%E3%82%A6%E3%82%B9%E3%82%92%E6%8E%A2%E3%81%99%E8%AD%B0%E8%AB%96%E3%80%82OP1%208k%E3%82%84WLmouse%20Beast%20X%20Mini%E3%80%81Waizowl%20Triaina%E3%81%AA%E3%81%A9%E3%81%8C%E6%9C%89%E5%8A%9B%E3%81%AA%E5%80%99%E8%A3%9C%E3%81%AB%E6%8C%99%E3%81%8C%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1ycd5e4.html",
@@ -137168,7 +137210,7 @@
         "text": "1. SteelSeriesからは二度と買うな\n\n2."
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1ycakzh.html",
     "x_intent_url": "https://x.com/intent/tweet?text=%E3%83%9E%E3%82%A6%E3%82%B9%E8%B2%B7%E3%81%84%E6%9B%BF%E3%81%88%E3%81%A7%E3%80%8C%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%81%8C%E9%87%8D%E3%81%8F%E3%81%A6%E9%80%A3%E6%89%93%E3%81%97%E3%81%A5%E3%82%89%E3%81%84%E3%80%8D%E3%81%A8%E6%84%9F%E3%81%98%E3%82%8B%E5%8E%9F%E5%9B%A0%E3%81%AF%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%81%AB%E3%81%82%E3%82%8A%E3%80%82Razer%E7%8B%AC%E8%87%AA%E3%81%AE%E5%85%89%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%81%8B%E3%82%89%E3%83%A1%E3%82%AB%E3%83%8B%E3%82%AB%E3%83%AB%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%A7%E9%81%95%E5%92%8C%E6%84%9F%E3%82%92%E8%A6%9A%E3%81%88%E3%82%8B%E4%BA%BA%E3%81%AF%E5%A4%9A%E3%81%8F%E3%80%81%E5%90%8C%E3%81%98%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E7%89%B9%E6%80%A7%E3%82%84%E5%BE%8C%E7%B6%99%E6%A9%9F%EF%BC%88Basilisk%20V3%E7%AD%89%EF%BC%89%E3%82%92%E9%81%B8%E3%81%B6%E3%81%AE%E3%81%8C%E5%A4%B1%E6%95%97%E3%81%97%E3%81%AA%E3%81%84%E3%82%B3%E3%83%84%E3%80%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1ycakzh.html",
@@ -137360,7 +137402,7 @@
         "text": "公式サイトのあのグラフはあてにしないほうがいいよ。ElisaはHanabiより速くないけれど、このHadesがその両方より速いことには同意する。それにこれはHanabiよりも明らかにテクスチャー感が強い。テクスチャーについてさらに言えば、公式の説明文でさえHanabiはファインテクスチャー（微小粒子）で、Hadesは中〜大粒と書かれているから、誰があの比較グラフを作ったのか謎だよ。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1yccymf.html",
     "x_intent_url": "https://x.com/intent/tweet?text=Hachiware%C3%97OLYMPLEX%E3%81%AE%E6%96%B0%E4%BD%9C%E3%82%AC%E3%83%A9%E3%82%B9%E3%83%91%E3%83%83%E3%83%89%E3%80%8C%E5%BD%BC%E5%B2%B8%E8%8A%B1%20Hades%E3%80%8D%E6%B5%B7%E5%A4%96%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%EF%BC%81%E5%BC%B7%E3%81%84%E8%A1%A8%E9%9D%A2%E7%B2%92%E6%84%9F%E3%81%AB%E3%82%88%E3%82%8A%E3%82%A8%E3%82%A2%E3%83%9B%E3%83%83%E3%82%B1%E3%83%BC%E6%84%9F%E3%82%92%E9%98%B2%E3%81%8E%E3%81%A4%E3%81%A4%E3%80%81%E9%9D%99%E3%83%BB%E5%8B%95%E6%91%A9%E6%93%A6%E3%81%AE%E5%B7%AE%E3%81%8C%E5%B0%91%E3%81%AA%E3%81%84%E9%AB%98%E9%80%9F%E6%BB%91%E8%B5%B0%E3%82%92%E5%AE%9F%E7%8F%BE%E3%80%82%E3%81%9F%E3%81%A0%E3%81%97PTFE%E3%82%BD%E3%83%BC%E3%83%AB%E3%82%92%E6%BF%80%E3%81%97%E3%81%8F%E5%89%8A%E3%82%8B%E7%82%B9%E3%81%AB%E3%81%AF%E6%B3%A8%E6%84%8F%E3%81%8C%E5%BF%85%E8%A6%81%E3%81%A7%E3%81%99%E3%80%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yccymf.html",
@@ -137662,10 +137704,1469 @@
         "text": "eBayで「中古の」ARTISANを買うといい。君の予算の範囲内でかなり安く頻繁に出回っているし、手入れも簡単だから、汚れなどで滑りが遅くなる心配もいらないよ。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1yc94kw.html",
     "x_intent_url": "https://x.com/intent/tweet?text=LGG%20Saturn%E3%81%8B%E3%82%89%E3%81%AE%E4%B9%97%E3%82%8A%E6%8F%9B%E3%81%88%E7%9B%B8%E8%AB%87%EF%BC%8140%E3%83%89%E3%83%AB%E4%BB%A5%E4%B8%8B%E3%81%A7%E3%82%B9%E3%83%94%E3%83%BC%E3%83%89%E3%81%A8%E6%AD%A2%E3%82%81%E3%82%92%E4%B8%A1%E7%AB%8B%E3%81%97%E3%81%9F%E3%81%84CS2%E5%8B%A2%E3%81%B8%E3%81%AE%E5%9B%9E%E7%AD%94%E3%81%BE%E3%81%A8%E3%82%81%E3%80%82%E3%83%89%E3%83%83%E3%83%88%E3%82%BD%E3%83%BC%E3%83%AB%E4%BD%BF%E7%94%A8%E6%99%82%E3%81%AFXSoft%E3%81%A0%E3%81%A8%E6%B2%88%E3%81%BF%E8%BE%BC%E3%81%BF%E3%81%8C%E7%94%9F%E3%81%98%E3%82%8B%E3%81%9F%E3%82%81Mid%E7%A1%AC%E5%BA%A6%E3%81%8C%E9%89%84%E5%89%87%E3%80%82ATK%E8%A3%BD%E3%82%84%E4%B8%AD%E5%8F%A4ARTISAN%E3%80%81%E3%82%BD%E3%83%BC%E3%83%AB%E4%BA%A4%E6%8F%9B%E3%82%82%E8%A6%96%E9%87%8E%E3%81%AB%EF%BC%81%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yc94kw.html",
     "created_at": "2026-12-05T03:44:13.780803+00:00"
+  },
+  {
+    "id": "1yco5rd",
+    "subreddit": "FPSAimTrainer",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Need Static Improvement Suggestions!",
+    "selftext_en": "Reached lavender on viscose v2 (1w6ts reload v2) and master on voltaic s5.5 in static. Even though I am getting scores, I feel my flicks as sloppy, out of control and jerking. Its almost like I am somehow blind spamming and getting scores but actually don't feel confident in my flicks. What to do now?\n\nCurrently playing at 40CM/360",
+    "image_urls": [
+      "https://v.redd.it/gned6f4rnj5i1"
+    ],
+    "score": 1,
+    "num_comments": 6,
+    "permalink": "https://www.reddit.com/r/FPSAimTrainer/comments/1yco5rd/need_static_improvement_suggestions/",
+    "comments": [
+      "[+2] Technique is good, just need to have smoother transitions between different steps in the BardOZ method, and increase speed.",
+      "[+1] okay 🫡",
+      "[+1] but any tips or playlist to achieve that?",
+      "[+2] concious practice, play the scenario you want to improve at and focus on that.",
+      "[+-1] Just saying…u feel sloppy and out of control…on 40cm static clicking. No kidding. Thats too fast of a sens. Just give up and use a proper sens of 55cm+ and magically you won’t be out of control anymore",
+      "[+2] Seems like a bit of a crutch/bandaid"
+    ],
+    "comment_tree": [
+      {
+        "id": "19tmfj58yurt0",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Technique is good, just need to have smoother transitions between different steps in the BardOZ method, and increase speed.",
+        "depth": 0,
+        "body_ja": "技術自体は良いので、BardOZメソッドにおける各ステップ間の移行をよりスムーズにして、スピードを上げていくだけで大丈夫です。"
+      },
+      {
+        "id": "19tmjqnvfo85g",
+        "parent_id": "19tmfj58yurt0",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "okay 🫡",
+        "depth": 1,
+        "body_ja": "わかりました🫡"
+      },
+      {
+        "id": "19tmjs3pf2l35",
+        "parent_id": "19tmjqnvfo85g",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "but any tips or playlist to achieve that?",
+        "depth": 2,
+        "body_ja": "でも、それを身につけるためのコツやプレイリストはありますか？"
+      },
+      {
+        "id": "19tmo0a2sdzr5",
+        "parent_id": "19tmjs3pf2l35",
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "concious practice, play the scenario you want to improve at and focus on that.",
+        "depth": 3,
+        "body_ja": "意識的な練習です。上達したいシナリオをプレイして、そこに意識を集中させてください。"
+      },
+      {
+        "id": "19tmkjxo0bn7p",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": -1,
+        "body_en": "Just saying…u feel sloppy and out of control…on 40cm static clicking. No kidding. Thats too fast of a sens. Just give up and use a proper sens of 55cm+ and magically you won’t be out of control anymore",
+        "depth": 0,
+        "body_ja": "言わせてもらうと…40cmのStatic Clickingで雑で制御不能に感じるのは当然。冗談抜きでその感度は速すぎる。諦めて55cm以上のちゃんとした感度を使えば、魔法のようにコントロールを失うことはなくなるよ。"
+      },
+      {
+        "id": "19tn9tz0u1nb5",
+        "parent_id": "19tmkjxo0bn7p",
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Seems like a bit of a crutch/bandaid",
+        "depth": 1,
+        "body_ja": "それはちょっと一時しのぎ（ごまかし）のように思えます。"
+      }
+    ],
+    "title_ja": "Static Clickingで高スコアでもフリックが荒れる悩みへのアドバイス",
+    "hook_ja": "高ランクスコアを出せているのにフリックが雑で制御不能に感じるという悩みに対し、海外コミュニティが上達の要点を提示。BardOZメソッドの各段階のスムーズな接続と意識的な反復練習が推奨されています。",
+    "op_post_ja": "viscose v2（1w6ts reload v2）でlavenderに到達し、Voltaic S5.5のStaticでもMasterになりました。ですが、スコアは出ているものの、自分のフリックが雑でコントロールを失っており、ぎこちなくガクガクしているように感じます。まるで目をつぶって乱射しているだけでスコアが出ているような状態で、実際のフリックに自信が持てません。ここからどうすればいいでしょうか？\n\n現在は40cm/360でプレイしています。",
+    "consensus_points": [
+      "スコアが出ていてもフォームが崩れている場合、BardOZメソッドの各プロセス（初動フリックから微調整）をよりスムーズに繋ぐ意識が重要。",
+      "特定のプレイリストを探すよりも、改善したいシナリオそのもので課題を明確に意識した練習（意識的練習）を行うことが効果的。",
+      "感度を極端なローセンシ（55cm+）に下げる対処法は根本的な技術向上にはならず、単なる一時しのぎ（松葉杖）とみなされる。"
+    ],
+    "detailed_analysis_ja": "本スレッドは、エイム練習コミュニティで高い実績を持つプレイヤーが直面する「スコア先行による技術の粗さ」に対する議論が行われています。\n\n【1. Static ClickingにおけるBardOZメソッドの重要性】\nStatic Clickingの練習理論として広く知られる「BardOZメソッド」は、ターゲットへ素早く視点を移動させる「初動フリック（大まかな接近）」と、ターゲットの中心に精密に合わせる「マイクロアジャスト（微調整）」を明確に切り分けるアプローチです。スレ主は高スコア（Voltaic Master / viscose lavender）に到達しているものの、初動の制御が効かず勢い任せの「乱射」になっている感覚を抱いています。これに対し、技術の土台自体は悪くないため、各ステップの移行をよりスムーズにしつつ速度を上げていくことが推奨されています。\n\n【2. 意識的練習（Conscious Practice）の重要性】\n特定のルーティンやプレイリストに頼るのではなく、「改善したいシナリオで、自分が制御を失っているポイントを意識して練習する」というアドバイスが支持を集めました。ただ回数をこなしてハイスコアを狙う無意識な反復ではなく、フリックがブレない範囲での速度調整や、初動のストッピング精度を意識してプレイすることが、フォームの安定化には不可欠です。\n\n【3. 感度変更と一時しのぎ（Crutch）の議論】\nコメント欄では「40cm/360はStatic Clickingには速すぎるため、55cm以上のローセンシにすべき」という極端な意見も出ましたが、これに対しては「それは根本的なコントロール力の不足を覆い隠すだけの一時しのぎ（crutch/bandaid）に過ぎない」と反論されています。競技エイム練習においては、やや高い感度でもコントロールできる基礎技術を身につけることが重視される傾向にあります。",
+    "devices": [],
+    "x_main_post": "Staticで高スコアでもフリックが荒れる悩みに対し、海外猛者はBardOZメソッドの各段階を滑らかに繋ぐ「意識的練習」を推奨。感度を極端に落とす対処は根本解決にならず一時しのぎと指摘されています。",
+    "x_reply_post": "スレッド全文＆登場デバイス一覧はこちら\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "Staticでスコアは出るのにフリックが荒れちゃうのだ！",
+        "caption": "フリックが荒れる悩み"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "BardOZメソッドの繋ぎ目を滑らかにする意識的練習が大事だよ！",
+        "caption": "意識的練習が重要"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "おすすめのプレイリストとかはあるのだ？",
+        "caption": "おすすめ練習法は？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "特別なリストより、課題のシナリオで制御を意識して回すのが一番なんだよね。",
+        "caption": "課題を意識して反復"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "初動フリックから微調整への移行をスムーズにするのがポイントだよ！",
+        "caption": "移行をスムーズに"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "40cmからもっとローセンシに下げるのはどうなのだ？",
+        "caption": "感度を下げるべき？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "極端に下げるのは一時しのぎになりがちだから、まずは制御力を鍛えよう！",
+        "caption": "感度変更は一時しのぎ"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19tmfj58yurt0",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "技術自体は良いので、BardOZメソッドにおける各ステップ間の移行をよりスムーズにして、スピードを上げていくだけで大丈夫です。"
+      },
+      {
+        "id": "19tmjqnvfo85g",
+        "parent_id": "19tmfj58yurt0",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "わかりました🫡"
+      },
+      {
+        "id": "19tmjs3pf2l35",
+        "parent_id": "19tmjqnvfo85g",
+        "depth": 2,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "でも、それを身につけるためのコツやプレイリストはありますか？"
+      },
+      {
+        "id": "19tmo0a2sdzr5",
+        "parent_id": "19tmjs3pf2l35",
+        "depth": 3,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "意識的な練習です。上達したいシナリオをプレイして、そこに意識を集中させてください。"
+      },
+      {
+        "id": "19tmkjxo0bn7p",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": -1,
+        "text": "言わせてもらうと…40cmのStatic Clickingで雑で制御不能に感じるのは当然。冗談抜きでその感度は速すぎる。諦めて55cm以上のちゃんとした感度を使えば、魔法のようにコントロールを失うことはなくなるよ。"
+      },
+      {
+        "id": "19tn9tz0u1nb5",
+        "parent_id": "19tmkjxo0bn7p",
+        "depth": 1,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "それはちょっと一時しのぎ（ごまかし）のように思えます。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1yco5rd.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=Static%E3%81%A7%E9%AB%98%E3%82%B9%E3%82%B3%E3%82%A2%E3%81%A7%E3%82%82%E3%83%95%E3%83%AA%E3%83%83%E3%82%AF%E3%81%8C%E8%8D%92%E3%82%8C%E3%82%8B%E6%82%A9%E3%81%BF%E3%81%AB%E5%AF%BE%E3%81%97%E3%80%81%E6%B5%B7%E5%A4%96%E7%8C%9B%E8%80%85%E3%81%AFBardOZ%E3%83%A1%E3%82%BD%E3%83%83%E3%83%89%E3%81%AE%E5%90%84%E6%AE%B5%E9%9A%8E%E3%82%92%E6%BB%91%E3%82%89%E3%81%8B%E3%81%AB%E7%B9%8B%E3%81%90%E3%80%8C%E6%84%8F%E8%AD%98%E7%9A%84%E7%B7%B4%E7%BF%92%E3%80%8D%E3%82%92%E6%8E%A8%E5%A5%A8%E3%80%82%E6%84%9F%E5%BA%A6%E3%82%92%E6%A5%B5%E7%AB%AF%E3%81%AB%E8%90%BD%E3%81%A8%E3%81%99%E5%AF%BE%E5%87%A6%E3%81%AF%E6%A0%B9%E6%9C%AC%E8%A7%A3%E6%B1%BA%E3%81%AB%E3%81%AA%E3%82%89%E3%81%9A%E4%B8%80%E6%99%82%E3%81%97%E3%81%AE%E3%81%8E%E3%81%A8%E6%8C%87%E6%91%98%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yco5rd.html",
+    "created_at": "2026-12-05T17:40:22.517256+00:00"
+  },
+  {
+    "id": "1yck763",
+    "subreddit": "FPSAimTrainer",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Can anyone tell me what's wrong with my aim in this vid? And give me tips on it please!",
+    "selftext_en": "don't hold back, I just wanna get good at all cost",
+    "image_urls": [
+      "https://v.redd.it/wy707o0kji5i1"
+    ],
+    "score": 30,
+    "num_comments": 14,
+    "permalink": "https://www.reddit.com/r/FPSAimTrainer/comments/1yck763/can_anyone_tell_me_whats_wrong_with_my_aim_in/",
+    "comments": [
+      "[+24] bro what is this this looks fun asf",
+      "[+6] Left 4 dead 2, hstm map ^^",
+      "[+2] seems very practical you get aim training and movement training I'm definitely gonna try this I didnt even know it existed",
+      "[+1] it offers much more than shown here.\n\nu can fight any regular si in the area shown here and also train leveling separately, also train with any SI\n\nTrain playing as tank with toys, curve rocks\n\ntrain boomer\n\netc.\n\nThere is even funny chamber where u have to jump, cut smoker tounges and level chargers to reach its end",
+      "[+45] Now that’s what popcorn is for… being able to defend yourself in a zombie apocalypse - now it all makes sense",
+      "[+3] Haha I wanted to say that people who constantly beg on this subreddit to buy them kovaaks should just buy l2d, but now I see it is actually more expensive lmao",
+      "[+9] Lowkey good aim\n\nNot enough prediction, they always move in a predictable manner, sometimes you only adjust once they are in the air, you should be predicting the apex of the jump right away.\n\nOtherwise raw aim wise just play kvk there isn’t really anything to say imo. For raw aim there isn’t really ever anything to say besides play some voltaic for 200 hrs and u will improve",
+      "[+6] You often wait for the hunter to hit its apex before shooting. This is the best strategy to guarantee a kill.  However, as this is training and you are not under time pressure I would push to shoot it as quickly as possible. In the game you might not be able to wait for the best shot.",
+      "[+2] Saw ya from L4d2 sub.",
+      "[+1] Additionally to what others have said, get an HE keyboard, and +240hz monitor ( new pc to get along with it ). Could this and the comments bellow push your ceilling quite higher",
+      "[+1] I have the freaky hunter mod, so I never kill the hunter and just let it do its thing until my friends save me lol. Otherwise, solid aim",
+      "[+1] whats your edpi or cm360",
+      "[+1] A lot of things are left open-ended from 'How is my aim, be brutal' .   Are you training to play in a 0ms connection environment? And one where you have no scope visuals?\n\nYou might benefit from thinking of your aim as something having multiple parts because there is your sensitivity, scoped sensitivity, close-range aim & long-range aim, hand position, mousepad size, & probably more. Specificity helps a ton for sure. \n\nIf you're not feeling 'right' in some way, you might benefit from changing sensitivity a bit. Maybe your sensitivity is at a value which causes your 'resets' after melee to be odd. You could be more in sync with your whole arm as a unit compared to only your hand. It all depends on what aspects of aim you are practicing. If you can practice different aspects of your aim without changing anything at all (as in, same weapon, same sensitivity, same everything) you will be getting better. Then if you track your progress by paying attention to whether you've started missing less often, you'll really be getting better.",
+      "[+1] This is the most terrifying aim training routine lmao."
+    ],
+    "comment_tree": [
+      {
+        "id": "19tlxuiwpkkdf",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 24,
+        "body_en": "bro what is this this looks fun asf",
+        "depth": 0,
+        "body_ja": "おいこれ何だよ、めちゃくちゃ面白そうじゃん"
+      },
+      {
+        "id": "19tly1jupo17o",
+        "parent_id": "19tlxuiwpkkdf",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 6,
+        "body_en": "Left 4 dead 2, hstm map ^^",
+        "depth": 1,
+        "body_ja": "Left 4 Dead 2のhstmっていうマップだよ ^^"
+      },
+      {
+        "id": "19tly2yq6pw69",
+        "parent_id": "19tly1jupo17o",
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "seems very practical you get aim training and movement training I'm definitely gonna try this I didnt even know it existed",
+        "depth": 2,
+        "body_ja": "すごく実用的そうだね。エイムとキャラコンの両方を同時に鍛えられるし。こんなマップがあるなんて知らなかったよ、絶対やってみるわ"
+      },
+      {
+        "id": "19tm16k8f328z",
+        "parent_id": "19tly2yq6pw69",
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "it offers much more than shown here.\n\nu can fight any regular si in the area shown here and also train leveling separately, also train with any SI\n\nTrain playing as tank with toys, curve rocks\n\ntrain boomer\n\netc.\n\nThere is even funny chamber where u have to jump, cut smoker tounges and level chargers to reach its end",
+        "depth": 3,
+        "body_ja": "ここに出てない機能も山ほどあるよ。\n\nこのエリアで普通の特殊感染者と戦えるし、レベリング（チャージャーの突進を近接武器で迎撃する即死技）の単体練習もできるし、どの特殊感染者でも練習可能。\n\nおもちゃを使ってタンク戦の練習をしたり、岩をカーブさせて投げる練習をしたり、\n\nブーマーの練習をしたりね。\n\nゴールにたどり着くために、ジャンプしながらスモーカーの舌を切ったり、チャージャーを迎撃したりしなきゃいけない面白い小部屋まであるんだ。"
+      },
+      {
+        "id": "19tlyk6q36f51",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 45,
+        "body_en": "Now that’s what popcorn is for… being able to defend yourself in a zombie apocalypse - now it all makes sense",
+        "depth": 0,
+        "body_ja": "なるほど、Popcornはこのためにあったのか…ゾンビによる世界の終末で身を守るためだったんだな。合点がいったよ"
+      },
+      {
+        "id": "19tlylmygqpsz",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "Haha I wanted to say that people who constantly beg on this subreddit to buy them kovaaks should just buy l2d, but now I see it is actually more expensive lmao",
+        "depth": 0,
+        "body_ja": "あはは、このサブレディットで誰かにKovaaK'sを恵んでくれって物乞いしてる連中はL4D2を買えばいいのにって言おうとしたんだけど、今見たらL4D2のほうが普通に高かったわｗ"
+      },
+      {
+        "id": "19tlyy0zks2sl",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 9,
+        "body_en": "Lowkey good aim\n\nNot enough prediction, they always move in a predictable manner, sometimes you only adjust once they are in the air, you should be predicting the apex of the jump right away.\n\nOtherwise raw aim wise just play kvk there isn’t really anything to say imo. For raw aim there isn’t really ever anything to say besides play some voltaic for 200 hrs and u will improve",
+        "depth": 0,
+        "body_ja": "控えめに言っても普通にエイム上手いよ。\n\n予測が少し足りないかな。敵の動きは常に予測可能なパターンなんだから、空中に浮いてから微調整するんじゃなくて、跳んだ瞬間にジャンプの頂点を直感的に予測すべきだね。\n\nそれ以外の純粋なエイム力に関しては、KovaaK'sをプレイすればいいとしか言えないかな。マウス操作そのものの上達に関しては、Voltaicを200時間ほどやり込めば確実に伸びるよ、としか言えることがないしね。"
+      },
+      {
+        "id": "19tlzp594vt44",
+        "parent_id": null,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 6,
+        "body_en": "You often wait for the hunter to hit its apex before shooting. This is the best strategy to guarantee a kill.  However, as this is training and you are not under time pressure I would push to shoot it as quickly as possible. In the game you might not be able to wait for the best shot.",
+        "depth": 0,
+        "body_ja": "ハンターが頂点に達するのを待ってから撃つことが多いね。確実に仕留めるにはそれがベストな作戦だよ。ただ、今は練習中で時間のプレッシャーもないわけだから、できるだけ素早く撃ち落とすように負荷をかけてみるのをおすすめする。実戦だと、最高の射撃タイミングをのんびり待っていられない場面もあるからね。"
+      },
+      {
+        "id": "19tm2zen4yko3",
+        "parent_id": null,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Saw ya from L4d2 sub.",
+        "depth": 0,
+        "body_ja": "L4D2サブレディットでも見かけたよ。"
+      },
+      {
+        "id": "19tm8bc87dag0",
+        "parent_id": null,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Additionally to what others have said, get an HE keyboard, and +240hz monitor ( new pc to get along with it ). Could this and the comments bellow push your ceilling quite higher",
+        "depth": 0,
+        "body_ja": "他の人が言ってることに加えて、ラピッドトリガー対応の磁気キースイッチ（HE）キーボードと240Hz以上のモニター（それに見合う新しいPCも）を揃えるといいよ。それと下のコメントのアドバイスを合わせれば、君の実力の限界値をもっとずっと引き上げられるはずだ。"
+      },
+      {
+        "id": "19tmp75o2144k",
+        "parent_id": null,
+        "author": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I have the freaky hunter mod, so I never kill the hunter and just let it do its thing until my friends save me lol. Otherwise, solid aim",
+        "depth": 0,
+        "body_ja": "俺は変態ハンターMODを入れてるから、ハンターは絶対に撃ち落とさずにフレンドが助けに来てくれるまでされるがままにしてるよｗ それはさておき、手堅いエイムしてるね。"
+      },
+      {
+        "id": "19tmu9ybmsf1g",
+        "parent_id": null,
+        "author": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "whats your edpi or cm360",
+        "depth": 0,
+        "body_ja": "eDPIかcm/360はいくつでやってるの？"
+      },
+      {
+        "id": "19tn106wo0qas",
+        "parent_id": null,
+        "author": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "A lot of things are left open-ended from 'How is my aim, be brutal' .   Are you training to play in a 0ms connection environment? And one where you have no scope visuals?\n\nYou might benefit from thinking of your aim as something having multiple parts because there is your sensitivity, scoped sensitivity, close-range aim & long-range aim, hand position, mousepad size, & probably more. Specificity helps a ton for sure. \n\nIf you're not feeling 'right' in some way, you might benefit from changing sensitivity a bit. Maybe your sensitivity is at a value which causes your 'resets' after melee to be odd. You could be more in sync with your whole arm as a unit compared to only your hand. It all depends on what aspects of aim you are practicing. If you can practice different aspects of your aim without changing anything at all (as in, same weapon, same sensitivity, same everything) you will be getting better. Then if you track your progress by paying attention to whether you've started missing less often, you'll really be getting better.",
+        "depth": 0,
+        "body_ja": "「俺のエイムどう？ボロクソに言ってくれ」ってだけだと、前提条件が曖昧で何とも言えない部分が多いな。遅延0msの環境でプレイするための練習なのか？ スコープの視界UIがない状態を想定してるのか？\n\nエイムっていうのは複数の要素から成り立っていると考えたほうがいいよ。通常感度、スコープ感度、近距離エイムと遠距離エイム、手のポジション、マウスパッドの広さ、その他にも色々ある。目的を具体化することが何より大切だ。\n\nもし何かしっくりこない感覚があるなら、感度を少し弄ってみるのも手だね。近接攻撃を振った後のリセット動作がやりづらい感度になっているのかもしれない。手先だけで操作するより、腕全体をひとつのユニットとして連動させたほうがフィットする可能性もある。自分がエイムのどの側面を鍛えたいのかによるね。もし前提条件を一切変えずに（同じ武器、同じ感度、同じ設定のまま）多角的にエイムを練習できれば、着実に上達できるよ。そして、外す頻度が減っているかどうかに注目して進捗を追っていけば、本当にエイムが良くなっていくはずだ。"
+      },
+      {
+        "id": "19tn4636k0j6s",
+        "parent_id": null,
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "This is the most terrifying aim training routine lmao.",
+        "depth": 0,
+        "body_ja": "これまで見たエイム練習ルーティンの中で一番恐ろしい絵面だなｗ"
+      }
+    ],
+    "title_ja": "L4D2の特殊感染者撃ち落とし練習は実用的？海外勢が語る予測撃ちとKovaaK'sの有用性",
+    "hook_ja": "Left 4 Dead 2の特訓マップを用いたエイム練習動画に対し、海外コミュニティからアドバイスが集まりました。放物線を描くターゲットに対する予測撃ちの重要性や、KovaaK'sを用いた基礎エイム力強化の意義が議論されています。",
+    "op_post_ja": "遠慮なく率直に言ってください。どんな犠牲を払ってでも上手くなりたいんです",
+    "consensus_points": [
+      "放物線を描いて飛んでくる敵に対しては、空中に出てから微調整するのではなく、跳躍した瞬間に頂点を予測して素早く撃つべきである",
+      "確実に倒すなら頂点を待つのが安全だが、実戦スピードを意識してできる限り最速で撃ち落とす意識を持つとさらに伸びる",
+      "純粋な基礎エイム力を底上げしたいなら、KovaaK'sでVoltaicベンチマークやルーティンをやり込むのが最も確実である"
+    ],
+    "detailed_analysis_ja": "Left 4 Dead 2（L4D2）の練習用カスタムマップ「HSTM（Hunter Skeet Training Map）」で、飛びかかってくる特殊感染者（ハンター）を空中撃ち落とし（Skeet）する動画を巡るディスカッションです。\n\n【1. 放物線軌道とエイムシナリオの類似点】\n空中に飛び跳ねるターゲットを撃ち落とす動作は、KovaaK'sなどのエイムトレーナーにおける「Popcorn」系のClickingシナリオと全く同じ力学を持っています。Popcorn系では、重力に従って放物線を描くターゲットを捉えるため、相手が最高到達点（頂点）に達して一瞬静止する瞬間を狙うのが最も命中率を高める基本セオリーです。コメント欄でも「Popcornはこのゾンビの襲撃から生き残るための練習だったのか」と納得する声が上がっています。\n\n【2. 命中率重視（頂点待ち） vs 実戦即応力（最速エイム）】\n寄せられたアドバイスの中で最も重要とされたのが「撃ち落とすタイミング」です。動画内のプレイヤーは、ハンターが放物線の頂点に達するのを待ってから確実に仕留める傾向がありました。練習環境でミスを防ぐ上では合理的ですが、実戦では複数の敵や時間的猶予がないシチュエーションが多いため、「跳躍した瞬間に軌道を予測（Prediction）し、頂点に達する前の最速タイミングで撃破する」意識を持つことが天井を高めるポイントとして指摘されています。\n\n【3. インゲーム練習とエイムトレーナーの住み分け】\nゲーム内のカスタムマップはキャラクターの移動慣性、武器の拡散、実戦特有のモデル挙動に慣れる上で非常に実用的です。一方で、コメント欄の競技エイマーからは「純粋なマウス操作技術（Raw Aim）そのものを鍛え直すなら、KovaaK'sでVoltaicなどの体系化されたルーティンを数百時間こなすのが最も近道である」という意見が提示されています。また、感度（cm/360）設定の最適化や、腕全体と手首の連動、240Hz以上の高リフレッシュレートモニターや磁気キースイッチ（HE）キーボードといったハードウェア面の整備もエイムの安定に寄与すると言及されています。",
+    "devices": [],
+    "x_main_post": "L4D2の特殊感染者撃ち落としマップが実用的と話題に。放物線を描いて飛ぶ敵には「頂点を待つ」だけでなく「跳躍の瞬間に着地点を予測して最速で撃つ」意識が実戦力を高める鍵。基礎エイム力はKovaaK'sの併用が推奨されています。",
+    "x_reply_post": "スレッド全文＆登場デバイス一覧はこちら\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "飛びかかってくる敵を撃ち落とすエイム練習がすごいのだ！",
+        "caption": "神エイム練習法？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "放物線を描く敵は頂点を待たずに最速で予測撃ちするのがコツだよ！",
+        "caption": "最速の予測撃ちが鍵"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "頂点で止まった瞬間を狙ったほうが確実に当たるのだ！",
+        "caption": "なぜ最速で狙う？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "安全に待つのは基本だけど、実戦だと時間がないからなんだよね！",
+        "caption": "実戦は時間との勝負"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "跳んだ瞬間に軌道を予測して撃てるようになると一気に化けるよ！",
+        "caption": "軌道予測が必須"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "純粋なマウス操作の底上げはどうすればいいのだ？",
+        "caption": "基礎エイムの鍛え方"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "基礎エイム力はKovaaK'sでVoltaicをやり込むのが鉄板だよ！",
+        "caption": "KovaaK'sで底上げ"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19tlxuiwpkkdf",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 24,
+        "text": "おいこれ何だよ、めちゃくちゃ面白そうじゃん"
+      },
+      {
+        "id": "19tly1jupo17o",
+        "parent_id": "19tlxuiwpkkdf",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 6,
+        "text": "Left 4 Dead 2のhstmっていうマップだよ ^^"
+      },
+      {
+        "id": "19tly2yq6pw69",
+        "parent_id": "19tly1jupo17o",
+        "depth": 2,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "すごく実用的そうだね。エイムとキャラコンの両方を同時に鍛えられるし。こんなマップがあるなんて知らなかったよ、絶対やってみるわ"
+      },
+      {
+        "id": "19tm16k8f328z",
+        "parent_id": "19tly2yq6pw69",
+        "depth": 3,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ここに出てない機能も山ほどあるよ。\n\nこのエリアで普通の特殊感染者と戦えるし、レベリング（チャージャーの突進を近接武器で迎撃する即死技）の単体練習もできるし、どの特殊感染者でも練習可能。\n\nおもちゃを使ってタンク戦の練習をしたり、岩をカーブさせて投げる練習をしたり、\n\nブーマーの練習をしたりね。\n\nゴールにたどり着くために、ジャンプしながらスモーカーの舌を切ったり、チャージャーを迎撃したりしなきゃいけない面白い小部屋まであるんだ。"
+      },
+      {
+        "id": "19tlyk6q36f51",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 45,
+        "text": "なるほど、Popcornはこのためにあったのか…ゾンビによる世界の終末で身を守るためだったんだな。合点がいったよ"
+      },
+      {
+        "id": "19tlylmygqpsz",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "あはは、このサブレディットで誰かにKovaaK'sを恵んでくれって物乞いしてる連中はL4D2を買えばいいのにって言おうとしたんだけど、今見たらL4D2のほうが普通に高かったわｗ"
+      },
+      {
+        "id": "19tlyy0zks2sl",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 9,
+        "text": "控えめに言っても普通にエイム上手いよ。\n\n予測が少し足りないかな。敵の動きは常に予測可能なパターンなんだから、空中に浮いてから微調整するんじゃなくて、跳んだ瞬間にジャンプの頂点を直感的に予測すべきだね。\n\nそれ以外の純粋なエイム力に関しては、KovaaK'sをプレイすればいいとしか言えないかな。マウス操作そのものの上達に関しては、Voltaicを200時間ほどやり込めば確実に伸びるよ、としか言えることがないしね。"
+      },
+      {
+        "id": "19tlzp594vt44",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 6,
+        "text": "ハンターが頂点に達するのを待ってから撃つことが多いね。確実に仕留めるにはそれがベストな作戦だよ。ただ、今は練習中で時間のプレッシャーもないわけだから、できるだけ素早く撃ち落とすように負荷をかけてみるのをおすすめする。実戦だと、最高の射撃タイミングをのんびり待っていられない場面もあるからね。"
+      },
+      {
+        "id": "19tm2zen4yko3",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "L4D2サブレディットでも見かけたよ。"
+      },
+      {
+        "id": "19tm8bc87dag0",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "他の人が言ってることに加えて、ラピッドトリガー対応の磁気キースイッチ（HE）キーボードと240Hz以上のモニター（それに見合う新しいPCも）を揃えるといいよ。それと下のコメントのアドバイスを合わせれば、君の実力の限界値をもっとずっと引き上げられるはずだ。"
+      },
+      {
+        "id": "19tmp75o2144k",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "俺は変態ハンターMODを入れてるから、ハンターは絶対に撃ち落とさずにフレンドが助けに来てくれるまでされるがままにしてるよｗ それはさておき、手堅いエイムしてるね。"
+      },
+      {
+        "id": "19tmu9ybmsf1g",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "eDPIかcm/360はいくつでやってるの？"
+      },
+      {
+        "id": "19tn106wo0qas",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "「俺のエイムどう？ボロクソに言ってくれ」ってだけだと、前提条件が曖昧で何とも言えない部分が多いな。遅延0msの環境でプレイするための練習なのか？ スコープの視界UIがない状態を想定してるのか？\n\nエイムっていうのは複数の要素から成り立っていると考えたほうがいいよ。通常感度、スコープ感度、近距離エイムと遠距離エイム、手のポジション、マウスパッドの広さ、その他にも色々ある。目的を具体化することが何より大切だ。\n\nもし何かしっくりこない感覚があるなら、感度を少し弄ってみるのも手だね。近接攻撃を振った後のリセット動作がやりづらい感度になっているのかもしれない。手先だけで操作するより、腕全体をひとつのユニットとして連動させたほうがフィットする可能性もある。自分がエイムのどの側面を鍛えたいのかによるね。もし前提条件を一切変えずに（同じ武器、同じ感度、同じ設定のまま）多角的にエイムを練習できれば、着実に上達できるよ。そして、外す頻度が減っているかどうかに注目して進捗を追っていけば、本当にエイムが良くなっていくはずだ。"
+      },
+      {
+        "id": "19tn4636k0j6s",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "これまで見たエイム練習ルーティンの中で一番恐ろしい絵面だなｗ"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1yck763.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=L4D2%E3%81%AE%E7%89%B9%E6%AE%8A%E6%84%9F%E6%9F%93%E8%80%85%E6%92%83%E3%81%A1%E8%90%BD%E3%81%A8%E3%81%97%E3%83%9E%E3%83%83%E3%83%97%E3%81%8C%E5%AE%9F%E7%94%A8%E7%9A%84%E3%81%A8%E8%A9%B1%E9%A1%8C%E3%81%AB%E3%80%82%E6%94%BE%E7%89%A9%E7%B7%9A%E3%82%92%E6%8F%8F%E3%81%84%E3%81%A6%E9%A3%9B%E3%81%B6%E6%95%B5%E3%81%AB%E3%81%AF%E3%80%8C%E9%A0%82%E7%82%B9%E3%82%92%E5%BE%85%E3%81%A4%E3%80%8D%E3%81%A0%E3%81%91%E3%81%A7%E3%81%AA%E3%81%8F%E3%80%8C%E8%B7%B3%E8%BA%8D%E3%81%AE%E7%9E%AC%E9%96%93%E3%81%AB%E7%9D%80%E5%9C%B0%E7%82%B9%E3%82%92%E4%BA%88%E6%B8%AC%E3%81%97%E3%81%A6%E6%9C%80%E9%80%9F%E3%81%A7%E6%92%83%E3%81%A4%E3%80%8D%E6%84%8F%E8%AD%98%E3%81%8C%E5%AE%9F%E6%88%A6%E5%8A%9B%E3%82%92%E9%AB%98%E3%82%81%E3%82%8B%E9%8D%B5%E3%80%82%E5%9F%BA%E7%A4%8E%E3%82%A8%E3%82%A4%E3%83%A0%E5%8A%9B%E3%81%AFKovaaK%27s%E3%81%AE%E4%BD%B5%E7%94%A8%E3%81%8C%E6%8E%A8%E5%A5%A8%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yck763.html",
+    "created_at": "2026-12-05T17:42:18.003114+00:00"
+  },
+  {
+    "id": "1yct99b",
+    "subreddit": "MouseReview",
+    "op_author": "スレ主",
+    "op_flair": "Maya X V2 | Thorn V2 | Fenrir Pro",
+    "title_en": "My collection since getting into this niche Christmas of last year.",
+    "selftext_en": "In order of preference! I have 19x9 hands. Lamzu quickly became my favorite brand since getting the Thorn V2, just some immaculately comfortable mice, and G-Wolves are the most fun to use. The newest one is the ATK F1 V3 Ultimate+ (Frosted). Haven't put many hours into it but it's a wonderful little guy. The Deathadder V4 Pro is a great mouse, but I just had way too many QC issues that it often just stays in it's box. This particular unit probably has less than 2 hours of use. Not picuted here is the Deathadder V3 (Wired) and the OP1 8K V2. Both are great mice, the OP1 was the first enthusiast mouse I got. I hate the Orochi V2. It hurts my hand literally no matter what grip I use, and the buttons feel... mlegh? But I have to admit it's good for the price I got it for ('twas on sale).\n\nThese mice are arranged on top of an E5 Noctis (the best cloth pad I've ever used). \n\nAnd that's what I wanted to show off! I have no money left.",
+    "image_urls": [
+      "https://i.redd.it/9w5gk7n3qk5i1.jpeg"
+    ],
+    "score": 9,
+    "num_comments": 9,
+    "permalink": "https://www.reddit.com/r/MouseReview/comments/1yct99b/my_collection_since_getting_into_this_niche/",
+    "comments": [
+      "[+0] Belle collection 🎅. J'ai possedé quelques unes de tes souris (OP1, Thorn V2, la petite G-Wolves et la DA4). Dans ta quête, il faut que tu testes les Vaxee. Si t'as des questions, j'aime bien partager l'expérience de ma quête.",
+      "[+2] Merci! J'ai eu une VAXEE NP-01s V3, mais la forme ne me convenait tout simplement pas. Peut-etre que je prendrai une NP-01 Ergo un jour!\n\nMon Francais n'est pas tres bon, desole!",
+      "[+0] Pareil, je n'ai pas apprécié la NP-01 S en version 1. J'ai aussi eu la NP-01 Ergo et la NP-01 S Ergo. Mais en Ergonomique chez Vaxee, la E1 est la reine pour moi (c'est la reine de toutes les Ergo, je regrette de l'avoir vendu). Je joue avec la XE-S. J'ai aussi eu la XE V2, mais la small reste la préférée. 😅 Pour Lamzu, j'adore cette marque ☺️. La atlantis pro mini était géniale, j'en ai eu 2 car j'avais trop regretté d'avoir vendu la première 😂",
+      "[+1] Plan on getting an Atlantis mini. How would u describe the back hump and the clicks?",
+      "[+1] Nice start homie. Get the spreadsheet started now so you don't have to sort when you have 50 😏 (130)",
+      "[+1] How's the performance of the pad what you think about it?",
+      "[+1] its great. super smooth glide that is still controlled",
+      "[+1] What pad is that? If you said sorry theres lots of names in there and i read it twice but its a lot XDD\n\nI need a pad with enough control but a smooth glide for cs and i saw you said it had that .\n\nCurrently on a Tang Dao SR\n\n  \nEdit: Ok im an idiot. You said on top of an e5 Noctis xDDD im tired fam",
+      "[+1] Right at the end of the post body—this is an E5 Noctis."
+    ],
+    "comment_tree": [
+      {
+        "id": "19tmlvsf7rrsw",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "body_en": "Belle collection 🎅. J'ai possedé quelques unes de tes souris (OP1, Thorn V2, la petite G-Wolves et la DA4). Dans ta quête, il faut que tu testes les Vaxee. Si t'as des questions, j'aime bien partager l'expérience de ma quête.",
+        "depth": 0,
+        "body_ja": "素晴らしいコレクションだね🎅。君が持っているマウスのいくつかは僕も使ったことがあるよ（OP1、Thorn V2、小さなG-Wolves、そしてDA4）。その探求の旅を続けるなら、絶対にVAXEEを試してみるべきだよ。何か質問があれば、僕の旅の経験を喜んでシェアするよ。"
+      },
+      {
+        "id": "19tmmiojnrlhg",
+        "parent_id": "19tmlvsf7rrsw",
+        "author": "スレ主",
+        "flair": "Maya X V2 | Thorn V2 | Fenrir Pro",
+        "is_op": true,
+        "score": 2,
+        "body_en": "Merci! J'ai eu une VAXEE NP-01s V3, mais la forme ne me convenait tout simplement pas. Peut-etre que je prendrai une NP-01 Ergo un jour!\n\nMon Francais n'est pas tres bon, desole!",
+        "depth": 1,
+        "body_ja": "ありがとう！VAXEE NP-01S V3を持っていたんだけど、形状がどうしても僕には合わなかったんだ。いつかNP-01 Ergoを試してみるかもしれない！\n\nフランス語があまり上手じゃなくてごめんね！"
+      },
+      {
+        "id": "19tmmrxi9ini9",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "body_en": "Pareil, je n'ai pas apprécié la NP-01 S en version 1. J'ai aussi eu la NP-01 Ergo et la NP-01 S Ergo. Mais en Ergonomique chez Vaxee, la E1 est la reine pour moi (c'est la reine de toutes les Ergo, je regrette de l'avoir vendu). Je joue avec la XE-S. J'ai aussi eu la XE V2, mais la small reste la préférée. 😅 Pour Lamzu, j'adore cette marque ☺️. La atlantis pro mini était géniale, j'en ai eu 2 car j'avais trop regretté d'avoir vendu la première 😂",
+        "depth": 0,
+        "body_ja": "同じだよ、僕もNP-01Sの初期バージョンは合わなかった。NP-01 ErgoとNP-01S Ergoも持っていたよ。でもVAXEEのエルゴノミクスなら、僕にとってはE1が至高（あらゆるエルゴの頂点だし、売ってしまったことを後悔しているくらい）。今はXE-Sでプレイしているよ。XE V2も持っていたけれど、やっぱり小型（small）のほうが好きだな。😅 Lamzuに関しては、僕も大好きなブランドだよ☺️。Atlantis Mini Proは本当に素晴らしくて、初代を手放したのを後悔しすぎて2台買い直したくらいだから😂"
+      },
+      {
+        "id": "19tn3crm8g41w",
+        "parent_id": "19tmmrxi9ini9",
+        "author": "海外ユーザー2",
+        "flair": "Pulsar X2 CL Medium | EGG OP1 8K | Kysona Mercury",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Plan on getting an Atlantis mini. How would u describe the back hump and the clicks?",
+        "depth": 1,
+        "body_ja": "Atlantis Miniを買おうと思っているんだけど、後部のコブ（ハンプ）の盛り上がりとクリック感はどんな感じか教えてくれる？"
+      },
+      {
+        "id": "19tndcmoasfpf",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Nice start homie. Get the spreadsheet started now so you don't have to sort when you have 50 😏 (130)",
+        "depth": 0,
+        "body_ja": "いい滑り出しだね兄弟。50個（いや130個か😏）になったときに整理で困らないよう、今のうちにスプレッドシートを作り始めたほうがいいぞ。"
+      },
+      {
+        "id": "19tnj6sd1tls1",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "Razer Viper Mini V4 Wired 8khz pls",
+        "is_op": false,
+        "score": 1,
+        "body_en": "How's the performance of the pad what you think about it?",
+        "depth": 0,
+        "body_ja": "そのマウスパッドの性能はどう？どんな感じか教えてほしい！"
+      },
+      {
+        "id": "19tnyceat83gj",
+        "parent_id": "19tnj6sd1tls1",
+        "author": "スレ主",
+        "flair": "Maya X V2 | Thorn V2 | Fenrir Pro",
+        "is_op": true,
+        "score": 1,
+        "body_en": "its great. super smooth glide that is still controlled",
+        "depth": 1,
+        "body_ja": "最高だよ。コントロール性能をしっかり保ちながらも、めちゃくちゃ滑らかな滑走感がある。"
+      },
+      {
+        "id": "19to2sei6v1q8",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "What pad is that? If you said sorry theres lots of names in there and i read it twice but its a lot XDD\n\nI need a pad with enough control but a smooth glide for cs and i saw you said it had that .\n\nCurrently on a Tang Dao SR\n\n  \nEdit: Ok im an idiot. You said on top of an e5 Noctis xDDD im tired fam",
+        "depth": 0,
+        "body_ja": "それ何のマウスパッド？もし本文に書いてあったらすみません、製品名がたくさん並んでて2回読んだんだけど目が滑っちゃってXDD\n\nCS用にしっかり止まるコントロール性がありつつ、滑らかな滑走感があるパッドを探していて、君がまさにそう言っていたから気になったんだよね。\n\n今は唐刀 SR（Tang Dao SR）を使ってる。\n\n追記：ああ、僕がバカだった。本文の最後にE5 Noctisの上にあるって書いてあったねxDDD 疲れてるみたいだわ兄弟。"
+      },
+      {
+        "id": "19to2ujs1s4uc",
+        "parent_id": "19to2sei6v1q8",
+        "author": "スレ主",
+        "flair": "Maya X V2 | Thorn V2 | Fenrir Pro",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Right at the end of the post body—this is an E5 Noctis.",
+        "depth": 1,
+        "body_ja": "投稿本文のちょうど一番最後にある通り——これはE5 Noctisだよ。"
+      }
+    ],
+    "title_ja": "マウス沼にハマって約1年の海外勢が厳選した歴代コレクションとお気に入りマウスパッド",
+    "hook_ja": "昨年のクリスマスからマウス沼にハマった海外ユーザーが、手持ちのコレクションとお気に入り順を公開。Lamzuの持ちやすさや各社マウスの使用感、愛用する布マウスパッドについて議論が交わされています。",
+    "op_post_ja": "お気に入り順に並べてみたよ！手のサイズは19×9cm。LamzuはThorn V2を手に入れてからあっという間に一番好きなブランドになった。とにかく非の打ち所がないほど快適なマウスだし、G-Wolvesは使っていて一番楽しい。一番新しいのはATK F1 V3 Ultimate+（Frosted）。まだそんなに使い込んではいないけれど、素晴らしい小型マウスだよ。DeathAdder V4 Pro（※DeathAdder V3 Pro等の誤記と思われる）は良いマウスだけど、あまりにも初期不良（QC問題）が多すぎて箱に入れっぱなしのことが多い。この個体はたぶん2時間も使っていないと思う。写真には写っていないけれど、DeathAdder V3（有線）とOP1 8K V2もあるよ。両方とも素晴らしいマウスで、OP1は僕が初めて買ったマニア向けマウスだった。Orochi V2は大嫌い。どんな持ち方をしても手が痛くなるし、ボタンの押し心地も……なんというか微妙。でもセールで買ったから、その値段を考えれば優秀なのは認めざるを得ない。\n\nこれらのマウスはE5 Noctis（今まで使った中で最高の布パッド）の上に並べてあるよ。\n\n見せびらかしたかったのはこれだけ！もうお金は一銭も残ってないよ。",
+    "consensus_points": [
+      "Lamzu（ThornやAtlantis Miniなど）は快適な形状とクリック感で熱狂的なファンが多い。",
+      "小型エルゴや対称型ではVAXEE（E1、XE-Sなど）も完成度が高く、沼の終着点として強く推奨されている。",
+      "下敷きにされている「E5 Noctis」は、滑らかな滑走感としっかりしたコントロール性能を両立した良質布パッドとして評価されている。"
+    ],
+    "detailed_analysis_ja": "本スレッドは、ゲーミングマウス収集の魅力に取り憑かれた海外ユーザーが、約1年間で集めたコレクションとお気に入りマウスパッドを共有した投稿です。手のサイズ19×9cm（成人男性の標準〜やや大きめ）におけるエルゴノミクスおよび小型マウスの適合性が議論されています。\n\n【1. スレ主の手のサイズとエルゴ形状への評価】\nスレ主の19×9cmという手のサイズにおいて、Lamzu Thornのようなエルゴノミクス形状は非常に高いフィット感（immaculately comfortable）をもたらしています。一方で、同じエルゴノミクス系であるRazerのDeathAdderシリーズについては性能自体は認めつつもビルドクオリティ（QC）への不満から使用頻度が落ちており、エルゴ愛好家であっても個体差やシェルの完成度が重視される実態が浮き彫りになっています。また、卵型小型マウスのRazer Orochi V2は手の形に合わず強い痛みを伴ったと述べており、手の長さに対して小さすぎる・幅が合わないマウスへの警鐘となっています。\n\n【2. VAXEEとLamzuの熱い比較】\nコメント欄ではフランス語ユーザーを交え、VAXEE製品の評価で盛り上がっています。VAXEE NP-01Sは独特のハイブリッド形状（左右非対称に近い対称形状）であるため好みが分かれ、スレ主も手放したと語っていますが、純エルゴノミクスであるVAXEE E1は「あらゆるエルゴマウスの頂点」として絶賛されています。また、小型対称型を好むプレイヤーからはLamzu Atlantis MiniやVAXEE XE-Sの取り回しの良さとボタンフィーリングが高く評価されています。\n\n【3. E5 Noctisマウスパッドの性能特性】\nマウスを並べる土台として登場した「E5 Noctis」について、コメント欄から質問が寄せられています。滑走面は非常にスムーズ（smooth glide）でありながら、しっかりと止まる制動力（controlled）を兼ね備えており、CSなどのタックシュータープレイヤーからも注目されています。海外フォーラムでは有名大手ブランドだけでなく、こうした新興・玄人好みの高品質布パッドも高く評価される傾向にあります。",
+    "devices": [
+      {
+        "name": "Lamzu Thorn",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "非の打ち所がないほど快適なフィット感を持ち、ブランド全体の評価を一気に高めるきっかけとなったエルゴノミクスマウス。"
+      },
+      {
+        "name": "ATK F1 Ultimate",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "ビルドクオリティが高く、軽量コンパクトで扱いやすい小型対称マウスとして好評価。"
+      },
+      {
+        "name": "Endgame Gear OP1 8K",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "マニア向け有線マウスとしての完成度が高く、優れたクリック性能と堅牢性を備える。"
+      },
+      {
+        "name": "Razer DeathAdder V3 Pro",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "形状や基本性能自体は優れているものの、初期不良や軋みなどの品質管理（QC）問題が惜しまれる。"
+      },
+      {
+        "name": "Razer Orochi V2",
+        "category": "mouse",
+        "sentiment": "negative",
+        "comment_ja": "セールの低価格さは魅力なものの、手の形状や持ち方によっては強い痛みを生じさせやすく、ボタンフィールも好みが分かれる。"
+      },
+      {
+        "name": "VAXEE NP-01S Wireless",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "左右非対称寄りの独特な形状設計のため、手の大きさやグリップスタイルによって好悪が明確に分かれる。"
+      },
+      {
+        "name": "VAXEE E1 Wireless",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "エルゴノミクスマウス愛好家から「すべてのエルゴの頂点」と称賛されるほどの高いフィット感と完成度を誇る。"
+      },
+      {
+        "name": "VAXEE XE-S Wireless",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "小型で扱いやすく、洗練されたクリック感とシェル剛性を兼ね備えた対称型マウス。"
+      },
+      {
+        "name": "Lamzu Atlantis Mini",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "後部のコブとシャープなサイドのくびれ、歯切れの良いクリック感で手放せなくなるファンが多い小型マウス。"
+      },
+      {
+        "name": "E5 Noctis",
+        "category": "mousepad",
+        "sentiment": "positive",
+        "comment_ja": "非常に滑らかな滑走感と優れた制動力を両立しており、タックシュータープレイヤーからも注目を集める高品質布製パッド。"
+      },
+      {
+        "name": "LOFREE 浮雲 唐刀 SR",
+        "category": "mousepad",
+        "sentiment": "neutral",
+        "comment_ja": "滑らかさとコントロール性を求めるCSプレイヤーによって比較対象として挙げられた布製パッド。"
+      }
+    ],
+    "x_main_post": "マウス沼にハマって1年の海外勢が厳選したコレクション！手のサイズ19×9cmでLamzu Thornが圧倒的一押し。VAXEE E1やXE-Sも高評価。下敷きにされたE5 Noctisパッドの滑らかさと制動性も話題に。",
+    "x_reply_post": "スレッド全文＆登場デバイス一覧はこちら\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "マウス沼にハマった人のベストバイは何なのだ？",
+        "caption": "マウス沼の結論は？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "海外勢の間ではLamzuとVAXEEが大絶賛されてるよ！",
+        "caption": "2大ブランドが大人気"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "エルゴノミクスだと何が一番良いのだ？",
+        "caption": "エルゴの頂点は？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "Lamzu ThornやVAXEE E1が抜群のフィット感なんだよね。",
+        "caption": "極上のフィット感！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "敷いてるE5 Noctisパッドも滑らかで止めやすいと好評だよ！",
+        "caption": "パッドも注目株"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "小型マウスも色々あって奥が深いのだ！",
+        "caption": "小型もアツい！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ手の大きさ次第でOrochi V2みたいに痛むから注意してね！",
+        "caption": "サイズ選びに注意"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19tmlvsf7rrsw",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "text": "素晴らしいコレクションだね🎅。君が持っているマウスのいくつかは僕も使ったことがあるよ（OP1、Thorn V2、小さなG-Wolves、そしてDA4）。その探求の旅を続けるなら、絶対にVAXEEを試してみるべきだよ。何か質問があれば、僕の旅の経験を喜んでシェアするよ。"
+      },
+      {
+        "id": "19tmmiojnrlhg",
+        "parent_id": "19tmlvsf7rrsw",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "Maya X V2 | Thorn V2 | Fenrir Pro",
+        "is_op": true,
+        "score": 2,
+        "text": "ありがとう！VAXEE NP-01S V3を持っていたんだけど、形状がどうしても僕には合わなかったんだ。いつかNP-01 Ergoを試してみるかもしれない！\n\nフランス語があまり上手じゃなくてごめんね！"
+      },
+      {
+        "id": "19tmmrxi9ini9",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "text": "同じだよ、僕もNP-01Sの初期バージョンは合わなかった。NP-01 ErgoとNP-01S Ergoも持っていたよ。でもVAXEEのエルゴノミクスなら、僕にとってはE1が至高（あらゆるエルゴの頂点だし、売ってしまったことを後悔しているくらい）。今はXE-Sでプレイしているよ。XE V2も持っていたけれど、やっぱり小型（small）のほうが好きだな。😅 Lamzuに関しては、僕も大好きなブランドだよ☺️。Atlantis Mini Proは本当に素晴らしくて、初代を手放したのを後悔しすぎて2台買い直したくらいだから😂"
+      },
+      {
+        "id": "19tn3crm8g41w",
+        "parent_id": "19tmmrxi9ini9",
+        "depth": 1,
+        "speaker": "海外ユーザー2",
+        "flair": "Pulsar X2 CL Medium | EGG OP1 8K | Kysona Mercury",
+        "is_op": false,
+        "score": 1,
+        "text": "Atlantis Miniを買おうと思っているんだけど、後部のコブ（ハンプ）の盛り上がりとクリック感はどんな感じか教えてくれる？"
+      },
+      {
+        "id": "19tndcmoasfpf",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "いい滑り出しだね兄弟。50個（いや130個か😏）になったときに整理で困らないよう、今のうちにスプレッドシートを作り始めたほうがいいぞ。"
+      },
+      {
+        "id": "19tnj6sd1tls1",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "Razer Viper Mini V4 Wired 8khz pls",
+        "is_op": false,
+        "score": 1,
+        "text": "そのマウスパッドの性能はどう？どんな感じか教えてほしい！"
+      },
+      {
+        "id": "19tnyceat83gj",
+        "parent_id": "19tnj6sd1tls1",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "Maya X V2 | Thorn V2 | Fenrir Pro",
+        "is_op": true,
+        "score": 1,
+        "text": "最高だよ。コントロール性能をしっかり保ちながらも、めちゃくちゃ滑らかな滑走感がある。"
+      },
+      {
+        "id": "19to2sei6v1q8",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "それ何のマウスパッド？もし本文に書いてあったらすみません、製品名がたくさん並んでて2回読んだんだけど目が滑っちゃってXDD\n\nCS用にしっかり止まるコントロール性がありつつ、滑らかな滑走感があるパッドを探していて、君がまさにそう言っていたから気になったんだよね。\n\n今は唐刀 SR（Tang Dao SR）を使ってる。\n\n追記：ああ、僕がバカだった。本文の最後にE5 Noctisの上にあるって書いてあったねxDDD 疲れてるみたいだわ兄弟。"
+      },
+      {
+        "id": "19to2ujs1s4uc",
+        "parent_id": "19to2sei6v1q8",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "Maya X V2 | Thorn V2 | Fenrir Pro",
+        "is_op": true,
+        "score": 1,
+        "text": "投稿本文のちょうど一番最後にある通り——これはE5 Noctisだよ。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1yct99b.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E3%83%9E%E3%82%A6%E3%82%B9%E6%B2%BC%E3%81%AB%E3%83%8F%E3%83%9E%E3%81%A3%E3%81%A61%E5%B9%B4%E3%81%AE%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%8C%E5%8E%B3%E9%81%B8%E3%81%97%E3%81%9F%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%EF%BC%81%E6%89%8B%E3%81%AE%E3%82%B5%E3%82%A4%E3%82%BA19%C3%979cm%E3%81%A7Lamzu%20Thorn%E3%81%8C%E5%9C%A7%E5%80%92%E7%9A%84%E4%B8%80%E6%8A%BC%E3%81%97%E3%80%82VAXEE%20E1%E3%82%84XE-S%E3%82%82%E9%AB%98%E8%A9%95%E4%BE%A1%E3%80%82%E4%B8%8B%E6%95%B7%E3%81%8D%E3%81%AB%E3%81%95%E3%82%8C%E3%81%9FE5%20Noctis%E3%83%91%E3%83%83%E3%83%89%E3%81%AE%E6%BB%91%E3%82%89%E3%81%8B%E3%81%95%E3%81%A8%E5%88%B6%E5%8B%95%E6%80%A7%E3%82%82%E8%A9%B1%E9%A1%8C%E3%81%AB%E3%80%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yct99b.html",
+    "created_at": "2026-12-05T17:43:34.961379+00:00"
+  },
+  {
+    "id": "1ycsjuw",
+    "subreddit": "MouseReview",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Can i fix this?",
+    "selftext_en": "There is this  damage on my mouse and it annoys me can i do anything to fix this i don't know like some special paint or something",
+    "image_urls": [
+      "https://i.redd.it/6n6osec2lk5i1.jpeg"
+    ],
+    "score": 0,
+    "num_comments": 4,
+    "permalink": "https://www.reddit.com/r/MouseReview/comments/1ycsjuw/can_i_fix_this/",
+    "comments": [
+      "[+1] make it parallel",
+      "[+1] nah battle scars are cool",
+      "[+1] 😅 its from my karambit i always spin it around if im bored or sumand it hit my mouse somehow 3 times",
+      "[+1] Leave it you won't notice it when you're using the mouse"
+    ],
+    "comment_tree": [
+      {
+        "id": "19tmgc4lr0rz4",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "make it parallel",
+        "depth": 0,
+        "body_ja": "平行にもう一本傷をつけて揃えちゃいなよ"
+      },
+      {
+        "id": "19tmkyelozk4l",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "g502 / rvu / gpw / terra pro / sp tracer",
+        "is_op": false,
+        "score": 1,
+        "body_en": "nah battle scars are cool",
+        "depth": 0,
+        "body_ja": "いやいや、戦いの傷跡って感じでカッコいいじゃん"
+      },
+      {
+        "id": "19tmvz8u7k6g2",
+        "parent_id": "19tmkyelozk4l",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "😅 its from my karambit i always spin it around if im bored or sumand it hit my mouse somehow 3 times",
+        "depth": 1,
+        "body_ja": "😅 これ、カランビットのせいなんだよね。暇なときとかにいつもくるくる回してたら、どういうわけかマウスに3回も当たっちゃってさ"
+      },
+      {
+        "id": "19tnj5hv1d95v",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "Razer Viper Mini V4 Wired 8khz pls",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Leave it you won't notice it when you're using the mouse",
+        "depth": 0,
+        "body_ja": "そのままにしておきなよ。マウスを使っているときは気にならないからさ"
+      }
+    ],
+    "title_ja": "マウスシェルについた傷は直せる？コミュニティの反応と対処法まとめ",
+    "hook_ja": "愛用マウスに傷がついて気になっているプレイヤーからの相談です。海外コミュニティからは修復よりも「使い込んだ証」としてそのまま使うことが勧められています。",
+    "op_post_ja": "マウスにこんな傷がついてしまって、すごく気になっています。何か特殊な塗料などを使って修復する方法はあるでしょうか？",
+    "consensus_points": [
+      "特殊な塗装などで中途半端に直そうとせず、そのまま使い続けるのが無難であること",
+      "実際のプレイ中や使用中には傷が気にならないこと",
+      "傷は「歴戦の証（バトルの傷跡）」としてポジティブに捉える意見が多いこと"
+    ],
+    "detailed_analysis_ja": "マウスの表面シェルに傷がついた場合、市販の塗料やタッチアップペンで補修を試みるユーザーもいますが、ゲーミングマウスのコーティングは非常に繊細です。\n\n【1. コーティングと再塗装の難しさ】\nゲーミングマウスのシェルには、手汗による滑りを抑えたり、特定のグリップ感を維持するためのマットコーティングやUVコーティングが施されています。部分的に特殊な塗料を塗っても、元の質感や色味と一致させることは難しく、かえって段差やベタつきが生じてフィーリングを損ねる原因になります。\n\n【2. コミュニティの捉え方と実用性】\nスレッド内では「戦闘の傷跡（battle scars）としてそのままにしておくのがクール」「使っている最中は気にならない」といった意見が主流です。また、スレ主は暇なときにカランビットナイフを回していてマウスに3回ヒットさせてしまったと明かしており、日常的なアクシデントによる傷であることが窺えます。実用面においてセンサーやボタンの動作、グリップに支障がなければ、余計な手を加えずにそのまま使い続けるのが最も安全な選択肢となります。どうしても見た目が気になる場合は、グリップテープを上から貼って隠すか、アフターマーケットの交換用シェルを探すのが現実的な対策です。",
+    "devices": [],
+    "x_main_post": "マウスシェルについた傷を修復したいという相談に対し、海外勢からは「プレイ中は気にならない」「歴戦の証としてそのまま使うのが一番」との声が多数。中途半端な塗装補修はグリップ感を損ねるリスクもあるようです。",
+    "x_reply_post": "スレッド全文＆登場デバイス一覧はこちら\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "マウスのシェルに傷がついちゃったのだ！直す方法はないのだ？",
+        "caption": "マウスの傷直せる？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "海外コミュニティでは、無理に直さずそのまま使うのが推奨だよ！",
+        "caption": "結論：直さず使う"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "特殊な塗料とかで塗り直したりはできないのだ？",
+        "caption": "塗り直しは？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ゲーミングマウスの表面コーティングは繊細だからなんだよね。",
+        "caption": "コーティングが繊細"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "部分塗装すると段差やベタつきで握り心地が悪化しやすいんだよ！",
+        "caption": "感触が悪化する危険"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "確かにゲームプレイ中は手で隠れて見えないのだ！",
+        "caption": "使用中は見えない"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただどうしても隠したいならグリップテープを貼るのがおすすめだよ！",
+        "caption": "テープで隠すのが吉"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19tmgc4lr0rz4",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "平行にもう一本傷をつけて揃えちゃいなよ"
+      },
+      {
+        "id": "19tmkyelozk4l",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "g502 / rvu / gpw / terra pro / sp tracer",
+        "is_op": false,
+        "score": 1,
+        "text": "いやいや、戦いの傷跡って感じでカッコいいじゃん"
+      },
+      {
+        "id": "19tmvz8u7k6g2",
+        "parent_id": "19tmkyelozk4l",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "😅 これ、カランビットのせいなんだよね。暇なときとかにいつもくるくる回してたら、どういうわけかマウスに3回も当たっちゃってさ"
+      },
+      {
+        "id": "19tnj5hv1d95v",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "Razer Viper Mini V4 Wired 8khz pls",
+        "is_op": false,
+        "score": 1,
+        "text": "そのままにしておきなよ。マウスを使っているときは気にならないからさ"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1ycsjuw.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E3%83%9E%E3%82%A6%E3%82%B9%E3%82%B7%E3%82%A7%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%9F%E5%82%B7%E3%82%92%E4%BF%AE%E5%BE%A9%E3%81%97%E3%81%9F%E3%81%84%E3%81%A8%E3%81%84%E3%81%86%E7%9B%B8%E8%AB%87%E3%81%AB%E5%AF%BE%E3%81%97%E3%80%81%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%8B%E3%82%89%E3%81%AF%E3%80%8C%E3%83%97%E3%83%AC%E3%82%A4%E4%B8%AD%E3%81%AF%E6%B0%97%E3%81%AB%E3%81%AA%E3%82%89%E3%81%AA%E3%81%84%E3%80%8D%E3%80%8C%E6%AD%B4%E6%88%A6%E3%81%AE%E8%A8%BC%E3%81%A8%E3%81%97%E3%81%A6%E3%81%9D%E3%81%AE%E3%81%BE%E3%81%BE%E4%BD%BF%E3%81%86%E3%81%AE%E3%81%8C%E4%B8%80%E7%95%AA%E3%80%8D%E3%81%A8%E3%81%AE%E5%A3%B0%E3%81%8C%E5%A4%9A%E6%95%B0%E3%80%82%E4%B8%AD%E9%80%94%E5%8D%8A%E7%AB%AF%E3%81%AA%E5%A1%97%E8%A3%85%E8%A3%9C%E4%BF%AE%E3%81%AF%E3%82%B0%E3%83%AA%E3%83%83%E3%83%97%E6%84%9F%E3%82%92%E6%90%8D%E3%81%AD%E3%82%8B%E3%83%AA%E3%82%B9%E3%82%AF%E3%82%82%E3%81%82%E3%82%8B%E3%82%88%E3%81%86%E3%81%A7%E3%81%99%E3%80%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1ycsjuw.html",
+    "created_at": "2026-12-05T17:46:51.840982+00:00"
+  },
+  {
+    "id": "1yctg60",
+    "subreddit": "MousepadReview",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "My Deskmat corner literally melted",
+    "selftext_en": "How do I fix/prevent it? \n\nfortunately I got a new deskmat today. I switched my old deskmat and I realized that the corner literally melted. I never place my hand on the corner for a long time period, 90% of them time my hand place right about in the middle.",
+    "image_urls": [
+      "https://i.redd.it/eaaszmqbrk5i1.jpeg"
+    ],
+    "score": 2,
+    "num_comments": 12,
+    "permalink": "https://www.reddit.com/r/MousepadReview/comments/1yctg60/my_deskmat_corner_literally_melted/",
+    "comments": [
+      "[+1] oh by the wah, my old deskmat was 5y/o",
+      "[+3] It melts after 3-4 years   \nIf hot climate 2 years.",
+      "[+-3] Don't buy piece of shit mousepads and don't have the corner underneath your pc/in direct sunlight through a window",
+      "[+2] I think the quality is average at the time, it's been a while anyway\n\nmy room have only 1 window and it's not even a direct sunlight. the window is on the other corner of my room so I dont have to qorry about direct sunlight",
+      "[+3] have 2 mousepads in rotation, keep the second one in a cool dry place and swap them around every so often\n\nIf you live in a country with 35+ degree average summers this will sadly always happen after a few years\n\nI've lost 2 so far + my mouses original PTFE skates",
+      "[+0] Here in Indonesia especially semarang, the temp is averaging on 32°C\n\nIg it also because the age, is 5 years considered old for a deskmat? I bought it when covid",
+      "[+1] Its to be expected with these natural rubber pads. A good thing to prevent it is taking them out every 2 ish months and cleaning them with mild soap and warm water. and if the rubber feels dry some light wipes with oil does wonders.",
+      "[+1] I mean wow. Was there any metal or did your room get really hot?\n\nProbably something hot on ur pad or electricity? Never had this happen in my thicker pads",
+      "[+1] maybe only my laptop, but the laptop sit on the cooling pad so my desktmat never exposed to a heat source directly",
+      "[+1] Yeah but laptops emit a LOT of heat, at least for a mousepad to handle. Gotta be the cause I can't think of anything otherwise.\n\nWhat pad are you using? My gamesense radar desk pad never had melting issues even at high temps direct to the pad",
+      "[+1] this is my new deskmat, the older one was also placed like this\n\nthe melted corner was bottom right and bottom left\n\nas yoy can see the laptop is quite far away and I think the hot air isn't gonna make some bad thing to the deskmat right?\n\nhttps://i.redd.it/uaam1x4vfl5i1.jpeg",
+      "[+1] How the...\n\nYeah idk man. Watch out for heaters ig. Mousepad are cheap thankfully. How ..."
+    ],
+    "comment_tree": [
+      {
+        "id": "19tmhdix7l750",
+        "parent_id": null,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "oh by the wah, my old deskmat was 5y/o",
+        "depth": 0,
+        "body_ja": "あ、ちなみに古いデスクマットは5年前のものです。"
+      },
+      {
+        "id": "19tmk4ojvm92a",
+        "parent_id": "19tmhdix7l750",
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "It melts after 3-4 years   \nIf hot climate 2 years.",
+        "depth": 1,
+        "body_ja": "3〜4年すると溶けるよ。暑い地域なら2年だね。"
+      },
+      {
+        "id": "19tmhxqu8mb8l",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": -3,
+        "body_en": "Don't buy piece of shit mousepads and don't have the corner underneath your pc/in direct sunlight through a window",
+        "depth": 0,
+        "body_ja": "クソみたいなマウスパッドを買うのをやめて、PCの下や窓からの直射日光が当たる場所に角を置かないことだな。"
+      },
+      {
+        "id": "19tmi1n7dyn35",
+        "parent_id": "19tmhxqu8mb8l",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 2,
+        "body_en": "I think the quality is average at the time, it's been a while anyway\n\nmy room have only 1 window and it's not even a direct sunlight. the window is on the other corner of my room so I dont have to qorry about direct sunlight",
+        "depth": 1,
+        "body_ja": "当時は平均的な品質だったと思うし、どのみち随分前のものだしね。\n\n僕の部屋には窓が1つしかなくて直射日光すら当たらないよ。窓は部屋の反対側の角にあるから直射日光の心配はないんだ。"
+      },
+      {
+        "id": "19tmip5frup9h",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "have 2 mousepads in rotation, keep the second one in a cool dry place and swap them around every so often\n\nIf you live in a country with 35+ degree average summers this will sadly always happen after a few years\n\nI've lost 2 so far + my mouses original PTFE skates",
+        "depth": 0,
+        "body_ja": "マウスパッドを2枚用意してローテーションさせて、2枚目は涼しくて乾燥した場所に保管して定期的に入れ替えるといいよ。\n\n夏の平均気温が35度を超えるような国に住んでいるなら、悲しいことに数年後には必ずこうなっちゃう。\n\n自分もこれまでに2枚と、マウスの純正PTFEソールをやられたよ。"
+      },
+      {
+        "id": "19tmiutq05obm",
+        "parent_id": "19tmip5frup9h",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 0,
+        "body_en": "Here in Indonesia especially semarang, the temp is averaging on 32°C\n\nIg it also because the age, is 5 years considered old for a deskmat? I bought it when covid",
+        "depth": 1,
+        "body_ja": "ここインドネシア（特にスマラン）は平均気温が32℃くらいなんだ。\n\n寿命のせいでもあるのかな。デスクマットで5年って古いのかな？コロナの時期に買ったんだけど。"
+      },
+      {
+        "id": "19tmk60yqisf8",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Its to be expected with these natural rubber pads. A good thing to prevent it is taking them out every 2 ish months and cleaning them with mild soap and warm water. and if the rubber feels dry some light wipes with oil does wonders.",
+        "depth": 0,
+        "body_ja": "天然ゴムのパッドなら想定内だね。予防策として良いのは、2ヶ月ごとくらいに取り出してマイルドな石鹸と温水で洗うこと。ゴムが乾いて固く感じたら、オイルで軽くだけ拭いてあげると劇的に良くなるよ。"
+      },
+      {
+        "id": "19tmmzjnkkqcj",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I mean wow. Was there any metal or did your room get really hot?\n\nProbably something hot on ur pad or electricity? Never had this happen in my thicker pads",
+        "depth": 0,
+        "body_ja": "うわぁ、マジか。金属のものを置いていたの？それとも部屋がすごく暑くなった？\n\nパッドの上に何か熱いものを置いていたか、電気関係かな？厚手のパッドでこんなことになったのは見たことないな。"
+      },
+      {
+        "id": "19tmn39ev34v9",
+        "parent_id": "19tmmzjnkkqcj",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "maybe only my laptop, but the laptop sit on the cooling pad so my desktmat never exposed to a heat source directly",
+        "depth": 1,
+        "body_ja": "もしかしたらノートPCだけかも。でもクーラーパッドの上に載せているから、デスクマットが熱源に直接晒されることはないんだ。"
+      },
+      {
+        "id": "19tmn8wdokhnl",
+        "parent_id": "19tmn39ev34v9",
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Yeah but laptops emit a LOT of heat, at least for a mousepad to handle. Gotta be the cause I can't think of anything otherwise.\n\nWhat pad are you using? My gamesense radar desk pad never had melting issues even at high temps direct to the pad",
+        "depth": 2,
+        "body_ja": "でもノートPCは、マウスパッドが耐えられる限界を超えてめちゃくちゃ熱を放出するからね。それが原因としか思えないな、他に思い当たらないし。\n\n何のマウスパッド使ってるの？自分が使ってるGamesense Radarデスクパッドは、直接熱が当たっても溶ける問題なんて起きたことないけど。"
+      },
+      {
+        "id": "19tmng4cz4aqs",
+        "parent_id": "19tmn8wdokhnl",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "this is my new deskmat, the older one was also placed like this\n\nthe melted corner was bottom right and bottom left\n\nas yoy can see the laptop is quite far away and I think the hot air isn't gonna make some bad thing to the deskmat right?\n\nhttps://i.redd.it/uaam1x4vfl5i1.jpeg",
+        "depth": 3,
+        "body_ja": "これが新しいデスクマットで、古い方も同じように配置していたんだ。\n\n溶けた角は右下と左下なんだよね。\n\n写真の通りノートPCは結構離れているし、温風がデスクマットに悪影響を及ぼすとは思えないんだけどな、どうだろう？\n\nhttps://i.redd.it/uaam1x4vfl5i1.jpeg"
+      },
+      {
+        "id": "19tmrndj10wo5",
+        "parent_id": "19tmng4cz4aqs",
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "How the...\n\nYeah idk man. Watch out for heaters ig. Mousepad are cheap thankfully. How ...",
+        "depth": 4,
+        "body_ja": "どうやって…\n\nうーん、なんだろうね。ヒーターとかに気をつけるくらいかな。幸いマウスパッドは安いし。それにしても…"
+      }
+    ],
+    "title_ja": "デスクマットの角が溶けて劣化？経年劣化と高温多湿な環境の影響と対策",
+    "hook_ja": "長年使用したデスクマットの角が溶けるように劣化してしまった投稿者の報告。気候やノートPCの排熱、天然ゴムベースの耐久性に関する議論が交わされています。",
+    "op_post_ja": "これってどうやって直す／防げばいいですか？\n\n幸いなことに今日新しいデスクマットが届きました。古いデスクマットと交換したときに、角が文字通り溶けていることに気づいたんです。角に長期間手を置くようなことは絶対にしていなくて、90%以上の時間は中央付近に手を置いていました。",
+    "consensus_points": [
+      "安価な天然ゴムベースの布製マウスパッド・デスクマットは、3〜5年の経年劣化や高温多湿な気候（平均気温30℃以上）で裏面ゴムが溶けたり劣化することがある。",
+      "ノートPCなどの発熱源や日光、暖房の熱が原因になることもあるが、気候と寿命の組み合わせが大きい。",
+      "2枚のマウスパッドを交互に使用して涼しい場所に保管するか、定期的なメンテナンスを行うことで劣化を遅らせることができる。"
+    ],
+    "detailed_analysis_ja": "本スレッドでは、長年使用したデスクマット（天然ゴム製のベースを採用した大型マウスパッド）の角が溶けるように劣化してしまった現象について議論されています。\n\n【1. ラバーベースの加水分解と経年劣化】\n一般的な布製マウスパッドやデスクマットの裏面に使用されている天然ゴム（ラバー）は、時間経過とともに空気中の水分や汗、熱によって劣化（加水分解や可塑剤の染み出し）を起こします。特に4〜5年以上経過したパッドや、東南アジアなどの高温多湿な地域（スレ主の住むインドネシアなど）では、2〜4年程度でゴムが粘着質化したり溶け出したりするケースが珍しくありません。\n\n【2. 発熱機器や設置環境の影響】\nゲーミングノートPCの近くに配置している場合、冷却台を使用していたとしても周辺に温かい空気が滞留し、ゴムの劣化を加速させる要因になります。また、直射日光や暖房設備もゴム素材には大敵です。\n\n【3. 劣化を防ぐための保管方法とケア】\n対策としては、複数枚のマウスパッドをローテーションして使い、使わない方は直射日光の当たらない涼しく乾燥した場所に保管することや、定期的に中性洗剤とぬるま湯で洗って清潔に保つことが挙げられます。",
+    "devices": [
+      {
+        "name": "Gamesense Radar",
+        "category": "mousepad",
+        "sentiment": "positive",
+        "comment_ja": "高湿・高温環境下でも裏面ラバーが溶けたり劣化したりするトラブルが起きにくいデスクマットとして引き合いに出されています。"
+      }
+    ],
+    "x_main_post": "長年使ったデスクマットの角が溶けた！？海外掲示板では高温多湿な環境や5年という寿命、ノートPCの排熱によるゴムベースの加水分解が原因として議論。予防には2枚ローテーションや洗剤での洗いが効果的と話題に！",
+    "x_reply_post": "スレッド全文＆登場デバイス一覧はこちら\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "デスクマットの角が溶けてドロドロになったのだ！",
+        "caption": "デスクマットが溶けた！？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "天然ゴムの経年劣化と高温多湿が原因なんだよね！",
+        "caption": "ゴムの経年劣化と湿気が原因"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "熱いものを置いてなくても溶けちゃうのだ？",
+        "caption": "なぜ溶けてしまうの？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "4〜5年使うと加水分解や湿気でラバーが傷んじゃうんだよ！",
+        "caption": "4〜5年で加水分解が進む"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "2枚をローテーションして涼しい場所に保管するのがおすすめだよ！",
+        "caption": "2枚交代で使うのが予防策"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "たまに洗って乾かすのも長持ちの秘訣なのだ！",
+        "caption": "手洗いや乾燥も大事なのだ"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ノートPCの熱気や直射日光にも気をつけてね！",
+        "caption": "排熱や日光にも注意！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19tmhdix7l750",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "あ、ちなみに古いデスクマットは5年前のものです。"
+      },
+      {
+        "id": "19tmk4ojvm92a",
+        "parent_id": "19tmhdix7l750",
+        "depth": 1,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "3〜4年すると溶けるよ。暑い地域なら2年だね。"
+      },
+      {
+        "id": "19tmhxqu8mb8l",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": -3,
+        "text": "クソみたいなマウスパッドを買うのをやめて、PCの下や窓からの直射日光が当たる場所に角を置かないことだな。"
+      },
+      {
+        "id": "19tmi1n7dyn35",
+        "parent_id": "19tmhxqu8mb8l",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 2,
+        "text": "当時は平均的な品質だったと思うし、どのみち随分前のものだしね。\n\n僕の部屋には窓が1つしかなくて直射日光すら当たらないよ。窓は部屋の反対側の角にあるから直射日光の心配はないんだ。"
+      },
+      {
+        "id": "19tmip5frup9h",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "マウスパッドを2枚用意してローテーションさせて、2枚目は涼しくて乾燥した場所に保管して定期的に入れ替えるといいよ。\n\n夏の平均気温が35度を超えるような国に住んでいるなら、悲しいことに数年後には必ずこうなっちゃう。\n\n自分もこれまでに2枚と、マウスの純正PTFEソールをやられたよ。"
+      },
+      {
+        "id": "19tmiutq05obm",
+        "parent_id": "19tmip5frup9h",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 0,
+        "text": "ここインドネシア（特にスマラン）は平均気温が32℃くらいなんだ。\n\n寿命のせいでもあるのかな。デスクマットで5年って古いのかな？コロナの時期に買ったんだけど。"
+      },
+      {
+        "id": "19tmk60yqisf8",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "天然ゴムのパッドなら想定内だね。予防策として良いのは、2ヶ月ごとくらいに取り出してマイルドな石鹸と温水で洗うこと。ゴムが乾いて固く感じたら、オイルで軽くだけ拭いてあげると劇的に良くなるよ。"
+      },
+      {
+        "id": "19tmmzjnkkqcj",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "うわぁ、マジか。金属のものを置いていたの？それとも部屋がすごく暑くなった？\n\nパッドの上に何か熱いものを置いていたか、電気関係かな？厚手のパッドでこんなことになったのは見たことないな。"
+      },
+      {
+        "id": "19tmn39ev34v9",
+        "parent_id": "19tmmzjnkkqcj",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "もしかしたらノートPCだけかも。でもクーラーパッドの上に載せているから、デスクマットが熱源に直接晒されることはないんだ。"
+      },
+      {
+        "id": "19tmn8wdokhnl",
+        "parent_id": "19tmn39ev34v9",
+        "depth": 2,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "でもノートPCは、マウスパッドが耐えられる限界を超えてめちゃくちゃ熱を放出するからね。それが原因としか思えないな、他に思い当たらないし。\n\n何のマウスパッド使ってるの？自分が使ってるGamesense Radarデスクパッドは、直接熱が当たっても溶ける問題なんて起きたことないけど。"
+      },
+      {
+        "id": "19tmng4cz4aqs",
+        "parent_id": "19tmn8wdokhnl",
+        "depth": 3,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "これが新しいデスクマットで、古い方も同じように配置していたんだ。\n\n溶けた角は右下と左下なんだよね。\n\n写真の通りノートPCは結構離れているし、温風がデスクマットに悪影響を及ぼすとは思えないんだけどな、どうだろう？\n\nhttps://i.redd.it/uaam1x4vfl5i1.jpeg"
+      },
+      {
+        "id": "19tmrndj10wo5",
+        "parent_id": "19tmng4cz4aqs",
+        "depth": 4,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "どうやって…\n\nうーん、なんだろうね。ヒーターとかに気をつけるくらいかな。幸いマウスパッドは安いし。それにしても…"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1yctg60.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E9%95%B7%E5%B9%B4%E4%BD%BF%E3%81%A3%E3%81%9F%E3%83%87%E3%82%B9%E3%82%AF%E3%83%9E%E3%83%83%E3%83%88%E3%81%AE%E8%A7%92%E3%81%8C%E6%BA%B6%E3%81%91%E3%81%9F%EF%BC%81%EF%BC%9F%E6%B5%B7%E5%A4%96%E6%8E%B2%E7%A4%BA%E6%9D%BF%E3%81%A7%E3%81%AF%E9%AB%98%E6%B8%A9%E5%A4%9A%E6%B9%BF%E3%81%AA%E7%92%B0%E5%A2%83%E3%82%845%E5%B9%B4%E3%81%A8%E3%81%84%E3%81%86%E5%AF%BF%E5%91%BD%E3%80%81%E3%83%8E%E3%83%BC%E3%83%88PC%E3%81%AE%E6%8E%92%E7%86%B1%E3%81%AB%E3%82%88%E3%82%8B%E3%82%B4%E3%83%A0%E3%83%99%E3%83%BC%E3%82%B9%E3%81%AE%E5%8A%A0%E6%B0%B4%E5%88%86%E8%A7%A3%E3%81%8C%E5%8E%9F%E5%9B%A0%E3%81%A8%E3%81%97%E3%81%A6%E8%AD%B0%E8%AB%96%E3%80%82%E4%BA%88%E9%98%B2%E3%81%AB%E3%81%AF2%E6%9E%9A%E3%83%AD%E3%83%BC%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%84%E6%B4%97%E5%89%A4%E3%81%A7%E3%81%AE%E6%B4%97%E3%81%84%E3%81%8C%E5%8A%B9%E6%9E%9C%E7%9A%84%E3%81%A8%E8%A9%B1%E9%A1%8C%E3%81%AB%EF%BC%81%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yctg60.html",
+    "created_at": "2026-12-05T17:49:37.344755+00:00"
   }
 ]
