@@ -91,12 +91,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://aimswamp.github.io/aimlog/devices/lamzu-maya-x.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://aimswamp.github.io/aimlog/devices/steelseries-qck-heavy.html</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -105,6 +99,12 @@
   <url>
     <loc>https://aimswamp.github.io/aimlog/devices/lethal-gaming-gear-saturn-pro.html</loc>
     <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://aimswamp.github.io/aimlog/devices/lamzu-maya-x.html</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
