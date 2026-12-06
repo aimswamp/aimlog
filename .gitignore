@@ -10,6 +10,9 @@ docs/
 .scratch/
 .hallmark/
 
+# ローカル専用X投稿ボード（公開リポジトリ・GitHub Pagesには含めない）
+x_poster.html
+
 # 動画・音声素材および書き出し済みショート動画（大容量・再配布禁止素材のため除外）
 assets/se/
 assets/bg/

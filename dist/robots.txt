@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 Sitemap: https://aimswamp.github.io/aimlog/sitemap.xml
 Sitemap: https://aimswamp.github.io/aimlog/sitemap.txt
+Sitemap: https://aimswamp.github.io/aimlog/feed.xml

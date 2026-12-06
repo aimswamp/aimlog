@@ -43,6 +43,7 @@ PRODUCTS_FILE = DATA_DIR / "products.csv"
 GLOSSARY_FILE = DATA_DIR / "glossary.csv"
 OGP_ASSETS_DIR = Path("assets") / "ogp"
 DIST_DIR = Path("dist")
+X_POSTER_FILE = Path("x_poster.html")
 ENV_FILE = Path(".env")
 
 
@@ -973,8 +974,8 @@ def summarize_with_gemini(thread: dict[str, Any]) -> dict[str, Any]:
       "comment_ja": "その製品がどう評価・言及されたかの要約（1〜2文。『スレ主が〜』『OPが〜』といった主語は使わず、製品の特徴やユーザーからの評価として記述すること）"
     }
   ],
-  "x_main_post": "Xの本ツイート用テキスト（外部URLは含めず、結論・要点が伝わる90〜110文字以内。末尾に記事URLを自動追記して140字以内に収めるため110文字厳守）",
-  "x_reply_post": "スレッド全文＆登場デバイス一覧はこちら\\n{{ARTICLE_URL}}",
+  "x_main_post": "Xの1ポスト目用テキスト（外部URL・ハッシュタグは含めず90〜115文字以内。『〜を徹底解説！』『〜方法とは？』のような見出し・釣り調は厳禁。1行目で海外勢の意外な結論や具体的なデバイス名・数値をズバッと出し、改行と箇条書き（・）で2〜3個の具体要点を言い切ること）",
+  "x_reply_post": "スレッド全訳・海外コメントはこちら👇\\n{{ARTICLE_URL}}",
   "short_script": [
     {"speaker": "zundamon", "text": "導入の疑問・悩み（「〜なのだ！」「〜のだ？」口調、35文字以内）", "caption": "要約テロップ（16文字以内）"},
     {"speaker": "tsumugi", "text": "海外猛者の結論提示（明るく親しみやすいギャル風「〜だよ！」「〜なんだよね」口調）", "caption": "海外猛者の結論"},
@@ -1205,6 +1206,63 @@ def build_x_intent_url(main_post: str, article_url: str) -> str:
     """スプレッドシートから1クリックでXの投稿画面を開くIntent URLを生成する。"""
     text = build_x_intent_text(main_post, article_url)
     return f"https://x.com/intent/tweet?text={urllib.parse.quote(text)}"
+
+
+def build_x_main_post_draft(article: dict[str, Any]) -> str:
+    """Xの1ポスト目用（外部URLなし・140文字上限内）の本文下書きを返す。"""
+    raw = str(article.get("x_main_post") or "").strip()
+    if raw:
+        # 過去記事等で万一URLが混入していた場合は除去して1ポスト目を純粋な本文にする
+        cleaned = _X_URL_RE.sub("", raw).strip()
+        cleaned = re.sub(r"\n{3,}", "\n\n", cleaned)
+        if cleaned:
+            return _fit_x_post_body(cleaned, X_MAX_WEIGHT)
+    title = _strip_markdown_plain(str(article.get("title_ja") or "")).strip()
+    points = [
+        _strip_markdown_plain(str(p)).strip()
+        for p in (article.get("consensus_points") or [])
+        if str(p).strip()
+    ]
+    parts = [title] if title else []
+    for pt in points[:2]:
+        parts.append(f"・{pt}")
+    return _fit_x_post_body("\n".join(parts), X_MAX_WEIGHT)
+
+
+def build_x_reply_text(
+    article: dict[str, Any],
+    site_base_url: str,
+    device_hub_by_key: dict[str, dict[str, Any]] | None = None,
+) -> str:
+    """Xの2ポスト目（リプライ欄）に貼る記事URL＋関連デバイスまとめURLを生成する。"""
+    aid = str(article.get("id") or "").strip()
+    base = (site_base_url or "https://aimswamp.github.io/aimlog").strip().rstrip("/")
+    art_url = f"{base}/articles/{aid}.html" if aid else str(article.get("article_url") or "").strip()
+    if not art_url:
+        return ""
+    primary = f"スレッド全訳・海外コメントはこちら👇\n{art_url}"
+    if not device_hub_by_key:
+        return primary
+
+    # 記事内に登場するデバイスのうち、まとめページがある最有力デバイスを1件だけ併記する
+    best_hub: dict[str, Any] | None = None
+    for dev in article.get("devices") or []:
+        raw_name = normalize_product_name_jp(str(dev.get("name") or ""))
+        if not raw_name:
+            continue
+        hub = device_hub_by_key.get(_canonical_device_key(raw_name))
+        if hub and (best_hub is None or int(hub.get("mentions", 0)) > int(best_hub.get("mentions", 0))):
+            best_hub = hub
+    if best_hub:
+        hub_url = f"{base}/devices/{best_hub['slug']}.html"
+        cand = (
+            f"{primary}\n\n"
+            f"関連デバイスまとめ（{best_hub['name']}・{best_hub['mentions']}件の議論）\n"
+            f"{hub_url}"
+        )
+        if _x_weighted_len(cand) <= X_MAX_WEIGHT:
+            return cand
+    return primary
 
 
 def _oauth1_header(
@@ -1944,6 +2002,11 @@ def build_site(
 
     cfg = env if env is not None else os.environ
     site_base_url = (cfg.get("SITE_BASE_URL") or "https://aimswamp.github.io/aimlog").strip().rstrip("/")
+    feed_link_tag = (
+        f'\n  <link rel="alternate" type="application/atom+xml" '
+        f'title="エイム沼の海外ログ Atom Feed" '
+        f'href="{html.escape(site_base_url)}/feed.xml">'
+    )
     ogp_sub_files = {
         "FPSAimTrainer": "ogp-aim.png",
         "MouseReview": "ogp-mouse.png",
@@ -3568,7 +3631,7 @@ html.is-filtering #thread-list-section {
   <title>{title} | エイム沼の海外ログ</title>
   <meta name="description" content="{meta_desc_esc}">
   <meta name="robots" content="index, follow">{google_verify_tag}{ga_head_tag}
-  <link rel="canonical" href="{art_canonical_esc}">
+  <link rel="canonical" href="{art_canonical_esc}">{feed_link_tag}
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="エイム沼の海外ログ">
   <meta property="og:locale" content="ja_JP">
@@ -4027,7 +4090,7 @@ html.is-filtering #thread-list-section {
   <title>{index_title_full}</title>
   <meta name="description" content="{index_desc_esc}">
   <meta name="robots" content="index, follow">{google_verify_tag}{ga_head_tag}
-  <link rel="canonical" href="{index_canonical_esc}">
+  <link rel="canonical" href="{index_canonical_esc}">{feed_link_tag}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="エイム沼の海外ログ">
   <meta property="og:locale" content="ja_JP">
@@ -4612,7 +4675,7 @@ html.is-filtering #thread-list-section {
   <title>{archive_title_full}</title>
   <meta name="description" content="{archive_desc_esc}">
   <meta name="robots" content="index, follow">{google_verify_tag}{ga_head_tag}
-  <link rel="canonical" href="{archive_canonical_esc}">
+  <link rel="canonical" href="{archive_canonical_esc}">{feed_link_tag}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="エイム沼の海外ログ">
   <meta property="og:locale" content="ja_JP">
@@ -4893,7 +4956,7 @@ html.is-filtering #thread-list-section {
   <title>{hub_title_full}</title>
   <meta name="description" content="{hub_desc_esc}">
   <meta name="robots" content="index, follow">{google_verify_tag}{ga_head_tag}
-  <link rel="canonical" href="{hub_canonical_esc}">
+  <link rel="canonical" href="{hub_canonical_esc}">{feed_link_tag}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="エイム沼の海外ログ">
   <meta property="og:locale" content="ja_JP">
@@ -5138,7 +5201,7 @@ html.is-filtering #thread-list-section {
   <title>{dev_idx_title}</title>
   <meta name="description" content="{dev_idx_desc_esc}">
   <meta name="robots" content="index, follow">{google_verify_tag}{ga_head_tag}
-  <link rel="canonical" href="{dev_idx_canonical_esc}">
+  <link rel="canonical" href="{dev_idx_canonical_esc}">{feed_link_tag}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="エイム沼の海外ログ">
   <meta property="og:locale" content="ja_JP">
@@ -5283,13 +5346,1341 @@ html.is-filtering #thread-list-section {
     )
     (out_dir / "sitemap.txt").write_text("\n".join(sitemap_txt_lines) + "\n", encoding="utf-8")
 
+    # Search Console代替サイトマップ兼フィードリーダー向け Atom 1.0 フィード (feed.xml) の自動生成
+    def _xml_safe_text(val: str) -> str:
+        """XML 1.0 で不正となる制御文字を除去してエスケープする。"""
+        cleaned = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", str(val or ""))
+        return html.escape(cleaned, quote=False)
+
+    def _to_rfc3339_utc(raw_ts: str, fallback_iso: str) -> str:
+        s = str(raw_ts or "").strip()
+        if not s:
+            return fallback_iso
+        if re.match(r"^\d{4}-\d{2}-\d{2}$", s):
+            return f"{s}T00:00:00Z"
+        try:
+            parsed = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+            if parsed.tzinfo is None:
+                parsed = parsed.replace(tzinfo=dt.timezone.utc)
+            return parsed.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        except ValueError:
+            return fallback_iso
+
+    now_rfc3339 = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    feed_updated = (
+        _to_rfc3339_utc(str(published[0].get("created_at") or ""), now_rfc3339)
+        if published
+        else now_rfc3339
+    )
+    feed_entries: list[str] = []
+    for art in published:
+        aid = str(art.get("id") or "").strip()
+        if not aid:
+            continue
+        art_loc = f"{site_base_url}/articles/{aid}.html"
+        art_title = _strip_markdown_plain(str(art.get("title_ja") or "")) or f"記事 #{aid}"
+        art_summary = _strip_markdown_plain(str(art.get("hook_ja") or ""))
+        art_cat = SUBREDDIT_LABELS.get(str(art.get("subreddit") or ""), "海外FPS議論")
+        art_updated = _to_rfc3339_utc(str(art.get("created_at") or ""), feed_updated)
+        summary_xml = (
+            f"    <summary type=\"text\">{_xml_safe_text(art_summary)}</summary>\n"
+            if art_summary
+            else ""
+        )
+        feed_entries.append(
+            "  <entry>\n"
+            f"    <title>{_xml_safe_text(art_title)}</title>\n"
+            f"    <id>{_xml_safe_text(art_loc)}</id>\n"
+            f"    <link href=\"{html.escape(art_loc)}\" rel=\"alternate\" type=\"text/html\"/>\n"
+            f"    <updated>{art_updated}</updated>\n"
+            f"    <category term=\"{html.escape(art_cat)}\"/>\n"
+            f"{summary_xml}"
+            "  </entry>"
+        )
+    # デバイス別まとめページもAtomフィードへ含め、Search Console経由で発見されやすくする
+    if device_hubs:
+        dev_idx_loc = f"{site_base_url}/devices/"
+        feed_entries.append(
+            "  <entry>\n"
+            "    <title>デバイス別・海外評判まとめ一覧 | エイム沼の海外ログ</title>\n"
+            f"    <id>{_xml_safe_text(dev_idx_loc)}</id>\n"
+            f"    <link href=\"{html.escape(dev_idx_loc)}\" rel=\"alternate\" type=\"text/html\"/>\n"
+            f"    <updated>{feed_updated}</updated>\n"
+            "    <category term=\"デバイスまとめ\"/>\n"
+            f"    <summary type=\"text\">海外Redditで複数回議論されたゲーミングマウス・マウスパッド・ソール全{len(device_hubs)}機種の評判まとめ一覧。</summary>\n"
+            "  </entry>"
+        )
+        for hub in device_hubs:
+            hub_loc = f"{site_base_url}/devices/{hub['slug']}.html"
+            hub_title = f"{hub['name']} の海外評判・レビューまとめ"
+            hub_updated = _to_rfc3339_utc(str(hub.get("latest_date") or ""), feed_updated)
+            hub_summary = (
+                f"海外Redditで{hub['mentions']}件のスレッドに登場した {hub['name']} の評価・比較まとめ。"
+            )
+            feed_entries.append(
+                "  <entry>\n"
+                f"    <title>{_xml_safe_text(hub_title)}</title>\n"
+                f"    <id>{_xml_safe_text(hub_loc)}</id>\n"
+                f"    <link href=\"{html.escape(hub_loc)}\" rel=\"alternate\" type=\"text/html\"/>\n"
+                f"    <updated>{hub_updated}</updated>\n"
+                "    <category term=\"デバイスまとめ\"/>\n"
+                f"    <summary type=\"text\">{_xml_safe_text(hub_summary)}</summary>\n"
+                "  </entry>"
+            )
+
+    feed_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">\n'
+        "  <title>エイム沼の海外ログ</title>\n"
+        "  <subtitle>海外Redditの競技エイム理論・ゲーミングマウス・マウスパッド議論の翻訳アーカイブ</subtitle>\n"
+        f"  <id>{html.escape(site_base_url, quote=False)}/</id>\n"
+        f'  <link href="{html.escape(site_base_url)}/" rel="alternate" type="text/html"/>\n'
+        f'  <link href="{html.escape(site_base_url)}/feed.xml" rel="self" type="application/atom+xml"/>\n'
+        f"  <updated>{feed_updated}</updated>\n"
+        "  <author>\n"
+        "    <name>エイム沼の海外ログ</name>\n"
+        "  </author>\n"
+        + "\n".join(feed_entries)
+        + "\n</feed>\n"
+    )
+    (out_dir / "feed.xml").write_text(feed_xml, encoding="utf-8")
+
     robots_txt = (
         "User-agent: *\n"
         "Allow: /\n"
         f"Sitemap: {site_base_url}/sitemap.xml\n"
         f"Sitemap: {site_base_url}/sitemap.txt\n"
+        f"Sitemap: {site_base_url}/feed.xml\n"
     )
     (out_dir / "robots.txt").write_text(robots_txt, encoding="utf-8")
+
+
+def build_x_poster(
+    articles: list[dict[str, Any]],
+    out_path: Path = X_POSTER_FILE,
+    master: dict[str, dict[str, str]] | None = None,
+    env: dict[str, str] | None = None,
+) -> Path:
+    """
+    PCローカル専用の「Xワンクリック投稿ボード (x_poster.html)」を生成する。
+    公開サイト(dist/)には含めず、file:/// でダブルクリックするだけでオフライン動作する。
+    - 1ポスト目（URLなし）と2ポスト目（リプ欄・URL付き）を画面上で直接編集可能
+    - ボタン1回で「2ポスト目をクリップボード自動コピー ＋ 1ポスト目入力済みX画面オープン」を実行
+    """
+    published = [a for a in articles if a.get("status") == "published"]
+    if not published and articles:
+        published = list(articles)
+    published.sort(key=lambda a: a.get("created_at", ""), reverse=True)
+
+    cfg = env if env is not None else os.environ
+    site_base_url = (cfg.get("SITE_BASE_URL") or "https://aimswamp.github.io/aimlog").strip().rstrip("/")
+    _, device_hub_by_key = aggregate_device_hubs(published, master, env)
+
+    now_utc = dt.datetime.now(dt.timezone.utc)
+    built_at_label = dt.datetime.now().strftime("%Y-%m-%d %H:%M")
+    total_articles = len(published)
+    poster_items: list[dict[str, Any]] = []
+
+    for idx_zero, art in enumerate(published):
+        aid = str(art.get("id") or "").strip()
+        if not aid:
+            continue
+        art_num = total_articles - idx_zero
+        sub = str(art.get("subreddit") or "")
+        cat_label = SUBREDDIT_LABELS.get(sub, "海外FPS議論")
+        title = _strip_markdown_plain(str(art.get("title_ja") or ""))
+        hook = _strip_markdown_plain(str(art.get("hook_ja") or ""))
+        created_raw = str(art.get("created_at") or "").strip()
+        date_str = created_raw[:10] if re.match(r"^\d{4}-\d{2}-\d{2}", created_raw) else ""
+        comments_cnt, _, _ = _compute_thread_metrics(art)
+
+        # 登場デバイスとハブ紐付け情報を整理
+        seen_dev_keys: set[str] = set()
+        dev_entries: list[dict[str, Any]] = []
+        max_hub_mentions = 0
+        for dev in art.get("devices") or []:
+            raw_name = normalize_product_name_jp(str(dev.get("name") or ""))
+            if not raw_name:
+                continue
+            dkey = _canonical_device_key(raw_name)
+            if not dkey or dkey in seen_dev_keys:
+                continue
+            seen_dev_keys.add(dkey)
+            hub = device_hub_by_key.get(dkey)
+            hub_mentions = int(hub.get("mentions", 0)) if hub else 0
+            if hub_mentions > max_hub_mentions:
+                max_hub_mentions = hub_mentions
+            dev_entries.append({
+                "name": hub["name"] if hub else raw_name,
+                "hub_slug": hub["slug"] if hub else "",
+                "hub_mentions": hub_mentions,
+            })
+
+        # Xで伸びやすい順スコア（人気デバイスあり・コメント豊富・新着を優先）
+        rec_score = min(comments_cnt, 30) + min(len(dev_entries) * 6, 18)
+        if max_hub_mentions > 0:
+            rec_score += 35 + min(max_hub_mentions * 2, 30)
+        if date_str:
+            try:
+                art_dt = dt.datetime.strptime(date_str, "%Y-%m-%d").replace(tzinfo=dt.timezone.utc)
+                age_days = max(0, (now_utc - art_dt).days)
+                if age_days <= 7:
+                    rec_score += 25
+                elif age_days <= 21:
+                    rec_score += 14
+                elif age_days <= 45:
+                    rec_score += 6
+            except ValueError:
+                pass
+
+        consensus = [
+            _strip_markdown_plain(str(p)).strip()
+            for p in (art.get("consensus_points") or [])
+            if str(p).strip()
+        ][:4]
+
+        poster_items.append({
+            "id": aid,
+            "num": art_num,
+            "title": title,
+            "sub": sub,
+            "cat": cat_label,
+            "date": date_str,
+            "comments": comments_cnt,
+            "devices": dev_entries[:6],
+            "consensus": consensus,
+            "hook": hook,
+            "main_post": build_x_main_post_draft(art),
+            "reply_post": build_x_reply_text(art, site_base_url, device_hub_by_key),
+            "article_url": f"{site_base_url}/articles/{aid}.html",
+            "rec_score": rec_score,
+        })
+
+    safe_json = json.dumps(poster_items, ensure_ascii=False).replace("</", "<\\/")
+
+    poster_html = r"""<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X投稿ボード（ローカル専用） | エイム沼の海外ログ</title>
+  <style>
+    :root {
+      --bg: #f6f3ec;
+      --surface: #ffffff;
+      --surface-soft: #faf8f3;
+      --border: #e3dccf;
+      --border-strong: #cfc5b3;
+      --ink: #1c1917;
+      --muted: #676158;
+      --accent: #b45309;
+      --accent-soft: #fef3e2;
+      --x-black: #0f1419;
+      --x-black-hover: #272c30;
+      --ok: #15803d;
+      --ok-soft: #dcfce7;
+      --warn: #dc2626;
+      --warn-soft: #fee2e2;
+      --radius: 10px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "BIZ UDPGothic", "Hiragino Sans", "Yu Gothic UI", "Meiryo", system-ui, sans-serif;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 20px 16px 72px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 2px solid var(--ink);
+    }
+    .topbar h1 {
+      margin: 0;
+      font-size: 20px;
+      letter-spacing: 0.02em;
+    }
+    .topbar .sub {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .topbar code {
+      background: #ece6da;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-family: Consolas, ui-monospace, monospace;
+      font-size: 12px;
+    }
+    .stats-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .stat-pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .stat-pill.unposted { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+    .stat-pill.posted { border-color: #86efac; color: var(--ok); background: var(--ok-soft); }
+
+    .guide-strip {
+      margin-top: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--x-black);
+      border-radius: var(--radius);
+      padding: 12px 16px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .guide-step {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+      font-size: 13px;
+    }
+    .step-badge {
+      flex: 0 0 auto;
+      background: var(--x-black);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      margin-top: 1px;
+    }
+    .kbd {
+      display: inline-block;
+      background: #f1ede4;
+      border: 1px solid var(--border-strong);
+      border-radius: 4px;
+      padding: 0 5px;
+      font-family: Consolas, ui-monospace, monospace;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      margin-top: 14px;
+      background: rgba(246, 243, 236, 0.96);
+      backdrop-filter: blur(6px);
+      padding: 10px 0 12px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .toolbar-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .search-input {
+      flex: 1 1 240px;
+      min-width: 180px;
+      padding: 8px 12px;
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      background: var(--surface);
+      font-size: 14px;
+      color: var(--ink);
+    }
+    .search-input:focus { outline: 2px solid var(--accent); border-color: var(--accent); }
+    .select-sort {
+      padding: 8px 10px;
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      background: var(--surface);
+      font-size: 13px;
+      color: var(--ink);
+    }
+    .seg-group {
+      display: inline-flex;
+      background: #ebe5d9;
+      padding: 2px;
+      border-radius: 8px;
+      gap: 2px;
+    }
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 11px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .seg-btn.active {
+      background: var(--surface);
+      color: var(--ink);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+    }
+    .check-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      user-select: none;
+    }
+    .result-info {
+      margin-left: auto;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .card-list {
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      transition: border-color 0.15s ease;
+    }
+    .card.is-posted {
+      opacity: 0.72;
+      background: #faf9f6;
+    }
+    .card.just-opened {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(180, 83, 9, 0.14);
+    }
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .num-badge {
+      font-family: Consolas, ui-monospace, monospace;
+      font-weight: 700;
+      color: var(--ink);
+      background: #efeae0;
+      padding: 2px 7px;
+      border-radius: 5px;
+    }
+    .cat-tag {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .meta-actions {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .ext-link {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 12px;
+    }
+    .ext-link:hover { color: var(--ink); text-decoration: underline; }
+    .posted-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .posted-toggle.active {
+      background: var(--ok-soft);
+      border-color: #86efac;
+      color: var(--ok);
+    }
+
+    .card-title {
+      margin: 8px 0 6px;
+      font-size: 16px;
+      line-height: 1.45;
+      color: var(--ink);
+    }
+    .dev-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .dev-chip {
+      font-size: 11px;
+      background: #f3efe7;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 2px 7px;
+      color: var(--ink);
+    }
+    .dev-chip.has-hub {
+      background: #fff7ed;
+      border-color: #fdba74;
+      color: #9a3412;
+      font-weight: 700;
+    }
+
+    .editor-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 12px;
+      margin-top: 8px;
+    }
+    .editor-box {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .editor-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .editor-head .hint-label {
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 11px;
+    }
+    .post-ta {
+      width: 100%;
+      min-height: 118px;
+      padding: 10px 11px;
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      background: var(--surface-soft);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 13.5px;
+      line-height: 1.55;
+      resize: vertical;
+    }
+    .post-ta:focus {
+      outline: 2px solid var(--accent);
+      background: #ffffff;
+      border-color: var(--accent);
+    }
+    .post-ta.is-over {
+      border-color: var(--warn);
+      background: #fff8f8;
+    }
+    .editor-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+    }
+    .char-count { color: var(--muted); font-variant-numeric: tabular-nums; }
+    .char-count.is-over { color: var(--warn); font-weight: 700; }
+    .mini-btns { display: flex; gap: 6px; }
+    .btn-mini {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--muted);
+      border-radius: 6px;
+      padding: 3px 8px;
+      font-size: 11px;
+      cursor: pointer;
+    }
+    .btn-mini:hover { color: var(--ink); border-color: var(--ink); }
+
+    .hint-details {
+      margin-top: 10px;
+      background: var(--surface-soft);
+      border: 1px dashed var(--border-strong);
+      border-radius: 8px;
+      padding: 7px 11px;
+      font-size: 12.5px;
+    }
+    .hint-details summary {
+      cursor: pointer;
+      color: var(--muted);
+      font-weight: 700;
+      user-select: none;
+    }
+    .hint-details ul {
+      margin: 6px 0 2px;
+      padding-left: 18px;
+    }
+    .hint-details li { margin-bottom: 3px; }
+
+    .action-bar {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .btn-x-primary {
+      border: none;
+      background: var(--x-black);
+      color: #ffffff;
+      border-radius: 8px;
+      padding: 10px 18px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-x-primary:hover { background: var(--x-black-hover); }
+    .btn-secondary {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 8px;
+      padding: 9px 13px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .btn-secondary:hover { background: #f3efe7; }
+    .opened-hint {
+      font-size: 12px;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .more-wrap {
+      margin-top: 18px;
+      text-align: center;
+    }
+    .btn-more {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 8px;
+      padding: 10px 26px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .btn-more:hover { background: #efeae0; }
+    .empty-state {
+      text-align: center;
+      padding: 40px 16px;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .toast {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 100;
+      max-width: 440px;
+      background: #1c1917;
+      color: #ffffff;
+      border-radius: 10px;
+      padding: 13px 16px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 13px;
+    }
+    .toast.show { display: flex; }
+    .toast-actions {
+      display: flex;
+      gap: 8px;
+      justify-content: flex-end;
+    }
+    .toast-btn {
+      border: none;
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .toast-btn-ok { background: #22c55e; color: #052e16; }
+    .toast-btn-close { background: #3f3a36; color: #e7e5e4; }
+
+    @media (max-width: 860px) {
+      .guide-strip { grid-template-columns: 1fr; }
+      .editor-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div>
+        <h1>エイム沼の海外ログ — X投稿ボード（ローカル専用）</h1>
+        <p class="sub">
+          最終生成: __BUILT_AT__ ／ 最新記事を反映するときは <code>python pipeline.py --x-poster</code> を実行して再読み込み
+        </p>
+      </div>
+      <div class="stats-bar">
+        <span class="stat-pill" id="stat-total">全 0 件</span>
+        <span class="stat-pill unposted" id="stat-unposted">未投稿 0 件</span>
+        <span class="stat-pill posted" id="stat-posted">投稿済み 0 件</span>
+      </div>
+    </header>
+
+    <section class="guide-strip" aria-label="使い方">
+      <div class="guide-step">
+        <span class="step-badge">STEP 1</span>
+        <div>気になる記事の<strong>1ポスト目（URLなし）</strong>を好みで編集します。</div>
+      </div>
+      <div class="guide-step">
+        <span class="step-badge">STEP 2</span>
+        <div><strong>「リプをコピーしてXを開く」</strong>を押すと、2ポスト目が自動コピーされXが開きます。</div>
+      </div>
+      <div class="guide-step">
+        <span class="step-badge">STEP 3</span>
+        <div>X画面の右下 <span class="kbd">＋</span>（ポストを追加）→ <span class="kbd">Ctrl+V</span> → <strong>「すべてポスト」</strong>で完了！</div>
+      </div>
+    </section>
+
+    <section class="toolbar" aria-label="絞り込み">
+      <div class="toolbar-row">
+        <input id="q-input" class="search-input" type="search" placeholder="検索（例: #385 / ARTISAN / ガラス / OP1 8k）">
+        <select id="sort-select" class="select-sort" aria-label="並び替え">
+          <option value="rec">Xおすすめ順（デバイス・話題性優先）</option>
+          <option value="newest">新着順（#番号）</option>
+          <option value="comments">コメント多い順</option>
+        </select>
+        <label class="check-chip">
+          <input id="dev-only" type="checkbox"> デバイス記事のみ
+        </label>
+      </div>
+      <div class="toolbar-row">
+        <div class="seg-group" id="status-tabs" role="group" aria-label="投稿ステータス">
+          <button type="button" class="seg-btn active" data-status="unposted">未投稿のみ</button>
+          <button type="button" class="seg-btn" data-status="all">すべて</button>
+          <button type="button" class="seg-btn" data-status="posted">投稿済み</button>
+        </div>
+        <div class="seg-group" id="cat-tabs" role="group" aria-label="カテゴリ">
+          <button type="button" class="seg-btn active" data-sub="all">全カテゴリ</button>
+          <button type="button" class="seg-btn" data-sub="MouseReview">マウス</button>
+          <button type="button" class="seg-btn" data-sub="MousepadReview">マウスパッド</button>
+          <button type="button" class="seg-btn" data-sub="FPSAimTrainer">AIM理論</button>
+        </div>
+        <span class="result-info" id="result-info"></span>
+      </div>
+    </section>
+
+    <main id="card-list" class="card-list"></main>
+    <div id="more-wrap" class="more-wrap" style="display:none">
+      <button type="button" id="btn-more" class="btn-more">さらに20件表示</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    <div id="toast-msg"></div>
+    <div id="toast-actions" class="toast-actions"></div>
+  </div>
+
+  <script id="poster-data" type="application/json">__POSTER_JSON__</script>
+  <script>
+    (function () {
+      const STORAGE_KEY = "aimlog_x_poster_v1";
+      const X_MAX_WEIGHT = 280;
+      const X_URL_WEIGHT = 23;
+      const URL_RE = /https?:\/\/\S+/g;
+      const PAGE_SIZE = 20;
+
+      const items = JSON.parse(document.getElementById("poster-data").textContent || "[]");
+      let state = { posted: {}, drafts: {} };
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+        if (saved && typeof saved === "object") {
+          state.posted = saved.posted && typeof saved.posted === "object" ? saved.posted : {};
+          state.drafts = saved.drafts && typeof saved.drafts === "object" ? saved.drafts : {};
+        }
+      } catch (e) {}
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {}
+      }
+
+      function xCharWeight(ch) {
+        const cp = ch.codePointAt(0);
+        if (
+          cp <= 0x10ff ||
+          (cp >= 0x2000 && cp <= 0x200d) ||
+          (cp >= 0x2010 && cp <= 0x201f) ||
+          (cp >= 0x2032 && cp <= 0x2037)
+        ) {
+          return 1;
+        }
+        return 2;
+      }
+
+      function xWeightedLen(text) {
+        const s = String(text || "");
+        let total = 0;
+        let lastIndex = 0;
+        URL_RE.lastIndex = 0;
+        let m;
+        while ((m = URL_RE.exec(s)) !== null) {
+          for (const ch of s.slice(lastIndex, m.index)) total += xCharWeight(ch);
+          total += X_URL_WEIGHT;
+          lastIndex = m.index + m[0].length;
+        }
+        for (const ch of s.slice(lastIndex)) total += xCharWeight(ch);
+        return total;
+      }
+
+      function fitWeight(text, maxW) {
+        let cur = 0;
+        let out = "";
+        for (const ch of String(text || "")) {
+          const w = xCharWeight(ch);
+          if (cur + w > maxW - 2) return out.replace(/[、,\s・/「（(]+$/, "") + "…";
+          cur += w;
+          out += ch;
+        }
+        return out;
+      }
+
+      function composeFromConsensus(item) {
+        // タイトル＋海外勢の結論箇条書きから、結論ファーストの1ポスト目下書きを作成
+        const head = String(item.title || "").trim();
+        const pts = (item.consensus || []).slice(0, 2);
+        const lines = [];
+        if (head) lines.push(head);
+        for (const p of pts) {
+          lines.push("・" + String(p).trim());
+        }
+        let joined = lines.join("\n");
+        if (xWeightedLen(joined) <= 274) return joined;
+        if (pts.length >= 1) {
+          const shortTwo = [head, "・" + pts[0]].join("\n");
+          if (xWeightedLen(shortTwo) <= 274) return shortTwo;
+        }
+        return fitWeight(joined, 274);
+      }
+
+      async function copyText(text) {
+        const s = String(text || "");
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          try {
+            await navigator.clipboard.writeText(s);
+            return true;
+          } catch (e) {}
+        }
+        // file:/// 環境でも確実にコピーできるフォールバック
+        const ta = document.createElement("textarea");
+        ta.value = s;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        let ok = false;
+        try {
+          ok = document.execCommand("copy");
+        } catch (e) {}
+        document.body.removeChild(ta);
+        return ok;
+      }
+
+      let toastTimer = null;
+      function showToast(msg, options) {
+        const toast = document.getElementById("toast");
+        const msgEl = document.getElementById("toast-msg");
+        const actEl = document.getElementById("toast-actions");
+        msgEl.textContent = msg;
+        actEl.innerHTML = "";
+        if (options && options.markPostedId) {
+          const id = options.markPostedId;
+          const btnOk = document.createElement("button");
+          btnOk.type = "button";
+          btnOk.className = "toast-btn toast-btn-ok";
+          btnOk.textContent = "この記事を投稿済みにする";
+          btnOk.addEventListener("click", function () {
+            state.posted[id] = new Date().toISOString();
+            saveState();
+            toast.classList.remove("show");
+            render();
+          });
+          actEl.appendChild(btnOk);
+        }
+        const btnClose = document.createElement("button");
+        btnClose.type = "button";
+        btnClose.className = "toast-btn toast-btn-close";
+        btnClose.textContent = "閉じる";
+        btnClose.addEventListener("click", function () {
+          toast.classList.remove("show");
+        });
+        actEl.appendChild(btnClose);
+        toast.classList.add("show");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.remove("show");
+        }, options && options.markPostedId ? 12000 : 3500);
+      }
+
+      function updateCounter(ta, counterEl) {
+        const w = xWeightedLen(ta.value);
+        const chars = Math.ceil(w / 2);
+        const over = w > X_MAX_WEIGHT;
+        ta.classList.toggle("is-over", over);
+        counterEl.classList.toggle("is-over", over);
+        if (over) {
+          const overChars = Math.ceil((w - X_MAX_WEIGHT) / 2);
+          counterEl.textContent = chars + " / 140文字（" + overChars + "文字オーバー）";
+        } else {
+          const left = Math.floor((X_MAX_WEIGHT - w) / 2);
+          counterEl.textContent = chars + " / 140文字（残り " + left + "文字）";
+        }
+      }
+
+      let filterStatus = "unposted";
+      let filterSub = "all";
+      let filterDevOnly = false;
+      let sortBy = "rec";
+      let searchQuery = "";
+      let visibleLimit = PAGE_SIZE;
+      const openedIds = new Set();
+
+      function getFilteredItems() {
+        const q = searchQuery.trim().toLowerCase();
+        const numMatch = q.match(/^[#＃]?(\d{1,5})$/);
+        const targetNum = numMatch ? parseInt(numMatch[1], 10) : null;
+
+        const filtered = items.filter(function (it) {
+          const isPosted = Boolean(state.posted[it.id]);
+          if (filterStatus === "unposted" && isPosted) return false;
+          if (filterStatus === "posted" && !isPosted) return false;
+          if (filterSub !== "all" && it.sub !== filterSub) return false;
+          if (filterDevOnly && (!it.devices || it.devices.length === 0)) return false;
+          if (q) {
+            if (targetNum !== null && it.num === targetNum) return true;
+            const hay = [
+              "#" + it.num,
+              it.id,
+              it.title,
+              it.hook,
+              (it.devices || []).map(function (d) { return d.name; }).join(" "),
+              (it.consensus || []).join(" "),
+            ].join(" ").toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        filtered.sort(function (a, b) {
+          if (sortBy === "newest") return b.num - a.num;
+          if (sortBy === "comments") return (b.comments - a.comments) || (b.num - a.num);
+          return (b.rec_score - a.rec_score) || (b.num - a.num);
+        });
+        return filtered;
+      }
+
+      function updateStats() {
+        let postedCount = 0;
+        for (const it of items) {
+          if (state.posted[it.id]) postedCount += 1;
+        }
+        const total = items.length;
+        const unposted = total - postedCount;
+        document.getElementById("stat-total").textContent = "全 " + total + " 件";
+        document.getElementById("stat-unposted").textContent = "未投稿 " + unposted + " 件";
+        document.getElementById("stat-posted").textContent = "投稿済み " + postedCount + " 件";
+      }
+
+      function buildCard(item) {
+        const isPosted = Boolean(state.posted[item.id]);
+        const draft = state.drafts[item.id] || {};
+        const mainVal = typeof draft.main === "string" ? draft.main : item.main_post;
+        const replyVal = typeof draft.reply === "string" ? draft.reply : item.reply_post;
+
+        const card = document.createElement("article");
+        card.className = "card" + (isPosted ? " is-posted" : "") + (openedIds.has(item.id) ? " just-opened" : "");
+
+        // メタ行
+        const meta = document.createElement("div");
+        meta.className = "card-meta";
+
+        const numEl = document.createElement("span");
+        numEl.className = "num-badge";
+        numEl.textContent = "#" + String(item.num).padStart(2, "0");
+        meta.appendChild(numEl);
+
+        const catEl = document.createElement("span");
+        catEl.className = "cat-tag";
+        catEl.textContent = item.cat;
+        meta.appendChild(catEl);
+
+        const infoEl = document.createElement("span");
+        infoEl.textContent = (item.date ? item.date + " · " : "") + "コメント " + item.comments + "件";
+        meta.appendChild(infoEl);
+
+        const metaActions = document.createElement("div");
+        metaActions.className = "meta-actions";
+
+        const artLink = document.createElement("a");
+        artLink.className = "ext-link";
+        artLink.href = item.article_url;
+        artLink.target = "_blank";
+        artLink.rel = "noopener";
+        artLink.textContent = "元記事を確認 ↗";
+        metaActions.appendChild(artLink);
+
+        const postedBtn = document.createElement("button");
+        postedBtn.type = "button";
+        postedBtn.className = "posted-toggle" + (isPosted ? " active" : "");
+        postedBtn.textContent = isPosted ? "✓ 投稿済み" : "未投稿（クリックで済）";
+        postedBtn.addEventListener("click", function () {
+          if (state.posted[item.id]) {
+            delete state.posted[item.id];
+          } else {
+            state.posted[item.id] = new Date().toISOString();
+          }
+          saveState();
+          render();
+        });
+        metaActions.appendChild(postedBtn);
+        meta.appendChild(metaActions);
+        card.appendChild(meta);
+
+        // タイトル
+        const h2 = document.createElement("h2");
+        h2.className = "card-title";
+        h2.textContent = item.title;
+        card.appendChild(h2);
+
+        // デバイスチップ
+        if (item.devices && item.devices.length > 0) {
+          const devRow = document.createElement("div");
+          devRow.className = "dev-row";
+          for (const d of item.devices) {
+            const chip = document.createElement("span");
+            chip.className = "dev-chip" + (d.hub_slug ? " has-hub" : "");
+            chip.textContent = d.hub_slug ? d.name + "（まとめあり " + d.hub_mentions + "件）" : d.name;
+            devRow.appendChild(chip);
+          }
+          card.appendChild(devRow);
+        }
+
+        // 2カラム編集エリア
+        const grid = document.createElement("div");
+        grid.className = "editor-grid";
+
+        // 左: 1ポスト目（URLなし）
+        const box1 = document.createElement("div");
+        box1.className = "editor-box";
+        const head1 = document.createElement("div");
+        head1.className = "editor-head";
+        head1.innerHTML = '<span>1ポスト目（本編・URLなし）</span><span class="hint-label">おすすめ表示されやすい</span>';
+        const ta1 = document.createElement("textarea");
+        ta1.className = "post-ta";
+        ta1.value = mainVal;
+        const foot1 = document.createElement("div");
+        foot1.className = "editor-foot";
+        const cnt1 = document.createElement("span");
+        cnt1.className = "char-count";
+        const mini1 = document.createElement("div");
+        mini1.className = "mini-btns";
+
+        if (item.consensus && item.consensus.length > 0) {
+          const btnFromPts = document.createElement("button");
+          btnFromPts.type = "button";
+          btnFromPts.className = "btn-mini";
+          btnFromPts.textContent = "結論から下書き作成";
+          btnFromPts.addEventListener("click", function () {
+            ta1.value = composeFromConsensus(item);
+            state.drafts[item.id] = { main: ta1.value, reply: ta2.value };
+            saveState();
+            updateCounter(ta1, cnt1);
+          });
+          mini1.appendChild(btnFromPts);
+        }
+        const btnReset1 = document.createElement("button");
+        btnReset1.type = "button";
+        btnReset1.className = "btn-mini";
+        btnReset1.textContent = "元に戻す";
+        btnReset1.addEventListener("click", function () {
+          ta1.value = item.main_post;
+          if (state.drafts[item.id]) {
+            state.drafts[item.id].main = item.main_post;
+            saveState();
+          }
+          updateCounter(ta1, cnt1);
+        });
+        mini1.appendChild(btnReset1);
+        foot1.appendChild(cnt1);
+        foot1.appendChild(mini1);
+        box1.appendChild(head1);
+        box1.appendChild(ta1);
+        box1.appendChild(foot1);
+
+        // 右: 2ポスト目（リプ欄・URL付き）
+        const box2 = document.createElement("div");
+        box2.className = "editor-box";
+        const head2 = document.createElement("div");
+        head2.className = "editor-head";
+        head2.innerHTML = '<span>2ポスト目（リプ欄・URL）</span><span class="hint-label">自動でコピーされます</span>';
+        const ta2 = document.createElement("textarea");
+        ta2.className = "post-ta";
+        ta2.value = replyVal;
+        const foot2 = document.createElement("div");
+        foot2.className = "editor-foot";
+        const cnt2 = document.createElement("span");
+        cnt2.className = "char-count";
+        const btnReset2 = document.createElement("button");
+        btnReset2.type = "button";
+        btnReset2.className = "btn-mini";
+        btnReset2.textContent = "元に戻す";
+        btnReset2.addEventListener("click", function () {
+          ta2.value = item.reply_post;
+          if (state.drafts[item.id]) {
+            state.drafts[item.id].reply = item.reply_post;
+            saveState();
+          }
+          updateCounter(ta2, cnt2);
+        });
+        foot2.appendChild(cnt2);
+        foot2.appendChild(btnReset2);
+        box2.appendChild(head2);
+        box2.appendChild(ta2);
+        box2.appendChild(foot2);
+
+        ta1.addEventListener("input", function () {
+          state.drafts[item.id] = { main: ta1.value, reply: ta2.value };
+          saveState();
+          updateCounter(ta1, cnt1);
+        });
+        ta2.addEventListener("input", function () {
+          state.drafts[item.id] = { main: ta1.value, reply: ta2.value };
+          saveState();
+          updateCounter(ta2, cnt2);
+        });
+        updateCounter(ta1, cnt1);
+        updateCounter(ta2, cnt2);
+
+        grid.appendChild(box1);
+        grid.appendChild(box2);
+        card.appendChild(grid);
+
+        // 編集ヒント（海外勢の結論）
+        if ((item.consensus && item.consensus.length > 0) || item.hook) {
+          const det = document.createElement("details");
+          det.className = "hint-details";
+          const sum = document.createElement("summary");
+          sum.textContent = "海外勢の結論・要点を見る（編集の参考に）";
+          det.appendChild(sum);
+          if (item.hook) {
+            const p = document.createElement("p");
+            p.style.margin = "6px 0 4px";
+            p.textContent = item.hook;
+            det.appendChild(p);
+          }
+          if (item.consensus && item.consensus.length > 0) {
+            const ul = document.createElement("ul");
+            for (const pt of item.consensus) {
+              const li = document.createElement("li");
+              li.textContent = pt;
+              ul.appendChild(li);
+            }
+            det.appendChild(ul);
+          }
+          card.appendChild(det);
+        }
+
+        // アクションボタン行
+        const bar = document.createElement("div");
+        bar.className = "action-bar";
+
+        const btnOpen = document.createElement("button");
+        btnOpen.type = "button";
+        btnOpen.className = "btn-x-primary";
+        btnOpen.textContent = "リプをコピーしてXを開く ↗";
+        btnOpen.addEventListener("click", async function () {
+          const mainText = ta1.value.trim();
+          const replyText = ta2.value.trim();
+          if (!mainText) {
+            showToast("1ポスト目の本文が空です。");
+            ta1.focus();
+            return;
+          }
+          if (xWeightedLen(mainText) > X_MAX_WEIGHT) {
+            showToast("1ポスト目が140文字を超えています。少し削ってから押してください。");
+            ta1.focus();
+            return;
+          }
+          if (replyText) {
+            await copyText(replyText);
+          }
+          const intentUrl = "https://x.com/intent/tweet?text=" + encodeURIComponent(mainText);
+          window.open(intentUrl, "_blank", "noopener");
+          openedIds.add(item.id);
+          card.classList.add("just-opened");
+          showToast(
+            "リプ用URLをコピーしました！開いたX画面で右下「＋」→ Ctrl+V →「すべてポスト」",
+            { markPostedId: isPosted ? null : item.id }
+          );
+        });
+        bar.appendChild(btnOpen);
+
+        const btnCopyReply = document.createElement("button");
+        btnCopyReply.type = "button";
+        btnCopyReply.className = "btn-secondary";
+        btnCopyReply.textContent = "リプ文だけコピー";
+        btnCopyReply.addEventListener("click", async function () {
+          await copyText(ta2.value.trim());
+          showToast("2ポスト目（リプ欄）をコピーしました。");
+        });
+        bar.appendChild(btnCopyReply);
+
+        const btnCopyMain = document.createElement("button");
+        btnCopyMain.type = "button";
+        btnCopyMain.className = "btn-secondary";
+        btnCopyMain.textContent = "1ポスト目だけコピー";
+        btnCopyMain.addEventListener("click", async function () {
+          await copyText(ta1.value.trim());
+          showToast("1ポスト目（本編）をコピーしました。");
+        });
+        bar.appendChild(btnCopyMain);
+
+        if (openedIds.has(item.id) && !isPosted) {
+          const hint = document.createElement("span");
+          hint.className = "opened-hint";
+          hint.textContent = "Xを開きました（投稿後に右上の「未投稿」を押すと済になります）";
+          bar.appendChild(hint);
+        }
+
+        card.appendChild(bar);
+        return card;
+      }
+
+      function render() {
+        updateStats();
+        const filtered = getFilteredItems();
+        const listEl = document.getElementById("card-list");
+        const infoEl = document.getElementById("result-info");
+        const moreWrap = document.getElementById("more-wrap");
+        listEl.innerHTML = "";
+        infoEl.textContent = filtered.length + " 件ヒット";
+
+        if (filtered.length === 0) {
+          const empty = document.createElement("div");
+          empty.className = "empty-state";
+          empty.textContent = "条件に合う記事がありません。絞り込みを解除して確認してください。";
+          listEl.appendChild(empty);
+          moreWrap.style.display = "none";
+          return;
+        }
+
+        const slice = filtered.slice(0, visibleLimit);
+        const frag = document.createDocumentFragment();
+        for (const it of slice) {
+          frag.appendChild(buildCard(it));
+        }
+        listEl.appendChild(frag);
+
+        if (filtered.length > visibleLimit) {
+          moreWrap.style.display = "block";
+          document.getElementById("btn-more").textContent =
+            "さらに表示（残り " + (filtered.length - visibleLimit) + " 件）";
+        } else {
+          moreWrap.style.display = "none";
+        }
+      }
+
+      document.getElementById("q-input").addEventListener("input", function (e) {
+        searchQuery = e.target.value;
+        visibleLimit = PAGE_SIZE;
+        render();
+      });
+      document.getElementById("sort-select").addEventListener("change", function (e) {
+        sortBy = e.target.value;
+        visibleLimit = PAGE_SIZE;
+        render();
+      });
+      document.getElementById("dev-only").addEventListener("change", function (e) {
+        filterDevOnly = e.target.checked;
+        visibleLimit = PAGE_SIZE;
+        render();
+      });
+      document.querySelectorAll("#status-tabs .seg-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          document.querySelectorAll("#status-tabs .seg-btn").forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          filterStatus = btn.dataset.status;
+          visibleLimit = PAGE_SIZE;
+          render();
+        });
+      });
+      document.querySelectorAll("#cat-tabs .seg-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          document.querySelectorAll("#cat-tabs .seg-btn").forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          filterSub = btn.dataset.sub;
+          visibleLimit = PAGE_SIZE;
+          render();
+        });
+      });
+      document.getElementById("btn-more").addEventListener("click", function () {
+        visibleLimit += PAGE_SIZE;
+        render();
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
+"""
+    poster_html = (
+        poster_html
+        .replace("__BUILT_AT__", html.escape(built_at_label))
+        .replace("__POSTER_JSON__", safe_json)
+    )
+    out_path.write_text(poster_html, encoding="utf-8")
+    return out_path
 
 
 # ============================================================================
@@ -5427,8 +6818,9 @@ def run_pipeline() -> None:
     articles = sync_with_google_sheets(articles)
     save_articles(articles)
 
-    # 静的サイト生成
+    # 静的サイト ＆ ローカルX投稿ボード生成
     build_site(articles, out_dir=DIST_DIR, master=master)
+    build_x_poster(articles, out_path=X_POSTER_FILE, master=master)
     print(f"[DONE] 記事データ ({ARTICLES_FILE}) と Webサイト ({DIST_DIR / 'index.html'}) を出力しました！")
 
     # 公開済み かつ X未投稿の記事があれば、X API設定時にツリー投稿を実行
@@ -5519,6 +6911,7 @@ def self_test() -> None:
         article_content = (tmp_path / "articles" / "demo1.html").read_text(encoding="utf-8")
         sitemap_content = (tmp_path / "sitemap.xml").read_text(encoding="utf-8")
         sitemap_txt_content = (tmp_path / "sitemap.txt").read_text(encoding="utf-8")
+        feed_content = (tmp_path / "feed.xml").read_text(encoding="utf-8")
         robots_content = (tmp_path / "robots.txt").read_text(encoding="utf-8")
         style_css_content = (tmp_path / "style.css").read_text(encoding="utf-8")
         search_idx_data = json.loads((tmp_path / "search-index.json").read_text(encoding="utf-8"))
@@ -5556,6 +6949,26 @@ def self_test() -> None:
         assert "https://aimswamp.github.io/aimlog/archive.html" in sitemap_txt_content
         assert "https://aimswamp.github.io/aimlog/devices/" in sitemap_txt_content
         assert "Sitemap: https://aimswamp.github.io/aimlog/sitemap.xml" in robots_content
+        assert "Sitemap: https://aimswamp.github.io/aimlog/feed.xml" in robots_content
+        assert 'type="application/atom+xml"' in index_content
+        assert 'type="application/atom+xml"' in archive_content
+        assert 'type="application/atom+xml"' in article_content
+        assert 'type="application/atom+xml"' in devices_idx_content
+        import xml.etree.ElementTree as ET
+        feed_root = ET.fromstring(feed_content)
+        assert feed_root.tag == "{http://www.w3.org/2005/Atom}feed"
+        assert "https://aimswamp.github.io/aimlog/articles/demo1.html" in feed_content
+        poster_out = build_x_poster(
+            sample_articles,
+            out_path=tmp_path / "x_poster.html",
+            env={"SITE_BASE_URL": "https://aimswamp.github.io/aimlog"},
+        )
+        poster_html = poster_out.read_text(encoding="utf-8")
+        assert 'id="poster-data"' in poster_html
+        assert '"id": "demo1"' in poster_html
+        assert "リプをコピーしてXを開く" in poster_html
+        assert 'lines.join("\\n")' in poster_html
+        assert "https://aimswamp.github.io/aimlog/articles/demo1.html" in poster_html
         if OGP_ASSETS_DIR.exists():
             assert (tmp_path / "ogp" / "ogp-site.png").exists()
             assert '<meta name="twitter:card" content="summary_large_image">' in index_content
@@ -5581,6 +6994,22 @@ def self_test() -> None:
     short_intent_u = build_x_intent_url(short_x_body, "https://aimswamp.github.io/aimlog/articles/demo1.html")
     short_decoded = urllib.parse.unquote(short_intent_u.split("text=", 1)[1])
     assert short_x_body in short_decoded and _x_weighted_len(short_decoded) <= 280
+    reply_no_hub = build_x_reply_text(sample_articles[0], "https://aimswamp.github.io/aimlog")
+    assert "https://aimswamp.github.io/aimlog/articles/demo1.html" in reply_no_hub
+    assert _x_weighted_len(reply_no_hub) <= 280
+    reply_with_hub = build_x_reply_text(
+        sample_articles[0],
+        "https://aimswamp.github.io/aimlog",
+        device_hub_by_key={
+            _canonical_device_key("Razer Viper V3 Pro"): {
+                "name": "Razer Viper V3 Pro",
+                "slug": "razer-viper-v3-pro",
+                "mentions": 12,
+            }
+        },
+    )
+    assert "https://aimswamp.github.io/aimlog/devices/razer-viper-v3-pro.html" in reply_with_hub
+    assert _x_weighted_len(reply_with_hub) <= 280
 
     # 3b. トップページ10件SSR上限 ＆ デバイス別ハブ統合テスト（12件）
     multi_articles: list[dict[str, Any]] = []
@@ -5623,6 +7052,9 @@ def self_test() -> None:
         m_sitemap = (tmp2_path / "sitemap.xml").read_text(encoding="utf-8")
         assert "<loc>https://aimswamp.github.io/aimlog/devices/endgame-gear-op1-8k.html</loc>" in m_sitemap
         assert "<loc>https://aimswamp.github.io/aimlog/devices/artisan-zero.html</loc>" in m_sitemap
+        m_feed = (tmp2_path / "feed.xml").read_text(encoding="utf-8")
+        assert "https://aimswamp.github.io/aimlog/devices/endgame-gear-op1-8k.html" in m_feed
+        assert "https://aimswamp.github.io/aimlog/devices/artisan-zero.html" in m_feed
 
     # 4. 表記統一辞書 (data/glossary.csv) のテスト（URL保護・英語原文保護含む）
     if GLOSSARY_FILE.exists():
@@ -5682,7 +7114,15 @@ if __name__ == "__main__":
         master = load_product_master()
         articles = load_articles()
         build_site(articles, out_dir=DIST_DIR, master=master)
-        print(f"[DONE] サイト再生成のみ完了しました！ ({DIST_DIR / 'index.html'})")
+        build_x_poster(articles, out_path=X_POSTER_FILE, master=master)
+        print(f"[DONE] サイト＆X投稿ボードの再生成が完了しました！ ({DIST_DIR / 'index.html'}, {X_POSTER_FILE})")
+    elif "--x-poster" in sys.argv:
+        load_dotenv()
+        ensure_initial_files()
+        master = load_product_master()
+        articles = load_articles()
+        out = build_x_poster(articles, out_path=X_POSTER_FILE, master=master)
+        print(f"[DONE] ローカルX投稿ボードを生成しました！ ({out.resolve()})")
     elif "--sync-only" in sys.argv:
         load_dotenv()
         ensure_initial_files()
@@ -5693,6 +7133,7 @@ if __name__ == "__main__":
         articles = sync_with_google_sheets(articles)
         save_articles(articles)
         build_site(articles, out_dir=DIST_DIR, master=master)
+        build_x_poster(articles, out_path=X_POSTER_FILE, master=master)
         if publish_pending_to_x(articles):
             save_articles(articles)
         print(f"[DONE] スプレッドシート同期＆サイト再生成が完了しました！ ({DIST_DIR / 'index.html'})")
@@ -5705,6 +7146,7 @@ if __name__ == "__main__":
             articles = sync_with_google_sheets(articles)
             save_articles(articles)
             build_site(articles, out_dir=DIST_DIR, master=master)
+            build_x_poster(articles, out_path=X_POSTER_FILE, master=master)
             print("[DONE] 旧記事のアップグレードとサイト再生成が完了しました！")
         else:
             print("[INFO] アップグレード対象の旧記事はありませんでした。")
