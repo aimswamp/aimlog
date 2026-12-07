@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KovaaK&#x27;sとRainbow Six Siegeでのみ発生する斜め線の画面ノイズ問題と対処法 | エイム沼の海外ログ</title>
+  <meta name="description" content="KovaaK&#x27;sとR6Sでのみ発生する動く斜め線のグラフィックバグに悩むユーザーの事例です。OBS録画中やグラフィック設定によって変化する現象に対し、海外コミュニティから原因特定のアドバイスが集まっています。 GPU自体の物理的障害・初期不良（アーティファクト）の可能性が高い OBSでの録画中にのみ顕著にな…">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GVJ6WP67D7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GVJ6WP67D7');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
+      var itemName = a.dataset.itemName || '';
+      if (!itemName) {
+        var card = a.closest('.gear-row, .rank-row, .device-summary-box, .device-index-row');
+        var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hero-name, .device-index-name') : null;
+        itemName = nameEl ? nameEl.textContent.trim() : '';
+      }
+      gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
+    });
+  </script>
+  <link rel="canonical" href="https://aimswamp.github.io/aimlog/articles/1ydy6xq.html">
+  <link rel="alternate" type="application/atom+xml" title="エイム沼の海外ログ Atom Feed" href="https://aimswamp.github.io/aimlog/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="KovaaK&#x27;sとRainbow Six Siegeでのみ発生する斜め線の画面ノイズ問題と対処法 | エイム沼の海外ログ">
+  <meta property="og:description" content="KovaaK&#x27;sとR6Sでのみ発生する動く斜め線のグラフィックバグに悩むユーザーの事例です。OBS録画中やグラフィック設定によって変化する現象に対し、海外コミュニティから原因特定のアドバイスが集まっています。 GPU自体の物理的障害・初期不良（アーティファクト）の可能性が高い OBSでの録画中にのみ顕著にな…">
+  <meta property="og:url" content="https://aimswamp.github.io/aimlog/articles/1ydy6xq.html">
+  <meta property="og:image" content="https://aimswamp.github.io/aimlog/ogp/ogp-aim.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.github.io/aimlog/ogp/ogp-aim.png">
+  <meta name="twitter:site" content="@aimswamp">
+  <meta name="twitter:title" content="KovaaK&#x27;sとRainbow Six Siegeでのみ発生する斜め線の画面ノイズ問題と対処法 | エイム沼の海外ログ">
+  <meta name="twitter:description" content="KovaaK&#x27;sとR6Sでのみ発生する動く斜め線のグラフィックバグに悩むユーザーの事例です。OBS録画中やグラフィック設定によって変化する現象に対し、海外コミュニティから原因特定のアドバイスが集まっています。 GPU自体の物理的障害・初期不良（アーティファクト）の可能性が高い OBSでの録画中にのみ顕著にな…">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "KovaaK'sとRainbow Six Siegeでのみ発生する斜め線の画面ノイズ問題と対処法", "description": "KovaaK'sとR6Sでのみ発生する動く斜め線のグラフィックバグに悩むユーザーの事例です。OBS録画中やグラフィック設定によって変化する現象に対し、海外コミュニティから原因特定のアドバイスが集まっています。 GPU自体の物理的障害・初期不良（アーティファクト）の可能性が高い OBSでの録画中にのみ顕著にな…", "inLanguage": "ja", "url": "https://aimswamp.github.io/aimlog/articles/1ydy6xq.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.github.io/aimlog/articles/1ydy6xq.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.github.io/aimlog/"}, "commentCount": 4, "articleSection": "AIM練習・理論", "datePublished": "2026-12-07T03:15:39.680596+00:00", "dateModified": "2026-12-07T03:15:39.680596+00:00", "isBasedOn": "https://www.reddit.com/r/FPSAimTrainer/comments/1ydy6xq/weird_visual_bug_only_in_kovaaks_and_r6_any_fixes/"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.github.io/aimlog/"}, {"@type": "ListItem", "position": 2, "name": "AIM練習・理論", "item": "https://aimswamp.github.io/aimlog/index.html?sub=FPSAimTrainer"}, {"@type": "ListItem", "position": 3, "name": "KovaaK'sとRainbow Six Siegeでのみ発生する斜め線の画面ノイズ問題と対処法", "item": "https://aimswamp.github.io/aimlog/articles/1ydy6xq.html"}]}]</script>
+  <link rel="stylesheet" href="../style.css?v=a3cdbdc8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=optional" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">スレッド一覧</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a>
+            <span class="meta-sep">/</span>
+            <span>コメント 4件</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">KovaaK&#x27;sとRainbow Six Siegeでのみ発生する斜め線の画面ノイズ問題と対処法</h1>
+          <p class="thread-source-line">
+            元スレッド: <a href="https://www.reddit.com/r/FPSAimTrainer/comments/1ydy6xq/weird_visual_bug_only_in_kovaaks_and_r6_any_fixes/" target="_blank" rel="noopener">Weird visual bug only in Kovaaks and R6, any fixes?</a>
+          </p>
+        </header>
+
+        <section class="consensus-sheet">
+          <p class="consensus-hook">KovaaK&#x27;sとR6Sでのみ発生する動く斜め線のグラフィックバグに悩むユーザーの事例です。OBS録画中やグラフィック設定によって変化する現象に対し、海外コミュニティから原因特定のアドバイスが集まっています。</p>
+          <div class="consensus-head">スレッドの要点</div>
+          <ul class="consensus-list"><li>GPU自体の物理的障害・初期不良（アーティファクト）の可能性が高い</li><li>OBSでの録画中にのみ顕著になる場合はOBSのクリーンインストールや別ソフトでのテストが有効</li><li>画面録画映像自体にノイズが記録されているため、ケーブル（HDMI/DisplayPort）の問題ではなくGPU描画段階のエラーである</li></ul>
+        </section>
+
+        <section class="thread-log-section">
+          <div class="section-header">
+            <h2 class="section-title">コメント（4件）</h2>
+          </div>
+          <div class="rc-op-post" id="op-post"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span></div><div class="rc-body">KovaaK&#x27;sとR6（Rainbow Six Siege）だけで、動く奇妙な一定の斜め線が表示される現象が発生しています。R6ではアンビエントオクルージョンを有効にすることで画面に表示されないようにできました。さらに奇妙なのは、録画していない時はこの線が消えないことです。この挙動はOBSで録画している時だけ発生します。<br><br>KovaaK&#x27;sでは、ポストプロセスを「低」に設定すると線が薄くなり、「高」に設定すると画像のように濃くなります。<br><br>構成スペック：9070XT、5900x、32gb DDR5<br><br>ゲームのクリーンインストール、DDUによるドライバー削除、Windowsのクリーンインストール、ドライバーの再インストール、見つけられる限りのゲーム内設定やドライバー設定を試しました。4つの異なるサブレディットで質問しましたが解決しませんでした。エイムオタクの仲間なら何か知っているかもしれないと思い投稿しました。</div><div class="rc-op-media"><ul class="rc-op-media-list"><li><a class="rc-op-media-link" href="https://v.redd.it/jrwpvy8mhu5i1" target="_blank" rel="noopener">添付動画を見る ↗</a></li></ul></div></div>
+<div class="rc-tree">
+<div class="rc-node" id="c-19toyf4jzs68w"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+3 pts</span></div><div class="rc-body">これはGPU自体の問題かもしれないね。何年も前に自分のPCでも似たような問題があって、どんどん悪化していって開くすべてのアプリに広がり、最終的には何もしていなくてもデスクトップに表示されるようになったよ。自分のGPUは何年も使っていたものだったから寿命だと割り切って新しいGPUを買ったら問題は解決したよ。</div></div></div>
+<div class="rc-node" id="c-19toykbtr8f50"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">録画している時だけ発生するなら、ほぼ間違いなくOBSが原因だと思う。再インストールしてみるか、別の録画ソフトでテストしてみては？</div></div></div>
+<div class="rc-node" id="c-19tq1ui9hh2ua"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+2 pts</span></div><div class="rc-body">残念ながらGPUの問題である可能性が高いね。友達とGPUを交換してみて確認できるかも。あとはHDMIやDisplayPortのケーブルも確認してみるといいよ。</div></div><div class="rc-children">
+<div class="rc-node" id="c-19tq8sbhuytuo"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー4</span><span class="rc-reply-to">↳ 海外ユーザー3 への返信</span><span class="rc-score">+2 pts</span></div><div class="rc-body">見えている画面録画自体にアーティファクト（ノイズ）が存在している以上、ポートの接続（ケーブル）の問題ではないよ。</div></div></div>
+</div></div>
+</div>
+        </section>
+
+        <section class="analysis-section">
+          <div class="section-header">
+            <h2 class="section-title">ひとことノート</h2>
+          </div>
+          <div class="analysis-prose">
+            <p class="analysis-para">KovaaK&#x27;sやRainbow Six Siegeといった特定のゲームエンジン（Unreal EngineやAnvilNextなど）や、ポストプロセス処理・アンビエントオクルージョン適用時にのみ発生する規則的な斜め線状のアーティファクトは、グラフィックボード（GPU）のVRAM不良またはVRAMの動作クロック安定性に関連する物理的トラブルで多く見られます。</p>
+<h3 class="analysis-subhead">1. 画面録画（OBS）にノイズが載る意味</h3>
+<p class="analysis-para">モニターとPCを繋ぐHDMIやDisplayPortなどのケーブル不良であれば、GPUが生成した映像フレーム自体には問題がないため、OBSなどのキャプチャソフトで録画された映像にノイズは映り込みません。しかし、今回のように録画映像自体にノイズが残っている場合、GPUがフレームをレンダリング（描画）した時点、あるいはVRAM上で処理された時点で既にデータが破損していることを意味します。</p>
+<h3 class="analysis-subhead">2. 検証手順と推奨されるアプローチ</h3>
+<p class="analysis-para">OSの再インストールやDDU（Display Driver Uninstaller）によるドライバ全削除・再導入を行っても改善しない場合、ソフトウェア側の問題である可能性は非常に低くなります。検証としては、友人のグラフィックボードと差し替えて症状が再現するか確認することや、GPUの動作クロックを少し下げる（ダウンクロック）、あるいはVRAMのテストツール（OCCTなど）でエラーが検出されるかを確認することが推奨されます。</p>
+          </div>
+        </section>
+
+        <nav class="related-section" aria-label="その他のスレッド">
+          <div class="section-header">
+            <h2 class="section-title">他のスレッド</h2>
+            <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
+          </div>
+          <ul class="related-list">
+            <li class="related-item"><a class="related-link" href="1ydy1st.html">G-Wolves LYCAN 8Kを5ヶ月間メイン使用した長期レビュー！極軽量フォルムと高いビルドクオリティへの評価</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 21件</div></li><li class="related-item"><a class="related-link" href="1ydz9h2.html">ViscoseのControl Trackingルーティンで特定部位のみ動かすべきかの結論</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 5件</div></li><li class="related-item"><a class="related-link" href="1ye5sya.html">エイム練習の成果が実戦で出ない？海外勢が語る「ゲーム内への還元」と感度固定の真実</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 10件</div></li><li class="related-item"><a class="related-link" href="1yeau6s.html">無意識に戻る変なマウスの持ち方を直す方法と手の形に合うグリップの矯正法</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 13件</div></li><li class="related-item"><a class="related-link" href="1yd418x.html">KovaaK&#x27;sで弾数制限がないシナリオは射撃し続けるべき？撃ち方の基準</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 4件</div></li>
+          </ul>
+        </nav>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
+        </form>
+
+        <section class="gear-section">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          <p class="analysis-para">このスレッドでは特定製品の指定はありません（エイム技術・設定中心の議論）。</p>
+        </section>
+
+        <section class="x-account-section"><div class="section-header"><h2 class="section-title">X (Twitter)</h2></div><div class="x-account-box"><a class="x-account-link" href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp ↗</a></div></section>
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
+        <div>UPDATED: 2026.12.07 · 410 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
+        <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {
+      const u = window.location.href;
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }
+    function copyPageUrl(btn) {
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+  </script>
+</body>
+</html>

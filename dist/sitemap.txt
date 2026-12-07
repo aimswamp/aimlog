@@ -14,8 +14,8 @@ https://aimswamp.github.io/aimlog/devices/razer-deathadder-v3-pro.html
 https://aimswamp.github.io/aimlog/devices/wallhack-sp-005.html
 https://aimswamp.github.io/aimlog/devices/razer-viper-v4-pro.html
 https://aimswamp.github.io/aimlog/devices/lethal-gaming-gear-saturn-pro.html
-https://aimswamp.github.io/aimlog/devices/steelseries-qck-heavy.html
 https://aimswamp.github.io/aimlog/devices/lamzu-maya-x.html
+https://aimswamp.github.io/aimlog/devices/steelseries-qck-heavy.html
 https://aimswamp.github.io/aimlog/devices/artisan-raiden.html
 https://aimswamp.github.io/aimlog/devices/scyrox-v8.html
 https://aimswamp.github.io/aimlog/devices/vxe-r1-pro.html
@@ -77,6 +77,11 @@ https://aimswamp.github.io/aimlog/devices/zaopin-z1-pro.html
 https://aimswamp.github.io/aimlog/devices/vxe-r1.html
 https://aimswamp.github.io/aimlog/devices/razer-deathadder-essential.html
 https://aimswamp.github.io/aimlog/devices/endgame-gear-xm2-8k.html
+https://aimswamp.github.io/aimlog/articles/1ydycmn.html
+https://aimswamp.github.io/aimlog/articles/1ydy1eq.html
+https://aimswamp.github.io/aimlog/articles/1ydy1st.html
+https://aimswamp.github.io/aimlog/articles/1ydy6xq.html
+https://aimswamp.github.io/aimlog/articles/1ydz9h2.html
 https://aimswamp.github.io/aimlog/articles/1ydf003.html
 https://aimswamp.github.io/aimlog/articles/1ydlcdg.html
 https://aimswamp.github.io/aimlog/articles/1ydlurh.html

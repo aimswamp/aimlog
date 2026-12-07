@@ -5,10 +5,50 @@
   <id>https://aimswamp.github.io/aimlog/</id>
   <link href="https://aimswamp.github.io/aimlog/" rel="alternate" type="text/html"/>
   <link href="https://aimswamp.github.io/aimlog/feed.xml" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-06T17:39:34Z</updated>
+  <updated>2026-12-07T03:20:17Z</updated>
   <author>
     <name>エイム沼の海外ログ</name>
   </author>
+  <entry>
+    <title>湿気で滑りが変わる布パッドを卒業？ARTISAN 零に最も近い操作感のガラスマウスパッドを海外勢が議論</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1ydycmn.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1ydycmn.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-07T03:20:17Z</updated>
+    <category term="マウスパッド・ソール"/>
+    <summary type="text">湿気の影響で滑りが重くなるARTISAN 零の代わりとなるガラスマウスパッドを探すスレ主に対し、コミュニティからは具体的なモデルの提案とガラスパッド特有の注意点が寄せられています。滑走面の根本的な違いからソール磨耗対策まで、海外コミュニティのリアルな意見をまとめました。</summary>
+  </entry>
+  <entry>
+    <title>Logicool G PRO Wirelessのソール交換と買い替え判断｜寿命の目安とおすすめ最新マウス</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1ydy1eq.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1ydy1eq.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-07T03:18:57Z</updated>
+    <category term="マウス"/>
+    <summary type="text">長年愛用したLogicool製ワイヤレスマウスのソール磨耗に伴い、ソール交換で継続使用するか最新マウスへアップグレードすべきかの相談スレッドです。ユーザーからは製品寿命の個体差や、光学式スイッチ・軽量化による最新マウスのメリットが提示されています。</summary>
+  </entry>
+  <entry>
+    <title>G-Wolves LYCAN 8Kを5ヶ月間メイン使用した長期レビュー！極軽量フォルムと高いビルドクオリティへの評価</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1ydy1st.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1ydy1st.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-07T03:16:12Z</updated>
+    <category term="マウス"/>
+    <summary type="text">超軽量マウス「G-Wolves LYCAN 8K」を5ヶ月間日常使いしたスレ主による長期耐久性・操作性レビュー。サイドボタンの位置やスイッチ感触、ビルドクオリティに対する海外ユーザーの評価が集まっています。</summary>
+  </entry>
+  <entry>
+    <title>KovaaK'sとRainbow Six Siegeでのみ発生する斜め線の画面ノイズ問題と対処法</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1ydy6xq.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1ydy6xq.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-07T03:15:39Z</updated>
+    <category term="AIM練習・理論"/>
+    <summary type="text">KovaaK'sとR6Sでのみ発生する動く斜め線のグラフィックバグに悩むユーザーの事例です。OBS録画中やグラフィック設定によって変化する現象に対し、海外コミュニティから原因特定のアドバイスが集まっています。</summary>
+  </entry>
+  <entry>
+    <title>ViscoseのControl Trackingルーティンで特定部位のみ動かすべきかの結論</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1ydz9h2.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1ydz9h2.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-07T03:15:20Z</updated>
+    <category term="AIM練習・理論"/>
+    <summary type="text">手首・指先・腕など特定の部位に特化した練習でも、その部位「だけ」を孤立させて動かすのは誤りです。対象部位を主動作としつつ、他の関節も自然に連動させるのが正しいアプローチとされています。</summary>
+  </entry>
   <entry>
     <title>Pulsar X2 Crazylight miniの純正ソールが引っかかる問題と海外勢のおすすめ代替ソール</title>
     <id>https://aimswamp.github.io/aimlog/articles/1ydf003.html</id>
@@ -3253,7 +3293,7 @@
     <title>デバイス別・海外評判まとめ一覧 | エイム沼の海外ログ</title>
     <id>https://aimswamp.github.io/aimlog/devices/</id>
     <link href="https://aimswamp.github.io/aimlog/devices/" rel="alternate" type="text/html"/>
-    <updated>2026-12-06T17:39:34Z</updated>
+    <updated>2026-12-07T03:20:17Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで複数回議論されたゲーミングマウス・マウスパッド・ソール全76機種の評判まとめ一覧。</summary>
   </entry>
@@ -3261,9 +3301,9 @@
     <title>Logicool G PRO X SUPERLIGHT 2 の海外評判・レビューまとめ</title>
     <id>https://aimswamp.github.io/aimlog/devices/logicool-g-pro-x-superlight-2.html</id>
     <link href="https://aimswamp.github.io/aimlog/devices/logicool-g-pro-x-superlight-2.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-06T00:00:00Z</updated>
+    <updated>2026-12-07T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで32件のスレッドに登場した Logicool G PRO X SUPERLIGHT 2 の評価・比較まとめ。</summary>
+    <summary type="text">海外Redditで33件のスレッドに登場した Logicool G PRO X SUPERLIGHT 2 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>Razer Viper V3 Pro の海外評判・レビューまとめ</title>
@@ -3277,9 +3317,9 @@
     <title>ARTISAN 零 の海外評判・レビューまとめ</title>
     <id>https://aimswamp.github.io/aimlog/devices/artisan-zero.html</id>
     <link href="https://aimswamp.github.io/aimlog/devices/artisan-zero.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-07T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで23件のスレッドに登場した ARTISAN 零 の評価・比較まとめ。</summary>
+    <summary type="text">海外Redditで24件のスレッドに登場した ARTISAN 零 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>Wallhack SP-004 の海外評判・レビューまとめ</title>
@@ -3301,9 +3341,9 @@
     <title>ARTISAN 零 Soft の海外評判・レビューまとめ</title>
     <id>https://aimswamp.github.io/aimlog/devices/artisan-zero-soft.html</id>
     <link href="https://aimswamp.github.io/aimlog/devices/artisan-zero-soft.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-06T00:00:00Z</updated>
+    <updated>2026-12-07T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで17件のスレッドに登場した ARTISAN 零 Soft の評価・比較まとめ。</summary>
+    <summary type="text">海外Redditで18件のスレッドに登場した ARTISAN 零 Soft の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>ARTISAN 99式 の海外評判・レビューまとめ</title>
@@ -3362,20 +3402,20 @@
     <summary type="text">海外Redditで10件のスレッドに登場した Lethal Gaming Gear Saturn Pro の評価・比較まとめ。</summary>
   </entry>
   <entry>
+    <title>Lamzu Maya X の海外評判・レビューまとめ</title>
+    <id>https://aimswamp.github.io/aimlog/devices/lamzu-maya-x.html</id>
+    <link href="https://aimswamp.github.io/aimlog/devices/lamzu-maya-x.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <category term="デバイスまとめ"/>
+    <summary type="text">海外Redditで10件のスレッドに登場した Lamzu Maya X の評価・比較まとめ。</summary>
+  </entry>
+  <entry>
     <title>SteelSeries QcK Heavy の海外評判・レビューまとめ</title>
     <id>https://aimswamp.github.io/aimlog/devices/steelseries-qck-heavy.html</id>
     <link href="https://aimswamp.github.io/aimlog/devices/steelseries-qck-heavy.html" rel="alternate" type="text/html"/>
     <updated>2026-12-06T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで10件のスレッドに登場した SteelSeries QcK Heavy の評価・比較まとめ。</summary>
-  </entry>
-  <entry>
-    <title>Lamzu Maya X の海外評判・レビューまとめ</title>
-    <id>https://aimswamp.github.io/aimlog/devices/lamzu-maya-x.html</id>
-    <link href="https://aimswamp.github.io/aimlog/devices/lamzu-maya-x.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで9件のスレッドに登場した Lamzu Maya X の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>ARTISAN 雷電 の海外評判・レビューまとめ</title>
