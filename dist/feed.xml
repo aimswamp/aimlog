@@ -5,10 +5,50 @@
   <id>https://aimswamp.github.io/aimlog/</id>
   <link href="https://aimswamp.github.io/aimlog/" rel="alternate" type="text/html"/>
   <link href="https://aimswamp.github.io/aimlog/feed.xml" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-07T03:20:17Z</updated>
+  <updated>2026-12-07T22:23:47Z</updated>
   <author>
     <name>エイム沼の海外ログ</name>
   </author>
+  <entry>
+    <title>中古のWallhack SP-004は本物？68ドルの価格妥当性と箱の違いを検証</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1yehjqo.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1yehjqo.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-07T22:23:47Z</updated>
+    <category term="マウスパッド・ソール"/>
+    <summary type="text">Wallhack SP-004の中古品が68ドルで出品されているものの、箱が布製パッドのものであることから偽物か懸念されたスレッドです。公式アカウントを含むユーザーが偽物の可能性と適正価格について議論しています。</summary>
+  </entry>
+  <entry>
+    <title>初代Logicool G PRO X SUPERLIGHTから買い替える価値はある？海外勢の結論</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1ydsmhv.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1ydsmhv.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-07T22:20:34Z</updated>
+    <category term="マウス"/>
+    <summary type="text">現在でも問題なく動作している初代G PRO X SUPERLIGHTから最新マウスへの買い替えを検討するスレ主に対し、海外勢からは「無理に買い替える必要はない」という意見が多数寄せられました。センサー性能の進化よりも形状やスイッチの好みが重要視されています。</summary>
+  </entry>
+  <entry>
+    <title>UNIUS Black Lotus v2レビュー：弱点のコーティングとバッテリーが劇的改善</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1ydsos4.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1ydsos4.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-07T22:20:18Z</updated>
+    <category term="マウス"/>
+    <summary type="text">前作の弱点だった滑りやすい表面仕上げとバッテリー持ちを大幅に改善した「UNIUS Black Lotus v2」の徹底レビュー。4000Hz駆動で50〜60時間持つ驚異の省電力性と、グリップテープ不要の極上コーティングが高く評価されています。</summary>
+  </entry>
+  <entry>
+    <title>競技用ZOWIE TNか映像美のOLEDか？海外エイム勢が語る最適解</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1yejq8s.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1yejq8s.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-07T22:19:56Z</updated>
+    <category term="AIM練習・理論"/>
+    <summary type="text">180Hz IPSからの買い替えで「24インチのZOWIE 400Hz TN」と「27インチの360Hz OLED」で迷うスレ主に対し、海外勢は圧倒的にOLEDを推奨する声が多い結果となった。一方で焼き付き対策や24インチというサイズ感、価格面からZOWIEや高リフレッシュレートIPSを推す意見も寄せられている。</summary>
+  </entry>
+  <entry>
+    <title>KovaaK'sの移動シナリオはどう練習すべき？無意味なAD連打を避けるコツ</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1yekw5n.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1yekw5n.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-07T22:19:36Z</updated>
+    <category term="AIM練習・理論"/>
+    <summary type="text">移動しながらエイムするシナリオで、ただADキーを連打してスコアに伸び悩んでいませんか？海外上位勢は一方方向へのストライフやミラーリングを活用した練習法を推奨しています。</summary>
+  </entry>
   <entry>
     <title>湿気で滑りが変わる布パッドを卒業？ARTISAN 零に最も近い操作感のガラスマウスパッドを海外勢が議論</title>
     <id>https://aimswamp.github.io/aimlog/articles/1ydycmn.html</id>
@@ -3293,7 +3333,7 @@
     <title>デバイス別・海外評判まとめ一覧 | エイム沼の海外ログ</title>
     <id>https://aimswamp.github.io/aimlog/devices/</id>
     <link href="https://aimswamp.github.io/aimlog/devices/" rel="alternate" type="text/html"/>
-    <updated>2026-12-07T03:20:17Z</updated>
+    <updated>2026-12-07T22:23:47Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで複数回議論されたゲーミングマウス・マウスパッド・ソール全76機種の評判まとめ一覧。</summary>
   </entry>
@@ -3303,15 +3343,15 @@
     <link href="https://aimswamp.github.io/aimlog/devices/logicool-g-pro-x-superlight-2.html" rel="alternate" type="text/html"/>
     <updated>2026-12-07T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで33件のスレッドに登場した Logicool G PRO X SUPERLIGHT 2 の評価・比較まとめ。</summary>
+    <summary type="text">海外Redditで34件のスレッドに登場した Logicool G PRO X SUPERLIGHT 2 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>Razer Viper V3 Pro の海外評判・レビューまとめ</title>
     <id>https://aimswamp.github.io/aimlog/devices/razer-viper-v3-pro.html</id>
     <link href="https://aimswamp.github.io/aimlog/devices/razer-viper-v3-pro.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-06T00:00:00Z</updated>
+    <updated>2026-12-07T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで26件のスレッドに登場した Razer Viper V3 Pro の評価・比較まとめ。</summary>
+    <summary type="text">海外Redditで27件のスレッドに登場した Razer Viper V3 Pro の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>ARTISAN 零 の海外評判・レビューまとめ</title>
@@ -3325,17 +3365,17 @@
     <title>Wallhack SP-004 の海外評判・レビューまとめ</title>
     <id>https://aimswamp.github.io/aimlog/devices/wallhack-sp-004.html</id>
     <link href="https://aimswamp.github.io/aimlog/devices/wallhack-sp-004.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-06T00:00:00Z</updated>
+    <updated>2026-12-07T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで23件のスレッドに登場した Wallhack SP-004 の評価・比較まとめ。</summary>
+    <summary type="text">海外Redditで24件のスレッドに登場した Wallhack SP-004 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>Logicool G PRO X SUPERLIGHT の海外評判・レビューまとめ</title>
     <id>https://aimswamp.github.io/aimlog/devices/logicool-g-pro-x-superlight.html</id>
     <link href="https://aimswamp.github.io/aimlog/devices/logicool-g-pro-x-superlight.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-06T00:00:00Z</updated>
+    <updated>2026-12-07T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで20件のスレッドに登場した Logicool G PRO X SUPERLIGHT の評価・比較まとめ。</summary>
+    <summary type="text">海外Redditで21件のスレッドに登場した Logicool G PRO X SUPERLIGHT の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>ARTISAN 零 Soft の海外評判・レビューまとめ</title>
@@ -3346,20 +3386,20 @@
     <summary type="text">海外Redditで18件のスレッドに登場した ARTISAN 零 Soft の評価・比較まとめ。</summary>
   </entry>
   <entry>
+    <title>Endgame Gear OP1 8K の海外評判・レビューまとめ</title>
+    <id>https://aimswamp.github.io/aimlog/devices/endgame-gear-op1-8k.html</id>
+    <link href="https://aimswamp.github.io/aimlog/devices/endgame-gear-op1-8k.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <category term="デバイスまとめ"/>
+    <summary type="text">海外Redditで17件のスレッドに登場した Endgame Gear OP1 8K の評価・比較まとめ。</summary>
+  </entry>
+  <entry>
     <title>ARTISAN 99式 の海外評判・レビューまとめ</title>
     <id>https://aimswamp.github.io/aimlog/devices/artisan-type-99.html</id>
     <link href="https://aimswamp.github.io/aimlog/devices/artisan-type-99.html" rel="alternate" type="text/html"/>
     <updated>2026-12-06T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで17件のスレッドに登場した ARTISAN 99式 の評価・比較まとめ。</summary>
-  </entry>
-  <entry>
-    <title>Endgame Gear OP1 8K の海外評判・レビューまとめ</title>
-    <id>https://aimswamp.github.io/aimlog/devices/endgame-gear-op1-8k.html</id>
-    <link href="https://aimswamp.github.io/aimlog/devices/endgame-gear-op1-8k.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-05T00:00:00Z</updated>
-    <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで16件のスレッドに登場した Endgame Gear OP1 8K の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>X-raypad Jade Skates の海外評判・レビューまとめ</title>
@@ -3434,6 +3474,14 @@
     <summary type="text">海外Redditで8件のスレッドに登場した Scyrox V8 の評価・比較まとめ。</summary>
   </entry>
   <entry>
+    <title>Logicool G305 の海外評判・レビューまとめ</title>
+    <id>https://aimswamp.github.io/aimlog/devices/logicool-g305.html</id>
+    <link href="https://aimswamp.github.io/aimlog/devices/logicool-g305.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <category term="デバイスまとめ"/>
+    <summary type="text">海外Redditで8件のスレッドに登場した Logicool G305 の評価・比較まとめ。</summary>
+  </entry>
+  <entry>
     <title>VXE R1 Pro の海外評判・レビューまとめ</title>
     <id>https://aimswamp.github.io/aimlog/devices/vxe-r1-pro.html</id>
     <link href="https://aimswamp.github.io/aimlog/devices/vxe-r1-pro.html" rel="alternate" type="text/html"/>
@@ -3448,14 +3496,6 @@
     <updated>2026-12-06T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで7件のスレッドに登場した SteelSeries QcK の評価・比較まとめ。</summary>
-  </entry>
-  <entry>
-    <title>Logicool G305 の海外評判・レビューまとめ</title>
-    <id>https://aimswamp.github.io/aimlog/devices/logicool-g305.html</id>
-    <link href="https://aimswamp.github.io/aimlog/devices/logicool-g305.html" rel="alternate" type="text/html"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで7件のスレッドに登場した Logicool G305 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>ARTISAN 飛燕 の海外評判・レビューまとめ</title>
@@ -3560,6 +3600,14 @@
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで5件のスレッドに登場した Logicool G304 の評価・比較まとめ。</summary>
+  </entry>
+  <entry>
+    <title>Razer Basilisk の海外評判・レビューまとめ</title>
+    <id>https://aimswamp.github.io/aimlog/devices/razer-basilisk.html</id>
+    <link href="https://aimswamp.github.io/aimlog/devices/razer-basilisk.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <category term="デバイスまとめ"/>
+    <summary type="text">海外Redditで5件のスレッドに登場した Razer Basilisk の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>WLmouse Beast X Mini の海外評判・レビューまとめ</title>
@@ -3672,14 +3720,6 @@
     <updated>2026-11-28T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで4件のスレッドに登場した Elite5 Noctis の評価・比較まとめ。</summary>
-  </entry>
-  <entry>
-    <title>Razer Basilisk の海外評判・レビューまとめ</title>
-    <id>https://aimswamp.github.io/aimlog/devices/razer-basilisk.html</id>
-    <link href="https://aimswamp.github.io/aimlog/devices/razer-basilisk.html" rel="alternate" type="text/html"/>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで4件のスレッドに登場した Razer Basilisk の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>Logicool G502 HERO の海外評判・レビューまとめ</title>
