@@ -3562,22 +3562,75 @@ html.is-filtering #thread-list-section {
         twitter_site_tag = f'\n  <meta name="twitter:site" content="@{html.escape(x_account_raw)}">' if x_account_raw else ""
 
         created_iso = str(art.get("created_at") or "").strip()
+        published_iso = created_iso or f"{dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d')}T00:00:00Z"
+
+        # DiscussionForumPosting 必須項目 (text / image) および任意項目 (author.url / comment) を構築
+        op_plain = _strip_markdown_plain(str(art.get("op_post_ja") or "")).strip()
+        if not op_plain:
+            op_plain = "\n".join([p for p in [raw_hook] + raw_points if p]).strip() or meta_desc_raw
+        post_body_text = _truncate_cleanly(op_plain, 3000)
+
+        art_ogp_file = ogp_sub_files.get(sub_raw, "ogp-site.png")
+        art_og_img_tags, art_tw_card_tags = _ogp_meta_tags(art_ogp_file)
+
+        # 画面表示と同じ匿名化済みコメントから上位最大10件を構造化データ化
+        raw_ld_comments = list(art.get("comment_tree") or [])
+        if not raw_ld_comments:
+            for c_idx, dlg in enumerate(art.get("dialogue") or [], start=1):
+                sp = str(dlg.get("speaker") or f"海外ユーザー{c_idx}").removeprefix("u/")
+                is_op_flag = bool(dlg.get("is_op")) or ("スレ主" in sp) or ("(OP)" in sp)
+                raw_ld_comments.append({
+                    "id": str(dlg.get("id") or f"c{c_idx}"),
+                    "parent_id": dlg.get("parent_id"),
+                    "depth": int(dlg.get("depth") or 0),
+                    "author": sp.replace("(OP)", "").strip(),
+                    "is_op": is_op_flag,
+                    "score": int(dlg.get("score") if dlg.get("score") is not None else 5),
+                    "body_ja": str(dlg.get("text") or ""),
+                })
+        anon_ld_comments = _anonymize_comment_tree(raw_ld_comments)
+        anon_ld_comments.sort(
+            key=lambda c: (0 if int(c.get("depth") or 0) == 0 else 1, -int(c.get("score") or 0))
+        )
+        json_ld_comments: list[dict[str, Any]] = []
+        for c_node in anon_ld_comments:
+            c_body = _strip_markdown_plain(str(c_node.get("body_ja") or c_node.get("text") or "")).strip()
+            if not c_body:
+                continue
+            c_author = str(c_node.get("author") or "海外ユーザー").strip() or "海外ユーザー"
+            json_ld_comments.append({
+                "@type": "Comment",
+                "text": _truncate_cleanly(c_body, 500),
+                "author": {
+                    "@type": "Person",
+                    "name": c_author,
+                    "url": art_canonical_url,
+                },
+                "datePublished": published_iso,
+            })
+            if len(json_ld_comments) >= 10:
+                break
+
         article_json_ld: dict[str, Any] = {
             "@context": "https://schema.org",
             "@type": "DiscussionForumPosting",
             "headline": str(art.get("title_ja") or ""),
+            "text": post_body_text,
             "description": meta_desc_raw,
             "inLanguage": "ja",
             "url": art_canonical_url,
             "mainEntityOfPage": {"@type": "WebPage", "@id": art_canonical_url},
-            "author": {"@type": "Organization", "name": "エイム沼の海外ログ"},
+            "author": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": f"{site_base_url}/"},
             "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": f"{site_base_url}/"},
+            "datePublished": published_iso,
+            "dateModified": published_iso,
             "commentCount": actual_comment_count,
             "articleSection": SUBREDDIT_LABELS.get(sub_raw, "海外FPS議論"),
         }
-        if created_iso:
-            article_json_ld["datePublished"] = created_iso
-            article_json_ld["dateModified"] = created_iso
+        if (ogp_dir / art_ogp_file).exists():
+            article_json_ld["image"] = f"{site_base_url}/ogp/{art_ogp_file}"
+        if json_ld_comments:
+            article_json_ld["comment"] = json_ld_comments
         if raw_dev_names:
             article_json_ld["keywords"] = ", ".join(raw_dev_names)
         if art.get("permalink"):
@@ -3621,8 +3674,6 @@ html.is-filtering #thread-list-section {
             else ""
         )
         aside_gear_cls = "gear-section gear-section-has-items" if devices_html else "gear-section"
-
-        art_og_img_tags, art_tw_card_tags = _ogp_meta_tags(ogp_sub_files.get(sub_raw, "ogp-site.png"))
         page_html = f"""<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -6943,6 +6994,20 @@ def self_test() -> None:
         assert "<title>【海外エイム理論】「脱力（テンション管理）」を意識したらトラッキング精度が劇的に上がった話 | エイム沼の海外ログ</title>" in article_content
         assert 'rel="canonical" href="https://aimswamp.github.io/aimlog/articles/demo1.html"' in article_content
         assert "DiscussionForumPosting" in article_content
+        m_ld = re.search(r'<script type="application/ld\+json">(.*?)</script>', article_content, re.S)
+        assert m_ld is not None
+        ld_items = json.loads(m_ld.group(1).replace("<\\/", "</"))
+        dfp_ld = next(x for x in ld_items if x.get("@type") == "DiscussionForumPosting")
+        assert isinstance(dfp_ld.get("text"), str) and len(dfp_ld["text"]) > 10
+        assert dfp_ld.get("author", {}).get("url") == "https://aimswamp.github.io/aimlog/"
+        assert dfp_ld.get("datePublished") == "2026-10-20T00:00:00Z"
+        assert isinstance(dfp_ld.get("comment"), list) and len(dfp_ld["comment"]) >= 1
+        assert dfp_ld["comment"][0].get("@type") == "Comment"
+        assert dfp_ld["comment"][0].get("text")
+        assert dfp_ld["comment"][0].get("author", {}).get("url") == "https://aimswamp.github.io/aimlog/articles/demo1.html"
+        assert dfp_ld["comment"][0].get("datePublished") == "2026-10-20T00:00:00Z"
+        if OGP_ASSETS_DIR.exists():
+            assert dfp_ld.get("image") == "https://aimswamp.github.io/aimlog/ogp/ogp-aim.png"
         assert "<loc>https://aimswamp.github.io/aimlog/archive.html</loc>" in sitemap_content
         assert "<loc>https://aimswamp.github.io/aimlog/devices/</loc>" in sitemap_content
         assert "<loc>https://aimswamp.github.io/aimlog/articles/demo1.html</loc>" in sitemap_content
