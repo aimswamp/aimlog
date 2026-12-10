@@ -151244,5 +151244,1590 @@
     "article_url": "https://aimswamp.github.io/aimlog/articles/1yfi5mw.html",
     "x_intent_url": "https://x.com/intent/tweet?text=ARTISAN%2099%E5%BC%8F%20Soft%E3%81%AB%E3%81%AF%E3%82%B9%E3%83%94%E3%83%BC%E3%83%89%E7%B3%BB%E3%83%89%E3%83%83%E3%83%88%E3%82%BD%E3%83%BC%E3%83%AB%E3%81%8C%E6%9C%80%E9%81%A9%E8%A7%A3%E3%80%82%0A%0A%E3%83%BB%E9%AB%98%E6%91%A9%E6%93%A6%E3%83%91%E3%83%83%E3%83%89%E3%81%AB%E3%81%AFJade%E3%82%84Ice%20V2%E3%81%A7%E5%88%9D%E5%8B%95%E3%82%92%E8%BB%BD%E3%81%8F%E3%81%99%E3%82%8B%0A%E3%83%BB%E5%BE%AE%E5%B0%8F%E8%AA%BF%E6%95%B4%E3%81%AE%E5%BC%95%E3%81%A3%E3%81%8B%E3%81%8B%E3%82%8A%E3%82%92%E8%A7%A3%E6%B6%88%E3%81%97%E3%81%A4%E3%81%A4%E3%83%91%E3%83%83%E3%83%89%E3%81%A7%E6%AD%A2%E3%82%81%E3%82%8B%0A%E3%83%BB%E3%83%89%E3%83%83%E3%83%88%E6%85%A3%E3%82%8C%E3%81%97%E3%81%9F%E4%BA%BA%E3%81%AF%E3%83%95%E3%83%AB%E3%82%B5%E3%82%A4%E3%82%BA%E3%81%B8%E3%81%AE%E5%A4%89%E6%9B%B4%E9%9D%9E%E6%8E%A8%E5%A5%A8%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yfi5mw.html",
     "created_at": "2026-12-09T23:52:15.832478+00:00"
+  },
+  {
+    "id": "1yh9ajp",
+    "subreddit": "FPSAimTrainer",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "I made a free tool that tells you what to train next in KovaaK's",
+    "selftext_en": "Hey all,\n\nI kept running into the same problem: hundreds of scenarios, multiple playlists, and no clear idea what I should actually be grinding. So I built **Windage**, a free web app that reads your KovaaK's scores and points you at your weak spots.\n\n**What it does:**\n\n* **Find your weaknesses:** Ranks your scenarios from weakest to strongest, based on your own scores.\n* **Personalized routines:** Builds training playlists focused on what you're worst at.\n* **Break plateaus:** Suggests alternative scenarios that train the same skill when you get stuck.\n* **Track your progress:** Voltaic and Viscose benchmarks, playlist comparisons and your full training history.\n\nYou can **try a demo without logging in**. To use your own data you need a Steam and a KovaaK's account. It works in the browser, in English and Spanish.\n\n**Website:** [https://windagehq.com](https://windagehq.com)  \n**Docs:** [https://docs.windagehq.com](https://docs.windagehq.com)  \n**Example profile (mine):** [https://windagehq.com/u/kit](https://windagehq.com/u/kit)  \n**Discord:** [https://discord.gg/yMBQpNxFGj](https://discord.gg/yMBQpNxFGj)\n\nFull disclosure: this is my own project. I'd really like honest feedback on what's missing, what's confusing, and what you'd want a tool like this to do.\n\nThanks for checking it out!",
+    "image_urls": [
+      "https://i.redd.it/7d4i64ddnn6i1.png"
+    ],
+    "score": 9,
+    "num_comments": 11,
+    "permalink": "https://www.reddit.com/r/FPSAimTrainer/comments/1yh9ajp/i_made_a_free_tool_that_tells_you_what_to_train/",
+    "comments": [
+      "[+4] Can you explain in more detail how the logic works? Particularly:\n\n1. How does the app identify weaknesses?\n2. Is it only looking at PB scores?\n3. How does it suggest scenarios to break plateaus?\n\nedit: also the \"Compare\" functionality is broken; I can't choose any player besides the built-in \"Kitgg\".",
+      "[+-8] ty for the questions\n\n**1. Finding your weaknesses** For each scenario, it looks at your PB, leaderboard rank, player count, and the WR. Instead of just grabbing your lowest percentile, a LambdaRank model trained on real community scores orders your scenarios from weakest to strongest relative to your own level in that playlist. Your bottom 1–3 become your bottlenecks.\n\n**2. Is it only looking at PBs?** Yep right now it uses your best score per scenario along with the leaderboard context. Session consistency isn’t factored in yet.\n\n**3. Breaking through plateaus** Every scenario is mapped to 10 aim skills. For each bottleneck, it finds scenarios outside your playlist that train that same skill mixing in easier ones to build your base, similar ones for a fresh stimulus, and harder ones to carry that progress back and builds a routine around them.\n\n**Compare** Not a bug! That’s just the logged out demo, which is locked to one sample account. Once you sign in with Steam, you can compare playlist between them.\n\nIf you want to dig into the details, it’s all in the docs: [https://docs.windagehq.com](https://docs.windagehq.com)",
+      "[+3] I think it's better to use a user's full data. PB are almost always outliers in a player's score distribution, and IMO it is a poor way to gauge skill.\n\nHow are you creating this scenario <-> skill mapping? And what is the logic behind exactly 10?",
+      "[+-6] Fair point on PBs. The reason is practical: PBs + leaderboard context are available for every scenario and every player, while full score history only exists for runs Windage has seen, so it's not comparable across players yet. Using full distributions (median, consistency, recent trend) is on the list, and I agree it would be a better skill signal.\n\nfor  the skill mapping each scenario gets a weight on each skill, not a single label. The starting point is the categories from 100+ community benchmarks (Viscose, Voltaic, Revosect, AimSpeed and many more), and those weights are then propagated through a large pool of creator and coach playlists, since scenarios that keep showing up together tend to train similar things. It's one of the newest features, so it's still a work in progress.\n\nWhy 10 they mirror the usual benchmark breakdown: clicking (static, dynamic), micro adjust, click timing, tracking (precise, reactive, control) and switching (speed, evasive, stability). It's a practical taxonomy most players already recognize, not a magic number.",
+      "[+1] >It's a practical taxonomy most players already recognize, not a magic number.\n\nI think the problem with this is that there's no single arbiter of truth. I.e. there is no perfect consensus on scenario categorization/taxonomy. One person might classify something as Linear, whereas someone might classify as Dynamic, or someone might classify as \"Micro\", but someone would not call it \"Micro\". Then there's the mix of terminology, like \"Clicking\" in Kovaaks vs \"Tap\" in Aimlabs.",
+      "[+0] Yeah, agreed, there's no single source of truth for this. That's actually why it doesn't follow one benchmark's labels. It pulls the categories from more than 100 benchmarks and gives each scenario a mix of skills instead of one label, so if half the community calls something linear and the other half dynamic, it ends up a bit of both. It's not perfect, but it smooths out the disagreements.  \n  \nFunny enough, improving this is exactly what I want to do for the next version of the recommendations",
+      "[+1] One suggestion might be to include how long it’s been since you practiced a specific subcategory or how often or how long you practice it or just total volume or something. I’m not fully sure but I often forget to practice things like stability switching for weeks/months",
+      "[+3] tap is a made up term nobody uses, and 90% of scenarios have very clear categories they can be placed into. The beta ranking site of evxl does it pretty well.",
+      "[+1] Evxl app falls into the exact same trap. People just somehow trust it more because it has the \"Evxl\" brand, but that doesn't make it any more or less definitive.",
+      "[+18] “(A)I made”",
+      "[+6] Refleks already exists buddy, put down the Claude pen for now"
+    ],
+    "comment_tree": [
+      {
+        "id": "19tw7s6gyny5c",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "body_en": "Can you explain in more detail how the logic works? Particularly:\n\n1. How does the app identify weaknesses?\n2. Is it only looking at PB scores?\n3. How does it suggest scenarios to break plateaus?\n\nedit: also the \"Compare\" functionality is broken; I can't choose any player besides the built-in \"Kitgg\".",
+        "depth": 0,
+        "body_ja": "ロジックがどのように機能するのか、もう少し詳しく説明してもらえますか？特に：\n\n1. アプリはどのようにして弱点を特定しているのですか？\n2. PB（自己ベスト）スコアのみを見ているのですか？\n3. 停滞期を打破するためのシナリオ提案はどのように行われますか？\n\n追記: あと「Compare（比較）」機能が壊れているようです。組み込みの「Kitgg」以外のプレイヤーを選択できません。"
+      },
+      {
+        "id": "19tw8cieetpya",
+        "parent_id": "19tw7s6gyny5c",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": -8,
+        "body_en": "ty for the questions\n\n**1. Finding your weaknesses** For each scenario, it looks at your PB, leaderboard rank, player count, and the WR. Instead of just grabbing your lowest percentile, a LambdaRank model trained on real community scores orders your scenarios from weakest to strongest relative to your own level in that playlist. Your bottom 1–3 become your bottlenecks.\n\n**2. Is it only looking at PBs?** Yep right now it uses your best score per scenario along with the leaderboard context. Session consistency isn’t factored in yet.\n\n**3. Breaking through plateaus** Every scenario is mapped to 10 aim skills. For each bottleneck, it finds scenarios outside your playlist that train that same skill mixing in easier ones to build your base, similar ones for a fresh stimulus, and harder ones to carry that progress back and builds a routine around them.\n\n**Compare** Not a bug! That’s just the logged out demo, which is locked to one sample account. Once you sign in with Steam, you can compare playlist between them.\n\nIf you want to dig into the details, it’s all in the docs: [https://docs.windagehq.com](https://docs.windagehq.com)",
+        "depth": 1,
+        "body_ja": "質問をありがとうございます！\n\n**1. 弱点の特定** 各シナリオについて、あなたのPB、リーダーボード順位、プレイヤー数、そして世界記録（WR）を確認します。単に一番低いパーセンタイルを抽出するのではなく、実際のコミュニティスコアで学習させたLambdaRankモデルを使用して、そのプレイリスト内のあなた自身のレベルに対して弱い順から強い順へシナリオを並べ替えます。下位1〜3個があなたのボトルネックとなります。\n\n**2. PBだけを見ているか？** はい、現状は各シナリオの自己ベストとリーダーボードのコンテキストを使用しています。セッションごとの安定性はまだ考慮されていません。\n\n**3. 停滞期の打破** すべてのシナリオは10個のエイムスキルにマッピングされています。ボトルネックごとに、土台を作るためのより簡単なシナリオ、新しい刺激を与えるための類似シナリオ、そしてその進歩を元の練習に持ち帰るためのより難しいシナリオを組み合わせ、プレイリスト外から同じスキルを鍛えられるシナリオを見つけてルーティンを構築します。\n\n**Compare（比較）** バグではありません！それはログイン前のデモ画面で、1つのサンプルアカウントに固定されているためです。Steamでサインインすると、プレイリスト同士を比較できるようになります。\n\n詳細を知りたい場合は、すべてドキュメントに記載されています: [https://docs.windagehq.com](https://docs.windagehq.com)"
+      },
+      {
+        "id": "19tw8jcouwqzn",
+        "parent_id": "19tw8cieetpya",
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "I think it's better to use a user's full data. PB are almost always outliers in a player's score distribution, and IMO it is a poor way to gauge skill.\n\nHow are you creating this scenario <-> skill mapping? And what is the logic behind exactly 10?",
+        "depth": 2,
+        "body_ja": "ユーザーの全データを使用した方が良いと思います。PBはプレイヤーのスコア分布においてほぼ常に外れ値（上振れ）であり、個人的には実力を測る方法としては不十分だと感じます。\n\nこのシナリオとスキルのマッピングはどのように作成しているのですか？また、正確に「10個」にしているロジックは何ですか？"
+      },
+      {
+        "id": "19tw8tnkio7ms",
+        "parent_id": "19tw8jcouwqzn",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": -6,
+        "body_en": "Fair point on PBs. The reason is practical: PBs + leaderboard context are available for every scenario and every player, while full score history only exists for runs Windage has seen, so it's not comparable across players yet. Using full distributions (median, consistency, recent trend) is on the list, and I agree it would be a better skill signal.\n\nfor  the skill mapping each scenario gets a weight on each skill, not a single label. The starting point is the categories from 100+ community benchmarks (Viscose, Voltaic, Revosect, AimSpeed and many more), and those weights are then propagated through a large pool of creator and coach playlists, since scenarios that keep showing up together tend to train similar things. It's one of the newest features, so it's still a work in progress.\n\nWhy 10 they mirror the usual benchmark breakdown: clicking (static, dynamic), micro adjust, click timing, tracking (precise, reactive, control) and switching (speed, evasive, stability). It's a practical taxonomy most players already recognize, not a magic number.\n\nHave you tried it with your own account yet? Compare and the analysis make a lot more sense with your own data. If you're up for it, I'd love to have you in the Discord to keep the feedback coming: [https://discord.gg/yMBQpNxFGj](https://discord.gg/yMBQpNxFGj)",
+        "depth": 3,
+        "body_ja": "PBについての指摘はごもっともです。理由としては実用面によるものです。PBとリーダーボードのデータはすべてのシナリオと全プレイヤーで取得可能ですが、完全なスコア履歴はWindageが読み込んだセッション分しか存在しないため、まだプレイヤー間で比較ができません。全分布（中央値、安定性、最近の傾向）の活用はリストに入っており、より良いスキルのシグナルになることには同意します。\n\nスキルマッピングについてですが、各シナリオには単一のラベルではなく、各スキルへの重みが割り当てられます。出発点は100以上のコミュニティベンチマーク（Viscose、Voltaic、Revosect、AimSpeedなど多数）のカテゴリであり、常に一緒に採用されるシナリオは似た内容を訓練する傾向があるため、クリエイターやコーチのプレイリストの大規模プールを通じてそれらの重みが伝播されます。これは最も新しい機能の1つであるため、まだ開発中の段階です。\n\nなぜ10個なのかというと、一般的なベンチマークの内訳を反映しているためです。Clicking（Static、Dynamic）、マイクストアジャスト、クリックタイミング、Tracking（Precise、Reactive、Control）、Switching（Speed、Evasive、Stability）です。魔法の数字ではなく、ほとんどのプレイヤーがすでに認識している実用的な分類体系です。\n\nご自身のアカウントで既にお試しいただけましたか？比較や分析はご自身のデータを使用するとより理解しやすくなります。もしよろしければ、フィードバックを継続していただくためにぜひDiscordにご参加ください: [https://discord.gg/yMBQpNxFGj](https://discord.gg/yMBQpNxFGj)"
+      },
+      {
+        "id": "19tw8zuyervl0",
+        "parent_id": "19tw8tnkio7ms",
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": ">It's a practical taxonomy most players already recognize, not a magic number.\n\nI think the problem with this is that there's no single arbiter of truth. I.e. there is no perfect consensus on scenario categorization/taxonomy. One person might classify something as Linear, whereas someone might classify as Dynamic, or someone might classify as \"Micro\", but someone would not call it \"Micro\". Then there's the mix of terminology, like \"Clicking\" in Kovaaks vs \"Tap\" in Aimlabs.",
+        "depth": 4,
+        "body_ja": ">魔法の数字ではなく、ほとんどのプレイヤーがすでに認識している実用的な分類体系です。\n\nこれの問題点は、単一の絶対的な正解（真実の基準）が存在しないことだと思います。つまり、シナリオの分類や体系について完全な合意はありません。ある人はリニアと分類するものを、別の人はDynamicと分類したり、ある人は「マイクロ」と呼ぶものを、別の人は「マイクロ」とは呼ばなかったりします。さらに、KovaaK'sの「Clicking」とAimlabsの「Tap」のような用語の混同もあります。"
+      },
+      {
+        "id": "19tw992bncvqd",
+        "parent_id": "19tw8zuyervl0",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 0,
+        "body_en": "Yeah, agreed, there's no single source of truth for this. That's actually why it doesn't follow one benchmark's labels. It pulls the categories from more than 100 benchmarks and gives each scenario a mix of skills instead of one label, so if half the community calls something linear and the other half dynamic, it ends up a bit of both. It's not perfect, but it smooths out the disagreements.  \n  \nFunny enough, improving this is exactly what I want to do for the next version of the recommendations",
+        "depth": 5,
+        "body_ja": "ええ、同感です。これに関する単一の正解はありません。だからこそ、このツールは単一のベンチマークのラベルに従っていないのです。100以上のベンチマークからカテゴリを抽出して、1つのラベルではなくスキルの組み合わせを各シナリオに与えています。そのため、コミュニティの半分がリニアと呼び、半分がDynamicと呼ぶ場合、両方の要素を少しずつ持つことになります。完璧ではありませんが、意見の食い違いを滑らかに補正できます。\n\n面白いことに、この推奨機能の次バージョンでやりたいと考えているのが、まさにこの部分の改善なのです。"
+      },
+      {
+        "id": "19twak8wv6en6",
+        "parent_id": "19tw992bncvqd",
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "One suggestion might be to include how long it’s been since you practiced a specific subcategory or how often or how long you practice it or just total volume or something. I’m not fully sure but I often forget to practice things like stability switching for weeks/months",
+        "depth": 6,
+        "body_ja": "1つ提案なのですが、特定のサブカテゴリを最後に練習してからどれくらい経ったか、あるいは練習の頻度や時間、または単に総練習量などを盛り込むのはどうでしょうか。完全に確信があるわけではないですが、自分はStability Switchingのような練習を何週間も何ヶ月も忘れてしまうことがよくあるので。"
+      },
+      {
+        "id": "19twa3ggygecj",
+        "parent_id": "19tw8zuyervl0",
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "tap is a made up term nobody uses, and 90% of scenarios have very clear categories they can be placed into. The beta ranking site of evxl does it pretty well.",
+        "depth": 5,
+        "body_ja": "「tap」なんて誰も使っていない造語ですし、90%のシナリオは分類可能な非常に明確なカテゴリを持っています。evxlのベータランキングサイトはそれをかなり上手くやっていますよ。"
+      },
+      {
+        "id": "19twab8a4qizm",
+        "parent_id": "19twa3ggygecj",
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Evxl app falls into the exact same trap. People just somehow trust it more because it has the \"Evxl\" brand, but that doesn't make it any more or less definitive.",
+        "depth": 6,
+        "body_ja": "Evxlアプリもまったく同じ罠に陥っています。「Evxl」というブランドがあるから人々がなんとなく信用しているだけで、だからといってそれがより決定的な正解になるわけではありません。"
+      },
+      {
+        "id": "19twdj4rtstr5",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 18,
+        "body_en": "“(A)I made”",
+        "depth": 0,
+        "body_ja": "「（AIを使って）作りました」"
+      },
+      {
+        "id": "19twfg9fepear",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 6,
+        "body_en": "Refleks already exists buddy, put down the Claude pen for now",
+        "depth": 0,
+        "body_ja": "Refleksがすでに存在するよ相棒、今はClaudeのペンを置くんだ"
+      }
+    ],
+    "title_ja": "KovaaK'sの自己スコアを分析して弱点克服プレイリストを自動生成する無料Webツール「Windage」が登場！",
+    "hook_ja": "KovaaK'sのスコアデータを解析し、弱点分析や停滞期脱出のための代替シナリオ提案を行う無料ツール「Windage」が公開。コミュニティからはロジックの精度や既存ツールとの違いを問う声が集まっています。",
+    "op_post_ja": "みなさん、こんにちは。\n\n私はいつも同じ問題に直面していました。数百ものシナリオ、複数のプレイリストがある中で、実際に何を中心に練習すべきかが全く分からないという問題です。そこで、KovaaK'sのスコアを読み込んであなたの弱点を指摘してくれる無料Webアプリ「Windage」を作成しました。\n\n**機能紹介:**\n\n* **弱点の特定:** あなた自身のスコアに基づき、シナリオを最も弱いものから強いものへとランク付けします。\n* **パーソナライズされたルーティン:** あなたが最も苦手とする部分に焦点を当てたトレーニングプレイリストを作成します。\n* **停滞期の打破:** 伸び悩んだ際、同じスキルを鍛えられる別の代替シナリオを提案します。\n* **進捗のトラッキング:** VoltaicやViscoseのベンチマーク、プレイリストの比較、そして完全なトレーニング履歴を確認できます。\n\nログインなしで**デモを試す**ことができます。ご自身のデータを使用するにはSteamアカウントとKovaaK'sアカウントが必要です。ブラウザ上で動作し、英語とスペイン語に対応しています。\n\n**ウェブサイト:** [https://windagehq.com](https://windagehq.com)\n**ドキュメント:** [https://docs.windagehq.com](https://docs.windagehq.com)\n**プロフィール例（私のです）:** [https://windagehq.com/u/kit](https://windagehq.com/u/kit)\n**Discord:** [https://discord.gg/yMBQpNxFGj](https://discord.gg/yMBQpNxFGj)\n\n正直にお伝えすると、これは私個人のプロジェクトです。足りない機能や分かりにくい点、このようなツールに求める機能について、率直なフィードバックをぜひ教えてください。\n\nチェックしていただきありがとうございます！",
+    "consensus_points": [
+      "PB（自己ベスト）のみを基準にした分析はスコアのブレ（偏り）を反映しやすいため、全体的なスコア分布や中央値を見るべきだという意見が多い。",
+      "シナリオのカテゴリ分けやスキル分類にはコミュニティ内で完璧な合意がなく、判定ロジックの客観性が課題とされる。",
+      "RefleksやEvxlなど、類似の弱点分析ツールやベンチマークサイトが既に存在している。"
+    ],
+    "detailed_analysis_ja": "エイムトレーニングソフト「KovaaK's」において、何千と存在するシナリオの中から自分に最適な練習メニューを選択することは長年の課題です。今回発表された「Windage」は、ユーザーの自己ベスト（PB）やリーダーボードの順位、世界記録との乖離率を機械学習アルゴリズム（LambdaRank）に通し、自動で弱点を判定・プレイリスト化するツールです。\n\n【1. 分析ロジックへの疑問とPB依存の問題】\n海外コミュニティから最も多く寄せられた指摘は、「PB（自己ベスト）だけを基準にする分析の妥当性」についてです。エイムのPBは体調や上振れ（アウトライヤー）によって発生するため、実力を正確に示すには平均値や中央値、セッションの安定性を考慮すべきだという意見が強く示されました。製作者側もこれを認めており、全プレイ履歴のトラッキング機能の実装を検討中と回答しています。\n\n【2. シナリオ分類の標準化と競合ツール】\nKovaaK'sやAimlabsでは、Voltaicなどの有志団体ごとにエイムカテゴリの定義が微細に異なります（Static, Dynamic, Micro adjust, Precise/Reactive Trackingなど）。Windageは100以上のベンチマークから要素を抽出し、シナリオごとに複数のスキル属性を重み付け割り当てするアプローチをとっていますが、ユーザーからは「どの分類も決定的な解ではない」との声や、既存のエイムトラッキングツール「Refleks」や「Evxl」との差別化を問う声が挙がっています。",
+    "devices": [],
+    "x_main_post": "KovaaK'sのスコアから弱点シナリオを自動抽出し、克服プレイリストを作成する無料ツール「Windage」が登場！\n\n・PBや順位データから弱点を判定\n・同スキルを鍛える代替シナリオを提案\n・スコア分布や既存ツールとの比較で議論に",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "KovaaK'sの練習メニュー選びにいつも迷うのだ！",
+        "caption": "練習メニューに迷う！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "スコアを解析して弱点克服プレイリストを作るツールが出たよ！",
+        "caption": "弱点判定ツールが登場！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "どうやって自分の弱点を見つけてくれるのだ？",
+        "caption": "弱点検出の仕組みは？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "PBスコアやランキング順位をAIモデルで分析するんだよね！",
+        "caption": "PBや順位データを分析"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "さらに同じスキルを鍛える代替シナリオも提案してくれるよ！",
+        "caption": "代替シナリオも自動提案"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "PBの上振れスコアだけで判定するのは不安なのだ…",
+        "caption": "PB依存への懸念も"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "スコアの平均値や安定性のデータ活用も期待されているよ！",
+        "caption": "今後のデータ改善に期待"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19tw7s6gyny5c",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "text": "ロジックがどのように機能するのか、もう少し詳しく説明してもらえますか？特に：\n\n1. アプリはどのようにして弱点を特定しているのですか？\n2. PB（自己ベスト）スコアのみを見ているのですか？\n3. 停滞期を打破するためのシナリオ提案はどのように行われますか？\n\n追記: あと「Compare（比較）」機能が壊れているようです。組み込みの「Kitgg」以外のプレイヤーを選択できません。"
+      },
+      {
+        "id": "19tw8cieetpya",
+        "parent_id": "19tw7s6gyny5c",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": -8,
+        "text": "質問をありがとうございます！\n\n**1. 弱点の特定** 各シナリオについて、あなたのPB、リーダーボード順位、プレイヤー数、そして世界記録（WR）を確認します。単に一番低いパーセンタイルを抽出するのではなく、実際のコミュニティスコアで学習させたLambdaRankモデルを使用して、そのプレイリスト内のあなた自身のレベルに対して弱い順から強い順へシナリオを並べ替えます。下位1〜3個があなたのボトルネックとなります。\n\n**2. PBだけを見ているか？** はい、現状は各シナリオの自己ベストとリーダーボードのコンテキストを使用しています。セッションごとの安定性はまだ考慮されていません。\n\n**3. 停滞期の打破** すべてのシナリオは10個のエイムスキルにマッピングされています。ボトルネックごとに、土台を作るためのより簡単なシナリオ、新しい刺激を与えるための類似シナリオ、そしてその進歩を元の練習に持ち帰るためのより難しいシナリオを組み合わせ、プレイリスト外から同じスキルを鍛えられるシナリオを見つけてルーティンを構築します。\n\n**Compare（比較）** バグではありません！それはログイン前のデモ画面で、1つのサンプルアカウントに固定されているためです。Steamでサインインすると、プレイリスト同士を比較できるようになります。\n\n詳細を知りたい場合は、すべてドキュメントに記載されています: [https://docs.windagehq.com](https://docs.windagehq.com)"
+      },
+      {
+        "id": "19tw8jcouwqzn",
+        "parent_id": "19tw8cieetpya",
+        "depth": 2,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "ユーザーの全データを使用した方が良いと思います。PBはプレイヤーのスコア分布においてほぼ常に外れ値（上振れ）であり、個人的には実力を測る方法としては不十分だと感じます。\n\nこのシナリオとスキルのマッピングはどのように作成しているのですか？また、正確に「10個」にしているロジックは何ですか？"
+      },
+      {
+        "id": "19tw8tnkio7ms",
+        "parent_id": "19tw8jcouwqzn",
+        "depth": 3,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": -6,
+        "text": "PBについての指摘はごもっともです。理由としては実用面によるものです。PBとリーダーボードのデータはすべてのシナリオと全プレイヤーで取得可能ですが、完全なスコア履歴はWindageが読み込んだセッション分しか存在しないため、まだプレイヤー間で比較ができません。全分布（中央値、安定性、最近の傾向）の活用はリストに入っており、より良いスキルのシグナルになることには同意します。\n\nスキルマッピングについてですが、各シナリオには単一のラベルではなく、各スキルへの重みが割り当てられます。出発点は100以上のコミュニティベンチマーク（Viscose、Voltaic、Revosect、AimSpeedなど多数）のカテゴリであり、常に一緒に採用されるシナリオは似た内容を訓練する傾向があるため、クリエイターやコーチのプレイリストの大規模プールを通じてそれらの重みが伝播されます。これは最も新しい機能の1つであるため、まだ開発中の段階です。\n\nなぜ10個なのかというと、一般的なベンチマークの内訳を反映しているためです。Clicking（Static、Dynamic）、マイクストアジャスト、クリックタイミング、Tracking（Precise、Reactive、Control）、Switching（Speed、Evasive、Stability）です。魔法の数字ではなく、ほとんどのプレイヤーがすでに認識している実用的な分類体系です。\n\nご自身のアカウントで既にお試しいただけましたか？比較や分析はご自身のデータを使用するとより理解しやすくなります。もしよろしければ、フィードバックを継続していただくためにぜひDiscordにご参加ください: [https://discord.gg/yMBQpNxFGj](https://discord.gg/yMBQpNxFGj)"
+      },
+      {
+        "id": "19tw8zuyervl0",
+        "parent_id": "19tw8tnkio7ms",
+        "depth": 4,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": ">魔法の数字ではなく、ほとんどのプレイヤーがすでに認識している実用的な分類体系です。\n\nこれの問題点は、単一の絶対的な正解（真実の基準）が存在しないことだと思います。つまり、シナリオの分類や体系について完全な合意はありません。ある人はリニアと分類するものを、別の人はDynamicと分類したり、ある人は「マイクロ」と呼ぶものを、別の人は「マイクロ」とは呼ばなかったりします。さらに、KovaaK'sの「Clicking」とAimlabsの「Tap」のような用語の混同もあります。"
+      },
+      {
+        "id": "19tw992bncvqd",
+        "parent_id": "19tw8zuyervl0",
+        "depth": 5,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 0,
+        "text": "ええ、同感です。これに関する単一の正解はありません。だからこそ、このツールは単一のベンチマークのラベルに従っていないのです。100以上のベンチマークからカテゴリを抽出して、1つのラベルではなくスキルの組み合わせを各シナリオに与えています。そのため、コミュニティの半分がリニアと呼び、半分がDynamicと呼ぶ場合、両方の要素を少しずつ持つことになります。完璧ではありませんが、意見の食い違いを滑らかに補正できます。\n\n面白いことに、この推奨機能の次バージョンでやりたいと考えているのが、まさにこの部分の改善なのです。"
+      },
+      {
+        "id": "19twak8wv6en6",
+        "parent_id": "19tw992bncvqd",
+        "depth": 6,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "1つ提案なのですが、特定のサブカテゴリを最後に練習してからどれくらい経ったか、あるいは練習の頻度や時間、または単に総練習量などを盛り込むのはどうでしょうか。完全に確信があるわけではないですが、自分はStability Switchingのような練習を何週間も何ヶ月も忘れてしまうことがよくあるので。"
+      },
+      {
+        "id": "19twa3ggygecj",
+        "parent_id": "19tw8zuyervl0",
+        "depth": 5,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "「tap」なんて誰も使っていない造語ですし、90%のシナリオは分類可能な非常に明確なカテゴリを持っています。evxlのベータランキングサイトはそれをかなり上手くやっていますよ。"
+      },
+      {
+        "id": "19twab8a4qizm",
+        "parent_id": "19twa3ggygecj",
+        "depth": 6,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Evxlアプリもまったく同じ罠に陥っています。「Evxl」というブランドがあるから人々がなんとなく信用しているだけで、だからといってそれがより決定的な正解になるわけではありません。"
+      },
+      {
+        "id": "19twdj4rtstr5",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 18,
+        "text": "「（AIを使って）作りました」"
+      },
+      {
+        "id": "19twfg9fepear",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 6,
+        "text": "Refleksがすでに存在するよ相棒、今はClaudeのペンを置くんだ"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1yh9ajp.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=KovaaK%27s%E3%81%AE%E3%82%B9%E3%82%B3%E3%82%A2%E3%81%8B%E3%82%89%E5%BC%B1%E7%82%B9%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA%E3%82%92%E8%87%AA%E5%8B%95%E6%8A%BD%E5%87%BA%E3%81%97%E3%80%81%E5%85%8B%E6%9C%8D%E3%83%97%E3%83%AC%E3%82%A4%E3%83%AA%E3%82%B9%E3%83%88%E3%82%92%E4%BD%9C%E6%88%90%E3%81%99%E3%82%8B%E7%84%A1%E6%96%99%E3%83%84%E3%83%BC%E3%83%AB%E3%80%8CWindage%E3%80%8D%E3%81%8C%E7%99%BB%E5%A0%B4%EF%BC%81%0A%0A%E3%83%BBPB%E3%82%84%E9%A0%86%E4%BD%8D%E3%83%87%E3%83%BC%E3%82%BF%E3%81%8B%E3%82%89%E5%BC%B1%E7%82%B9%E3%82%92%E5%88%A4%E5%AE%9A%0A%E3%83%BB%E5%90%8C%E3%82%B9%E3%82%AD%E3%83%AB%E3%82%92%E9%8D%9B%E3%81%88%E3%82%8B%E4%BB%A3%E6%9B%BF%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA%E3%82%92%E6%8F%90%E6%A1%88%0A%E3%83%BB%E3%82%B9%E3%82%B3%E3%82%A2%E5%88%86%E5%B8%83%E3%82%84%E6%97%A2%E5%AD%98%E3%83%84%E3%83%BC%E3%83%AB%E3%81%A8%E3%81%AE%E6%AF%94%E8%BC%83%E3%81%A7%E8%AD%B0%E8%AB%96%E3%81%AB%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yh9ajp.html",
+    "created_at": "2026-12-10T10:17:13.347485+00:00"
+  },
+  {
+    "id": "1yglf8t",
+    "subreddit": "MouseReview",
+    "op_author": "スレ主",
+    "op_flair": "Tech doesn't mean shit",
+    "title_en": "What's the catch with brands like atk and mchose?",
+    "selftext_en": "Their mice and keyboards cost a fraction of the money compared to big brands and still has comparable spec sheets and performance numbers from what I've seen. \n\nSo what gives? Genuinely curious here.",
+    "image_urls": [],
+    "score": 21,
+    "num_comments": 69,
+    "permalink": "https://www.reddit.com/r/MouseReview/comments/1yglf8t/whats_the_catch_with_brands_like_atk_and_mchose/",
+    "comments": [
+      "[+5] Customer support",
+      "[+50] People say customer support, but if you buy them at a local retailer you still can utilize their support to get your money back. So... there's no catch as long as you're smart with your monet.",
+      "[+3] We get mice here all from third party sellers so that's no biggie. My bigger concern is shell integrity and scroll.",
+      "[+15] There's no catch there from my experience",
+      "[+2] I owned 2 atk mice and both encoders have rattling issues a couple months of use, so theres QC issues here and there. They are still useable since it doesnt affect the performance but it does annoy me",
+      "[+1] Which mice do you own?",
+      "[+1] A9 Ultimate and A9 Ultimate+, I thought the Ultimate got that issue cuz its an old unit but turns out Ultimate+ also have the same issue.",
+      "[+1] Ah, just ordered the regular A9 from their sales, hoping to get lucky and win in the qc lottery.",
+      "[+6] not sure abt mchose but at least for ATK, customer support is pretty decent but only if you live in Asia. if you live in the west, i heard their support there is notoriously bad.",
+      "[+2] And by bad you mean non-existent. I have a non-functioning scroll wheel on a <6 month old mouse and got absolute crickets from them. \n\nI do have another identical mouse that works perfectly that I use every day though, so it's hit or miss.",
+      "[+1] try contacting them through discord. they're quite a lot more active there.",
+      "[+4] People say customer support and other people say thats no problem so",
+      "[+18] Big brands like logitech or razer overprice their product cuz of their name, even though they make their mouses for cheap in china and south asia just like every other brands. I like to call this the apple effect, where a large part of the price is buying the brand's name rather than the product itself. Same sht as buying an unicolor tshirt ten time its price because it has a famous brand name written in small on it.\n\nFor example, nowadays you can find clones with equal or better specs than the gpx2 for a third of its price. You'd think they cut cost in build quality, but in reality it's the opposite they're often better built. It's the same for razer and their most popular mouses, like the dav, viper, mini, etc.",
+      "[+3] Brand representation ig. They're newer and arent industry trusted like Zowie or Razer or Logitech",
+      "[+14] I own 3 ATKs, even the reported double click issues on their older mice was never an issue to me.. you probably get bad QC lottery but I love all the mice I owned from ATK... great value",
+      "[+5] Customer support, software or firmware, build compromises (lower tiers), warranties,... And technically they don't have to invest all that into designing shapes ground up.",
+      "[+8] Software and firmware is actually better with the ATK than Logitech. A simple web-app, no annoying and data collecting program that needs to be installed on the computer like Razer or Logi.\n\nWith my cheap ATK A9, I do however feel the compromise on the scroll wheel. If I’d have to buy another one, I’d buy one of the A9s with the better encoder",
+      "[+1] I'm not saying that ATK has worst software or firmware than Logitech. What I'm trying to say is Logitech had to put more money into their bloatware that holy duck it raises their prices. It's not better or worst, it's being efficient versus being flashy for absolutely no reason at all. I just hate big brand software OK? But when we're speaking ultra budget we do get some brands that would not update their software and firmware so often, and they could be sketchy one way or another. ATK is your best bet, ngl.\nA9, nice choice.",
+      "[+1] But logitech's software sucks ass...",
+      "[+1] That's why they can't do their one job.",
+      "[+1] Also ethics and morals  [https://prnt.sc/SnF4G1fRk\\_Wj](https://prnt.sc/SnF4G1fRk_Wj)  \nSupport the original creative designer always, not fakers.",
+      "[+1] Bruh nice one.",
+      "[+2] Haven't had anything thats objectively a issue on my atk mouse, the coating just doesnt feel very good after using more \"premium\" brands, could be entirely subjective though.\n\nSometimes they also arent entirely genuine with their projected weight specs for example my atk a9 air comes in at 53g despite being advertised as 47±3 but honestly thats just splitting hairs.",
+      "[+1] is that 53g base or 53g+tape/skates? My mouse was 35 (f1 extreme og, +-2 in spec or whatever) but something like 37/9g with skates and tape",
+      "[+1] It was with skates no griptape so im assuming they measured without skates but it still seems kind of misleading. I never measured it before putting skates on though",
+      "[+1] is that not in range? 3g for skates, 47+3. you mighta just lost the lottery.",
+      "[+2] One answer if you're trying to figure out how it's economically viable: when you're basically just copying known designs and applying some tweaks, R&D costs can be way lower than they are for Logitech and Razer. So now you don't need to offset those costs in your prices",
+      "[+1] They say there's a warranty but it's iffy if it breaks your out of luck.",
+      "[+2] Just warranty imo. Razer and Logitech have global support while atk and mchose are based in china. Customer support surprisingly I prefer ATK more than razer’s or Logitech’s",
+      "[+1] i hopped on the chinese train early, and the first mouse software didnt have english at first 👍",
+      "[+1] The catch is\n\n1. All of these Chinese mice are clone/knockoff of existing shape from any other company example: Razer Logitech Zowie Finalmouse. They skip the whole R&D and just straight copy anything western brand put out.\n2. Bad aftersales support. When you buy from Razer or Logitech is usually comes with 2 year warranty, whether you buy it online or at retail store most of the time you can get replacement with no question asked. Chinese mouse doesnt really have a warranty and you can only buy them online, so you have to email them for any problem you encounter. My personal experience is bad dealing with ATK when i ask for exchange for my faulty unit, they reject my request and only offer refund with shipping fee deduct from it.\n3. False advertising. Like mouse weight with 49±3g but when you scale it actually weight 56g(the Rapoo mouse i bought does this). Advertise with 800 hours battery life(1000hz) but in real world use the battery life is worse than Razer or Logitech which usually claim 100+ hours battery life, so the 800 hours battery life claim from them is straight up LIE",
+      "[+6] lol “build quality is not as good as Logitechs” 😭"
+    ],
+    "comment_tree": [
+      {
+        "id": "19tus64yrm81w",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 5,
+        "body_en": "Customer support",
+        "depth": 0,
+        "body_ja": "カスタマーサポートの違いだよ。"
+      },
+      {
+        "id": "19tus87yj4g1w",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 50,
+        "body_en": "People say customer support, but if you buy them at a local retailer you still can utilize their support to get your money back. So... there's no catch as long as you're smart with your monet.",
+        "depth": 0,
+        "body_ja": "みんなカスタマーサポートって言うけど、地元の販売店で買えばサポートを使って返金してもらえる。だから…賢く買えば特に落とし穴なんてないよ。"
+      },
+      {
+        "id": "19tusjcovp8ao",
+        "parent_id": "19tus87yj4g1w",
+        "author": "スレ主",
+        "flair": "Tech doesn't mean shit",
+        "is_op": true,
+        "score": 3,
+        "body_en": "We get mice here all from third party sellers so that's no biggie. My bigger concern is shell integrity and scroll.",
+        "depth": 1,
+        "body_ja": "こっちではサードパーティの販売店から買うからサポートは問題ないんだよね。個人的に一番気になるのは、シェル自体の剛性とスクロールホイールなんだ。"
+      },
+      {
+        "id": "19tut9ey6x83l",
+        "parent_id": "19tusjcovp8ao",
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 15,
+        "body_en": "There's no catch there from my experience",
+        "depth": 2,
+        "body_ja": "俺の経験上、剛性やスクロールに関しても特に欠点はないよ。"
+      },
+      {
+        "id": "19tuucgtxl2kl",
+        "parent_id": "19tusjcovp8ao",
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "I owned 2 atk mice and both encoders have rattling issues a couple months of use, so theres QC issues here and there. They are still useable since it doesnt affect the performance but it does annoy me",
+        "depth": 2,
+        "body_ja": "ATKのマウスを2台所有してるけど、両方とも数ヶ月使ったらエンコーダーからカチャカチャ異音がするようになったから、あちこちにQC（品質管理）の問題はあるね。パフォーマンスには影響しないから使えはするけど、かなり気にはなる。"
+      },
+      {
+        "id": "19tuyeuk9pyrn",
+        "parent_id": "19tuucgtxl2kl",
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Which mice do you own?",
+        "depth": 3,
+        "body_ja": "どのマウスを持ってるの？"
+      },
+      {
+        "id": "19tv344njr8zk",
+        "parent_id": "19tuyeuk9pyrn",
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "A9 Ultimate and A9 Ultimate+, I thought the Ultimate got that issue cuz its an old unit but turns out Ultimate+ also have the same issue.",
+        "depth": 4,
+        "body_ja": "A9 UltimateとA9 Ultimate+だよ。Ultimateは初期型だからその問題が出たのかと思ったけど、結局Ultimate+でも同じ問題が発生したんだ。"
+      },
+      {
+        "id": "19tv8cww0jfi8",
+        "parent_id": "19tv344njr8zk",
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Ah, just ordered the regular A9 from their sales, hoping to get lucky and win in the qc lottery.",
+        "depth": 5,
+        "body_ja": "あー、セールで普通のA9を注文したばかりだわ。QCガチャに当たることを祈るよ。"
+      },
+      {
+        "id": "19tv03gcagaww",
+        "parent_id": "19tus87yj4g1w",
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 6,
+        "body_en": "not sure abt mchose but at least for ATK, customer support is pretty decent but only if you live in Asia. if you live in the west, i heard their support there is notoriously bad.",
+        "depth": 1,
+        "body_ja": "MCHOSEは分からないけど、少なくともATKに関しては、アジアに住んでるならサポートはかなりまともだよ。欧米に住んでるなら、サポートが最悪だって話をよく耳にするけどね。"
+      },
+      {
+        "id": "19tvi17z1lwlg",
+        "parent_id": "19tv03gcagaww",
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "And by bad you mean non-existent. I have a non-functioning scroll wheel on a <6 month old mouse and got absolute crickets from them. \n\nI do have another identical mouse that works perfectly that I use every day though, so it's hit or miss.",
+        "depth": 2,
+        "body_ja": "最悪っていうか「存在しない」レベルだよ。使い始めて半年未満のマウスのスクロールホイールが壊れたから連絡したのに、完全に無視された。ただ、毎日使ってる全く同じマウスのもう1台は完璧に動いてるから、本当に当たり外れ（ガチャ）だね。"
+      },
+      {
+        "id": "19tw1y3pr3pz9",
+        "parent_id": "19tvi17z1lwlg",
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "try contacting them through discord. they're quite a lot more active there.",
+        "depth": 3,
+        "body_ja": "Discord経由で連絡してみて。あっちの方がずっとアクティブに応対してくれるよ。"
+      },
+      {
+        "id": "19tus9w2seber",
+        "parent_id": null,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "body_en": "People say customer support and other people say thats no problem so",
+        "depth": 0,
+        "body_ja": "みんなカスタマーサポートって言うし、別の人は問題ないって言うからなぁ。"
+      },
+      {
+        "id": "19tuskt9fipmt",
+        "parent_id": null,
+        "author": "海外ユーザー9",
+        "flair": "Incott is goated",
+        "is_op": false,
+        "score": 18,
+        "body_en": "Big brands like logitech or razer overprice their product cuz of their name, even though they make their mouses for cheap in china and south asia just like every other brands. I like to call this the apple effect, where a large part of the price is buying the brand's name rather than the product itself. Same sht as buying an unicolor tshirt ten time its price because it has a famous brand name written in small on it.\n\nFor example, nowadays you can find clones with equal or better specs than the gpx2 for a third of its price. You'd think they cut cost in build quality, but in reality it's the opposite they're often better built. It's the same for razer and their most popular mouses, like the dav, viper, mini, etc.",
+        "depth": 0,
+        "body_ja": "LogicoolやRazerみたいな大手ブランドはブランド名だけで過剰な値段をつけてるんだよ。他のブランドと同じように中国や東南アジアで安く作ってるのにね。俺はこれを「Apple効果」って呼んでるんだけど、価格の大部分は製品そのものじゃなくてブランド名を買わされてるんだ。有名ブランドのロゴが小さく入ってるだけの無地Tシャツを10倍の値段で買うのと同じだよ。\n\n例えば最近じゃ、Logicool G PRO X SUPERLIGHT 2と同等かそれ以上のスペックを持つクローンが3分の1の価格で手に入る。ビルドクオリティを犠牲にしてコストカットしてると思うかもしれないけど、実際は真逆で、中華の方が作りが良いことすらよくある。Razerの人気マウス（DeathAdder、Viper、Mini等）でも全く同じことが言えるよ。"
+      },
+      {
+        "id": "19tusm6xdl9ok",
+        "parent_id": null,
+        "author": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "Brand representation ig. They're newer and arent industry trusted like Zowie or Razer or Logitech",
+        "depth": 0,
+        "body_ja": "ブランドの認知度じゃないかな。新興ブランドはZOWIEやRazer、Logicoolほど業界で信頼されてないからね。"
+      },
+      {
+        "id": "19tusmtplhz5u",
+        "parent_id": null,
+        "author": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 14,
+        "body_en": "I own 3 ATKs, even the reported double click issues on their older mice was never an issue to me.. you probably get bad QC lottery but I love all the mice I owned from ATK... great value",
+        "depth": 0,
+        "body_ja": "ATKを3台持ってるけど、古いモデルで報告されてたチャタリング問題すら一度も起きたことないよ。QCガチャに外れる可能性はあるかもしれないけど、俺が持ってるATK製品は全部大好きだし、コスパ最高だよ。"
+      },
+      {
+        "id": "19tusovxh5076",
+        "parent_id": null,
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 5,
+        "body_en": "Customer support, software or firmware, build compromises (lower tiers), warranties,... And technically they don't have to invest all that into designing shapes ground up.",
+        "depth": 0,
+        "body_ja": "サポート、ソフトウェアやファームウェア、廉価モデルの作り込み、保証…このあたりだね。あと厳密に言えば、彼らはゼロから形状をデザインするための投資をする必要がないし。"
+      },
+      {
+        "id": "19tuuy6eblver",
+        "parent_id": "19tusovxh5076",
+        "author": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 8,
+        "body_en": "Software and firmware is actually better with the ATK than Logitech. A simple web-app, no annoying and data collecting program that needs to be installed on the computer like Razer or Logi.\n\nWith my cheap ATK A9, I do however feel the compromise on the scroll wheel. If I’d have to buy another one, I’d buy one of the A9s with the better encoder",
+        "depth": 1,
+        "body_ja": "ソフトウェアとファームウェアに関しては、実はLogicoolよりATKの方が優れてるよ。シンプルなWebアプリで済むから、RazerやLogicoolみたいに個人情報を収集するウザいソフトをPCにインストールする必要がない。\n\n安価なATK A9を使ってて感じる唯一のコスト削減ポイントはスクロールホイールだね。もしもう1台買うなら、より良いエンコーダーを積んだA9モデルを買うよ。"
+      },
+      {
+        "id": "19tv03pdw7tj9",
+        "parent_id": "19tuuy6eblver",
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I'm not saying that ATK has worst software or firmware than Logitech. What I'm trying to say is Logitech had to put more money into their bloatware that holy duck it raises their prices. It's not better or worst, it's being efficient versus being flashy for absolutely no reason at all. I just hate big brand software OK? But when we're speaking ultra budget we do get some brands that would not update their software and firmware so often, and they could be sketchy one way or another. ATK is your best bet, ngl.\nA9, nice choice.",
+        "depth": 2,
+        "body_ja": "ATKのソフトウェアがLogicoolより悪いと言いたいわけじゃないんだ。Logicoolは意味のない無駄なソフトに資金を投じすぎたせいで、アホみたいに価格が跳ね上がってるってことが言いたかった。優れているか悪いかではなく、無駄に派手にするか効率的にするかという話だよ。俺は大手ブランドのクソ重ソフトが大嫌いなんだ。ただ超格安ブランドの場合、ソフトやファームウェアの更新があまり行われず、怪しい挙動をするメーカーもある。その点、ATKは一番確実な選択肢なのは間違いないよ。A9を選んだのは良いチョイスだね。"
+      },
+      {
+        "id": "19tv2fz3v8e9t",
+        "parent_id": "19tv03pdw7tj9",
+        "author": "海外ユーザー14",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "But logitech's software sucks ass...",
+        "depth": 3,
+        "body_ja": "でもLogicoolのソフトってマジでゴミだよね…"
+      },
+      {
+        "id": "19tw0qt2vh744",
+        "parent_id": "19tv2fz3v8e9t",
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "That's why they can't do their one job.",
+        "depth": 4,
+        "body_ja": "だから本業の設定ツールとしての役割を果たせてないんだよな。"
+      },
+      {
+        "id": "19tvw7349tqo3",
+        "parent_id": "19tusovxh5076",
+        "author": "海外ユーザー15",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Also ethics and morals  [https://prnt.sc/SnF4G1fRk\\_Wj](https://prnt.sc/SnF4G1fRk_Wj)  \nSupport the original creative designer always, not fakers.",
+        "depth": 1,
+        "body_ja": "あとは倫理と道徳の問題もある。パクリではなく、常にオリジナルのクリエイティブディレクターを応援すべきだよ。"
+      },
+      {
+        "id": "19tw0r7rypxs0",
+        "parent_id": "19tvw7349tqo3",
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Bruh nice one.",
+        "depth": 2,
+        "body_ja": "確かに、一理あるね。"
+      },
+      {
+        "id": "19tuspxl11bgj",
+        "parent_id": null,
+        "author": "海外ユーザー16",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Haven't had anything thats objectively a issue on my atk mouse, the coating just doesnt feel very good after using more \"premium\" brands, could be entirely subjective though.\n\nSometimes they also arent entirely genuine with their projected weight specs for example my atk a9 air comes in at 53g despite being advertised as 47±3 but honestly thats just splitting hairs.",
+        "depth": 0,
+        "body_ja": "自分のATKマウスでは客観的に問題と言えるような点は何もないな。より高級なブランドを使った後だとコーティングの質感がイマイチに感じるかもしれないけど、完全に個人の好みの問題かも。\n\nあとは公称重量の表記が少し適当な時がある。例えば俺のATK A9 Airは公称47±3gなのに実測53gあった。まあ細かいことだけどね。"
+      },
+      {
+        "id": "19tutdzu0vupt",
+        "parent_id": "19tuspxl11bgj",
+        "author": "海外ユーザー17",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "is that 53g base or 53g+tape/skates? My mouse was 35 (f1 extreme og, +-2 in spec or whatever) but something like 37/9g with skates and tape",
+        "depth": 1,
+        "body_ja": "その53gって本体のみ？それともソールやグリップテープ込み？自分のマウス（F1 Ultimate）は公称35g（±2g）だけど、ソールとテープを貼ったら37〜39gくらいになったよ。"
+      },
+      {
+        "id": "19tv3xgqe2a0y",
+        "parent_id": "19tutdzu0vupt",
+        "author": "海外ユーザー16",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "It was with skates no griptape so im assuming they measured without skates but it still seems kind of misleading. I never measured it before putting skates on though",
+        "depth": 2,
+        "body_ja": "ソール込みでグリップテープなしの重さだよ。だからソールなしで計測した数値を公称値にしてるんだと思うけど、ちょっと紛らわしいよね。ソールを貼る前に測らなかったけど。"
+      },
+      {
+        "id": "19twk42p9akw5",
+        "parent_id": "19tv3xgqe2a0y",
+        "author": "海外ユーザー17",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "is that not in range? 3g for skates, 47+3. you mighta just lost the lottery.",
+        "depth": 3,
+        "body_ja": "それって許容範囲内じゃない？ソールで3g加算されるとして、47g+3gなら範囲内だし、単にQCガチャの外れを引いただけかも。"
+      },
+      {
+        "id": "19tut4124epms",
+        "parent_id": null,
+        "author": "海外ユーザー18",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "One answer if you're trying to figure out how it's economically viable: when you're basically just copying known designs and applying some tweaks, R&D costs can be way lower than they are for Logitech and Razer. So now you don't need to offset those costs in your prices",
+        "depth": 0,
+        "body_ja": "どうやってビジネスとして成立させているかという問いに対する答えはひとつ。既知の優れたデザインをコピーして少し調整を加えるだけなら、研究開発費（R&D）をLogicoolやRazerより遥かに低く抑えられる。だから製品価格に開発コストを上乗せする必要がないんだよ。"
+      },
+      {
+        "id": "19tutdg7rud6o",
+        "parent_id": null,
+        "author": "海外ユーザー19",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "They say there's a warranty but it's iffy if it breaks your out of luck.",
+        "depth": 0,
+        "body_ja": "一応保証はあるって言ってるけど、壊れた時に対応してもらえるかは怪しいから運次第だね。"
+      },
+      {
+        "id": "19tutrxl2ds1x",
+        "parent_id": null,
+        "author": "海外ユーザー20",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Just warranty imo. Razer and Logitech have global support while atk and mchose are based in china. Customer support surprisingly I prefer ATK more than razer’s or Logitech’s",
+        "depth": 0,
+        "body_ja": "個人的には保証の違いだけだと思う。RazerやLogicoolはグローバルサポートがあるのに対して、ATKやMCHOSEは中国拠点がベースだしね。ただサポートの対応自体は、意外にもRazerやLogicoolよりATKの方が好みだったりする。"
+      },
+      {
+        "id": "19tuuke16z6f9",
+        "parent_id": null,
+        "author": "海外ユーザー21",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "i hopped on the chinese train early, and the first mouse software didnt have english at first 👍",
+        "depth": 0,
+        "body_ja": "初期の頃から中華マウスを買ってるけど、昔のマウス用ソフトには最初英語すら入ってなかったな笑"
+      }
+    ],
+    "title_ja": "ATKやMCHOSEなどの格安中華マウスはなぜ超高性能で安いのか？背景と注意点まとめ",
+    "hook_ja": "大手ブランドの数分の一の価格で同等以上のスペックを誇るATKやMCHOSEなどの新興ブランド。安さの裏にある理由やメリット・デメリットを海外ユーザーが語り合っています。",
+    "op_post_ja": "ATKやMCHOSEのようなブランドの裏にはどんなカラクリ（落とし穴）があるのでしょうか？\n自分が確認した限りでは、大手ブランドの何分の一かの価格でありながら、スペック表やパフォーマンス数値は同等レベルです。\n\n一体なぜこんなに安いのでしょうか？純粋に疑問です。",
+    "consensus_points": [
+      "形状開発やR&D（研究開発費）、ブランドマーケティング費を大幅にカットしているため本体価格が安い",
+      "自社ソフト（Web API等）が軽量で、大手の重いソフトウェア（G HUB等）より快適な場合もある",
+      "欧米など海外在住者のサポート対応や品質管理（QC）の当たり外れが最大の懸念点"
+    ],
+    "detailed_analysis_ja": "近年、ATKやMCHOSEに代表される中国の新興ゲーミングデバイスブランドが急成長を遂げています。これらはLogicool G PRO X SUPERLIGHT 2やRazer製品などの人気形状・スペックを忠実にトレースしつつ、最新の8KHz対応やPixArt社製フラッグシップセンサーを搭載した製品を大手の半額以下で提供しています。\n\n【1. 安さの構造的理由】\nスレッド内でも多く指摘されている通り、最大の要因は「R&D（研究開発）コストとブランド維持費のカット」です。大手ブランドは新規シェイプの開発、グローバルな広告宣伝、各国の拠点維持に膨大な資金を投じていますが、新興ブランドは実証済みの人気形状をベースにOEM/ODM製造を行うことで初期コストを極限まで抑えています。\n\n【2. ソフトウェアと利便性】\nLogicoolのG HUBやRazer Synapseといった専用ソフトがPCのリソースを消費する「重いソフト」と批判される一方、ATKなどの新興メーカーはインストール不要なWebブラウザ型設定ツール（Webドライバー）を採用しているケースが多く、ユーザーから高く評価されています。\n\n【3. QC（品質管理）とアフターサポートの課題】\n最大の注意点は「QCガチャ」と「保証対応」です。ホイールエンコーダーのガタつきや、公称重量と実測値の微妙な乖離、欧米圏でのサポートのレスポンスの遅さなどが懸念材料として挙げられています。ただし国内正規代理店や保証のしっかりしたショップ経由で購入すれば、リスクを最小限に抑えて圧倒的なコスパを享受できます。",
+    "devices": [
+      {
+        "name": "Logicool G PRO X SUPERLIGHT 2",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "大手ブランドの代表格として比較対象に挙げられるが、高価格であり専用ソフトが重い点が指摘されている。"
+      },
+      {
+        "name": "ATK A9",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "圧倒的なコスパと軽量なWebブラウザ型設定ツールが高く評価されているが、一部ホイールの耐久性に個体差がある。"
+      },
+      {
+        "name": "ATK F1 Ultimate",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "超軽量なスペックと高いビルドクオリティを備えた人気の中華新興マウスとして言及されている。"
+      }
+    ],
+    "x_main_post": "格安中華マウスはなぜ超高スペックで安いのか？海外勢の分析まとめ！\n\n・開発費やブランド広告費の削減が最大の理由\n・G HUB等より軽量なWebソフトが快適との声も\n・懸念点はサポート対応とホイール等のQCガチャ",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "ATKやMCHOSEってなんであんな安くて高品質なのだ？",
+        "caption": "格安中華マウスの謎"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "大手の半額以下で高性能なのはR&Dや広告費を削ってるからだよ！",
+        "caption": "安さのカラクリ"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "なるほど！でも品質やソフトは大丈夫なのだ？",
+        "caption": "品質は大丈夫？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ソフトはブラウザで動く軽量なWeb版が多くて超快適なんだよね！",
+        "caption": "軽量なWebソフト"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ATK A9とかはLogicool G PRO X SUPERLIGHT 2級の性能で大人気だよ！",
+        "caption": "ハイエンド同等の性能"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "それは凄すぎるのだ！デメリットはないのだ？",
+        "caption": "デメリットは？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ホイールの耐久性とか海外サポートの対応に当たり外れがあるよ！",
+        "caption": "QCとサポートの注意点"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19tus64yrm81w",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 5,
+        "text": "カスタマーサポートの違いだよ。"
+      },
+      {
+        "id": "19tus87yj4g1w",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 50,
+        "text": "みんなカスタマーサポートって言うけど、地元の販売店で買えばサポートを使って返金してもらえる。だから…賢く買えば特に落とし穴なんてないよ。"
+      },
+      {
+        "id": "19tusjcovp8ao",
+        "parent_id": "19tus87yj4g1w",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "Tech doesn't mean shit",
+        "is_op": true,
+        "score": 3,
+        "text": "こっちではサードパーティの販売店から買うからサポートは問題ないんだよね。個人的に一番気になるのは、シェル自体の剛性とスクロールホイールなんだ。"
+      },
+      {
+        "id": "19tut9ey6x83l",
+        "parent_id": "19tusjcovp8ao",
+        "depth": 2,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 15,
+        "text": "俺の経験上、剛性やスクロールに関しても特に欠点はないよ。"
+      },
+      {
+        "id": "19tuucgtxl2kl",
+        "parent_id": "19tusjcovp8ao",
+        "depth": 2,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "ATKのマウスを2台所有してるけど、両方とも数ヶ月使ったらエンコーダーからカチャカチャ異音がするようになったから、あちこちにQC（品質管理）の問題はあるね。パフォーマンスには影響しないから使えはするけど、かなり気にはなる。"
+      },
+      {
+        "id": "19tuyeuk9pyrn",
+        "parent_id": "19tuucgtxl2kl",
+        "depth": 3,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "どのマウスを持ってるの？"
+      },
+      {
+        "id": "19tv344njr8zk",
+        "parent_id": "19tuyeuk9pyrn",
+        "depth": 4,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "A9 UltimateとA9 Ultimate+だよ。Ultimateは初期型だからその問題が出たのかと思ったけど、結局Ultimate+でも同じ問題が発生したんだ。"
+      },
+      {
+        "id": "19tv8cww0jfi8",
+        "parent_id": "19tv344njr8zk",
+        "depth": 5,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "あー、セールで普通のA9を注文したばかりだわ。QCガチャに当たることを祈るよ。"
+      },
+      {
+        "id": "19tv03gcagaww",
+        "parent_id": "19tus87yj4g1w",
+        "depth": 1,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 6,
+        "text": "MCHOSEは分からないけど、少なくともATKに関しては、アジアに住んでるならサポートはかなりまともだよ。欧米に住んでるなら、サポートが最悪だって話をよく耳にするけどね。"
+      },
+      {
+        "id": "19tvi17z1lwlg",
+        "parent_id": "19tv03gcagaww",
+        "depth": 2,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "最悪っていうか「存在しない」レベルだよ。使い始めて半年未満のマウスのスクロールホイールが壊れたから連絡したのに、完全に無視された。ただ、毎日使ってる全く同じマウスのもう1台は完璧に動いてるから、本当に当たり外れ（ガチャ）だね。"
+      },
+      {
+        "id": "19tw1y3pr3pz9",
+        "parent_id": "19tvi17z1lwlg",
+        "depth": 3,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Discord経由で連絡してみて。あっちの方がずっとアクティブに応対してくれるよ。"
+      },
+      {
+        "id": "19tus9w2seber",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "text": "みんなカスタマーサポートって言うし、別の人は問題ないって言うからなぁ。"
+      },
+      {
+        "id": "19tuskt9fipmt",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー9",
+        "flair": "Incott is goated",
+        "is_op": false,
+        "score": 18,
+        "text": "LogicoolやRazerみたいな大手ブランドはブランド名だけで過剰な値段をつけてるんだよ。他のブランドと同じように中国や東南アジアで安く作ってるのにね。俺はこれを「Apple効果」って呼んでるんだけど、価格の大部分は製品そのものじゃなくてブランド名を買わされてるんだ。有名ブランドのロゴが小さく入ってるだけの無地Tシャツを10倍の値段で買うのと同じだよ。\n\n例えば最近じゃ、Logicool G PRO X SUPERLIGHT 2と同等かそれ以上のスペックを持つクローンが3分の1の価格で手に入る。ビルドクオリティを犠牲にしてコストカットしてると思うかもしれないけど、実際は真逆で、中華の方が作りが良いことすらよくある。Razerの人気マウス（DeathAdder、Viper、Mini等）でも全く同じことが言えるよ。"
+      },
+      {
+        "id": "19tusm6xdl9ok",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "ブランドの認知度じゃないかな。新興ブランドはZOWIEやRazer、Logicoolほど業界で信頼されてないからね。"
+      },
+      {
+        "id": "19tusmtplhz5u",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 14,
+        "text": "ATKを3台持ってるけど、古いモデルで報告されてたチャタリング問題すら一度も起きたことないよ。QCガチャに外れる可能性はあるかもしれないけど、俺が持ってるATK製品は全部大好きだし、コスパ最高だよ。"
+      },
+      {
+        "id": "19tusovxh5076",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 5,
+        "text": "サポート、ソフトウェアやファームウェア、廉価モデルの作り込み、保証…このあたりだね。あと厳密に言えば、彼らはゼロから形状をデザインするための投資をする必要がないし。"
+      },
+      {
+        "id": "19tuuy6eblver",
+        "parent_id": "19tusovxh5076",
+        "depth": 1,
+        "speaker": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 8,
+        "text": "ソフトウェアとファームウェアに関しては、実はLogicoolよりATKの方が優れてるよ。シンプルなWebアプリで済むから、RazerやLogicoolみたいに個人情報を収集するウザいソフトをPCにインストールする必要がない。\n\n安価なATK A9を使ってて感じる唯一のコスト削減ポイントはスクロールホイールだね。もしもう1台買うなら、より良いエンコーダーを積んだA9モデルを買うよ。"
+      },
+      {
+        "id": "19tv03pdw7tj9",
+        "parent_id": "19tuuy6eblver",
+        "depth": 2,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ATKのソフトウェアがLogicoolより悪いと言いたいわけじゃないんだ。Logicoolは意味のない無駄なソフトに資金を投じすぎたせいで、アホみたいに価格が跳ね上がってるってことが言いたかった。優れているか悪いかではなく、無駄に派手にするか効率的にするかという話だよ。俺は大手ブランドのクソ重ソフトが大嫌いなんだ。ただ超格安ブランドの場合、ソフトやファームウェアの更新があまり行われず、怪しい挙動をするメーカーもある。その点、ATKは一番確実な選択肢なのは間違いないよ。A9を選んだのは良いチョイスだね。"
+      },
+      {
+        "id": "19tv2fz3v8e9t",
+        "parent_id": "19tv03pdw7tj9",
+        "depth": 3,
+        "speaker": "海外ユーザー14",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "でもLogicoolのソフトってマジでゴミだよね…"
+      },
+      {
+        "id": "19tw0qt2vh744",
+        "parent_id": "19tv2fz3v8e9t",
+        "depth": 4,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "だから本業の設定ツールとしての役割を果たせてないんだよな。"
+      },
+      {
+        "id": "19tvw7349tqo3",
+        "parent_id": "19tusovxh5076",
+        "depth": 1,
+        "speaker": "海外ユーザー15",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "あとは倫理と道徳の問題もある。パクリではなく、常にオリジナルのクリエイティブディレクターを応援すべきだよ。"
+      },
+      {
+        "id": "19tw0r7rypxs0",
+        "parent_id": "19tvw7349tqo3",
+        "depth": 2,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "確かに、一理あるね。"
+      },
+      {
+        "id": "19tuspxl11bgj",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー16",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "自分のATKマウスでは客観的に問題と言えるような点は何もないな。より高級なブランドを使った後だとコーティングの質感がイマイチに感じるかもしれないけど、完全に個人の好みの問題かも。\n\nあとは公称重量の表記が少し適当な時がある。例えば俺のATK A9 Airは公称47±3gなのに実測53gあった。まあ細かいことだけどね。"
+      },
+      {
+        "id": "19tutdzu0vupt",
+        "parent_id": "19tuspxl11bgj",
+        "depth": 1,
+        "speaker": "海外ユーザー17",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "その53gって本体のみ？それともソールやグリップテープ込み？自分のマウス（F1 Ultimate）は公称35g（±2g）だけど、ソールとテープを貼ったら37〜39gくらいになったよ。"
+      },
+      {
+        "id": "19tv3xgqe2a0y",
+        "parent_id": "19tutdzu0vupt",
+        "depth": 2,
+        "speaker": "海外ユーザー16",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ソール込みでグリップテープなしの重さだよ。だからソールなしで計測した数値を公称値にしてるんだと思うけど、ちょっと紛らわしいよね。ソールを貼る前に測らなかったけど。"
+      },
+      {
+        "id": "19twk42p9akw5",
+        "parent_id": "19tv3xgqe2a0y",
+        "depth": 3,
+        "speaker": "海外ユーザー17",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "それって許容範囲内じゃない？ソールで3g加算されるとして、47g+3gなら範囲内だし、単にQCガチャの外れを引いただけかも。"
+      },
+      {
+        "id": "19tut4124epms",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー18",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "どうやってビジネスとして成立させているかという問いに対する答えはひとつ。既知の優れたデザインをコピーして少し調整を加えるだけなら、研究開発費（R&D）をLogicoolやRazerより遥かに低く抑えられる。だから製品価格に開発コストを上乗せする必要がないんだよ。"
+      },
+      {
+        "id": "19tutdg7rud6o",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー19",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "一応保証はあるって言ってるけど、壊れた時に対応してもらえるかは怪しいから運次第だね。"
+      },
+      {
+        "id": "19tutrxl2ds1x",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー20",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "個人的には保証の違いだけだと思う。RazerやLogicoolはグローバルサポートがあるのに対して、ATKやMCHOSEは中国拠点がベースだしね。ただサポートの対応自体は、意外にもRazerやLogicoolよりATKの方が好みだったりする。"
+      },
+      {
+        "id": "19tuuke16z6f9",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー21",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "初期の頃から中華マウスを買ってるけど、昔のマウス用ソフトには最初英語すら入ってなかったな笑"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1yglf8t.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E6%A0%BC%E5%AE%89%E4%B8%AD%E8%8F%AF%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AF%E3%81%AA%E3%81%9C%E8%B6%85%E9%AB%98%E3%82%B9%E3%83%9A%E3%83%83%E3%82%AF%E3%81%A7%E5%AE%89%E3%81%84%E3%81%AE%E3%81%8B%EF%BC%9F%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%AE%E5%88%86%E6%9E%90%E3%81%BE%E3%81%A8%E3%82%81%EF%BC%81%0A%0A%E3%83%BB%E9%96%8B%E7%99%BA%E8%B2%BB%E3%82%84%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E5%BA%83%E5%91%8A%E8%B2%BB%E3%81%AE%E5%89%8A%E6%B8%9B%E3%81%8C%E6%9C%80%E5%A4%A7%E3%81%AE%E7%90%86%E7%94%B1%0A%E3%83%BBG%20HUB%E7%AD%89%E3%82%88%E3%82%8A%E8%BB%BD%E9%87%8F%E3%81%AAWeb%E3%82%BD%E3%83%95%E3%83%88%E3%81%8C%E5%BF%AB%E9%81%A9%E3%81%A8%E3%81%AE%E5%A3%B0%E3%82%82%0A%E3%83%BB%E6%87%B8%E5%BF%B5%E7%82%B9%E3%81%AF%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%A8%E3%83%9B%E3%82%A4%E3%83%BC%E3%83%AB%E7%AD%89%E3%81%AEQC%E3%82%AC%E3%83%81%E3%83%A3%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yglf8t.html",
+    "created_at": "2026-12-10T10:17:53.884307+00:00"
+  },
+  {
+    "id": "1yftxr8",
+    "subreddit": "MousepadReview",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Your opinion for glasspads ( i want to get one",
+    "selftext_en": "I have an artisan zero generally used for tac shooters, and i want to experience glasspads for the first time since ive been playing fast paced shooters ( OW-Marvel ), i have no idea what makes a glasspad good, i have asked AI For a glass pad generally it recommands SP-005 and superglide and i don’t want to spend that much money since its my first Time using it, but if its worth it i can get one, im open for any recommandations, and i want your opinion guys",
+    "image_urls": [],
+    "score": 1,
+    "num_comments": 22,
+    "permalink": "https://www.reddit.com/r/MousepadReview/comments/1yftxr8/your_opinion_for_glasspads_i_want_to_get_one/",
+    "comments": [
+      "[+2] So u want one for tacfps or fast paced shooters? The sp005 is a good pad but there are better ones out there. If u want to switch i would go with a more controlled option then the sp005. The Yin is a great budget pad which is very controlled. from wallhack the cr005 is also \"slow\". My fav for tac shooters is the Zofia. U could buy one off of reddit r/MouseMarket. also heres a good list for you to check out [https://docs.google.com/spreadsheets/d/1qfEFNQVWBSD6tOnEJMLxOj-hgnjG9CrqNVqArZhWnig/edit?gid=0#gid=0](https://docs.google.com/spreadsheets/d/1qfEFNQVWBSD6tOnEJMLxOj-hgnjG9CrqNVqArZhWnig/edit?gid=0#gid=0)",
+      "[+1] I want one for fast paced shooters, i believe my artisan is already enough for tac shooters ( i guess )",
+      "[+1] controlled glass will be as fast as a fast cloth pad. Its just less intial friction so micros and micotracking is much easier even on a controlglaspad. that said u can always change the way glass feels with the skates u put on. switching between glass and  cloth can be difficult bc of that.",
+      "[+1] Big vouch for the Zofia. Using it mainly for Overwatch coming from the Zane. Love the control it adds when you press down and it's still plenty fast for a game like this.",
+      "[+2] I almost exclusively play cs2.\n\nI love the low initial resistance and consistency of a glass pad, but I hate wearing a sleeve. If I dont wear one, my thumb muscle? (Not idea how its called) gets in the way.\n\nAlso, while it is easier to aim on a good day, it also elevates my bad days. \nSo while the material itself is consistent in feel and glide, I myself am not and glass padd emphasizes that.\n\nI really really wanted to keep using one. But at least for CS2, I just can't.",
+      "[+4] Glass makes life easier because that's no dirty buildup... Just takes a bit more discipline to not miss shots",
+      "[+1] This, i spent years working on my aim, and now i can use glass without issues, but if your aim is average, you'll probably be worse on glass. It takes an absurd amount of mouse control",
+      "[+1] superglide is a good first choice, id check out reviews compared to using AI. its hard to go back to cloth after using glass for 2 years.",
+      "[+1] been on glass a few months now, Artisans (Zero, Key83, Raiden) before that;\n\nwhat actually makes a glasspad good is few things;\n\n* consistency: friction doesn't drift with humidity/sweat/wear like cloth. once your skates are dialed in, it's identical every day.\n* texture (the \"speed\" check): smooth surfaces feel floaty and quiet but give almost no feedback; textured ones make micro-corrections feel choppier but give way more control. smooth glide ≠ smooth surface; figure out which side you want, it's genuinely personal.\n* static friction: low static = effortless starts but every bit of hand shake shows; a bit higher static actually helps stability.\n* pushdown: how much the pad slows down when you press the mouse into it. some barely budge, textured ones slow a lot; some people ride that on purpose for control, so it's worth knowing which type you're buying.",
+      "[+1] Do you have any recommandations for a pad that have both speed and control",
+      "[+1] kind of; not from the pure speed angle though. as mentioned - speed + control comes from texture and static friction:\n\n* textured glass gives you feedback, and feedback is what makes a fast pad controllable. i had this problem: static aim felt unstable on a smooth fast pad, and the fix wasn't a slower pad; it was more texture, different skates and week of practice\n* slightly higher static friction helps too. ultra-low static pads feel effortless but every bit of hand shake shows; pads like statice mizuki sit at extreme speed but the extra static keeps accidental small movements in check.\n* some pads are built for this combo: statice ryuko is marketed as \"extreme speeds + stopping power\" (high texture + hyper-speed coating), and kyomi jane is fast on large swipes but slower on small ones; that profile is built-in control.\n\nif you want one pad that does both: go extreme-speed tier with high texture (ryuko / mizuki type), micros can feel a bit choppier but that part is personal and tune the rest with skates: medium-speed dots lean control, smooth dots lean speed.\n\nwatch some soralovesglass videos, there is some charts with texture/speed usually on the chart",
+      "[+1] If you can afford to buy an artisan, you can afford to buy glass. there are some glass pads within that price range.\n\nFor new comers, i would recommend wallhack cr-005 because it's a control glass, so it eases you into glass if you expect some level of control after the switch.\n\nBut if you are insistent on speed, then the sp-005 or other glass pads.\n\nIf you want graphics, then xraypad nod cr (or sp but the coating last 1 year)\n\n  \nuse uhmw-pe skates.",
+      "[+1] Does it have some speed to it to ease the tracking ? ( cr005 )",
+      "[+2] i posted a review with demo for valorant and apex legend if u want to see for urself. but basically cr-005 for glass is control. [https://overlordtechreviews.com/wallhack-cr-005-review/](https://overlordtechreviews.com/wallhack-cr-005-review/)\n\nit was fine for valo and apex legend for me.\n\nits not a speed glass. it just has the characteristic glass sliding feel you would expect from a glass pad, but say u let go of your mouse, it doesnt fly off (speed glass pads do, that's the main difference). it stops/slows down. it has a cratered surface. but when moving on the glass it glides smooth ( tested with wallhacks own uhmw-pe silent skates) but u have to move with hand. the moment you let go it adds the breaks. it can also be pressed down on.\n\n  \nalso you need sleeve for this pad, worked best. some glass pads with coating they say u dont need.",
+      "[+1] It is really loud and clanky which is a big gripe I have with it compared to normal mousepads, tried both pulsar superglide and wallhack and they were pretty similar. Wallhack was smoother with skates",
+      "[+1] I play clicking heroes in rivals so I need the best of all worlds. I just got sp005 and have mained multiple speed pads(pd170, raiden) and hybrid(otsu hayate) too.\n\nI think glass is the king because micro adjustments and tracking are really smooth. However, stability and stopping power is mostly missing compared to cloth.\n\nI got obsidian ultra full skates and it helped with the stability and stopping power noticeably. However I wanna explore if it can be even better in terms of stopping power so I just bought dysphoria rin which is apparently the hayate otsu of glass pads.\n\nIf you are going glass I would recommend sp005 with control skates. For cloth you really can’t go wrong with otsu. Multiple pro players use it and it is just really good if you don’t wanna overthink it. I have it in soft but I think mid might be better so look into that. Pd170 and its clone noctis are great too but otsu is a fair middle ground for all games imo.",
+      "[+1] I’ve got the sp004 and it’s very good. I see no reason to ever go back to cloth"
+    ],
+    "comment_tree": [
+      {
+        "id": "19tt428n7jvs3",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "So u want one for tacfps or fast paced shooters? The sp005 is a good pad but there are better ones out there. If u want to switch i would go with a more controlled option then the sp005. The Yin is a great budget pad which is very controlled. from wallhack the cr005 is also \"slow\". My fav for tac shooters is the Zofia. U could buy one off of reddit r/MouseMarket. also heres a good list for you to check out [https://docs.google.com/spreadsheets/d/1qfEFNQVWBSD6tOnEJMLxOj-hgnjG9CrqNVqArZhWnig/edit?gid=0#gid=0](https://docs.google.com/spreadsheets/d/1qfEFNQVWBSD6tOnEJMLxOj-hgnjG9CrqNVqArZhWnig/edit?gid=0#gid=0)",
+        "depth": 0,
+        "body_ja": "タックシューター用が欲しいのかな、それとも高速系シューター用？ SP-005は良いパッドだけど、他にもっと良い選択肢もあるよ。もし布から移行するなら、SP-005よりもコントロール寄りの選択肢から始めるのをおすすめするな。Yinはとてもコントロールが効く素晴らしい格安パッドだし、WallhackならCR-005も「遅め」の設定になっている。僕がタックシューターで一番好きなのはZofiaだね。Redditのr/MouseMarketで中古を探すのもアリだよ。あと、チェックするのに良いスプレッドシートのリストも載せておくね。"
+      },
+      {
+        "id": "19tt45npeyt9g",
+        "parent_id": "19tt428n7jvs3",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "I want one for fast paced shooters, i believe my artisan is already enough for tac shooters ( i guess )",
+        "depth": 1,
+        "body_ja": "高速系シューター用が欲しいです！タックシューターには持っているARTISANで既に十分だと思っています（たぶん）。"
+      },
+      {
+        "id": "19ttdeqbyvxr5",
+        "parent_id": "19tt45npeyt9g",
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "controlled glass will be as fast as a fast cloth pad. Its just less intial friction so micros and micotracking is much easier even on a controlglaspad. that said u can always change the way glass feels with the skates u put on. switching between glass and  cloth can be difficult bc of that.",
+        "depth": 2,
+        "body_ja": "コントロール系のガラスでも、速い布パッドと同じくらい滑るよ。ただ初期摩擦（静止摩擦）が少ないから、コントロール系ガラスであっても微修正やMicroTrackingが遥かにやりやすくなるんだ。それに、貼るソールによってガラスのフィーリングはいつでも変えられる。だからこそガラスと布を行き来するのが難しくなるんだけどね。"
+      },
+      {
+        "id": "19tt4fwa0ctyb",
+        "parent_id": "19tt428n7jvs3",
+        "author": "海外ユーザー2",
+        "flair": "GLSSWRKS Zofia/Zane",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Big vouch for the Zofia. Using it mainly for Overwatch coming from the Zane. Love the control it adds when you press down and it's still plenty fast for a game like this.",
+        "depth": 1,
+        "body_ja": "Zofiaには大賛成。Zaneから乗り換えて主にオーバーウォッチで使っているよ。押し込んだ時にコントロール感が足されるのが最高で、それでいてこの手のゲームには十分すぎるほど速い。"
+      },
+      {
+        "id": "19tt47sevpqqo",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "I almost exclusively play cs2.\n\nI love the low initial resistance and consistency of a glass pad, but I hate wearing a sleeve. If I dont wear one, my thumb muscle? (Not idea how its called) gets in the way.\n\nAlso, while it is easier to aim on a good day, it also elevates my bad days. \nSo while the material itself is consistent in feel and glide, I myself am not and glass padd emphasizes that.\n\nI really really wanted to keep using one. But at least for CS2, I just can't.",
+        "depth": 0,
+        "body_ja": "自分はほぼCS2しかプレイしていないんだけど。静止摩擦の低さとガラスパッドの一貫性は大好きだけど、アームカバーを着けるのが本当に嫌いなんだよね。着けないと親指の付け根の筋肉？（なんて呼ぶか分からないけど）が干渉して引っかかっちゃうんだ。それに、调子が良い日はエイムがしやすくなる反面、調子が悪い日の下振れもより一層ひどくなる。素材自体は打感も滑りも一貫しているけど、自分自身の調子が一定じゃないから、ガラスパッドはそのブレを強調してしまうんだよね。本当に使い続けたくて頑張ったけど、少なくともCS2においては自分には無理だった。"
+      },
+      {
+        "id": "19tt4t5h1sdya",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "body_en": "Glass makes life easier because that's no dirty buildup... Just takes a bit more discipline to not miss shots",
+        "depth": 0,
+        "body_ja": "ガラスは汚れが溜まらないから管理が楽だよ…ただショットを外さないためのエイムの自律性（マウスコントロール）が少し余計に求められるだけ。"
+      },
+      {
+        "id": "19ttac4cs11nn",
+        "parent_id": "19tt4t5h1sdya",
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "This, i spent years working on my aim, and now i can use glass without issues, but if your aim is average, you'll probably be worse on glass. It takes an absurd amount of mouse control",
+        "depth": 1,
+        "body_ja": "これね。自分はエイムの練習に何年も費やしたから今では問題なくガラスを使えるけど、エイムが平均レベルならガラスにすると多分下手になると思う。異常なレベルのマウスコントロールが必要とされるからね。"
+      },
+      {
+        "id": "19tt5gc8zg0pv",
+        "parent_id": null,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "superglide is a good first choice, id check out reviews compared to using AI. its hard to go back to cloth after using glass for 2 years.",
+        "depth": 0,
+        "body_ja": "Superglideは最初の選択肢として良いと思うよ。AIを使うよりレビュー動画とかを見た方が良いね。2年間ガラスを使った後だと、布に戻るのはかなり難しいよ。"
+      },
+      {
+        "id": "19tt5lha567xd",
+        "parent_id": null,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "been on glass a few months now, Artisans (Zero, Key83, Raiden) before that;\n\nwhat actually makes a glasspad good is few things;\n\n* consistency: friction doesn't drift with humidity/sweat/wear like cloth. once your skates are dialed in, it's identical every day.\n* texture (the \"speed\" check): smooth surfaces feel floaty and quiet but give almost no feedback; textured ones make micro-corrections feel choppier but give way more control. smooth glide ≠ smooth surface; figure out which side you want, it's genuinely personal.\n* static friction: low static = effortless starts but every bit of hand shake shows; a bit higher static actually helps stability.\n* pushdown: how much the pad slows down when you press the mouse into it. some barely budge, textured ones slow a lot; some people ride that on purpose for control, so it's worth knowing which type you're buying.\n\nbudget advice: glass is kinda glass a $35 pad (build quality can matter tho) and a flagship are much closer than two cloth pads at those prices ever are. the pads your AI names are just the ones with western retail presence. price/perf lives in the smaller brands you order direct (Statice, Dysphoria, Vantage, Tekkusai etc). if you hate glass you're out $40, not $130. and to be fair the \\~110$ tier isn't all brand tax — stuff like statice mizuki, kyomi, glasswrks is legit top tier, you're paying for speed/texture combinations budget pads don't hit. but figure out which texture YOU like first, that's genuinely personal; friend mains the smoothest pad I've ever touched and I can't stand it.\n\nthere is lot to skates too: glass eats them. speed on glass is like half skates anyway, so don't obsess over the pad itself. and get a lot of packs, i usually swap them every 4 days on active use, so usually they last around 2-3 weeks;\n\ncoming from Zero into OW/Marvel: expect \\~a week of overshooting and feeling like micros vanished, then it clicks; the tracking especially feels amazing once you stop muscling the mouse. glass is cold in winter and scratchy when skates wear (I suggest foam layer skates and change them every 4-5 days for the fresh feel);",
+        "depth": 0,
+        "body_ja": "数ヶ月前からガラスを使っていて、それ以前はARTISAN（零、キ83、雷電）を使っていました。\n\n実際にガラスパッドを優れたものにしている要素はいくつかあります：\n* 一貫性：布のように湿度や汗、摩耗で摩擦がブレない。ソールが馴染めば毎日完全に同じ感覚。\n* 表面テクスチャー（「速度」のチェック）：ツルツルした表面は浮遊感があって静かだけどフィードバックがほぼ無い。テクスチャーがあるものは微修正が少しカクつく感じがするけど、遥かに高いコントロールが得られる。滑らかな滑り＝ツルツルな表面という意味ではないから、自分がどちらを求めているか見極めるのが大事で、これは本当に好みによる。\n* 静止摩擦：静止摩擦が低いと力がいらず動き出せるけど、手の震えがそのまま出ちゃう。少し静止摩擦が高い方が安定性に寄与する。\n* 押し込み（Pushdown）：マウスを押し込んだ時にどれくらいブレーキがかかるか。殆ど沈まないものもあれば、テクスチャー系でかなり遅くなるものもある。コントロールのためにあえて押し込んで使う人もいるから、買う前にどのタイプか知っておく価値がある。\n\n予算のアドバイス：ガラスはある意味「どれもガラス」だから、35ドルのパッド（ビルドクオリティの差はあるけど）とハイエンドの差は、同じ価格帯の布パッド2枚の差よりも遥かに小さい。AIが挙げてきたパッドは単に西洋で流通している有名なブランドというだけ。コスパの良さは直接注文する小さめのブランド（Statice、Dysphoria、Vantage、Tekkusaiなど）にある。もしガラスが嫌いになっても130ドルじゃなく40ドルの痛出で済むしね。公平に言えば110ドル前後の帯もただのブランド料ではなく、Statice MizukiやKyomi、Glasswrksなんかは正真正銘トップクラスで、廉価版では出せない速度とテクスチャーの組み合わせにお金を払う価値はある。でもまずは自分がどのテクスチャーを好きか知るのが先決。友達は自分が触った中で一番ツルツルなパッドをメインで使っているけど、自分は耐えられないレベルだった。\n\nソールについても重要：ガラスはソールを削る。ガラス上の滑り速度の半分はソールで決まるから、パッド本体だけに固執しないこと。パックを多めに買っておこう。自分はアクティブに使うと4日ごとにソールを変えていて、だいたい2〜3週間もつ感じ。\n\n零からOW/Marvelに移行する場合：1週間くらいはオーバーシュートしたり微修正が効かなくなった感覚になるのを覚悟してね。そのあと開眼（クリック）するから。特にTrackingは力むのをやめた瞬間に最高の感覚になる。ガラスは冬場冷たいし、ソールが減るとガリガリする（フレッシュな打感を保つためにフォーム層のあるソールを使って4〜5日ごとに変えるのがおすすめ）。"
+      },
+      {
+        "id": "19tt5txfmbzj4",
+        "parent_id": "19tt5lha567xd",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Do you have any recommandations for a pad that have both speed and control",
+        "depth": 1,
+        "body_ja": "スピード感とコントロール性の両方を兼ね備えたおすすめのパッドはありますか？"
+      },
+      {
+        "id": "19tt63ghj2e1x",
+        "parent_id": "19tt5txfmbzj4",
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "kind of; not from the pure speed angle though. as mentioned - speed + control comes from texture and static friction:\n\n* textured glass gives you feedback, and feedback is what makes a fast pad controllable. i had this problem: static aim felt unstable on a smooth fast pad, and the fix wasn't a slower pad; it was more texture, different skates and week of practice\n* slightly higher static friction helps too. ultra-low static pads feel effortless but every bit of hand shake shows; pads like statice mizuki sit at extreme speed but the extra static keeps accidental small movements in check.\n* some pads are built for this combo: statice ryuko is marketed as \"extreme speeds + stopping power\" (high texture + hyper-speed coating), and kyomi jane is fast on large swipes but slower on small ones; that profile is built-in control.\n\nif you want one pad that does both: go extreme-speed tier with high texture (ryuko / mizuki type), micros can feel a bit choppier but that part is personal and tune the rest with skates: medium-speed dots lean control, smooth dots lean speed.\n\nwatch some soralovesglass videos, there is some charts with texture/speed usually on the chart",
+        "depth": 2,
+        "body_ja": "ある意味あります。純粋なスピードの観点からではないですが。前述の通り、スピード＋コントロールはテクスチャーと静止摩擦から生まれます：\n\n* テクスチャーのあるガラスは手にフィードバックを与えてくれて、そのフィードバックこそが速いパッドを扱いやすくする要素です。自分も同じ悩みを抱えていました。ツルツルした速いパッドだとStatic Aimが不安定に感じて、解決策は遅いパッドに変えることではなく、より強いテクスチャーと異なるソール、そして1週間の練習でした。\n* 少し高めの静止摩擦も助けになります。超低い静止摩擦のパッドは力がいらない反面、手のわずかな震えが露呈します。Statice Mizukiのようなパッドは極上の速度を持ちつつも、余分な静止摩擦のおかげで予期せぬ小さな動きを抑えてくれます。\n* この組み合わせのために作られたパッドもあります。Statice Ryukoは「極上のスピード＋ストッピングパワー」（強いテクスチャー＋超高速コーティング）として販売されているし、Kyomi Janeは大振りのスワイプでは速く、小さな動きでは遅くなる仕様で、組み込まれたコントロール性能を持っています。\n\n1枚で両方をこなしたいなら：強いテクスチャーを持つ極小スピード階級（Ryuko / Mizukiタイプ）を選び、微修正は少しカクつくかもしれないけどそこは好みで調整し、残りはソールで調整すると良いです。中速のドットソールならコントロール寄り、ツルツルしたドットソールならスピード寄りになります。\n\nSoralovesglassの動画をいくつか見るといいよ。チャート上にテクスチャーとスピードの比較表が載っていることが多いから。"
+      },
+      {
+        "id": "19tt5qrg3e00x",
+        "parent_id": null,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "If you can afford to buy an artisan, you can afford to buy glass. there are some glass pads within that price range.\n\nFor new comers, i would recommend wallhack cr-005 because it's a control glass, so it eases you into glass if you expect some level of control after the switch.\n\nBut if you are insistent on speed, then the sp-005 or other glass pads.\n\nIf you want graphics, then xraypad nod cr (or sp but the coating last 1 year)\n\n  \nuse uhmw-pe skates.",
+        "depth": 0,
+        "body_ja": "ARTISANを買う余裕があるなら、ガラスを買う余裕もあるはずだよ。その価格帯で買えるガラスパッドはいくつかある。\n\n初心者にはWallhack CR-005をおすすめする。コントロール系のガラスだから、移行後に多少のコントロール感を期待しているならスムーズに馴染めるはず。\n\nでもスピードにこだわりたいなら、SP-005やその他のガラスパッドだね。\n\nデザイン性を求めるならX-raypad Aqua Control Super (Nod CR) かな（SPもあるけどコーティングは1年で剥がれる）。\n\nソールはUHMW-PEソールを使うといいよ。"
+      },
+      {
+        "id": "19tt5utx61huq",
+        "parent_id": "19tt5qrg3e00x",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Does it have some speed to it to ease the tracking ? ( cr005 )",
+        "depth": 1,
+        "body_ja": "CR-005はTrackingを楽にするくらいの滑り（スピード）はありますか？"
+      },
+      {
+        "id": "19tt725ej6en7",
+        "parent_id": "19tt5utx61huq",
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "i posted a review with demo for valorant and apex legend if u want to see for urself. but basically cr-005 for glass is control. [https://overlordtechreviews.com/wallhack-cr-005-review/](https://overlordtechreviews.com/wallhack-cr-005-review/)\n\nit was fine for valo and apex legend for me.\n\nits not a speed glass. it just has the characteristic glass sliding feel you would expect from a glass pad, but say u let go of your mouse, it doesnt fly off (speed glass pads do, that's the main difference). it stops/slows down. it has a cratered surface. but when moving on the glass it glides smooth ( tested with wallhacks own uhmw-pe silent skates) but u have to move with hand. the moment you let go it adds the breaks. it can also be pressed down on.\n\n  \nalso you need sleeve for this pad, worked best. some glass pads with coating they say u dont need.",
+        "depth": 2,
+        "body_ja": "自分で確かめたいならVALORANTとApex Legendsの実演付きレビューを投稿してあるよ。基本的にはガラスとしてはCR-005はコントロール系だね。https://overlordtechreviews.com/wallhack-cr-005-review/\n\n個人的にはVALORANTでもApexでも全く問題なかった。\n\nスピード系ガラスではないね。ガラス特有の滑らかな滑走感はあるけど、例えばマウスから手を離しても滑っていかない（スピード系ガラスは滑っていってしまう、そこが大きな違い）。しっかり止まる/スローダウンする。凹凸のあるクレーター表面なんだ。でもガラス上を動かしている時は滑らかに滑る（Wallhack純正のUHMW-PEサイレントソールでテスト済み）。ただ自分の手で動かさないといけない。手を離した瞬間にブレーキがかかる。押し込んで使うこともできるよ。\n\nあと、このパッドにはアームカバーが必要。着用した方が一番うまく機能した。コーティング付きの一部のガラスパッドはアームカバー不要と謳っているけどね。"
+      },
+      {
+        "id": "19tt5ywc4j34x",
+        "parent_id": null,
+        "author": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "It is really loud and clanky which is a big gripe I have with it compared to normal mousepads, tried both pulsar superglide and wallhack and they were pretty similar. Wallhack was smoother with skates",
+        "depth": 0,
+        "body_ja": "普通のマウスパッドと比べてとにかく音が大きくてカチャカチャいうのが大きな不満点かな。Pulsar SuperglideとWallhackの両方を試したけどかなり似ていた。Wallhackの方がソール滑走時に滑らかだったね。"
+      },
+      {
+        "id": "19tt9g07c5zfo",
+        "parent_id": null,
+        "author": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I play clicking heroes in rivals so I need the best of all worlds. I just got sp005 and have mained multiple speed pads(pd170, raiden) and hybrid(otsu hayate) too.\n\nI think glass is the king because micro adjustments and tracking are really smooth. However, stability and stopping power is mostly missing compared to cloth.\n\nI got obsidian ultra full skates and it helped with the stability and stopping power noticeably. However I wanna explore if it can be even better in terms of stopping power so I just bought dysphoria rin which is apparently the hayate otsu of glass pads.\n\nIf you are going glass I would recommend sp005 with control skates. For cloth you really can’t go wrong with otsu. Multiple pro players use it and it is just really good if you don’t wanna overthink it. I have it in soft but I think mid might be better so look into that. Pd170 and its clone noctis are great too but otsu is a fair middle ground for all games imo.",
+        "depth": 0,
+        "body_ja": "Marvel Rivalsでクリック系のヒーローを使っているから、あらゆる性能のベストな組み合わせが必要なんだ。最近SP-005を手に入れて、スピード系（PD170、雷電）やハイブリッド系（疾風乙）も複数メインで使ってきた。\n\n微修正とTrackingが本当に滑らかだからガラスが最高峰だと思う。でも布と比べると安定性とストッピングパワーが大部分失われるね。\n\nX-raypad Obsidian Ultra Fullソールを付けたら安定性とストッピングパワーが目に見えて向上したよ。でもストッピングパワーの面でもっと良くなるか試したくて、ガラス界の疾風乙と言われているDysphoria Rinを買ったところ。\n\nもしガラスに行くなら、SP-005にコントロール系ソールの組み合わせをおすすめする。布なら疾風乙を選んでおけば間違いない。プロ選手も大勢使っているし、深く考えたくないなら本当に良い選択肢。自分はSoftを持っているけどMidの方が良いかもしれないから調べてみて。PD170やそのクローンのNoctisも素晴らしいけど、疾風乙があらゆるゲームにおいて公平な中間点だと思う。"
+      },
+      {
+        "id": "19tteg8emgu5f",
+        "parent_id": null,
+        "author": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I’ve got the sp004 and it’s very good. I see no reason to ever go back to cloth",
+        "depth": 0,
+        "body_ja": "SP-004を持っているけどすごく良いよ。布に戻る理由が全く見当たらないね。"
+      }
+    ],
+    "title_ja": "ガラスマウスパッドへの移行はアリ？過剰な滑りと操作性を両立する海外コミュニティの最適解",
+    "hook_ja": "オーバーウォッチなどの高速系FPS用にガラスマウスパッドを検討するユーザーに対し、海外コミュニティからは静音性・ソール消費・押し込みの制御性などリアルな評価が寄せられました。静止摩擦の低さがもたらす追従性の高さと、コントロール系ガラスパッドやソールの組み合わせによる最適解が明かされています。",
+    "op_post_ja": "普段はタックシューター用にARTISAN 零を使っていますが、オーバーウォッチやMarvel Rivalsのような高速なシューティングゲームをプレイするようになったので、初めてガラスマウスパッドを体験してみたいと思っています。何がガラスパッドの良さなのかさっぱり分からず、AIに聞いたらWallhack SP-005やPulsar Superglideを勧められました。初めて使うのでそこまで高額なものは買いたくないのですが、それだけの価値があるなら購入も考えています。皆さんのおすすめや意見を聞かせてほしいです。",
+    "consensus_points": [
+      "安価なガラスパッドと高価なフラグシップの性能差は布パッドほど大きくないが、表面のテクスチャー（質感）と静止摩擦が操作性を左右する。",
+      "ガラスパッドは静止摩擦が著しく低いため微修正（Micro）やTrackingが容易になる反面、エイムのブレが直接露呈するため相応のコントロール力が必要。",
+      "ソールの摩耗が極めて早いため、UHMW-PEソールやコントロール系のPTFEソール（X-raypad Obsidianなど）とアームカバーの併用が強く推奨される。"
+    ],
+    "detailed_analysis_ja": "【1. ガラスマウスパッドの構造的特徴と性能】\nガラスマウスパッドの最大の魅力は、布製パッドのような経年劣化や湿気による滑りの変化（滑りの沈み込みや抵抗感の変動）が起きない「一貫性（Consistency）」にあります。静止摩擦が極限まで低いため、Target SwitchingやDynamic Trackingにおいて微細な視点移動（Micro-adjustments）が極めてスムーズに行えます。一方で、布製パッドと異なりスポンジ層による沈み込みストッピングが得られにくいため、滑り止めとしてのストッピングパワーは主にマウスソールの材質やパッド表面のテクスチャー加工（ざらざら感）に依存します。\n\n【2. 表面テクスチャーと静止摩擦の選択】\nガラスパッドは単に「滑る」だけではなく、完全なツルツル（Smooth）系と、テクスチャー加工（Textured）系に分かれます。ツルツルした表面は滑走音が静かで滑らかですが、手のブレがダイレクトに視点に反映されます。一方、適度なテクスチャーがあるモデル（Wallhack CR-005やStatice Ryukoなど）は、滑走時に手に伝わるフィードバック（抵抗感）が増すため、高速系FPSでもフリックを止めるコントロール性能を得やすくなります。\n\n【3. ソール選定とメンテナンスの重要性】\nガラスパッド運用において避けて通れないのが「マウスソールの摩耗」と「アームカバー」の存在です。ガラス面はPTFE（テフロン）ソールを急速に研磨するため、ユーザーの多くは耐摩耗性に優れたUHMW-PE素材のソールや、コントロール寄りのドーナツ型・汎用丸型ソール（X-raypad Obsidian等）を頻繁に交換して運用しています。また、手首や前腕が直接ガラスに触れると汗や皮脂で引っかかるため、アームカバーの着用がほぼ必須となります。",
+    "devices": [
+      {
+        "name": "ARTISAN 零 Soft",
+        "category": "mousepad",
+        "sentiment": "positive",
+        "comment_ja": "タックシューター向けとして定番の布製マウスパッド。安定したコントロール性能を備える。"
+      },
+      {
+        "name": "ARTISAN 疾風乙",
+        "category": "mousepad",
+        "sentiment": "positive",
+        "comment_ja": "スピードとコントロールのバランスが良く、あらゆるゲームで扱いやすいハイブリッドパッド。"
+      },
+      {
+        "name": "ARTISAN 雷電",
+        "category": "mousepad",
+        "sentiment": "positive",
+        "comment_ja": "布製でありながら極めて高い滑走速度を持つスピード系マウスパッド。"
+      },
+      {
+        "name": "ARTISAN キ83",
+        "category": "mousepad",
+        "sentiment": "neutral",
+        "comment_ja": "フラットな滑りと安定感を持つ布製マウスパッドとして言及される。"
+      },
+      {
+        "name": "Wallhack SP-005",
+        "category": "mousepad",
+        "sentiment": "positive",
+        "comment_ja": "高い滑走性能と一貫性を持つフラッグシップ級ガラスマウスパッド。コントロール系ソールとの併用が推奨される。"
+      },
+      {
+        "name": "Wallhack CR-005",
+        "category": "mousepad",
+        "sentiment": "positive",
+        "comment_ja": "ガラス製でありながらストッピングパワーを重視したコントロール系ガラスパッド。布からの移行に適している。"
+      },
+      {
+        "name": "Wallhack SP-004",
+        "category": "mousepad",
+        "sentiment": "positive",
+        "comment_ja": "布パッドに戻れなくなるほどの滑らかさと一貫性を備えた高評価のガラスマウスパッド。"
+      },
+      {
+        "name": "Pulsar Superglide Glass Mousepad",
+        "category": "mousepad",
+        "sentiment": "neutral",
+        "comment_ja": "入門用として知られるガラスマウスパッド。滑走音やカチャカチャ感がやや気になるという意見もある。"
+      },
+      {
+        "name": "X-raypad Obsidian Skates",
+        "category": "skates",
+        "sentiment": "positive",
+        "comment_ja": "ガラスパッド上でのコントロール性能とストッピングパワーを高めるコントロール系マウスソール。"
+      }
+    ],
+    "x_main_post": "海外で話題！高速系FPSでガラスマウスパッドへ移行する際の失敗しない選び方\n\n・安価モデルでも滑りの基本性能は十分\n・テクスチャー加工モデルで微修正の操作性を確保\n・急速に削れるソール管理とアームカバー着用が必須",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "ガラスマウスパッドって実際どうなのだ？滑りすぎて狙えないのだ？",
+        "caption": "ガラスパッドってどう？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "静止摩擦が激低で視点移動は最高だけど、慣れるまで練習が必要だよ！",
+        "caption": "微修正は最高だけど慣れが必要"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "やっぱりツルツル滑ってブレまくっちゃうのだ？",
+        "caption": "ブレやすくなる？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "表面にテクスチャー加工があるモデルを選ぶとブレーキが効くんだよね！",
+        "caption": "質感があるモデルで解決"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "Wallhack CR-005やコントロール系ソールを組むのがおすすめだよ！",
+        "caption": "コントロール系で安定"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "ソール選びやアームカバーも重要なポイントなのだ！",
+        "caption": "ソールとカバーも必須！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ソールはすぐ削れるから予備を多めに買っておく点には注意してね！",
+        "caption": "ソールの減りに注意！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19tt428n7jvs3",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "タックシューター用が欲しいのかな、それとも高速系シューター用？ SP-005は良いパッドだけど、他にもっと良い選択肢もあるよ。もし布から移行するなら、SP-005よりもコントロール寄りの選択肢から始めるのをおすすめするな。Yinはとてもコントロールが効く素晴らしい格安パッドだし、WallhackならCR-005も「遅め」の設定になっている。僕がタックシューターで一番好きなのはZofiaだね。Redditのr/MouseMarketで中古を探すのもアリだよ。あと、チェックするのに良いスプレッドシートのリストも載せておくね。"
+      },
+      {
+        "id": "19tt45npeyt9g",
+        "parent_id": "19tt428n7jvs3",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "高速系シューター用が欲しいです！タックシューターには持っているARTISANで既に十分だと思っています（たぶん）。"
+      },
+      {
+        "id": "19ttdeqbyvxr5",
+        "parent_id": "19tt45npeyt9g",
+        "depth": 2,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "コントロール系のガラスでも、速い布パッドと同じくらい滑るよ。ただ初期摩擦（静止摩擦）が少ないから、コントロール系ガラスであっても微修正やMicroTrackingが遥かにやりやすくなるんだ。それに、貼るソールによってガラスのフィーリングはいつでも変えられる。だからこそガラスと布を行き来するのが難しくなるんだけどね。"
+      },
+      {
+        "id": "19tt4fwa0ctyb",
+        "parent_id": "19tt428n7jvs3",
+        "depth": 1,
+        "speaker": "海外ユーザー2",
+        "flair": "GLSSWRKS Zofia/Zane",
+        "is_op": false,
+        "score": 1,
+        "text": "Zofiaには大賛成。Zaneから乗り換えて主にオーバーウォッチで使っているよ。押し込んだ時にコントロール感が足されるのが最高で、それでいてこの手のゲームには十分すぎるほど速い。"
+      },
+      {
+        "id": "19tt47sevpqqo",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "自分はほぼCS2しかプレイしていないんだけど。静止摩擦の低さとガラスパッドの一貫性は大好きだけど、アームカバーを着けるのが本当に嫌いなんだよね。着けないと親指の付け根の筋肉？（なんて呼ぶか分からないけど）が干渉して引っかかっちゃうんだ。それに、调子が良い日はエイムがしやすくなる反面、調子が悪い日の下振れもより一層ひどくなる。素材自体は打感も滑りも一貫しているけど、自分自身の調子が一定じゃないから、ガラスパッドはそのブレを強調してしまうんだよね。本当に使い続けたくて頑張ったけど、少なくともCS2においては自分には無理だった。"
+      },
+      {
+        "id": "19tt4t5h1sdya",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "text": "ガラスは汚れが溜まらないから管理が楽だよ…ただショットを外さないためのエイムの自律性（マウスコントロール）が少し余計に求められるだけ。"
+      },
+      {
+        "id": "19ttac4cs11nn",
+        "parent_id": "19tt4t5h1sdya",
+        "depth": 1,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "これね。自分はエイムの練習に何年も費やしたから今では問題なくガラスを使えるけど、エイムが平均レベルならガラスにすると多分下手になると思う。異常なレベルのマウスコントロールが必要とされるからね。"
+      },
+      {
+        "id": "19tt5gc8zg0pv",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Superglideは最初の選択肢として良いと思うよ。AIを使うよりレビュー動画とかを見た方が良いね。2年間ガラスを使った後だと、布に戻るのはかなり難しいよ。"
+      },
+      {
+        "id": "19tt5lha567xd",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "数ヶ月前からガラスを使っていて、それ以前はARTISAN（零、キ83、雷電）を使っていました。\n\n実際にガラスパッドを優れたものにしている要素はいくつかあります：\n* 一貫性：布のように湿度や汗、摩耗で摩擦がブレない。ソールが馴染めば毎日完全に同じ感覚。\n* 表面テクスチャー（「速度」のチェック）：ツルツルした表面は浮遊感があって静かだけどフィードバックがほぼ無い。テクスチャーがあるものは微修正が少しカクつく感じがするけど、遥かに高いコントロールが得られる。滑らかな滑り＝ツルツルな表面という意味ではないから、自分がどちらを求めているか見極めるのが大事で、これは本当に好みによる。\n* 静止摩擦：静止摩擦が低いと力がいらず動き出せるけど、手の震えがそのまま出ちゃう。少し静止摩擦が高い方が安定性に寄与する。\n* 押し込み（Pushdown）：マウスを押し込んだ時にどれくらいブレーキがかかるか。殆ど沈まないものもあれば、テクスチャー系でかなり遅くなるものもある。コントロールのためにあえて押し込んで使う人もいるから、買う前にどのタイプか知っておく価値がある。\n\n予算のアドバイス：ガラスはある意味「どれもガラス」だから、35ドルのパッド（ビルドクオリティの差はあるけど）とハイエンドの差は、同じ価格帯の布パッド2枚の差よりも遥かに小さい。AIが挙げてきたパッドは単に西洋で流通している有名なブランドというだけ。コスパの良さは直接注文する小さめのブランド（Statice、Dysphoria、Vantage、Tekkusaiなど）にある。もしガラスが嫌いになっても130ドルじゃなく40ドルの痛出で済むしね。公平に言えば110ドル前後の帯もただのブランド料ではなく、Statice MizukiやKyomi、Glasswrksなんかは正真正銘トップクラスで、廉価版では出せない速度とテクスチャーの組み合わせにお金を払う価値はある。でもまずは自分がどのテクスチャーを好きか知るのが先決。友達は自分が触った中で一番ツルツルなパッドをメインで使っているけど、自分は耐えられないレベルだった。\n\nソールについても重要：ガラスはソールを削る。ガラス上の滑り速度の半分はソールで決まるから、パッド本体だけに固執しないこと。パックを多めに買っておこう。自分はアクティブに使うと4日ごとにソールを変えていて、だいたい2〜3週間もつ感じ。\n\n零からOW/Marvelに移行する場合：1週間くらいはオーバーシュートしたり微修正が効かなくなった感覚になるのを覚悟してね。そのあと開眼（クリック）するから。特にTrackingは力むのをやめた瞬間に最高の感覚になる。ガラスは冬場冷たいし、ソールが減るとガリガリする（フレッシュな打感を保つためにフォーム層のあるソールを使って4〜5日ごとに変えるのがおすすめ）。"
+      },
+      {
+        "id": "19tt5txfmbzj4",
+        "parent_id": "19tt5lha567xd",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "スピード感とコントロール性の両方を兼ね備えたおすすめのパッドはありますか？"
+      },
+      {
+        "id": "19tt63ghj2e1x",
+        "parent_id": "19tt5txfmbzj4",
+        "depth": 2,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ある意味あります。純粋なスピードの観点からではないですが。前述の通り、スピード＋コントロールはテクスチャーと静止摩擦から生まれます：\n\n* テクスチャーのあるガラスは手にフィードバックを与えてくれて、そのフィードバックこそが速いパッドを扱いやすくする要素です。自分も同じ悩みを抱えていました。ツルツルした速いパッドだとStatic Aimが不安定に感じて、解決策は遅いパッドに変えることではなく、より強いテクスチャーと異なるソール、そして1週間の練習でした。\n* 少し高めの静止摩擦も助けになります。超低い静止摩擦のパッドは力がいらない反面、手のわずかな震えが露呈します。Statice Mizukiのようなパッドは極上の速度を持ちつつも、余分な静止摩擦のおかげで予期せぬ小さな動きを抑えてくれます。\n* この組み合わせのために作られたパッドもあります。Statice Ryukoは「極上のスピード＋ストッピングパワー」（強いテクスチャー＋超高速コーティング）として販売されているし、Kyomi Janeは大振りのスワイプでは速く、小さな動きでは遅くなる仕様で、組み込まれたコントロール性能を持っています。\n\n1枚で両方をこなしたいなら：強いテクスチャーを持つ極小スピード階級（Ryuko / Mizukiタイプ）を選び、微修正は少しカクつくかもしれないけどそこは好みで調整し、残りはソールで調整すると良いです。中速のドットソールならコントロール寄り、ツルツルしたドットソールならスピード寄りになります。\n\nSoralovesglassの動画をいくつか見るといいよ。チャート上にテクスチャーとスピードの比較表が載っていることが多いから。"
+      },
+      {
+        "id": "19tt5qrg3e00x",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ARTISANを買う余裕があるなら、ガラスを買う余裕もあるはずだよ。その価格帯で買えるガラスパッドはいくつかある。\n\n初心者にはWallhack CR-005をおすすめする。コントロール系のガラスだから、移行後に多少のコントロール感を期待しているならスムーズに馴染めるはず。\n\nでもスピードにこだわりたいなら、SP-005やその他のガラスパッドだね。\n\nデザイン性を求めるならX-raypad Aqua Control Super (Nod CR) かな（SPもあるけどコーティングは1年で剥がれる）。\n\nソールはUHMW-PEソールを使うといいよ。"
+      },
+      {
+        "id": "19tt5utx61huq",
+        "parent_id": "19tt5qrg3e00x",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "CR-005はTrackingを楽にするくらいの滑り（スピード）はありますか？"
+      },
+      {
+        "id": "19tt725ej6en7",
+        "parent_id": "19tt5utx61huq",
+        "depth": 2,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "自分で確かめたいならVALORANTとApex Legendsの実演付きレビューを投稿してあるよ。基本的にはガラスとしてはCR-005はコントロール系だね。https://overlordtechreviews.com/wallhack-cr-005-review/\n\n個人的にはVALORANTでもApexでも全く問題なかった。\n\nスピード系ガラスではないね。ガラス特有の滑らかな滑走感はあるけど、例えばマウスから手を離しても滑っていかない（スピード系ガラスは滑っていってしまう、そこが大きな違い）。しっかり止まる/スローダウンする。凹凸のあるクレーター表面なんだ。でもガラス上を動かしている時は滑らかに滑る（Wallhack純正のUHMW-PEサイレントソールでテスト済み）。ただ自分の手で動かさないといけない。手を離した瞬間にブレーキがかかる。押し込んで使うこともできるよ。\n\nあと、このパッドにはアームカバーが必要。着用した方が一番うまく機能した。コーティング付きの一部のガラスパッドはアームカバー不要と謳っているけどね。"
+      },
+      {
+        "id": "19tt5ywc4j34x",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "普通のマウスパッドと比べてとにかく音が大きくてカチャカチャいうのが大きな不満点かな。Pulsar SuperglideとWallhackの両方を試したけどかなり似ていた。Wallhackの方がソール滑走時に滑らかだったね。"
+      },
+      {
+        "id": "19tt9g07c5zfo",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Marvel Rivalsでクリック系のヒーローを使っているから、あらゆる性能のベストな組み合わせが必要なんだ。最近SP-005を手に入れて、スピード系（PD170、雷電）やハイブリッド系（疾風乙）も複数メインで使ってきた。\n\n微修正とTrackingが本当に滑らかだからガラスが最高峰だと思う。でも布と比べると安定性とストッピングパワーが大部分失われるね。\n\nX-raypad Obsidian Ultra Fullソールを付けたら安定性とストッピングパワーが目に見えて向上したよ。でもストッピングパワーの面でもっと良くなるか試したくて、ガラス界の疾風乙と言われているDysphoria Rinを買ったところ。\n\nもしガラスに行くなら、SP-005にコントロール系ソールの組み合わせをおすすめする。布なら疾風乙を選んでおけば間違いない。プロ選手も大勢使っているし、深く考えたくないなら本当に良い選択肢。自分はSoftを持っているけどMidの方が良いかもしれないから調べてみて。PD170やそのクローンのNoctisも素晴らしいけど、疾風乙があらゆるゲームにおいて公平な中間点だと思う。"
+      },
+      {
+        "id": "19tteg8emgu5f",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "SP-004を持っているけどすごく良いよ。布に戻る理由が全く見当たらないね。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1yftxr8.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E6%B5%B7%E5%A4%96%E3%81%A7%E8%A9%B1%E9%A1%8C%EF%BC%81%E9%AB%98%E9%80%9F%E7%B3%BBFPS%E3%81%A7%E3%82%AC%E3%83%A9%E3%82%B9%E3%83%9E%E3%82%A6%E3%82%B9%E3%83%91%E3%83%83%E3%83%89%E3%81%B8%E7%A7%BB%E8%A1%8C%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AE%E5%A4%B1%E6%95%97%E3%81%97%E3%81%AA%E3%81%84%E9%81%B8%E3%81%B3%E6%96%B9%0A%0A%E3%83%BB%E5%AE%89%E4%BE%A1%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A7%E3%82%82%E6%BB%91%E3%82%8A%E3%81%AE%E5%9F%BA%E6%9C%AC%E6%80%A7%E8%83%BD%E3%81%AF%E5%8D%81%E5%88%86%0A%E3%83%BB%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%83%BC%E5%8A%A0%E5%B7%A5%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A7%E5%BE%AE%E4%BF%AE%E6%AD%A3%E3%81%AE%E6%93%8D%E4%BD%9C%E6%80%A7%E3%82%92%E7%A2%BA%E4%BF%9D%0A%E3%83%BB%E6%80%A5%E9%80%9F%E3%81%AB%E5%89%8A%E3%82%8C%E3%82%8B%E3%82%BD%E3%83%BC%E3%83%AB%E7%AE%A1%E7%90%86%E3%81%A8%E3%82%A2%E3%83%BC%E3%83%A0%E3%82%AB%E3%83%90%E3%83%BC%E7%9D%80%E7%94%A8%E3%81%8C%E5%BF%85%E9%A0%88%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yftxr8.html",
+    "created_at": "2026-12-10T10:18:24.019613+00:00"
   }
 ]
