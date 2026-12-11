@@ -152859,5 +152859,1458 @@
     "youtube_url": "https://youtube.com/shorts/qwtXw-KizEs",
     "youtube_uploaded_at": "2026-12-10T14:58:46.577443+00:00",
     "youtube_publish_at": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "1ygdmwz",
+    "subreddit": "FPSAimTrainer",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Does anyone know the aim trainer that has a similar layout to this? Meaning you'd have to click on the number targets in a row in order to play this aim trainer?",
+    "selftext_en": "I've been looking at multiple websites and till this day, i still struggle to look for this website. Obviously there are more numbers but I only used 8 as an example.",
+    "image_urls": [
+      "https://i.redd.it/bmz2ib59pf6i1.png"
+    ],
+    "score": 0,
+    "num_comments": 13,
+    "permalink": "https://www.reddit.com/r/FPSAimTrainer/comments/1ygdmwz/does_anyone_know_the_aim_trainer_that_has_a/",
+    "comments": [
+      "[+17] isnt that the chimp test lol",
+      "[+4] chimp test flashes numbers and you have to click in order, which is honestly way more impressive",
+      "[+1] Yeah without focus i could only reach 9 numbers and failed",
+      "[+1] Better than me tbh",
+      "[+33] osu!",
+      "[+5] just play pressure scenarios? or are you just tryna find a website",
+      "[+1] Trying to find a website",
+      "[+1] Osu",
+      "[+-4] For 10 dollars i can code this as a 2d aim trainer",
+      "[+4] a Schulte Table?",
+      "[+1] Rhythia",
+      "[+2] its called osu",
+      "[+1] Closest I found:  \n[https://checkreactiontime.org/sequential-targets](https://checkreactiontime.org/sequential-targets)  \n[https://reflexlab.co/aim-trainer](https://reflexlab.co/aim-trainer) (not numbered, and only 2d 1 at a time)  \nClose ones, but probably not what you're looking for(basically the chimp tests):  \n[https://www.freefocusgames.com/games/trail-making-test](https://www.freefocusgames.com/games/trail-making-test)\n\n[testyra.com/tests/trail-making](http://testyra.com/tests/trail-making)\n\n[https://snappyarcade.com/trail-making/](https://snappyarcade.com/trail-making/)"
+    ],
+    "comment_tree": [
+      {
+        "id": "19tu7y8d7d6bm",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 17,
+        "body_en": "isnt that the chimp test lol",
+        "depth": 0,
+        "body_ja": "それってチンパンジーテスト（Chimp Test）じゃないの笑"
+      },
+      {
+        "id": "19tugqnrso94z",
+        "parent_id": "19tu7y8d7d6bm",
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "body_en": "chimp test flashes numbers and you have to click in order, which is honestly way more impressive",
+        "depth": 1,
+        "body_ja": "チンパンジーテストは数字が一瞬だけ表示されて、それを順番にクリックしていくやつだね。正直そっちの方がはるかに難易度高いよ。"
+      },
+      {
+        "id": "19tugsb2fngw5",
+        "parent_id": "19tugqnrso94z",
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Yeah without focus i could only reach 9 numbers and failed",
+        "depth": 2,
+        "body_ja": "うん、集中しないと僕は9個までしか行けなくて失敗したよ。"
+      },
+      {
+        "id": "19tuzgc9lu1j7",
+        "parent_id": "19tugsb2fngw5",
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Better than me tbh",
+        "depth": 3,
+        "body_ja": "正直、僕より全然できてるよ。"
+      },
+      {
+        "id": "19tu7ycfzeds2",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 33,
+        "body_en": "osu!",
+        "depth": 0,
+        "body_ja": "osu!"
+      },
+      {
+        "id": "19tu8l95jsaps",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 5,
+        "body_en": "just play pressure scenarios? or are you just tryna find a website",
+        "depth": 0,
+        "body_ja": "KovaaK'sとかでPressure系のシナリオを遊べばよくない？それとも単に特定のWebサイトを探してるだけ？"
+      },
+      {
+        "id": "19tuaqj4z6t6q",
+        "parent_id": "19tu8l95jsaps",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Trying to find a website",
+        "depth": 1,
+        "body_ja": "特定のWebサイトを探そうとしてるんだ。"
+      },
+      {
+        "id": "19tuck6c0xs1x",
+        "parent_id": null,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Osu",
+        "depth": 0,
+        "body_ja": "Osu"
+      },
+      {
+        "id": "19tuf6o9v401t",
+        "parent_id": null,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": -4,
+        "body_en": "For 10 dollars i can code this as a 2d aim trainer",
+        "depth": 0,
+        "body_ja": "10ドル払ってくれたら、これを2Dのエイムトレーナーとしてコード書いて作ってあげるよ。"
+      },
+      {
+        "id": "19turouzmjmtd",
+        "parent_id": null,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "body_en": "a Schulte Table?",
+        "depth": 0,
+        "body_ja": "シュルテ表（Schulte Table）のこと？"
+      },
+      {
+        "id": "19tusa83hsshs",
+        "parent_id": null,
+        "author": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Rhythia",
+        "depth": 0,
+        "body_ja": "Rhythia"
+      },
+      {
+        "id": "19tuscg8y99vn",
+        "parent_id": null,
+        "author": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "its called osu",
+        "depth": 0,
+        "body_ja": "osuって呼ばれてるゲームだね"
+      },
+      {
+        "id": "19tvlqxp0su9u",
+        "parent_id": null,
+        "author": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Closest I found:  \n[https://checkreactiontime.org/sequential-targets](https://checkreactiontime.org/sequential-targets)  \n[https://reflexlab.co/aim-trainer](https://reflexlab.co/aim-trainer) (not numbered, and only 2d 1 at a time)  \nClose ones, but probably not what you're looking for(basically the chimp tests):  \n[https://www.freefocusgames.com/games/trail-making-test](https://www.freefocusgames.com/games/trail-making-test)\n\n[testyra.com/tests/trail-making](http://testyra.com/tests/trail-making)\n\n[https://snappyarcade.com/trail-making/](https://snappyarcade.com/trail-making/)",
+        "depth": 0,
+        "body_ja": "一番近い見つけたやつ：\nhttps://checkreactiontime.org/sequential-targets\nhttps://reflexlab.co/aim-trainer (数字表記はなくて、一度に1つずつ出る2Dタイプ)\nかなり近いけど、多分探してるものとは違うやつ（基本的にはチンパンジーテスト系）：\nhttps://www.freefocusgames.com/games/trail-making-test\ntestyra.com/tests/trail-making\nhttps://snappyarcade.com/trail-making/"
+      }
+    ],
+    "title_ja": "数字順に的をクリックするブラウザ型エイムトレーナーを探すスレ主と海外コミュニティの回答まとめ",
+    "hook_ja": "画面上に並んだ数字ターゲットを順番にクリックしていくWebベースのエイムトレーナーを探しているスレ主。コミュニティからは『osu!』や『シュルテ表』、類似機能を持つ各種検証サイトなどが提案されています。",
+    "op_post_ja": "さまざまなウェブサイトを探し回っているのですが、未だに目的のサイトを見つけられずに困っています。実際にはもっと多くの数字が表示されていますが、例として8個まで描いてみました。",
+    "consensus_points": [
+      "「数字順にクリックする」ゲーム性としては『osu!』が最も有名で近いプレイ体験を提供する",
+      "認知・集中力トレーニングとして知られる「シュルテ表（Schulte Table）」や「チンパンジーテスト（Chimp Test）」が該当する可能性がある",
+      "「Check Reaction Time」などのウェブサイトに、類似した順序クリック形式のテストが存在する"
+    ],
+    "detailed_analysis_ja": "本スレッドでは、画面上に配置された番号付きターゲットを「1, 2, 3...」と順番にクリックしていく形式のWeb型エイムトレーナー（または認知トレーニングツール）を探す質問が投稿されました。\n\n【1. 類似するゲーム・ツールの分類】\n海外コミュニティから挙げられた回答は、大きく分けて以下の3つに分類されます。\n- **リズムゲーム / 順序クリック**: 最も多く名前が挙がったのが『osu!』です。サークルに表示された数字順にカーソルを合わせてクリックしていく基本的なゲーム性が、スレ主の探しているイメージに極めて近いためです。また類似Webゲームとして『Rhythia』も挙げられました。\n- **認知・視関能力テスト**: 「シュルテ表（Schulte Table）」や「チンパンジーテスト（Chimp Test）」、「Trail Making Test」といった認知心理学や脳トレで使われるテストです。ランダムに配置された数字を順番に追いかけてクリックする動作は、エイム練習における「ターゲット認識（Visual Processing）」や「視線誘導」のトレーニングとして語られることがあります。\n- **エイム練習機（Aim Trainer）内のシナリオ**: KovaaK'sなどの本格的なエイムトレーナー内では「Pressure」系シナリオ（ターゲットの消滅時間制限や順番指定があるもの）が同様のターゲット認識・スピード練習としてプレイされています。\n\n【2. エイム練習における「視覚処理」の重要性】\n単にカーソルを動かす（Clicking）だけでなく、次にクリックすべきターゲットを目（視線）で素早く識別して順序良く処理する能力は、StaticやTarget Switchingの基礎となります。スレ主のように専用Webツールを探すユーザーも多く、既存の検証サイト（`checkreactiontime.org`など）が役立つツールとして共有されました。",
+    "devices": [],
+    "x_main_post": "画面上の数字を順番にクリックするWeb型エイムツールを探すスレ主！海外勢の回答まとめ\n\n・一番プレイ感が近いのは音ゲー『osu!』\n・脳トレや視覚認識テストの「シュルテ表」や「Trail Making Test」が該当\n・エイム練習機ではPressure系シナリオで代用可能",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "数字を順番にクリックする練習ツールを探したいのだ！",
+        "caption": "順番クリックのエイム練習？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "それなら『osu!』をプレイするのが一番近い体験だよ！",
+        "caption": "定番は『osu!』"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "音ゲー以外にWebサイトで手軽にできるツールはないのだ？",
+        "caption": "Webで手軽にやりたい！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "「シュルテ表」や「Trail Making Test」で検索すると似たWebサイトが見つかるよ！",
+        "caption": "脳トレ系テストが類似"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "『Check Reaction Time』のSequential Targetsテストなんかもおすすめされてるんだよね！",
+        "caption": "検証ツールも有効"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "視覚処理とターゲット認識の練習にバッチリなのだ！",
+        "caption": "ターゲット認識に効く！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "本格的なエイム練習ならKovaaK'sのPressure系シナリオも試してみてね！",
+        "caption": "エイム練習機での代用も"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19tu7y8d7d6bm",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 17,
+        "text": "それってチンパンジーテスト（Chimp Test）じゃないの笑"
+      },
+      {
+        "id": "19tugqnrso94z",
+        "parent_id": "19tu7y8d7d6bm",
+        "depth": 1,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "text": "チンパンジーテストは数字が一瞬だけ表示されて、それを順番にクリックしていくやつだね。正直そっちの方がはるかに難易度高いよ。"
+      },
+      {
+        "id": "19tugsb2fngw5",
+        "parent_id": "19tugqnrso94z",
+        "depth": 2,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "うん、集中しないと僕は9個までしか行けなくて失敗したよ。"
+      },
+      {
+        "id": "19tuzgc9lu1j7",
+        "parent_id": "19tugsb2fngw5",
+        "depth": 3,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "正直、僕より全然できてるよ。"
+      },
+      {
+        "id": "19tu7ycfzeds2",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 33,
+        "text": "osu!"
+      },
+      {
+        "id": "19tu8l95jsaps",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 5,
+        "text": "KovaaK'sとかでPressure系のシナリオを遊べばよくない？それとも単に特定のWebサイトを探してるだけ？"
+      },
+      {
+        "id": "19tuaqj4z6t6q",
+        "parent_id": "19tu8l95jsaps",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "特定のWebサイトを探そうとしてるんだ。"
+      },
+      {
+        "id": "19tuck6c0xs1x",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Osu"
+      },
+      {
+        "id": "19tuf6o9v401t",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": -4,
+        "text": "10ドル払ってくれたら、これを2Dのエイムトレーナーとしてコード書いて作ってあげるよ。"
+      },
+      {
+        "id": "19turouzmjmtd",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "text": "シュルテ表（Schulte Table）のこと？"
+      },
+      {
+        "id": "19tusa83hsshs",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Rhythia"
+      },
+      {
+        "id": "19tuscg8y99vn",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "osuって呼ばれてるゲームだね"
+      },
+      {
+        "id": "19tvlqxp0su9u",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "一番近い見つけたやつ：\nhttps://checkreactiontime.org/sequential-targets\nhttps://reflexlab.co/aim-trainer (数字表記はなくて、一度に1つずつ出る2Dタイプ)\nかなり近いけど、多分探してるものとは違うやつ（基本的にはチンパンジーテスト系）：\nhttps://www.freefocusgames.com/games/trail-making-test\ntestyra.com/tests/trail-making\nhttps://snappyarcade.com/trail-making/"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1ygdmwz.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E7%94%BB%E9%9D%A2%E4%B8%8A%E3%81%AE%E6%95%B0%E5%AD%97%E3%82%92%E9%A0%86%E7%95%AA%E3%81%AB%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%81%99%E3%82%8BWeb%E5%9E%8B%E3%82%A8%E3%82%A4%E3%83%A0%E3%83%84%E3%83%BC%E3%83%AB%E3%82%92%E6%8E%A2%E3%81%99%E3%82%B9%E3%83%AC%E4%B8%BB%EF%BC%81%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%AE%E5%9B%9E%E7%AD%94%E3%81%BE%E3%81%A8%E3%82%81%0A%0A%E3%83%BB%E4%B8%80%E7%95%AA%E3%83%97%E3%83%AC%E3%82%A4%E6%84%9F%E3%81%8C%E8%BF%91%E3%81%84%E3%81%AE%E3%81%AF%E9%9F%B3%E3%82%B2%E3%83%BC%E3%80%8Eosu%21%E3%80%8F%0A%E3%83%BB%E8%84%B3%E3%83%88%E3%83%AC%E3%82%84%E8%A6%96%E8%A6%9A%E8%AA%8D%E8%AD%98%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E3%80%8C%E3%82%B7%E3%83%A5%E3%83%AB%E3%83%86%E8%A1%A8%E3%80%8D%E3%82%84%E3%80%8CTrail%20Making%20Test%E3%80%8D%E3%81%8C%E8%A9%B2%E5%BD%93%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1ygdmwz.html",
+    "created_at": "2026-12-11T02:10:54.344848+00:00"
+  },
+  {
+    "id": "1yg37r0",
+    "subreddit": "FPSAimTrainer",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Brutal handpill?",
+    "selftext_en": "I feel like there's a handpill with aiming, I mean that hand size determines whatever you will be good at certain kind of aiming or not\n\nHand length doesn't matter much, but if they are wide you are pretty much fucked I feel like. No mice for big hands exist that are good. I have wide hand(10.5cm and that's being conservative), only mice that ever felt somewhat good to hold was rival 300 and mm720 somewhat, but these mice build quality is so bad it doesn't even matter, mm720 is unusable in particular.\n\nSo if you use decent mice you have to squeeze sides and have Parkinson aim\n\nSo you forced to ftip/pincer every mice you gave, but you won't find any pro player in quake/overwatch/marvel rocking these, guess you can get away with it in cs go/val though.\n\nWeirdly enough asking my online friends in discord etc, everyone has hands smaller than mine and comfy and gripping their brand new gpros, but in real life I don't feel like my hands are that large, especially at gym and such when handshaking I feel like lots of people have hands bigger than mine. is that the gamers have smaller hands on average?",
+    "image_urls": [
+      "https://i.redd.it/dd6mubbcgd6i1.jpeg"
+    ],
+    "score": 0,
+    "num_comments": 5,
+    "permalink": "https://www.reddit.com/r/FPSAimTrainer/comments/1yg37r0/brutal_handpill/",
+    "comments": [
+      "[+9] G305 is the last mouse you should be using if you are hand maxxxed",
+      "[+3] Pulsar xlite v3 large",
+      "[+7] What a bs take",
+      "[+3] I mean, im one of the first to complain with my 21x13(with thumb) hands, but you are making it unnecessarily hard for yourself by not looking at what is outside the usual bubbles.\n\nE.g. for wider hands and fingertip/pincer the pulsar x2(h) and its clones are decent, want more contact poiints? VV3/4, need more bulk? Carpe-X. One step bigger? Darmoshark  M9.\n\nAnd then there is the EC1 on the Ergo side with decent width, or the (more or less abandoned) Xlite large.",
+      "[+2] are you palm gripping? just ftip? limiting urself for no reason"
+    ],
+    "comment_tree": [
+      {
+        "id": "19ttodmnuhyio",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 9,
+        "body_en": "G305 is the last mouse you should be using if you are hand maxxxed",
+        "depth": 0,
+        "body_ja": "手のサイズが最大級なら、G305は一番使うべきじゃないマウスだよ。"
+      },
+      {
+        "id": "19ttomzzy3jet",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "Pulsar xlite v3 large",
+        "depth": 0,
+        "body_ja": "Pulsar Xlite V3 Largeがおすすめ。"
+      },
+      {
+        "id": "19ttq5tjeb75w",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 7,
+        "body_en": "What a bs take",
+        "depth": 0,
+        "body_ja": "なんてデタラメな意見なんだ。"
+      },
+      {
+        "id": "19ttx2bll31fo",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "I mean, im one of the first to complain with my 21x13(with thumb) hands, but you are making it unnecessarily hard for yourself by not looking at what is outside the usual bubbles.\n\nE.g. for wider hands and fingertip/pincer the pulsar x2(h) and its clones are decent, want more contact poiints? VV3/4, need more bulk? Carpe-X. One step bigger? Darmoshark  M9.\n\nAnd then there is the EC1 on the Ergo side with decent width, or the (more or less abandoned) Xlite large.",
+        "depth": 0,
+        "body_ja": "自分も（親指を含めて）21x13cmの手を持っているから文句を言いたくなる気持ちは真っ先に分かるけど、一般的な流行の枠外を見ようとしないせいで自分で無駄に難しくしているだけだよ。\n\n例えば、幅広の手でつまみ持ちやつまみ系の持ち方をするなら、Pulsar X2（X2H）やそのクローン系は悪くない。もっと指の接触面が欲しいならViper V3/V4系、もっと全体のボリューム感が欲しいならZaopin Z2（Carpe-X系）、さらに一段階大きいものならDarmoshark M9がある。\n\nそれにエルゴノミクス系なら、しっかり幅があるZOWIE EC1や、（多かれ少なかれ見落とされがちだけど）XliteのLargeサイズもあるよ。"
+      },
+      {
+        "id": "19tu8xpxek0sg",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "are you palm gripping? just ftip? limiting urself for no reason",
+        "depth": 0,
+        "body_ja": "かぶせ持ちしてるの？つまみ持ちにすればいいじゃん。理由もなく自分で自分を縛ってるよ。"
+      }
+    ],
+    "title_ja": "手の幅が広いとエイムで不利？大柄な手向けのゲーミングマウス選びと持ち方の議論",
+    "hook_ja": "手の幅が10.5cm以上あると適合するマウスがなくエイムが不利になるという主張に対し、コミュニティから反論や大型向けマウスの提案が寄せられています。主流の小型・中型モデルにとらわれず、適切なエルゴノミクスや大型モデルを選ぶことが解決策として挙げられています。",
+    "op_post_ja": "エイムには「手のサイズという厳しい現実（handpill）」があるような気がしています。つまり、手の大きさによって特定の種類のエイムが得意になるかどうかが決まってしまうということです。\n\n手の長さはそこまで関係ありませんが、幅が広い場合はかなり絶望的だと感じます。手が大きい人向けの良いマウスなんて存在しません。私の手は幅広で（控えめに見積もっても10.5cm）、これまで握って多少なりともしっくりきたのはRival 300と、辛うじてMM720くらいでした。ですが、これらのマウスはビルドクオリティがあまりにも酷すぎて話になりません。特にMM720は使い物にならないレベルです。\n\nそのため、まともなマウスを使おうとすると側面を無理に握り潰すように持つことになり、パーキンソン病のように手が震えるエイムになってしまいます。\n\n結果として、どんなマウスでもつまみ持ちやつまみ寄りの持ち方を強制されることになります。しかし、QuakeやOverwatch、Marvel Rivalsなどのプロでそんな持ち方をしている選手はほとんど見かけません。CS:GOやVALORANTならまだ通用するのかもしれませんが。\n\n不思議なことに、Discordなどのネッ友に聞いてみると、みんな私より手が小さくて、最新のG PROを快適に握っています。でも現実世界では、ジムで握手するときなど自分より手が大きい人はたくさんいると感じます。ゲーマーは平均的に手が小さいのでしょうか？",
+    "consensus_points": [
+      "手の幅が広くても、主流の流行マウス以外の選択肢（大型エルゴや特定形状）に目を向ければ快適に扱えるマウスは存在する。",
+      "手が大きいからといってつまみ持ちが不可能・不利というわけではなく、無理にかぶせ持ちに固執して選択肢を狭めている可能性がある。",
+      "Pulsar Xlite V3 LargeやZOWIE EC1、Darmoshark M9などの大型マウスが具体的な選択肢として推奨されている。"
+    ],
+    "detailed_analysis_ja": "【1. スレ主の主張とコミュニティの反応】\nスレ主は自身の手の幅（約10.5cm）が広すぎるため、現代のゲーミングマウス市場でフィットするモデルがなく、サイドを強く握り込みすぎてエイムが震えてしまうと悩んでいます。これに対してコミュニティからは「完全に的外れな意見（bs take）」といった厳しい指摘とともに、主流の人気モデル（中型〜小型対称マウス）の枠から外れて探せば、手が大きいユーザー向けの優れた選択肢は豊富に存在するというアドバイスが多数寄せられました。\n\n【2. 手が大きいプレイヤー向けのマウス選定】\n現在のマウス市場は軽量化とトラッキング性能を重視した小型〜中型マウスが主流となっており、手の大きなプレイヤーが無理にLogicool G PRO X SUPERLIGHT 2や一般的な対称型を使おうとすると、幅が足りず小指や薬指の配置に苦労することがあります。コメント欄では以下の具体的なアプローチが提示されています：\n・エルゴノミクス形状の大型モデル：ZOWIE EC1やPulsar Xlite V3 Largeなど、しっかりと手のひらを預けられる幅広エルゴ形状。\n・幅広な対称型・独自形状：Pulsar X2/X2H系、Razer Viper V3 Pro（VV3）、さらに大型を求めるならDarmoshark M9などの選択肢。\n\n【3. 持ち方の柔軟性とエイムスタイル】\nスレ主は「つまみ持ちを強制される」ことをネガティブに捉えていますが、手のサイズが大きいプレイヤーがつまみ持ちやつかみ持ちを採用することは、可動域を広げ微細なコントロールを行う上でむしろ有利に働く場合もあります。固定観念にとらわれて無理なかぶせ持ちを目指すのではなく、マウスの形状に合わせて持ち方を適応させる、あるいは十分なサイズ感を持つモデルへと乗り換えることが解決の鍵となります。",
+    "devices": [
+      {
+        "name": "SteelSeries Rival 300",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "手が大きいユーザーにとって形状のフィット感は良好だったものの、現在の水準から見るとビルドクオリティに難があると評されています。"
+      },
+      {
+        "name": "Cooler Master MM720",
+        "category": "mouse",
+        "sentiment": "negative",
+        "comment_ja": "幅広の独自形状自体は手の大きいユーザーに握りやすさをもたらしたものの、ビルドクオリティが低く実用に耐えないと酷評されています。"
+      },
+      {
+        "name": "Logicool G305",
+        "category": "mouse",
+        "sentiment": "negative",
+        "comment_ja": "手が非常に大きいユーザーが使用するマウスとしては最も不適切であると指摘されています。"
+      },
+      {
+        "name": "Logicool G PRO X SUPERLIGHT 2",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "一般的な手のサイズのユーザーには快適にフィットする標準的な人気マウスとして言及されています。"
+      },
+      {
+        "name": "Pulsar Xlite V3 Large",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "手が大きいユーザー向けの大型エルゴノミクスマウスとして有力な選択肢に挙げられています。"
+      },
+      {
+        "name": "Pulsar X2",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "幅広の手を持つプレイヤーがつまみ持ちやつかみ持ちをする際の適度な選択肢として推奨されています。"
+      },
+      {
+        "name": "Pulsar X2H",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "手の幅が広いユーザーがつまみ寄りや深めのグリップをする際にフィットするモデルとして挙げられています。"
+      },
+      {
+        "name": "Razer Viper V3 Pro",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "指の接触面をしっかり確保したい大きめの手のユーザーに適した対称型マウスとして言及されています。"
+      },
+      {
+        "name": "Darmoshark M9",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "通常の中型マウスよりもさらに一回り大きいサイズ感を求めるユーザー向けのマウスとして提案されています。"
+      },
+      {
+        "name": "ZOWIE EC1-C",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "手が大きいプレイヤーでも快適に扱える、横幅の広い大型エルゴノミクスマウスの定番として評価されています。"
+      }
+    ],
+    "x_main_post": "「手の幅が広いとエイムに不利」は単なる思い込み？海外勢の結論\n\n・主流の小型マウスに縛られず大型枠を探すべき\n・Pulsar Xlite V3 LargeやZOWIE EC1が有力\n・持ち方をかぶせ持ちに固執しない柔軟性も重要",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "手の幅が広いと合うマウスがなくてエイムが不利なのだ！",
+        "caption": "手の幅が広いと不利？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "海外では人気の中型ばかり見てるからそう感じるだけって言われてるよ！",
+        "caption": "人気マウス以外も見よう"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "手が大きくても使える良いマウスなんて本当にあるのだ？",
+        "caption": "大柄向けはあるの？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ZOWIEのEC1とかPulsar Xlite V3 Largeがあるんだよね！",
+        "caption": "大型エルゴの定番！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "対称型ならViper V3 ProやDarmoshark M9もおすすめされてるよ！",
+        "caption": "幅広の対称型も存在"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "大型エルゴや幅広対称型なら無理に握り潰さずに済むのだ！",
+        "caption": "無理な握り込み解消！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ、無理にかぶせ持ちに固執せず持ち方を柔軟に変えるのも大事だよ！",
+        "caption": "持ち方の工夫も大事"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19ttodmnuhyio",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 9,
+        "text": "手のサイズが最大級なら、G305は一番使うべきじゃないマウスだよ。"
+      },
+      {
+        "id": "19ttomzzy3jet",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "Pulsar Xlite V3 Largeがおすすめ。"
+      },
+      {
+        "id": "19ttq5tjeb75w",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 7,
+        "text": "なんてデタラメな意見なんだ。"
+      },
+      {
+        "id": "19ttx2bll31fo",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "自分も（親指を含めて）21x13cmの手を持っているから文句を言いたくなる気持ちは真っ先に分かるけど、一般的な流行の枠外を見ようとしないせいで自分で無駄に難しくしているだけだよ。\n\n例えば、幅広の手でつまみ持ちやつまみ系の持ち方をするなら、Pulsar X2（X2H）やそのクローン系は悪くない。もっと指の接触面が欲しいならViper V3/V4系、もっと全体のボリューム感が欲しいならZaopin Z2（Carpe-X系）、さらに一段階大きいものならDarmoshark M9がある。\n\nそれにエルゴノミクス系なら、しっかり幅があるZOWIE EC1や、（多かれ少なかれ見落とされがちだけど）XliteのLargeサイズもあるよ。"
+      },
+      {
+        "id": "19tu8xpxek0sg",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "かぶせ持ちしてるの？つまみ持ちにすればいいじゃん。理由もなく自分で自分を縛ってるよ。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1yg37r0.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E3%80%8C%E6%89%8B%E3%81%AE%E5%B9%85%E3%81%8C%E5%BA%83%E3%81%84%E3%81%A8%E3%82%A8%E3%82%A4%E3%83%A0%E3%81%AB%E4%B8%8D%E5%88%A9%E3%80%8D%E3%81%AF%E5%8D%98%E3%81%AA%E3%82%8B%E6%80%9D%E3%81%84%E8%BE%BC%E3%81%BF%EF%BC%9F%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%AE%E7%B5%90%E8%AB%96%0A%0A%E3%83%BB%E4%B8%BB%E6%B5%81%E3%81%AE%E5%B0%8F%E5%9E%8B%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AB%E7%B8%9B%E3%82%89%E3%82%8C%E3%81%9A%E5%A4%A7%E5%9E%8B%E6%9E%A0%E3%82%92%E6%8E%A2%E3%81%99%E3%81%B9%E3%81%8D%0A%E3%83%BBPulsar%20Xlite%20V3%20Large%E3%82%84ZOWIE%20EC1%E3%81%8C%E6%9C%89%E5%8A%9B%0A%E3%83%BB%E6%8C%81%E3%81%A1%E6%96%B9%E3%82%92%E3%81%8B%E3%81%B6%E3%81%9B%E6%8C%81%E3%81%A1%E3%81%AB%E5%9B%BA%E5%9F%B7%E3%81%97%E3%81%AA%E3%81%84%E6%9F%94%E8%BB%9F%E6%80%A7%E3%82%82%E9%87%8D%E8%A6%81%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yg37r0.html",
+    "created_at": "2026-12-11T02:11:33.572510+00:00"
+  },
+  {
+    "id": "1yg74nr",
+    "subreddit": "MouseReview",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Need recommendations for a new mouse",
+    "selftext_en": "Hello, I need some recommendations for a new mouse 80€ big max. I have fairly small hands, I mainly use a mix of claw and palm grip I guess. I had a Roccat Kone XP Air which was cool because it had a lot of buttons and it was ok using it even though it was a tiny bit large for my hands. I mainly play FPS : Call of Duty, CS2 but also Fortnite, League of Legends and other chill games.\n\nI really don't know much about the gaming mouse market but I've had my sights on the VXE R1 Pro and Mchose L7 Ultra+, I was thinking of buying the Mchose L7 Ultra+ but I would like some recommendations first.",
+    "image_urls": [],
+    "score": 0,
+    "num_comments": 5,
+    "permalink": "https://www.reddit.com/r/MouseReview/comments/1yg74nr/need_recommendations_for_a_new_mouse/",
+    "comments": [
+      "[+2] Mchose L7 Ultra+ is a solid choice",
+      "[+1] Can confirm! Great mouse. But as usual, shape is king. Isn’t the Roccat Kone ergo shaped? The L7 is not.",
+      "[+1] 80€ go for Razer V3 pro/SE, they should be reduced to around that price and if you want a better deal go second hand. If you like an ergonomic shape, go for Deathadder V3 pro. They are towards the maximum of the budget but the build quality, quality control and customer support are great and make them worth the price imo",
+      "[+1] Hyperlight X",
+      "[+1] Atk a9 mini / f1 v3 / f1 v2\n\n\nMchose l7\n\n\nWlmouse beast g mini"
+    ],
+    "comment_tree": [
+      {
+        "id": "19tture7iuhgk",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Mchose L7 Ultra+ is a solid choice",
+        "depth": 0,
+        "body_ja": "Mchose L7 Ultra+は堅実な選択肢だよ"
+      },
+      {
+        "id": "19tuwp72zwiqq",
+        "parent_id": "19tture7iuhgk",
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Can confirm! Great mouse. But as usual, shape is king. Isn’t the Roccat Kone ergo shaped? The L7 is not.",
+        "depth": 1,
+        "body_ja": "間違いないね！素晴らしいマウスだ。ただ、いつも通り形状（シェイプ）が一番大事。Roccat Koneってエルゴノミクス形状じゃなかったっけ？L7はそうじゃないからね。"
+      },
+      {
+        "id": "19tu0m29c09ut",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "80€ go for Razer V3 pro/SE, they should be reduced to around that price and if you want a better deal go second hand. If you like an ergonomic shape, go for Deathadder V3 pro. They are towards the maximum of the budget but the build quality, quality control and customer support are great and make them worth the price imo",
+        "depth": 0,
+        "body_ja": "80ユーロならRazer V3 ProやSEを狙うといいよ。そのくらいの価格まで値下がりしているはずだし、もっとお得に買いたいなら中古もアリ。エルゴノミクス形状が好きならDeathAdder V3 Proがいい。予算の上限には近いけど、ビルドクオリティや品質管理（QC）、カスタマーサポートが優れているから、個人的にはその価格に見合う価値があると思う。"
+      },
+      {
+        "id": "19tu4vptg8ogz",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Hyperlight X",
+        "depth": 0,
+        "body_ja": "Hyperlight X"
+      },
+      {
+        "id": "19tu4wu56h90l",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "Razer Viper Mini V4 Wired 8khz pls",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Atk a9 mini / f1 v3 / f1 v2\n\n\nMchose l7\n\n\nWlmouse beast g mini",
+        "depth": 0,
+        "body_ja": "ATK A9 Mini / F1 V3 / F1 V2\n\nMchose L7\n\nWLmouse Beast G Mini"
+      }
+    ],
+    "title_ja": "予算80ユーロで小さめの手に合うマウス探し：Mchose L7 Ultra+はアリ？海外勢のおすすめまとめ",
+    "hook_ja": "手が小さめでつかみ持ち・かぶせ持ちの混合スタイルに合う、予算80ユーロ以下のゲーミングマウスを海外勢に相談したスレッドです。候補のMchose L7 Ultra+は高評価を得つつも、エルゴノミクス形状との違いやRazer・ATKなどの代替案も挙がっています。",
+    "op_post_ja": "こんにちは、最大80ユーロ以内で新しいマウスのおすすめを教えてほしいです。手はかなり小さめで、主につかみ持ちとかぶせ持ちを混ぜたような持ち方をしています。以前はRoccat Kone XP Airを使っていて、ボタンが多くて良かったし、自分の手にはほんの少し大きかったものの問題なく使えていました。主にプレイするゲームはFPS（Call of Duty、CS2）ですが、FortniteやLeague of Legends、その他まったり系のゲームも遊びます。\n\nゲーミングマウス市場についてはあまり詳しくないのですが、VXE R1 ProとMchose L7 Ultra+に目を付けています。Mchose L7 Ultra+を買おうかと思っていたのですが、その前にいくつかおすすめを聞いてみたいです。",
+    "consensus_points": [
+      "Mchose L7 Ultra+は堅実で優秀な選択肢として評価されている",
+      "ただしRoccat Koneのようなエルゴノミクス形状とは異なるため、形状（シェイプ）の相性に注意が必要",
+      "予算80ユーロ上限ならRazerのセール品・中古品や、ATK・WLmouseの小型モデルなども候補になる"
+    ],
+    "detailed_analysis_ja": "【1. Mchose L7 Ultra+の評価と形状の違い】\nスレッド内で候補に挙がっていたMchose L7 Ultra+については、海外ユーザーから「堅実な選択肢」「素晴らしいマウス」と肯定的な評価が寄せられています。しかし同時に指摘されたのが「形状（シェイプ）の違い」です。これまで使用されていたRoccat Kone XP Airは右利き用のエルゴノミクス形状（エルゴ形状）であるのに対し、Mchose L7は左右対称形状です。マウス選びにおいてはスペック以上に形状の相性が重要視されるため、エルゴ形状から左右対称への移行となる点は意識しておく必要があります。\n\n【2. 大手ブランド（Razer）のセール・中古という選択肢】\n予算の上限である80ユーロをフルに使う前提であれば、Razerの製品を推す声もありました。セールや値下がりによってRazer V3 Pro/SEなどが予算内に収まる可能性があり、さらにコストを抑えたい場合は中古市場も視野に入ります。もしこれまで通りエルゴノミクス形状を好むのであれば、DeathAdder V3 Proが推奨されています。中華系マウスと比べると価格は高めですが、ビルドクオリティや品質管理（QC）、そしてカスタマーサポートの充実度を考慮すれば、価格に見合う価値があるという評価です。\n\n【3. その他挙がった小型・軽量マウスの候補】\n手が小さめという条件に対しては、他にも複数の小型モデルが提案されました。具体的にはATKのA9 MiniやF1 V3 / F1 V2、さらにWLmouse Beast G MiniやHyperlight Xといった名前が挙がっています。いずれもFPSなどの競技シーンを意識した軽量・小型寄りのラインナップであり、つかみ持ちやかぶせ持ちをベースにしたプレイヤーにとって比較検討しやすい候補と言えます。",
+    "devices": [
+      {
+        "name": "Roccat Kone XP Air",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "ボタン数が多く、小さめの手にはわずかに大きいサイズ感ながらも問題なく使えるエルゴノミクス形状のマウスとして言及された。"
+      },
+      {
+        "name": "VXE R1 Pro",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "予算80ユーロ以内の購入候補の一つとして名前が挙げられた。"
+      },
+      {
+        "name": "Mchose L7 Ultra+",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "堅実で素晴らしいマウスとして高く評価されている。ただしエルゴノミクス形状ではないため、形状の好みに注意が必要とされた。"
+      },
+      {
+        "name": "Razer Viper V3 Pro",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "予算80ユーロ付近での値下がりや中古を狙う場合の有力候補として推奨された。ビルドクオリティやQC、サポート面が高く評価されている。"
+      },
+      {
+        "name": "Razer DeathAdder V3 Pro",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "エルゴノミクス形状を好む場合のおすすめとして挙げられた。品質管理やサポートの良さから価格に見合う価値があると評価された。"
+      },
+      {
+        "name": "Hyperlight X",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "小さめの手向けの候補の一つとして名前が挙げられた。"
+      },
+      {
+        "name": "ATK A9 Mini",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "小さめの手向けの小型マウス候補として推奨された。"
+      },
+      {
+        "name": "ATK F1 V3",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "小さめの手向けのマウス候補として推奨された。"
+      },
+      {
+        "name": "ATK F1 V2",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "小さめの手向けのマウス候補として推奨された。"
+      },
+      {
+        "name": "WLmouse Beast G Mini",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "小さめの手向けの軽量マウス候補として推奨された。"
+      }
+    ],
+    "x_main_post": "小さめの手×予算80ユーロならMchose L7 Ultra+が海外で高評価！\n・ただしKoneのようなエルゴ形状ではない点に注意\n・Razerのセール・中古やDeathAdder V3 Proも有力候補\n・ATKやWLmouseの小型機も推奨",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "予算80ユーロで小さめの手に合うマウスを探してるのだ！",
+        "caption": "80ユーロで小型マウス探し"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "海外勢からはMchose L7 Ultra+が堅実でいいって好評だよ！",
+        "caption": "海外勢の結論"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "おお！じゃあそれで決まりなのだ？",
+        "caption": "即決でいい？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "それがね、エルゴ形状のKoneからだと形が違うから注意なんだよね",
+        "caption": "ポイント①形状の違い"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "エルゴ派ならRazer DeathAdder V3 Proのセールや中古もおすすめされてるよ！",
+        "caption": "ポイント②Razerも候補"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "なるほど！品質やサポート重視なら大手もアリなのだ！",
+        "caption": "目からウロコ！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "他にもATKやWLmouseの小型モデルも挙がってたから比較してみてね！",
+        "caption": "小型機の他候補も"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19tture7iuhgk",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "Mchose L7 Ultra+は堅実な選択肢だよ"
+      },
+      {
+        "id": "19tuwp72zwiqq",
+        "parent_id": "19tture7iuhgk",
+        "depth": 1,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "間違いないね！素晴らしいマウスだ。ただ、いつも通り形状（シェイプ）が一番大事。Roccat Koneってエルゴノミクス形状じゃなかったっけ？L7はそうじゃないからね。"
+      },
+      {
+        "id": "19tu0m29c09ut",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "80ユーロならRazer V3 ProやSEを狙うといいよ。そのくらいの価格まで値下がりしているはずだし、もっとお得に買いたいなら中古もアリ。エルゴノミクス形状が好きならDeathAdder V3 Proがいい。予算の上限には近いけど、ビルドクオリティや品質管理（QC）、カスタマーサポートが優れているから、個人的にはその価格に見合う価値があると思う。"
+      },
+      {
+        "id": "19tu4vptg8ogz",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Hyperlight X"
+      },
+      {
+        "id": "19tu4wu56h90l",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "Razer Viper Mini V4 Wired 8khz pls",
+        "is_op": false,
+        "score": 1,
+        "text": "ATK A9 Mini / F1 V3 / F1 V2\n\nMchose L7\n\nWLmouse Beast G Mini"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1yg74nr.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E5%B0%8F%E3%81%95%E3%82%81%E3%81%AE%E6%89%8B%C3%97%E4%BA%88%E7%AE%9780%E3%83%A6%E3%83%BC%E3%83%AD%E3%81%AA%E3%82%89Mchose%20L7%20Ultra%2B%E3%81%8C%E6%B5%B7%E5%A4%96%E3%81%A7%E9%AB%98%E8%A9%95%E4%BE%A1%EF%BC%81%0A%E3%83%BB%E3%81%9F%E3%81%A0%E3%81%97Kone%E3%81%AE%E3%82%88%E3%81%86%E3%81%AA%E3%82%A8%E3%83%AB%E3%82%B4%E5%BD%A2%E7%8A%B6%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%E7%82%B9%E3%81%AB%E6%B3%A8%E6%84%8F%0A%E3%83%BBRazer%E3%81%AE%E3%82%BB%E3%83%BC%E3%83%AB%E3%83%BB%E4%B8%AD%E5%8F%A4%E3%82%84DeathAdder%20V3%20Pro%E3%82%82%E6%9C%89%E5%8A%9B%E5%80%99%E8%A3%9C%0A%E3%83%BBATK%E3%82%84WLmouse%E3%81%AE%E5%B0%8F%E5%9E%8B%E6%A9%9F%E3%82%82%E6%8E%A8%E5%A5%A8%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yg74nr.html",
+    "created_at": "2026-12-11T02:11:47.455068+00:00"
+  },
+  {
+    "id": "1yg6raz",
+    "subreddit": "MouseReview",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Mouse recommendation with less rear hump",
+    "selftext_en": "Hi guys first time posting. \n\nRecently bought a viper v4 pro during Black Friday to replace my trusty GPro I’ve used for quite some time. Love almost everything about the mouse, especially the weight. The rear hump, however, digs into my upper palm area, so I’m assuming that I should go for something with a less aggressive rear hump. I have decently large hands, roughly 19.5cm long, but rather than long fingers I have a large palm, which I suspect is causing the issue. \n\nAny suggestions for mouse that are similarly light but might be better for my situation? Budget is not an issue, I’d rather get something that works for me and use it for a long time. I was thinking about the x3 superstrike but I really do love the lower weight of the viper, really bummed that the shape feels a bit off for me.",
+    "image_urls": [],
+    "score": 0,
+    "num_comments": 8,
+    "permalink": "https://www.reddit.com/r/MouseReview/comments/1yg6raz/mouse_recommendation_with_less_rear_hump/",
+    "comments": [
+      "[+1] Big and less hump: FK1/FK2 come to mind, but finding affordable clone could be a challenging task.",
+      "[+1] Waizowl triaina 99$ but with cutouts, very good quality and I like the looks of the black model :-) \n\nIt has the same shape as fk2 and pulsar es fs1. Very very low rear hump",
+      "[+0] GPX does have a bigger and more aggressive back hump than Viper so not sure what you mean.\n\nIf you want a flatter back hump go for Beast X max. I switched to a flatter shape from my Viper v4 as well after realising the back hump was hindering me",
+      "[+1] Waizowl Triaina",
+      "[+1] Any low profile shapes on the market fk2-ew, wlmouse beast x v2 (available in three sizes small, medium, large), pulsefire haste 3, vaxee xe v2",
+      "[+1] Thank you. Microcenter has an open box pulsar es fs 1 for 115, would that be a good option? I heard it’s not great but the shape looks good",
+      "[+1] Looks good fs1 is similar to the fk2 I heard the fs1 top fills out your palm more than the flat fk2",
+      "[+1] Fs1 is absurdly good"
+    ],
+    "comment_tree": [
+      {
+        "id": "19ttufqycvdr4",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Big and less hump: FK1/FK2 come to mind, but finding affordable clone could be a challenging task.",
+        "depth": 0,
+        "body_ja": "大きめでハンプが控えめとなると、FK1やFK2が思い浮かびますが、手頃な価格のクローンを見つけるのはなかなか難しいかもしれません。"
+      },
+      {
+        "id": "19tuay9ckt3kw",
+        "parent_id": "19ttufqycvdr4",
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Waizowl triaina 99$ but with cutouts, very good quality and I like the looks of the black model :-) \n\nIt has the same shape as fk2 and pulsar es fs1. Very very low rear hump",
+        "depth": 1,
+        "body_ja": "Waizowl Triainaは99ドルで肉抜き（穴あき）仕様ですが、品質がとても良く、ブラックモデルの見た目も気に入っています :-)\nFK2やPulsar eS FS-1と同じ形状をしていて、後部ハンプがものすごく低いですよ。"
+      },
+      {
+        "id": "19tu0gxtn5j6t",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "body_en": "GPX does have a bigger and more aggressive back hump than Viper so not sure what you mean.\n\nIf you want a flatter back hump go for Beast X max. I switched to a flatter shape from my Viper v4 as well after realising the back hump was hindering me",
+        "depth": 0,
+        "body_ja": "GPXの方がViperよりも大きくて主張の強い後部ハンプがあるはずなので、どういうことかちょっとよく分かりません。\nもっと平らな後部ハンプが欲しいなら、Beast X Maxがおすすめです。自分もViper V4の後部ハンプが邪魔になっていると気づいてから、もっと平らな形状に乗り換えました。"
+      },
+      {
+        "id": "19tu300jjw76q",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "ZPW-MayaX-Tenz",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Waizowl Triaina",
+        "depth": 0,
+        "body_ja": "Waizowl Triaina"
+      },
+      {
+        "id": "19tu4q72h2zxc",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "Razer Viper Mini V4 Wired 8khz pls",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Any low profile shapes on the market fk2-ew, wlmouse beast x v2 (available in three sizes small, medium, large), pulsefire haste 3, vaxee xe v2",
+        "depth": 0,
+        "body_ja": "市場にあるロープロファイル形状のものなら何でも候補になりますよ。FK2-EW、WLmouse Beast X V2（Small、Medium、Largeの3サイズ展開）、Pulsefire Haste 3、VAXEE XE V2などですね。"
+      },
+      {
+        "id": "19tu7zs2ick80",
+        "parent_id": "19tu4q72h2zxc",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Thank you. Microcenter has an open box pulsar es fs 1 for 115, would that be a good option? I heard it’s not great but the shape looks good",
+        "depth": 1,
+        "body_ja": "ありがとうございます。MicrocenterでPulsar eS FS-1の開封済み品が115ドルであるのですが、それは良い選択肢でしょうか？あまり良くないという話も聞きましたが、形状は良さそうに見えます。"
+      },
+      {
+        "id": "19tubnst81baa",
+        "parent_id": "19tu7zs2ick80",
+        "author": "海外ユーザー5",
+        "flair": "Razer Viper Mini V4 Wired 8khz pls",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Looks good fs1 is similar to the fk2 I heard the fs1 top fills out your palm more than the flat fk2",
+        "depth": 2,
+        "body_ja": "良さそうですよ。FS-1はFK2に似ていますが、平らなFK2よりもFS-1の方がトップ部分で手のひらをより埋めてくれると聞きました。"
+      },
+      {
+        "id": "19tupa3c0vuch",
+        "parent_id": "19tu7zs2ick80",
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Fs1 is absurdly good",
+        "depth": 2,
+        "body_ja": "FS-1はめちゃくちゃ良いですよ。"
+      }
+    ],
+    "title_ja": "Viper V4 Proの後部ハンプが手のひらに当たる…軽くて平らなマウスのおすすめは？",
+    "hook_ja": "ブラックフライデーでRazer Viper V4 Proを購入したものの、後部のハンプが手のひら上部に食い込んでしまうというスレ主の悩み。手のひら大きめ（全長約19.5cm）のユーザーに対し、海外勢からはZOWIE FKシリーズ系やWLmouse Beast Xシリーズなどのロープロファイル形状が推奨されました。",
+    "op_post_ja": "皆さんこんにちは、初投稿です。\n\n長年愛用してきた信頼できるGProの買い替えとして、ブラックフライデーでRazer Viper V4 Proを購入しました。特に軽さなど、このマウスのほとんどすべてが気に入っています。ただ、後部のハンプ（膨らみ）が手のひらの上部に食い込んでしまうため、もう少し後部ハンプが控えめなマウスにすべきかなと考えています。私の手はかなり大きく、長さは約19.5cmありますが、指が長いというよりは手のひらが大きいタイプで、それが原因ではないかと思っています。\n\n同じくらい軽くて、私の状況に合いそうなマウスのおすすめはありますか？予算は気にしません。自分に合ったものを手に入れて長く使いたいと思っています。x3 superstrikeも検討していましたが、Viperの軽さが本当に気に入っているので、形状が少し合わなくてとても残念に思っています。",
+    "consensus_points": [
+      "後部ハンプを抑えたい場合、ZOWIE FK1/FK2系のロープロファイル（背が低い）形状が有力な選択肢になる",
+      "具体的な軽量モデルとして、WLmouse Beast X（MaxやV2）、Waizowl Triaina、Pulsar eS FS-1、VAXEE XE V2などが挙げられた",
+      "Pulsar eS FS-1はFK2に近い形状ながら、トップ部分がFK2よりも手のひらを埋めてくれる設計で評価が高い"
+    ],
+    "detailed_analysis_ja": "【1. 手のひらの大きさと「後部ハンプ」の相性】\n今回のスレッドでは、全長19.5cmかつ「指よりも手のひらが大きい」という手の特徴を持つユーザーが、Viper V4 Proの後部ハンプ（お尻の膨らみ）が手のひら上部に強く当たる違和感について相談しています。マウス後部の高さや傾斜が急なモデルは、手のひらの付け根や上部で支える持ち方をする場合、圧迫感や操作の窮屈さにつながることがあります。そのため、コメント欄では全体的に背が低く、後部の膨らみが穏やかな「ロープロファイル（Low profile）」形状への乗り換えが推奨されました。\n\n【2. 海外勢が挙げた具体的な代替候補】\n海外ユーザーからは、ロープロファイル形状の代表格である「ZOWIE FK1 / FK2」シリーズを基準とした提案が多く寄せられました。具体的には、同じような平たい形状を持つ軽量モデルとして「Waizowl Triaina」や「WLmouse Beast X Max / V2」「VAXEE XE V2」「HyperX Pulsefire Haste 3」などが挙がっています。特にWLmouse Beast XシリーズはSmall・Medium・Largeの3サイズ展開（V2）や大型のMaxがあり、手のサイズに合わせて選びやすい点がメリットです。\n\n【3. Pulsar eS FS-1の評価】\nスレ主が「Microcenterで開封済み品が115ドルで売られている」と触れた「Pulsar eS FS-1」についても議論されました。海外ユーザーからは「FK2に似ているが、平らなFK2よりもトップ部分が手のひらを埋めてくれる」「驚くほど良い」と肯定的な意見が寄せられており、FK系ベースで適度なフィット感を求める場合の有力候補となっています。",
+    "devices": [
+      {
+        "name": "Razer Viper V4 Pro",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "軽さなどの性能面は高く評価されているものの、後部ハンプが手のひら上部に当たる・操作の邪魔になるという意見が見られた。"
+      },
+      {
+        "name": "Logicool G PRO X SUPERLIGHT",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "比較対象として挙げられ、Viperよりも後部ハンプが大きく主張が強い形状であると指摘された。"
+      },
+      {
+        "name": "ZOWIE FK2",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "後部ハンプが控えめなロープロファイル形状の代表格として推奨され、多くの軽量マウスの形状比較の基準として挙げられた。"
+      },
+      {
+        "name": "Waizowl Triaina",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "FK2やFS-1と同系統の非常に低い後部ハンプを持つ99ドルの肉抜きマウスとして紹介され、ビルドクオリティと見た目が好評。"
+      },
+      {
+        "name": "WLmouse Beast X Max",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "Viper V4からの乗り換え先として、より平らな後部ハンプを求めるユーザーに推奨された。"
+      },
+      {
+        "name": "WLmouse Beast X V2",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "Small・Medium・Largeの3サイズから選べるロープロファイル形状のマウスとして候補に挙げられた。"
+      },
+      {
+        "name": "Pulsar eS FS-1",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "FK2に似た低い後部ハンプを持ちつつ、トップ部分が手のひらをより埋めてくれる形状として高く評価された。"
+      },
+      {
+        "name": "HyperX Pulsefire Haste 3",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "後部ハンプが控えめなロープロファイル形状の選択肢の一つとして挙げられた。"
+      },
+      {
+        "name": "VAXEE XE V2",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "ロープロファイル形状の軽量マウス候補として推奨された。"
+      }
+    ],
+    "x_main_post": "Viper V4 Proの後部ハンプが手のひらに当たって辛い…という相談に海外勢が提案した「背が低く平らな軽量マウス」がこちら。\n\n・Waizowl Triaina（FK2系でハンプ極小）\n・WLmouse Beast X Max / V2\n・Pulsar eS FS-1（FK2より手のひらを埋める形状）",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "Viper V4 Proのお尻が手のひらに当たって痛いのだ！",
+        "caption": "マウスの後部ハンプが痛い！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "それなら海外勢が推してる「ロープロファイル形状」のマウスに変えるのがおすすめだよ！",
+        "caption": "海外猛者の結論"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "ロープロファイルってどんなマウスなのだ？",
+        "caption": "なぜそれがいいの？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ZOWIE FK2みたいに全体的に背が低くて、お尻の膨らみが控えめな形のことなんだよね。",
+        "caption": "ポイント①：背が低い形状"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "具体的にはWaizowl TriainaやWLmouse Beast X Max、Pulsar eS FS-1なんかがおすすめされてるよ！",
+        "caption": "ポイント②：おすすめ機種"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "軽くて平らなマウスなら手のひらに食い込まなそうなのだ！",
+        "caption": "目からウロコ！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただFS-1はFK2より少し手のひらを埋める形だから、好みで選んでみてね！",
+        "caption": "注意点"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19ttufqycvdr4",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "大きめでハンプが控えめとなると、FK1やFK2が思い浮かびますが、手頃な価格のクローンを見つけるのはなかなか難しいかもしれません。"
+      },
+      {
+        "id": "19tuay9ckt3kw",
+        "parent_id": "19ttufqycvdr4",
+        "depth": 1,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Waizowl Triainaは99ドルで肉抜き（穴あき）仕様ですが、品質がとても良く、ブラックモデルの見た目も気に入っています :-)\nFK2やPulsar eS FS-1と同じ形状をしていて、後部ハンプがものすごく低いですよ。"
+      },
+      {
+        "id": "19tu0gxtn5j6t",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "text": "GPXの方がViperよりも大きくて主張の強い後部ハンプがあるはずなので、どういうことかちょっとよく分かりません。\nもっと平らな後部ハンプが欲しいなら、Beast X Maxがおすすめです。自分もViper V4の後部ハンプが邪魔になっていると気づいてから、もっと平らな形状に乗り換えました。"
+      },
+      {
+        "id": "19tu300jjw76q",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "ZPW-MayaX-Tenz",
+        "is_op": false,
+        "score": 1,
+        "text": "Waizowl Triaina"
+      },
+      {
+        "id": "19tu4q72h2zxc",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "Razer Viper Mini V4 Wired 8khz pls",
+        "is_op": false,
+        "score": 1,
+        "text": "市場にあるロープロファイル形状のものなら何でも候補になりますよ。FK2-EW、WLmouse Beast X V2（Small、Medium、Largeの3サイズ展開）、Pulsefire Haste 3、VAXEE XE V2などですね。"
+      },
+      {
+        "id": "19tu7zs2ick80",
+        "parent_id": "19tu4q72h2zxc",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "ありがとうございます。MicrocenterでPulsar eS FS-1の開封済み品が115ドルであるのですが、それは良い選択肢でしょうか？あまり良くないという話も聞きましたが、形状は良さそうに見えます。"
+      },
+      {
+        "id": "19tubnst81baa",
+        "parent_id": "19tu7zs2ick80",
+        "depth": 2,
+        "speaker": "海外ユーザー5",
+        "flair": "Razer Viper Mini V4 Wired 8khz pls",
+        "is_op": false,
+        "score": 1,
+        "text": "良さそうですよ。FS-1はFK2に似ていますが、平らなFK2よりもFS-1の方がトップ部分で手のひらをより埋めてくれると聞きました。"
+      },
+      {
+        "id": "19tupa3c0vuch",
+        "parent_id": "19tu7zs2ick80",
+        "depth": 2,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "FS-1はめちゃくちゃ良いですよ。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1yg6raz.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=Viper%20V4%20Pro%E3%81%AE%E5%BE%8C%E9%83%A8%E3%83%8F%E3%83%B3%E3%83%97%E3%81%8C%E6%89%8B%E3%81%AE%E3%81%B2%E3%82%89%E3%81%AB%E5%BD%93%E3%81%9F%E3%81%A3%E3%81%A6%E8%BE%9B%E3%81%84%E2%80%A6%E3%81%A8%E3%81%84%E3%81%86%E7%9B%B8%E8%AB%87%E3%81%AB%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%8C%E6%8F%90%E6%A1%88%E3%81%97%E3%81%9F%E3%80%8C%E8%83%8C%E3%81%8C%E4%BD%8E%E3%81%8F%E5%B9%B3%E3%82%89%E3%81%AA%E8%BB%BD%E9%87%8F%E3%83%9E%E3%82%A6%E3%82%B9%E3%80%8D%E3%81%8C%E3%81%93%E3%81%A1%E3%82%89%E3%80%82%0A%0A%E3%83%BBWaizowl%20Triaina%EF%BC%88FK2%E7%B3%BB%E3%81%A7%E3%83%8F%E3%83%B3%E3%83%97%E6%A5%B5%E5%B0%8F%EF%BC%89%0A%E3%83%BBWLmouse%20Beast%20X%20Max%20/%20V2%0A%E3%83%BBPulsar%20eS%20FS-1%EF%BC%88FK2%E3%82%88%E3%82%8A%E6%89%8B%E3%81%AE%E3%81%B2%E3%82%89%E3%82%92%E5%9F%8B%E3%82%81%E3%82%8B%E5%BD%A2%E7%8A%B6%EF%BC%89%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yg6raz.html",
+    "created_at": "2026-12-11T02:12:00.597408+00:00"
+  },
+  {
+    "id": "1yh0gle",
+    "subreddit": "MousepadReview",
+    "op_author": "スレ主",
+    "op_flair": "ATK X83/RazerStrider",
+    "title_en": "Dysphoria Jelly Fish",
+    "selftext_en": "Grabbed off AliEx for about 12USD equivalent for 40 dots.\n\nFirst Impressions are that they’re smooth, very smooth. More than stock, more than Tiger Ice v2, more than XrayJades. They’re quiet and balanced. Just a smidge slower or even with well worn Jades.   \nAfter a week of use I feel no slowdown or changes which has me curious about durability. Doming/Rounding could be a bit better as when I press down into the pad it catches, But on hard pads or less pressure this would be not noticeable.",
+    "image_urls": [
+      "https://i.redd.it/3i7p5egyil6i1.jpeg",
+      "https://i.redd.it/avsyjdgyil6i1.jpeg",
+      "https://i.redd.it/lxs9cegyil6i1.jpeg"
+    ],
+    "score": 4,
+    "num_comments": 8,
+    "permalink": "https://www.reddit.com/r/MousepadReview/comments/1yh0gle/dysphoria_jelly_fish/",
+    "comments": [
+      "[+16] > Doming/Rounding could be a bit better as when I press down into the pad it catches\n\nThe dots arent even flat on your mouse? \n\nIt looks like someone with Parkinsons took a dremel to your mouse, what even happened there?",
+      "[+7] You're on a cloth pad? Not sure why you'd mention durability after only a week",
+      "[+8] Is your mouse melting...??",
+      "[+4] I can't even start to unpack this.",
+      "[+4] for real, the more you look at it the worse it gets  \nbought dots meant for glasspad, using it on clothpad, the mouse I don't wanna know what happened to it, dots ain't even put on correctly, talking about durability after a week while on clothpad for some reason, seems surprised pushing down slows down, it catches apparently (makes sense when you look at the mouse lmfao)  \nis also calling jellyfish dots smooth somehow when they really bring the texture out of pads\n\nalso they're decent dots on glass, but they don't have cushion so they're pretty scratchy feeling  \nUWS dots are way better",
+      "[+4] bro must've had a HELL of a time trying to get the mouse feet off with a screwdriver or something ur mouse is FUCKED up lmao",
+      "[+1] what happened to your mouse bro\n\nalso dot is not very straight ofc it catches",
+      "[+1] what the hell am i looking at?"
+    ],
+    "comment_tree": [
+      {
+        "id": "19tvptlfjk2g4",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 16,
+        "body_en": "> Doming/Rounding could be a bit better as when I press down into the pad it catches\n\nThe dots arent even flat on your mouse? \n\nIt looks like someone with Parkinsons took a dremel to your mouse, what even happened there?",
+        "depth": 0,
+        "body_ja": "> ドーム状のラウンド加工はもう少し改善の余地があるかもしれません。マウスパッドに強く押し込むと少し引っ掛かる感じがあります\n\nドットがマウスに平らにすら貼れてないじゃん？\n\nパーキンソン病の人がリューターでマウスを削り落としたみたいに見えるんだけど、一体そこで何があったの？"
+      },
+      {
+        "id": "19tvtl7qtdsv4",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 7,
+        "body_en": "You're on a cloth pad? Not sure why you'd mention durability after only a week",
+        "depth": 0,
+        "body_ja": "布製マウスパッドを使ってるの？たった1週間使っただけで耐久性に言及する理由がよく分からないな。"
+      },
+      {
+        "id": "19tvutggfn529",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 8,
+        "body_en": "Is your mouse melting...??",
+        "depth": 0,
+        "body_ja": "マウスが溶けかけてるの……？？"
+      },
+      {
+        "id": "19tvy2gcj1s9w",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "body_en": "I can't even start to unpack this.",
+        "depth": 0,
+        "body_ja": "どこからツッコミを入れていいのかすら分からないよ。"
+      },
+      {
+        "id": "19twjb80v0xgh",
+        "parent_id": "19tvy2gcj1s9w",
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "body_en": "for real, the more you look at it the worse it gets  \nbought dots meant for glasspad, using it on clothpad, the mouse I don't wanna know what happened to it, dots ain't even put on correctly, talking about durability after a week while on clothpad for some reason, seems surprised pushing down slows down, it catches apparently (makes sense when you look at the mouse lmfao)  \nis also calling jellyfish dots smooth somehow when they really bring the texture out of pads\n\nalso they're decent dots on glass, but they don't have cushion so they're pretty scratchy feeling  \nUWS dots are way better",
+        "depth": 1,
+        "body_ja": "マジでそれ、見れば見るほど酷い状態になってる。\nガラスパッド向けのドットを買っておいて布製パッドで使ってるし、マウスに何が起きたのかは知りたくもないし、ドットはまともに貼れてすらいない。なぜか布パッドの上でたった1週間使っただけで耐久性を語ってるし、下に押し込むと減速して引っ掛かることに驚いてるみたいだけど、あのマウスを見たら引っ掛かって当然だよな（笑）。\nあと、マウスパッドのテクスチャをモロに拾ってしまうJellyfishドットのことを、どういうわけか滑らかと呼んでるしね。\n\n一応言っておくと、ガラスの上ならそれなりに使えるドットだけど、クッション性がないからかなり擦れ感があるよ。\nUWSドットの方が遥かに優れてる。"
+      },
+      {
+        "id": "19twcxas2iqg4",
+        "parent_id": null,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "body_en": "bro must've had a HELL of a time trying to get the mouse feet off with a screwdriver or something ur mouse is FUCKED up lmao",
+        "depth": 0,
+        "body_ja": "ドライバーか何かでマウスソールを剥がそうとして地獄を見たんだろうな。マウスがめちゃくちゃに破壊されてて草生える。"
+      },
+      {
+        "id": "19twrm9tlc0v6",
+        "parent_id": null,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "what happened to your mouse bro\n\nalso dot is not very straight ofc it catches",
+        "depth": 0,
+        "body_ja": "なあ兄弟、お前のマウスに何があったんだ。\n\nあとドットが全然真っ直ぐ貼れてないんだから、引っ掛かるのは当たり前だろ。"
+      },
+      {
+        "id": "19twt766ljzok",
+        "parent_id": null,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "what the hell am i looking at?",
+        "depth": 0,
+        "body_ja": "俺は一体何を見せられているんだ？"
+      }
+    ],
+    "title_ja": "Dysphoria Jellyfishドットソールの滑走面レビューとマウス底面へのツッコミ",
+    "hook_ja": "AliExpressで購入可能なDysphoria Jellyfishドットソールについて、滑らかさや押し込み時の引っ掛かりをレビューしたスレッドです。しかしコミュニティの注目は、削れすぎたマウス底面と本来の用途であるガラスパッド以外での使用に集まりました。",
+    "op_post_ja": "AliExpressで40個入りを約12ドル相当で購入しました。\n\n第一印象としては、とにかく滑らかで、ものすごくスムーズです。純正マウスソールやTiger Ice V2、さらにはX-raypad Jadeよりも滑らかに感じます。静音性があってバランスが良いですね。しっかり使い込んだJadeとほぼ同等か、ほんの少しだけ遅いくらいの速度感です。\n1週間使ってみても速度低下や変化は感じられず、耐久性がどれくらい持つのか気になっています。ドーム状のラウンド加工はもう少し改善の余地があるかもしれません。マウスパッドに強く押し込むと少し引っ掛かる感じがあります。ただ、ハード系マウスパッドやあまり押し込まないプレイスタイルであれば全く気にならないと思います。",
+    "consensus_points": [
+      "Dysphoria Jellyfishは本来ガラスパッド向けに設計されたドットソールであるため、布製パッドではソールのエッジ感やテクスチャを強く拾いやすい。",
+      "ソールの引っ掛かりに関しては、ソールの品質以前にマウス底面が荒く削られて平坦に貼れていない施工不良が大きな原因として指摘されている。",
+      "ガラスパッド用ドットソールとしてはクッション性が薄くやや引っ掻き感が強いため、代替としてUWS（Ultralight Weight Speed）ドットソールの方が推奨されている。"
+    ],
+    "detailed_analysis_ja": "本スレッドは、中華系ECサイト（AliExpress）で流通しているサードパーティ製ドットソール「Dysphoria Jellyfish」の初期インプレッションをめぐる議論です。スレ主は純PTFE系や超高速PTFE系（Tiger Ice V2やX-raypad Jade）との比較を行い、極めて滑らかで静音性に優れていると評価していますが、コミュニティからはマウスの状態と運用環境に対して鋭い指摘が集中しました。\n\n【1. ドットソールの特性と用途の不一致】\nDysphoria Jellyfishは、硬質素材（主にガラス製マウスパッド）上での摩耗耐性とコントロールを確保するために開発されたドットソールです。これを柔らかい布製マウスパッド（クロスパッド）上で使用すると、接地面積の小ささからパッドの沈み込み時にベーススポンジへ深く食い込み、マウス底面やソールの角が引っ掛かる（キャッチする）現象が発生します。コメント欄でも「ガラス用ドットを布で使い、1週間で耐久性を語るのは見当違い」という技術的なツッコミが入っています。\n\n【2. マウス底面の加工・貼り付け精度の重要性】\nスレ主がアップロードした画像において、マウス底面のリブ（ソールガイドの溝）を除去するためにリューター等の工具で乱雑に削った形跡があり、ソール自体の貼り付け面が歪んで傾いていました。ドット型マウスソールは僅かな傾きや段差があるだけで本来のエッジラウンド加工が機能せず、角がパッドに突き刺さる原因となります。ソール自体のラウンド処理不足を疑う前に、マウス底面の平滑化と精密な貼り付けが必須であるという教訓を示しています。\n\n【3. ガラスパッド用ドットソールの選択肢】\nガラスパッド愛好者の視点として、Jellyfishドットはパッド表面の凹凸（テクスチャ）をダイレクトに拾いやすく、クッション性がないため擦れ感（スクラッチ感）が目立つという意見が寄せられています。より快適な滑走感を求めるユーザーからは、UWS（Ultralight Weight Speed）などの代替ドットソールの方が優れた選択肢として挙げられています。",
+    "devices": [
+      {
+        "name": "Dysphoria Jellyfish Dot Skates",
+        "category": "skates",
+        "sentiment": "neutral",
+        "comment_ja": "ガラスパッド向けに作られたドットソール。滑走速度は良好だがクッション性がなくパッドのテクスチャを拾いやすい上、布パッドでは沈み込み時に引っ掛かりやすいと評価されている。"
+      },
+      {
+        "name": "Tiger Ice V2",
+        "category": "skates",
+        "sentiment": "neutral",
+        "comment_ja": "滑走速度の比較対象として挙げられた定番の純PTFE系マウスソール。"
+      },
+      {
+        "name": "X-raypad Jade Skates",
+        "category": "skates",
+        "sentiment": "neutral",
+        "comment_ja": "スピード系PTFEソールの基準として比較され、摩耗した状態と同等以上のスピード感を持つと引き合いに出されている。"
+      },
+      {
+        "name": "UWS Dot Skates",
+        "category": "skates",
+        "sentiment": "positive",
+        "comment_ja": "ガラスパッド用ドットソールにおいて、Jellyfishよりも擦れ感が少なく遥かに優れた選択肢としてコミュニティから推奨されている。"
+      }
+    ],
+    "x_main_post": "ガラスパッド向けJellyfishドットソールの海外評価\n\n・摩耗したX-raypad Jade並みに滑らかだが擦れ感あり\n・布パッドでは沈み込み時に強い引っ掛かりが発生\n・ソールの斜め貼りやマウス底面の荒削りはエッジ引っ掛かりの致命的原因に",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "新しいドットソールを買ったけど引っ掛かるのだ！",
+        "caption": "ドットソールが引っ掛かる？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "海外でも話題だけど、ソールのせいだけじゃないんだよね。",
+        "caption": "原因はソールだけじゃない"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "えっ、どういうことなのだ？",
+        "caption": "なぜそうなる？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ガラス用ドットを布パッドで使うと深く沈んで引っ掛かるんだよね。",
+        "caption": "パッドとの相性問題"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "底面が平らじゃない状態で貼ると角がモロに刺さるんだよ！",
+        "caption": "貼り付け面の平坦さが命"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "底面の削りすぎや斜め貼りも原因だったのだ！",
+        "caption": "施工精度が超重要！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただガラスパッド用ならUWSドットの方が滑らかでおすすめだよ！",
+        "caption": "UWSドットが推奨"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19tvptlfjk2g4",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 16,
+        "text": "> ドーム状のラウンド加工はもう少し改善の余地があるかもしれません。マウスパッドに強く押し込むと少し引っ掛かる感じがあります\n\nドットがマウスに平らにすら貼れてないじゃん？\n\nパーキンソン病の人がリューターでマウスを削り落としたみたいに見えるんだけど、一体そこで何があったの？"
+      },
+      {
+        "id": "19tvtl7qtdsv4",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 7,
+        "text": "布製マウスパッドを使ってるの？たった1週間使っただけで耐久性に言及する理由がよく分からないな。"
+      },
+      {
+        "id": "19tvutggfn529",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 8,
+        "text": "マウスが溶けかけてるの……？？"
+      },
+      {
+        "id": "19tvy2gcj1s9w",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "text": "どこからツッコミを入れていいのかすら分からないよ。"
+      },
+      {
+        "id": "19twjb80v0xgh",
+        "parent_id": "19tvy2gcj1s9w",
+        "depth": 1,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "text": "マジでそれ、見れば見るほど酷い状態になってる。\nガラスパッド向けのドットを買っておいて布製パッドで使ってるし、マウスに何が起きたのかは知りたくもないし、ドットはまともに貼れてすらいない。なぜか布パッドの上でたった1週間使っただけで耐久性を語ってるし、下に押し込むと減速して引っ掛かることに驚いてるみたいだけど、あのマウスを見たら引っ掛かって当然だよな（笑）。\nあと、マウスパッドのテクスチャをモロに拾ってしまうJellyfishドットのことを、どういうわけか滑らかと呼んでるしね。\n\n一応言っておくと、ガラスの上ならそれなりに使えるドットだけど、クッション性がないからかなり擦れ感があるよ。\nUWSドットの方が遥かに優れてる。"
+      },
+      {
+        "id": "19twcxas2iqg4",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "text": "ドライバーか何かでマウスソールを剥がそうとして地獄を見たんだろうな。マウスがめちゃくちゃに破壊されてて草生える。"
+      },
+      {
+        "id": "19twrm9tlc0v6",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "なあ兄弟、お前のマウスに何があったんだ。\n\nあとドットが全然真っ直ぐ貼れてないんだから、引っ掛かるのは当たり前だろ。"
+      },
+      {
+        "id": "19twt766ljzok",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "俺は一体何を見せられているんだ？"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1yh0gle.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E3%82%AC%E3%83%A9%E3%82%B9%E3%83%91%E3%83%83%E3%83%89%E5%90%91%E3%81%91Jellyfish%E3%83%89%E3%83%83%E3%83%88%E3%82%BD%E3%83%BC%E3%83%AB%E3%81%AE%E6%B5%B7%E5%A4%96%E8%A9%95%E4%BE%A1%0A%0A%E3%83%BB%E6%91%A9%E8%80%97%E3%81%97%E3%81%9FX-raypad%20Jade%E4%B8%A6%E3%81%BF%E3%81%AB%E6%BB%91%E3%82%89%E3%81%8B%E3%81%A0%E3%81%8C%E6%93%A6%E3%82%8C%E6%84%9F%E3%81%82%E3%82%8A%0A%E3%83%BB%E5%B8%83%E3%83%91%E3%83%83%E3%83%89%E3%81%A7%E3%81%AF%E6%B2%88%E3%81%BF%E8%BE%BC%E3%81%BF%E6%99%82%E3%81%AB%E5%BC%B7%E3%81%84%E5%BC%95%E3%81%A3%E6%8E%9B%E3%81%8B%E3%82%8A%E3%81%8C%E7%99%BA%E7%94%9F%0A%E3%83%BB%E3%82%BD%E3%83%BC%E3%83%AB%E3%81%AE%E6%96%9C%E3%82%81%E8%B2%BC%E3%82%8A%E3%82%84%E3%83%9E%E3%82%A6%E3%82%B9%E5%BA%95%E9%9D%A2%E3%81%AE%E8%8D%92%E5%89%8A%E3%82%8A%E3%81%AF%E3%82%A8%E3%83%83%E3%82%B8%E5%BC%95%E3%81%A3%E6%8E%9B%E3%81%8B%E3%82%8A%E3%81%AE%E8%87%B4%E5%91%BD%E7%9A%84%E5%8E%9F%E5%9B%A0%E3%81%AB%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yh0gle.html",
+    "created_at": "2026-12-11T02:12:26.100956+00:00"
   }
 ]
