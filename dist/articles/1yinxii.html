@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pulsar XS-1(PAW3950)のふわふわ感をファームウェア改変で解消した海外勢の検証 | エイム沼の海外ログ</title>
+  <meta name="description" content="Pulsar X2H eSの微小操作時に発生する違和感やダウンシフトに対し、ファームウェアを改変して解決したという海外ユーザーの報告です。センサーの内部設定やLODの挙動を巡って議論が行われています。 純正ファームウェアにおけるセンサーのダウンシフトやスムージング処理が、微小なエイム操作時に特有の浮遊感・引…">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GVJ6WP67D7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GVJ6WP67D7');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
+      var itemName = a.dataset.itemName || '';
+      if (!itemName) {
+        var card = a.closest('.gear-row, .rank-row, .device-summary-box, .device-index-row');
+        var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hero-name, .device-index-name') : null;
+        itemName = nameEl ? nameEl.textContent.trim() : '';
+      }
+      gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
+    });
+  </script>
+  <link rel="canonical" href="https://aimswamp.github.io/aimlog/articles/1yinxii.html">
+  <link rel="alternate" type="application/atom+xml" title="エイム沼の海外ログ Atom Feed" href="https://aimswamp.github.io/aimlog/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="Pulsar XS-1(PAW3950)のふわふわ感をファームウェア改変で解消した海外勢の検証 | エイム沼の海外ログ">
+  <meta property="og:description" content="Pulsar X2H eSの微小操作時に発生する違和感やダウンシフトに対し、ファームウェアを改変して解決したという海外ユーザーの報告です。センサーの内部設定やLODの挙動を巡って議論が行われています。 純正ファームウェアにおけるセンサーのダウンシフトやスムージング処理が、微小なエイム操作時に特有の浮遊感・引…">
+  <meta property="og:url" content="https://aimswamp.github.io/aimlog/articles/1yinxii.html">
+  <meta property="og:image" content="https://aimswamp.github.io/aimlog/ogp/ogp-mouse.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.github.io/aimlog/ogp/ogp-mouse.png">
+  <meta name="twitter:site" content="@aimswamp">
+  <meta name="twitter:title" content="Pulsar XS-1(PAW3950)のふわふわ感をファームウェア改変で解消した海外勢の検証 | エイム沼の海外ログ">
+  <meta name="twitter:description" content="Pulsar X2H eSの微小操作時に発生する違和感やダウンシフトに対し、ファームウェアを改変して解決したという海外ユーザーの報告です。センサーの内部設定やLODの挙動を巡って議論が行われています。 純正ファームウェアにおけるセンサーのダウンシフトやスムージング処理が、微小なエイム操作時に特有の浮遊感・引…">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "Pulsar XS-1(PAW3950)のふわふわ感をファームウェア改変で解消した海外勢の検証", "text": "私はPulsar X2H V3 eSを使っています。このマウスにはXS-1（PAW3950）センサーが搭載されていますが、純正ファームウェアだと私にとっては文字通りプレイ不可能なレベルでした。マウスに奇妙なスムージングがかかり、微小なエイム操作時にダウンシフト（フレームレート低下）が発生して遠距離のターゲットをトラッキングできなかったのです。しかし、有志のブログ（xbabtech）を参考にダウンシフトとスムージングを無効化したところ、完璧にトラッキングできるようになりました。なぜ各メーカーはフラッグシップマウスにこんな余計な仕様を盛り込み、まともなファームウェアを作れないのか理解できません。私のマウスはすでに生産終了（EOL）扱いで、Pulsarはアップデートを配信してくれません。問題があると伝えましたが、返答は「直すかもしれないし、直さないかもしれない」というだけでした。Crazylightにはアップデートが来たのに、同じ問題を抱える旧モデルには来ません。", "description": "Pulsar X2H eSの微小操作時に発生する違和感やダウンシフトに対し、ファームウェアを改変して解決したという海外ユーザーの報告です。センサーの内部設定やLODの挙動を巡って議論が行われています。 純正ファームウェアにおけるセンサーのダウンシフトやスムージング処理が、微小なエイム操作時に特有の浮遊感・引…", "inLanguage": "ja", "url": "https://aimswamp.github.io/aimlog/articles/1yinxii.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.github.io/aimlog/articles/1yinxii.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.github.io/aimlog/"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.github.io/aimlog/"}, "datePublished": "2026-12-12T02:02:58.678398+00:00", "dateModified": "2026-12-12T02:02:58.678398+00:00", "commentCount": 11, "articleSection": "マウス", "image": "https://aimswamp.github.io/aimlog/ogp/ogp-mouse.png", "comment": [{"@type": "Comment", "text": "その問題はどのDPIで起きたの？ 俺のX2H V3 miniだと3200 DPIで使ってるけど、そんな症状はまったく経験したことないと思うんだよね。", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.github.io/aimlog/articles/1yinxii.html"}, "datePublished": "2026-12-12T02:02:58.678398+00:00"}, {"@type": "Comment", "text": "これ何？ 3950搭載マウスならどれでも自作ファームウェアを作れるの？ めっちゃ興味あるんだけど笑", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.github.io/aimlog/articles/1yinxii.html"}, "datePublished": "2026-12-12T02:02:58.678398+00:00"}, {"@type": "Comment", "text": "センサーのフレームレートも20k FPSに強制固定した。純正状態だと動的な12k FPSで、有線ゲーミングモード（最大パフォーマンスモード）で動作していなかったんだ。有線ゲーミングモードは8kHzのときしか発動しない仕様だったからね。あとLOD（リフトオフディスタンス）にも問題があって、特定のDPIステージに紐付いているかのように、DPIを切り替えるたびにLODが勝手に変わってしまっていた。だから全DPIステージで同じLODを維持するように変更したよ。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.github.io/aimlog/articles/1yinxii.html"}, "datePublished": "2026-12-12T02:02:58.678398+00:00"}, {"@type": "Comment", "text": "なるほどね。俺の非eS版（通常版）のV3だと、DPIを変えてもLODは変わらないことを確認できたよ。ソフトウェア上でもDPI変更後にLODの変化は表示されないし、0.7mmと2mmの違いなら手の感覚でも間違いなく判別できるからね。", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.github.io/aimlog/articles/1yinxii.html"}, "datePublished": "2026-12-12T02:02:58.678398+00:00"}, {"@type": "Comment", "text": "ATK F1とかMCHOSE L7あたりだとやっぱり暗号化されてるのかな？", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.github.io/aimlog/articles/1yinxii.html"}, "datePublished": "2026-12-12T02:02:58.678398+00:00"}, {"@type": "Comment", "text": "それは自分で確認してみるしかないね、俺はそのマウスを持っていないから。同じスペックのパーツを使っていても、メーカーの実装によって良し悪しが分かれるからね。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.github.io/aimlog/articles/1yinxii.html"}, "datePublished": "2026-12-12T02:02:58.678398+00:00"}, {"@type": "Comment", "text": "俺は1600 DPIを使っているけど、800 DPIでも何か違和感があったよ。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.github.io/aimlog/articles/1yinxii.html"}, "datePublished": "2026-12-12T02:02:58.678398+00:00"}, {"@type": "Comment", "text": "DPIを変えたときにLODが自動で変わっちゃうのって、Pulsarの管理ソフトウェア側にも反映されて表示されてた？", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.github.io/aimlog/articles/1yinxii.html"}, "datePublished": "2026-12-12T02:02:58.678398+00:00"}, {"@type": "Comment", "text": "eSモデルには設定を全部変更できるOLEDディスプレイが付いていて、専用ソフトウェアはないんだ。いや、LODを2mmに設定していても、DPIを変えるたびに勝手に変わってしまっていた。OLED画面の表示上は2mmのままなのにね。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.github.io/aimlog/articles/1yinxii.html"}, "datePublished": "2026-12-12T02:02:58.678398+00:00"}, {"@type": "Comment", "text": "画面上で2mmに設定して表示も2mmのままでも、DPIを切り替えると実際には1.7mmみたいな値に変わってしまうんだ。まるでLODが特定のDPIステップに固定されているみたいにね。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.github.io/aimlog/articles/1yinxii.html"}, "datePublished": "2026-12-12T02:02:58.678398+00:00"}], "keywords": "Pulsar X2H eS, Pulsar X2H Mini, ATK F1, MCHOSE L7", "isBasedOn": "https://www.reddit.com/r/MouseReview/comments/1yinxii/pulsar_xs1_sensor_fixed_floaty_feeling_with/"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.github.io/aimlog/"}, {"@type": "ListItem", "position": 2, "name": "マウス", "item": "https://aimswamp.github.io/aimlog/index.html?sub=MouseReview"}, {"@type": "ListItem", "position": 3, "name": "Pulsar XS-1(PAW3950)のふわふわ感をファームウェア改変で解消した海外勢の検証", "item": "https://aimswamp.github.io/aimlog/articles/1yinxii.html"}]}]</script>
+  <link rel="stylesheet" href="../style.css?v=a3cdbdc8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=optional" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">スレッド一覧</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a>
+            <span class="meta-sep">/</span>
+            <span>コメント 11件</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">Pulsar XS-1(PAW3950)のふわふわ感をファームウェア改変で解消した海外勢の検証</h1>
+          <p class="thread-source-line">
+            元スレッド: <a href="https://www.reddit.com/r/MouseReview/comments/1yinxii/pulsar_xs1_sensor_fixed_floaty_feeling_with/" target="_blank" rel="noopener">Pulsar XS1 sensor fixed floaty feeling with modified firmware</a>
+          </p>
+        </header>
+
+        <section class="consensus-sheet">
+          <p class="consensus-hook">Pulsar X2H eSの微小操作時に発生する違和感やダウンシフトに対し、ファームウェアを改変して解決したという海外ユーザーの報告です。センサーの内部設定やLODの挙動を巡って議論が行われています。</p>
+          <div class="consensus-head">スレッドの要点</div>
+          <ul class="consensus-list"><li>純正ファームウェアにおけるセンサーのダウンシフトやスムージング処理が、微小なエイム操作時に特有の浮遊感・引っかかりを生む場合がある</li><li>ファームウェアの書き換え可否は暗号化の有無や検証仕様に依存し、非暗号化モデルであれば内部レジスタ値の調整が可能</li><li>LODの勝手な変動などeSモデル特有のバグが指摘される一方、通常版では再現しないという報告もあり個体やファーム環境によって挙動が異なる</li></ul>
+        </section>
+        <section class="gear-section gear-section-mobile-top">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neg">注意点あり</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Pulsar%20X2H%20eS">Pulsar X2H eS</a></h3>
+              <p class="gear-desc">純正ファームウェアにおいてPAW3950（XS-1）のダウンシフトや不要なスムージング、DPI変更に伴うLODの内部変動が発生し微小操作に違和感が出ると指摘されている。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Pulsar X2H eS" href="https://www.amazon.co.jp/s?k=Pulsar+X2H+eS&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Pulsar X2H eS" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FPulsar%2520X2H%2520eS%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-pos">高評価</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Pulsar%20X2H%20Mini">Pulsar X2H Mini</a></h3>
+              <p class="gear-desc">通常モデルのユーザーからは3200 DPI環境で不具合や追従性の違和感は一切なく、LODも安定していると良好に評価されている。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Pulsar X2H Mini" href="https://www.amazon.co.jp/s?k=Pulsar+X2H+Mini&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Pulsar X2H Mini" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FPulsar%2520X2H%2520Mini%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/atk-f1.html">ATK F1</a></h3>
+              <p class="gear-desc">PAW3950センサー搭載マウスとして、ファームウェアの暗号化や挙動の話題の中で言及された。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/atk-f1.html">海外評判まとめ（6スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="ATK F1" href="https://www.amazon.co.jp/s?k=ATK+F1&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="ATK F1" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FATK%2520F1%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/mchose-l7.html">MCHOSE L7</a></h3>
+              <p class="gear-desc">自作ファームウェアの適用可否や暗号化の検証対象として名前が挙げられた。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/mchose-l7.html">海外評判まとめ（3スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="MCHOSE L7" href="https://www.amazon.co.jp/s?k=MCHOSE+L7&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="MCHOSE L7" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FMCHOSE%2520L7%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="thread-log-section">
+          <div class="section-header">
+            <h2 class="section-title">コメント（11件）</h2>
+          </div>
+          <div class="rc-op-post" id="op-post"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span></div><div class="rc-body">私はPulsar X2H V3 eSを使っています。このマウスにはXS-1（PAW3950）センサーが搭載されていますが、純正ファームウェアだと私にとっては文字通りプレイ不可能なレベルでした。マウスに奇妙なスムージングがかかり、微小なエイム操作時にダウンシフト（フレームレート低下）が発生して遠距離のターゲットをトラッキングできなかったのです。しかし、有志のブログ（xbabtech）を参考にダウンシフトとスムージングを無効化したところ、完璧にトラッキングできるようになりました。なぜ各メーカーはフラッグシップマウスにこんな余計な仕様を盛り込み、まともなファームウェアを作れないのか理解できません。私のマウスはすでに生産終了（EOL）扱いで、Pulsarはアップデートを配信してくれません。問題があると伝えましたが、返答は「直すかもしれないし、直さないかもしれない」というだけでした。Crazylightにはアップデートが来たのに、同じ問題を抱える旧モデルには来ません。</div></div>
+<div class="rc-tree">
+<div class="rc-node" id="c-19tzd05sc1qv8"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">-1 pts</span></div><div class="rc-body">センサーのフレームレートも20k FPSに強制固定した。純正状態だと動的な12k FPSで、有線ゲーミングモード（最大パフォーマンスモード）で動作していなかったんだ。有線ゲーミングモードは8kHzのときしか発動しない仕様だったからね。あとLOD（リフトオフディスタンス）にも問題があって、特定のDPIステージに紐付いているかのように、DPIを切り替えるたびにLODが勝手に変わってしまっていた。だから全DPIステージで同じLODを維持するように変更したよ。</div></div></div>
+<div class="rc-node" id="c-19tzdbosazwoy"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">これ何？ 3950搭載マウスならどれでも自作ファームウェアを作れるの？ めっちゃ興味あるんだけど笑</div></div><div class="rc-children">
+<div class="rc-node" id="c-19tzdgx2spema"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-reply-to">↳ 海外ユーザー1 への返信</span><span class="rc-score">0 pts</span></div><div class="rc-body">マウスがファームウェアを暗号化しているかどうかによるね。もし暗号化されているなら、メモリチップに直接ハンダ付けする必要がある。俺のマウスはたまたま暗号化されていなかった。だから可能ではあるよ。ただ、マウスによっては転送されたファームウェアを検証して、純正値と一致しない場合に弾くものもある。</div></div><div class="rc-children">
+<div class="rc-node" id="c-19tzdq0uj1xdv"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-reply-to">↳ スレ主 への返信</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ATK F1とかMCHOSE L7あたりだとやっぱり暗号化されてるのかな？</div></div><div class="rc-children">
+<div class="rc-node" id="c-19tzduoyesqbk"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-reply-to">↳ 海外ユーザー1 への返信</span><span class="rc-score">+1 pts</span></div><div class="rc-body">それは自分で確認してみるしかないね、俺はそのマウスを持っていないから。同じスペックのパーツを使っていても、メーカーの実装によって良し悪しが分かれるからね。</div></div></div>
+</div></div>
+</div></div>
+</div></div>
+<div class="rc-node" id="c-19tzdzfiqg401"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+3 pts</span></div><div class="rc-body">その問題はどのDPIで起きたの？ 俺のX2H V3 miniだと3200 DPIで使ってるけど、そんな症状はまったく経験したことないと思うんだよね。</div></div><div class="rc-children">
+<div class="rc-node" id="c-19tze0rmhsw1x"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-reply-to">↳ 海外ユーザー2 への返信</span><span class="rc-score">+1 pts</span></div><div class="rc-body">俺は1600 DPIを使っているけど、800 DPIでも何か違和感があったよ。</div></div><div class="rc-children">
+<div class="rc-node" id="c-19tzepaxtxeth"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-reply-to">↳ スレ主 への返信</span><span class="rc-score">+1 pts</span></div><div class="rc-body">DPIを変えたときにLODが自動で変わっちゃうのって、Pulsarの管理ソフトウェア側にも反映されて表示されてた？</div></div><div class="rc-children">
+<div class="rc-node" id="c-19tzev6mo58hw"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-reply-to">↳ 海外ユーザー2 への返信</span><span class="rc-score">+1 pts</span></div><div class="rc-body">eSモデルには設定を全部変更できるOLEDディスプレイが付いていて、専用ソフトウェアはないんだ。いや、LODを2mmに設定していても、DPIを変えるたびに勝手に変わってしまっていた。OLED画面の表示上は2mmのままなのにね。</div></div><div class="rc-children">
+<div class="rc-node" id="c-19tzfivx57gw4"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-reply-to">↳ スレ主 への返信</span><span class="rc-score">+2 pts</span></div><div class="rc-body">なるほどね。俺の非eS版（通常版）のV3だと、DPIを変えてもLODは変わらないことを確認できたよ。ソフトウェア上でもDPI変更後にLODの変化は表示されないし、0.7mmと2mmの違いなら手の感覚でも間違いなく判別できるからね。</div></div><div class="rc-children">
+<div class="rc-node" id="c-19tzfyqrv2zb7"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-reply-to">↳ 海外ユーザー2 への返信</span><span class="rc-score">+1 pts</span></div><div class="rc-body">画面上で2mmに設定して表示も2mmのままでも、DPIを切り替えると実際には1.7mmみたいな値に変わってしまうんだ。まるでLODが特定のDPIステップに固定されているみたいにね。</div></div></div>
+</div></div>
+</div></div>
+</div></div>
+</div></div>
+</div></div>
+</div>
+        </section>
+
+        <section class="analysis-section">
+          <div class="section-header">
+            <h2 class="section-title">ひとことノート</h2>
+          </div>
+          <div class="analysis-prose">
+            <h3 class="analysis-subhead">1. PAW3950（XS-1）におけるダウンシフトとスムージングの仕組み</h3>
+<p class="analysis-para">最新フラッグシップセンサーであるPixArt PAW3950（Pulsarカスタム名：XS-1）は、低消費電力化やジッター抑制のために、静止時や微細な動き出しの際に内部フレームレート（FPS）を意図的に下げる「ダウンシフト」や、ノイズを消すための「スムージング」が組み込まれている場合があります。スレ主はこれが原因で長距離の微小なTracking時にカーソルが追従しづらく、ふわふわした感覚（浮遊感）を抱いていました。有志解析（xbabtech）の知見に基づき、ファームウェア内のセンサー設定を書き換えて常時最大FPS（20,000 FPS）に固定し、スムージングを排除したところ極めて良好なダイレクト感が得られたと主張しています。</p>
+<h3 class="analysis-subhead">2. ファームウェア改変のハードルと危険性</h3>
+<p class="analysis-para">マウスのファームウェア改造は、MCUやフラッシュメモリ内のバイナリにアクセスできるかどうかに大きく左右されます。近年のゲーミングマウスの一部はファームウェアが暗号化されていたり、改変バイナリを弾く署名検証が行われていたりするため、書き換えにはROMライターによる物理的なハンダ付け（直結）が必要になるケースがあります。スレ主が使用したモデルでは暗号化されていなかったためバイナリの適用が可能でしたが、一般ユーザーにとっては文鎮化（完全故障）のリスクを伴う上級者向けの領域です。</p>
+<h3 class="analysis-subhead">3. eSモデル固有の仕様と通常版の違い</h3>
+<p class="analysis-para">議論の中で、DPIを変更した際にリフトオフディスタンス（LOD）が内部的に勝手に微変動する不具合も報告されました。通常モデル（ソフトウェア制御）を使っている別ユーザーからは「そのような現象は起きておらず体感でも明確に区別できる」と反論があり、OLEDディスプレイとオンボードMCUで設定を完結させるPulsar「eS」シリーズ特有のファームウェアバグ、あるいはハードウェア制御の差異である可能性が浮き彫りになっています。</p>
+          </div>
+        </section>
+
+        <nav class="related-section" aria-label="その他のスレッド">
+          <div class="section-header">
+            <h2 class="section-title">他のスレッド</h2>
+            <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
+          </div>
+          <ul class="related-list">
+            <li class="related-item"><a class="related-link" href="1yhw223.html">Apex向けにAqua Control 2からガラスパッドへ移行したい！予算重視のおすすめは？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MousepadReview">マウスパッド・ソール</a> · コメント 5件</div></li><li class="related-item"><a class="related-link" href="1yiotn2.html">つかみ持ち×つまみ持ちのハイブリッドに最適なマウスは？海外勢の候補と評価</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 5件</div></li><li class="related-item"><a class="related-link" href="1ydlcdg.html">自分の持ち方は1-3-1？VXE R1ユーザーのグリップ診断とおすすめマウス議論</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 9件</div></li><li class="related-item"><a class="related-link" href="1y3div0.html">Viper Miniから50ドル以下の小型無線マウスへ買い替えるならどれがおすすめ？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 5件</div></li><li class="related-item"><a class="related-link" href="1y2wy93.html">ワイヤレスマウスの遅延に慣れることは可能なのか？粗悪な中華マウスで生じるインプットラグの真実</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 10件</div></li>
+          </ul>
+        </nav>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
+        </form>
+
+        <section class="gear-section gear-section-has-items">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neg">注意点あり</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Pulsar%20X2H%20eS">Pulsar X2H eS</a></h3>
+              <p class="gear-desc">純正ファームウェアにおいてPAW3950（XS-1）のダウンシフトや不要なスムージング、DPI変更に伴うLODの内部変動が発生し微小操作に違和感が出ると指摘されている。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Pulsar X2H eS" href="https://www.amazon.co.jp/s?k=Pulsar+X2H+eS&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Pulsar X2H eS" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FPulsar%2520X2H%2520eS%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-pos">高評価</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Pulsar%20X2H%20Mini">Pulsar X2H Mini</a></h3>
+              <p class="gear-desc">通常モデルのユーザーからは3200 DPI環境で不具合や追従性の違和感は一切なく、LODも安定していると良好に評価されている。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Pulsar X2H Mini" href="https://www.amazon.co.jp/s?k=Pulsar+X2H+Mini&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Pulsar X2H Mini" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FPulsar%2520X2H%2520Mini%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/atk-f1.html">ATK F1</a></h3>
+              <p class="gear-desc">PAW3950センサー搭載マウスとして、ファームウェアの暗号化や挙動の話題の中で言及された。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/atk-f1.html">海外評判まとめ（6スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="ATK F1" href="https://www.amazon.co.jp/s?k=ATK+F1&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="ATK F1" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FATK%2520F1%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/mchose-l7.html">MCHOSE L7</a></h3>
+              <p class="gear-desc">自作ファームウェアの適用可否や暗号化の検証対象として名前が挙げられた。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/mchose-l7.html">海外評判まとめ（3スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="MCHOSE L7" href="https://www.amazon.co.jp/s?k=MCHOSE+L7&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="MCHOSE L7" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FMCHOSE%2520L7%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="x-account-section"><div class="section-header"><h2 class="section-title">X (Twitter)</h2></div><div class="x-account-box"><a class="x-account-link" href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp ↗</a></div></section>
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
+        <div>UPDATED: 2026.12.13 · 452 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
+        <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {
+      const u = window.location.href;
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }
+    function copyPageUrl(btn) {
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+  </script>
+</body>
+</html>
