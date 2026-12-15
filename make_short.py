@@ -33,7 +33,7 @@ import urllib.request
 import wave
 import webbrowser
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable
 
 VOICEVOX_URL = "http://127.0.0.1:50021"
 SPEAKER_MAP = {
@@ -1452,6 +1452,392 @@ def sync_state_between_articles_and_history(
     return changed
 
 
+ALLOWED_AUTO_SYNC_PATHS = {
+    "data/articles.json",
+    "data/shorts_history.json",
+}
+ALLOWED_AUTO_SYNC_PREFIXES = ("dist/",)
+SHORTS_SYNC_FIELDS = (
+    "short_generated_at",
+    "youtube_video_id",
+    "youtube_url",
+    "youtube_uploaded_at",
+    "youtube_publish_at",
+)
+
+
+def _is_allowed_auto_sync_path(path_str: str) -> bool:
+    """自動マージ＋リセット対象として安全なデータ・ビルド成果物パスかどうかを判定する。"""
+    norm = path_str.strip().strip('"').replace("\\", "/")
+    while norm.startswith("./"):
+        norm = norm[2:]
+    return norm in ALLOWED_AUTO_SYNC_PATHS or norm.startswith(ALLOWED_AUTO_SYNC_PREFIXES)
+
+
+def merge_shorts_history(
+    base_history: dict[str, dict[str, Any]],
+    incoming_history: dict[str, dict[str, Any]],
+) -> dict[str, dict[str, Any]]:
+    """
+    2つの `shorts_history.json` 辞書をデータ欠損なく和集合マージする。
+    同一記事IDで双方に値がある場合は `incoming_history` 側を優先しつつ、空欄は `base_history` で補完する。
+    """
+    merged: dict[str, dict[str, Any]] = {}
+    ordered_ids: list[str] = []
+    seen: set[str] = set()
+    for src in (base_history, incoming_history):
+        for raw_id in src.keys():
+            aid = str(raw_id or "").strip()
+            if aid and aid not in seen:
+                seen.add(aid)
+                ordered_ids.append(aid)
+
+    for aid in ordered_ids:
+        b = base_history.get(aid) or {}
+        inc = incoming_history.get(aid) or {}
+        yt_id = str(inc.get("youtube_video_id") or b.get("youtube_video_id") or "").strip()
+        yt_url = str(inc.get("youtube_url") or b.get("youtube_url") or "").strip()
+        if yt_id and not yt_url:
+            yt_url = f"https://youtube.com/shorts/{yt_id}"
+        is_gen = bool(b.get("short_generated") or inc.get("short_generated") or yt_id)
+        merged[aid] = {
+            "id": aid,
+            "title_ja": str(inc.get("title_ja") or b.get("title_ja") or ""),
+            "short_generated": is_gen,
+            "short_generated_at": str(inc.get("short_generated_at") or b.get("short_generated_at") or "").strip(),
+            "youtube_video_id": yt_id,
+            "youtube_url": yt_url,
+            "youtube_uploaded_at": str(inc.get("youtube_uploaded_at") or b.get("youtube_uploaded_at") or "").strip(),
+            "youtube_publish_at": str(inc.get("youtube_publish_at") or b.get("youtube_publish_at") or "").strip(),
+        }
+    return merged
+
+
+def merge_articles_and_shorts(
+    remote_articles: list[dict[str, Any]],
+    local_articles: list[dict[str, Any]],
+    remote_history: dict[str, dict[str, Any]],
+    local_history: dict[str, dict[str, Any]],
+    mode: str = "shorts",
+) -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
+    """
+    リモートとローカルの `articles.json` および `shorts_history.json` をロスなく統合する。
+    - mode == "shorts"   (ローカル run_shorts.bat 側): 記事本文・新規記事はリモート優先、ショート履歴はローカル優先の和集合。
+    - mode == "pipeline" (GitHub Actions 定期実行側): 記事本文・新規記事はローカル優先、ショート履歴はリモート優先の和集合。
+    """
+    rem_a: list[dict[str, Any]] = json.loads(json.dumps(remote_articles))
+    loc_a: list[dict[str, Any]] = json.loads(json.dumps(local_articles))
+    rem_h: dict[str, dict[str, Any]] = json.loads(json.dumps(remote_history))
+    loc_h: dict[str, dict[str, Any]] = json.loads(json.dumps(local_history))
+
+    # 記事側だけに記録されているショート情報も取りこぼさないよう、先に履歴辞書へ吸い上げる
+    no_mp4_dir = Path("__nonexistent_shorts_scan_dir__")
+    sync_state_between_articles_and_history(rem_a, rem_h, shorts_dir=no_mp4_dir)
+    sync_state_between_articles_and_history(loc_a, loc_h, shorts_dir=no_mp4_dir)
+
+    if mode == "pipeline":
+        primary_articles, secondary_articles = loc_a, rem_a
+        merged_history = merge_shorts_history(loc_h, rem_h)
+    else:
+        primary_articles, secondary_articles = rem_a, loc_a
+        merged_history = merge_shorts_history(rem_h, loc_h)
+
+    merged_articles: list[dict[str, Any]] = []
+    seen_ids: set[str] = set()
+    for src_list in (primary_articles, secondary_articles):
+        for art in src_list:
+            aid = str(art.get("id") or "").strip()
+            if not aid or aid in seen_ids:
+                continue
+            seen_ids.add(aid)
+            merged_articles.append(art)
+
+    # マージ済みの最新ショート履歴を全記事へ確実に反映する
+    for art in merged_articles:
+        aid = str(art.get("id") or "").strip()
+        h = merged_history.get(aid)
+        if not h:
+            continue
+        if h.get("short_generated"):
+            art["short_generated"] = True
+        for field in SHORTS_SYNC_FIELDS:
+            val = str(h.get(field) or "").strip()
+            if val:
+                art[field] = val
+
+    sync_state_between_articles_and_history(merged_articles, merged_history, shorts_dir=no_mp4_dir)
+    return merged_articles, merged_history
+
+
+def _run_git(args: list[str], cwd: Path | None = None) -> subprocess.CompletedProcess[str]:
+    """UTF-8出力・非エスケープパス指定で git コマンドを実行する。"""
+    return subprocess.run(
+        ["git", "-c", "core.quotepath=false", *args],
+        cwd=str(cwd) if cwd else None,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+    )
+
+
+def _is_git_operation_in_progress(cwd: Path) -> bool:
+    """rebase / merge / revert 等の途中状態であれば True を返す。"""
+    res = _run_git(["rev-parse", "--git-dir"], cwd=cwd)
+    if res.returncode != 0:
+        return False
+    git_dir = Path(res.stdout.strip())
+    if not git_dir.is_absolute():
+        git_dir = (cwd / git_dir).resolve()
+    return any((git_dir / marker).exists() for marker in ("rebase-merge", "rebase-apply", "MERGE_HEAD", "CHERRY_PICK_HEAD", "REVERT_HEAD"))
+
+
+def _list_dirty_paths(cwd: Path) -> list[str]:
+    """未コミット・未追跡ファイルの一覧（リネーム元先を含む）を返す。"""
+    res = _run_git(["status", "--porcelain", "-uall"], cwd=cwd)
+    if res.returncode != 0:
+        return ["__git_status_error__"]
+    paths: list[str] = []
+    for raw_line in res.stdout.splitlines():
+        if len(raw_line) < 4:
+            continue
+        body = raw_line[3:].strip()
+        if " -> " in body:
+            for part in body.split(" -> "):
+                paths.append(part.strip().strip('"'))
+        else:
+            paths.append(body.strip('"'))
+    return paths
+
+
+def _list_ahead_paths(remote: str, branch: str, cwd: Path) -> list[str]:
+    """`remote/branch` から分岐したローカル側コミット群が変更した全ファイルパスを返す。"""
+    res = _run_git(["diff", "--name-only", f"{remote}/{branch}...HEAD"], cwd=cwd)
+    if res.returncode != 0:
+        # shallow clone 等で共通祖先が見つからない場合は到達可能コミット一覧にフォールバック
+        res = _run_git(["log", "--name-only", "--pretty=format:", f"{remote}/{branch}..HEAD"], cwd=cwd)
+        if res.returncode != 0:
+            return ["__git_diff_error__"]
+    return [line.strip().strip('"') for line in res.stdout.splitlines() if line.strip()]
+
+
+def _count_commits(rev_range: str, cwd: Path) -> int:
+    """指定レンジ内のコミット件数を返す（失敗時は -1）。"""
+    res = _run_git(["rev-list", "--count", rev_range], cwd=cwd)
+    if res.returncode != 0:
+        return -1
+    try:
+        return int(res.stdout.strip())
+    except ValueError:
+        return -1
+
+
+def _load_json_list_safe(path: Path) -> list[dict[str, Any]]:
+    if not path.exists():
+        return []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return data if isinstance(data, list) else []
+    except Exception:
+        return []
+
+
+def _rebuild_site_after_merge(cwd: Path) -> None:
+    """統合後の `data/articles.json` と `data/shorts_history.json` から静的サイトを再ビルドする。"""
+    pipeline_py = cwd / "pipeline.py"
+    if not pipeline_py.exists():
+        return
+    print("[INFO] 統合後のデータでスプレッドシート同期＆サイト再ビルドを実行します...")
+    res = subprocess.run([sys.executable, str(pipeline_py), "--sync-only"], cwd=str(cwd))
+    if res.returncode != 0:
+        print("[WARN] `--sync-only` に失敗したため `--build-only` でサイトを再ビルドします。", file=sys.stderr)
+        subprocess.run([sys.executable, str(pipeline_py), "--build-only"], cwd=str(cwd))
+
+
+def git_sync_pull(
+    remote: str = "origin",
+    branch: str = "main",
+    cwd: Path | None = None,
+) -> int:
+    """
+    `run_shorts.bat` 開始時の安全な最新取得処理。
+    通常の fast-forward だけでなく、前回プッシュ失敗等で `data/`・`dist/` のみが分岐・未コミット状態でも
+    コンフリクトを起こさず自動でリモート最新とデータ統合する。
+    """
+    repo_dir = (cwd or Path.cwd()).resolve()
+    if _is_git_operation_in_progress(repo_dir):
+        print("[ERROR] Git の rebase / merge が途中状態です。先に状態を確認・解消してください。", file=sys.stderr)
+        return 1
+
+    refspec = f"+refs/heads/{branch}:refs/remotes/{remote}/{branch}"
+    fetch_res = _run_git(["fetch", remote, refspec], cwd=repo_dir)
+    if fetch_res.returncode != 0:
+        print(f"[WARN] git fetch に失敗しました: {(fetch_res.stderr or fetch_res.stdout).strip()}", file=sys.stderr)
+        return fetch_res.returncode
+
+    dirty_paths = _list_dirty_paths(repo_dir)
+    ahead_paths = _list_ahead_paths(remote, branch, repo_dir)
+    ahead_cnt = _count_commits(f"{remote}/{branch}..HEAD", repo_dir)
+    behind_cnt = _count_commits(f"HEAD..{remote}/{branch}", repo_dir)
+
+    if behind_cnt == 0 and not dirty_paths:
+        print("[OK] ローカルはすでに最新です。")
+        return 0
+
+    if ahead_cnt == 0 and not dirty_paths:
+        ff_res = _run_git(["merge", "--ff-only", f"{remote}/{branch}"], cwd=repo_dir)
+        if ff_res.returncode == 0:
+            print("[OK] リモートの最新変更を取り込みました。")
+            return 0
+
+    # コード等の変更が含まれる場合は自動リセットせず通常の pull --rebase --autostash に委ねる
+    unsafe_paths = [p for p in (dirty_paths + ahead_paths) if not _is_allowed_auto_sync_path(p)]
+    if unsafe_paths:
+        print(f"[INFO] データ以外の変更 ({', '.join(sorted(set(unsafe_paths))[:5])}) を検出したため通常の git pull --rebase を実行します。")
+        pull_res = _run_git(["pull", "--rebase", "--autostash", remote, branch], cwd=repo_dir)
+        if pull_res.stdout.strip():
+            print(pull_res.stdout.strip())
+        if pull_res.returncode != 0:
+            print(f"[ERROR] git pull に失敗しました: {pull_res.stderr.strip()}", file=sys.stderr)
+        return pull_res.returncode
+
+    # `data/articles.json`, `data/shorts_history.json`, `dist/` のみが分岐・変更されている場合はロスゼロ統合
+    print("[INFO] リモートとの差分を検出しました。ショート履歴を保持したまま最新データと自動統合します...")
+    articles_path = repo_dir / ARTICLES_FILE
+    history_path = repo_dir / SHORTS_HISTORY_FILE
+    local_articles = _load_json_list_safe(articles_path)
+    local_history = load_shorts_history(history_path)
+
+    reset_res = _run_git(["reset", "--hard", f"{remote}/{branch}"], cwd=repo_dir)
+    if reset_res.returncode != 0:
+        print(f"[ERROR] git reset に失敗しました: {reset_res.stderr.strip()}", file=sys.stderr)
+        return reset_res.returncode
+
+    remote_articles = _load_json_list_safe(articles_path)
+    remote_history = load_shorts_history(history_path)
+    merged_articles, merged_history = merge_articles_and_shorts(
+        remote_articles, local_articles, remote_history, local_history, mode="shorts"
+    )
+    save_articles_json(merged_articles, articles_path)
+    save_shorts_history(merged_history, history_path)
+    print(f"[OK] 自動統合完了（記事: {len(merged_articles)}件 / ショート履歴: {len(merged_history)}件）")
+    return 0
+
+
+def git_sync_and_push(
+    commit_msg: str = "chore: update shorts history and synced site",
+    mode: str = "shorts",
+    remote: str = "origin",
+    branch: str = "main",
+    max_retries: int = 3,
+    cwd: Path | None = None,
+    rebuild_fn: Callable[[Path], None] | None = None,
+) -> int:
+    """
+    `data/` と `dist/` の変更をコミット＆プッシュする。
+    裏で GitHub Actions やローカルPCが先にプッシュして競合（rejected）になった場合は、
+    自動で最新 `origin/main` を取り込んで `articles.json` / `shorts_history.json` をデータ欠損ゼロで統合し、
+    サイトを再ビルドしたうえで最大 `max_retries` 回まで再プッシュする。
+    """
+    repo_dir = (cwd or Path.cwd()).resolve()
+    if _is_git_operation_in_progress(repo_dir):
+        print("[ERROR] Git の rebase / merge が途中状態です。先に状態を確認・解消してください。", file=sys.stderr)
+        return 1
+
+    rebuilder = rebuild_fn or _rebuild_site_after_merge
+
+    for attempt in range(1, max_retries + 1):
+        add_targets = [p for p in ("data/", "dist/") if (repo_dir / p).exists()]
+        if add_targets:
+            add_res = _run_git(["add", *add_targets], cwd=repo_dir)
+            if add_res.returncode != 0:
+                print(f"[ERROR] git add に失敗しました: {add_res.stderr.strip()}", file=sys.stderr)
+                return add_res.returncode
+
+        staged_diff = _run_git(["diff", "--staged", "--quiet"], cwd=repo_dir)
+        if staged_diff.returncode != 0:
+            commit_res = _run_git(["commit", "-m", commit_msg], cwd=repo_dir)
+            if commit_res.returncode != 0:
+                print(f"[ERROR] git commit に失敗しました: {(commit_res.stderr or commit_res.stdout).strip()}", file=sys.stderr)
+                return commit_res.returncode
+            print(f"[OK] コミットを作成しました ({attempt}/{max_retries}): {commit_msg}")
+
+        ahead_cnt = _count_commits(f"{remote}/{branch}..HEAD", repo_dir)
+        if ahead_cnt == 0:
+            print("[INFO] プッシュすべき変更はありません。")
+            return 0
+
+        push_res = _run_git(["push", remote, branch], cwd=repo_dir)
+        if push_res.returncode == 0:
+            print(f"[OK] {remote}/{branch} へのプッシュが完了しました！")
+            return 0
+
+        err_text = (push_res.stderr or push_res.stdout or "").strip()
+        print(f"[WARN] git push に失敗しました (試行 {attempt}/{max_retries}): {err_text}", file=sys.stderr)
+        if attempt >= max_retries:
+            print("[ERROR] 最大リトライ回数に達したためプッシュを中止しました。", file=sys.stderr)
+            return 1
+
+        refspec = f"+refs/heads/{branch}:refs/remotes/{remote}/{branch}"
+        fetch_res = _run_git(["fetch", remote, refspec], cwd=repo_dir)
+        if fetch_res.returncode != 0:
+            print(f"[WARN] git fetch に失敗しました。3秒後に再試行します: {fetch_res.stderr.strip()}", file=sys.stderr)
+            time.sleep(3)
+            continue
+
+        behind_cnt = _count_commits(f"HEAD..{remote}/{branch}", repo_dir)
+        if behind_cnt <= 0:
+            # リモート競合ではなく一時的なネットワーク/サーバーエラーの可能性
+            print("[INFO] リモートとの分岐は検出されませんでした。3秒後に再プッシュを試みます...")
+            time.sleep(3)
+            continue
+
+        # 安全ガード: `data/articles.json`, `data/shorts_history.json`, `dist/` 以外の変更がある場合は自動リセットしない
+        dirty_paths = _list_dirty_paths(repo_dir)
+        ahead_paths = _list_ahead_paths(remote, branch, repo_dir)
+        unsafe_paths = [p for p in (dirty_paths + ahead_paths) if not _is_allowed_auto_sync_path(p)]
+        if unsafe_paths:
+            print(
+                "[ERROR] 自動統合の対象外ファイルに変更があるため、安全のため自動リセットを中止しました: "
+                + ", ".join(sorted(set(unsafe_paths))[:10]),
+                file=sys.stderr,
+            )
+            return 1
+
+        print(f"[INFO] リモート側が {behind_cnt} コミット先行しています。データ欠損ゼロで自動統合＆再ビルドを行います (mode={mode})...")
+        articles_path = repo_dir / ARTICLES_FILE
+        history_path = repo_dir / SHORTS_HISTORY_FILE
+        local_articles = _load_json_list_safe(articles_path)
+        local_history = load_shorts_history(history_path)
+
+        reset_res = _run_git(["reset", "--hard", f"{remote}/{branch}"], cwd=repo_dir)
+        if reset_res.returncode != 0:
+            print(f"[ERROR] git reset に失敗しました: {reset_res.stderr.strip()}", file=sys.stderr)
+            return reset_res.returncode
+
+        remote_articles = _load_json_list_safe(articles_path)
+        remote_history = load_shorts_history(history_path)
+        merged_articles, merged_history = merge_articles_and_shorts(
+            remote_articles, local_articles, remote_history, local_history, mode=mode
+        )
+        save_articles_json(merged_articles, articles_path)
+        save_shorts_history(merged_history, history_path)
+        print(f"[OK] データ統合完了（記事: {len(merged_articles)}件 / ショート履歴: {len(merged_history)}件）")
+        rebuilder(repo_dir)
+
+    return 1
+
+
+def _parse_cli_value(argv: list[str], flag: str, default: str) -> str:
+    """`--flag value` または `--flag=value` 形式のCLI引数を取得する。"""
+    for idx, arg in enumerate(argv):
+        if arg == flag and idx + 1 < len(argv):
+            return argv[idx + 1]
+        if arg.startswith(flag + "="):
+            return arg.split("=", 1)[1]
+    return default
+
+
 def _detect_client_secret_json() -> tuple[str, str, str] | None:
     """
     プロジェクト直下に Google Cloud Console からダウンロードした `client_secret*.json` があれば
@@ -2233,10 +2619,79 @@ def main() -> None:
         ]
         picked_5 = select_balanced_shorts_batch(mock_cands, 5)
         assert [x["id"] for x in picked_5] == ["g1", "a1", "g2", "a2", "g3"]
+        # 自動マージ（shorts / pipeline 双方の競合解決）＆安全パス判定のテスト
+        assert _is_allowed_auto_sync_path("data/articles.json")
+        assert _is_allowed_auto_sync_path("data/shorts_history.json")
+        assert _is_allowed_auto_sync_path("dist/articles/abc.html")
+        assert not _is_allowed_auto_sync_path("pipeline.py")
+        assert not _is_allowed_auto_sync_path("data/glossary.csv")
+
+        rem_arts_mock = [
+            {"id": "a1", "title_ja": "リモート最新タイトル", "status": "published"},
+            {"id": "a2", "title_ja": "リモート新規記事", "status": "draft"},
+        ]
+        loc_arts_mock = [
+            {
+                "id": "a1",
+                "title_ja": "旧タイトル",
+                "status": "published",
+                "short_generated": True,
+                "short_generated_at": "2026-12-16T01:00:00+00:00",
+                "youtube_video_id": "VID_LOCAL",
+                "youtube_url": "https://youtube.com/shorts/VID_LOCAL",
+                "youtube_uploaded_at": "2026-12-16T01:01:00+00:00",
+                "youtube_publish_at": "2026-12-20T22:30:00Z",
+            },
+        ]
+        rem_hist_mock = {"a0": {"id": "a0", "title_ja": "過去動画", "short_generated": True, "youtube_video_id": "VID_OLD"}}
+        loc_hist_mock = {
+            "a0": {"id": "a0", "title_ja": "過去動画", "short_generated": True, "youtube_video_id": "VID_OLD"},
+            "a1": {
+                "id": "a1",
+                "title_ja": "旧タイトル",
+                "short_generated": True,
+                "short_generated_at": "2026-12-16T01:00:00+00:00",
+                "youtube_video_id": "VID_LOCAL",
+                "youtube_url": "https://youtube.com/shorts/VID_LOCAL",
+                "youtube_uploaded_at": "2026-12-16T01:01:00+00:00",
+                "youtube_publish_at": "2026-12-20T22:30:00Z",
+            },
+        }
+        # shorts モード: リモートの新記事＆更新タイトルを維持しつつローカルのYouTube履歴を統合
+        m_arts_s, m_hist_s = merge_articles_and_shorts(rem_arts_mock, loc_arts_mock, rem_hist_mock, loc_hist_mock, mode="shorts")
+        assert [x["id"] for x in m_arts_s] == ["a1", "a2"]
+        assert m_arts_s[0]["title_ja"] == "リモート最新タイトル"
+        assert m_arts_s[0]["youtube_video_id"] == "VID_LOCAL"
+        assert m_arts_s[0]["youtube_publish_at"] == "2026-12-20T22:30:00Z"
+        assert set(m_hist_s.keys()) == {"a0", "a1"}
+        # pipeline モード: CI側（ローカル）の新記事を維持しつつ、リモートにプッシュされたYouTube履歴を統合
+        m_arts_p, m_hist_p = merge_articles_and_shorts(loc_arts_mock, rem_arts_mock, loc_hist_mock, rem_hist_mock, mode="pipeline")
+        assert [x["id"] for x in m_arts_p] == ["a1", "a2"]
+        assert m_arts_p[0]["title_ja"] == "リモート最新タイトル"
+        assert m_arts_p[0]["youtube_video_id"] == "VID_LOCAL"
+        assert set(m_hist_p.keys()) == {"a0", "a1"}
         print("SHORT_SELF_TEST_OK")
         return
 
     load_dotenv()
+
+    if "--git-sync-pull" in sys.argv:
+        sys.exit(git_sync_pull())
+
+    if "--git-sync-push" in sys.argv:
+        mode = _parse_cli_value(sys.argv, "--mode", "shorts").strip().lower()
+        if mode not in ("shorts", "pipeline"):
+            mode = "shorts"
+        commit_msg = _parse_cli_value(
+            sys.argv,
+            "--commit-msg",
+            "chore: update shorts history and synced site",
+        )
+        try:
+            max_retries = max(1, int(_parse_cli_value(sys.argv, "--max-retries", "3")))
+        except ValueError:
+            max_retries = 3
+        sys.exit(git_sync_and_push(commit_msg=commit_msg, mode=mode, max_retries=max_retries))
 
     if "--youtube-setup" in sys.argv:
         interactive_youtube_setup()

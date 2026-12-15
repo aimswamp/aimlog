@@ -28,6 +28,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
+        with:
+          fetch-depth: 10
 
       - name: Set up Python
         if: github.event_name != 'push'
@@ -54,15 +56,25 @@ jobs:
           X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
         run: |
           python pipeline.py --self-test
+          python make_short.py --self-test
           python pipeline.py
 
       - name: Commit updated data & generated site
         if: github.event_name != 'push'
+        env:
+          GAS_WEBHOOK_URL: ${{ secrets.GAS_WEBHOOK_URL }}
+          SITE_BASE_URL: ${{ secrets.SITE_BASE_URL }}
+          GOOGLE_SITE_VERIFICATION: mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw
+          GA_MEASUREMENT_ID: G-GVJ6WP67D7
+          AMAZON_ASSOC_TAG: ${{ secrets.AMAZON_ASSOC_TAG }}
+          RAKUTEN_AFFILIATE_ID: ${{ secrets.RAKUTEN_AFFILIATE_ID }}
+          MOSHIMO_AMAZON_AID: ${{ secrets.MOSHIMO_AMAZON_AID }}
+          MOSHIMO_RAKUTEN_AID: ${{ secrets.MOSHIMO_RAKUTEN_AID }}
+          X_ACCOUNT_ID: ${{ secrets.X_ACCOUNT_ID }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ dist/
-          git diff --staged --quiet || (git commit -m "chore: update curated articles and static site" && git push)
+          python make_short.py --git-sync-push --mode pipeline --commit-msg "chore: update curated articles and static site"
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v6
