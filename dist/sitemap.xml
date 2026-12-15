@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://aimswamp.github.io/aimlog/devices/razer-viper-v3-pro.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -163,14 +163,14 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://aimswamp.github.io/aimlog/devices/hitscan-hyperlight-x.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://aimswamp.github.io/aimlog/devices/razer-deathadder-v3.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://aimswamp.github.io/aimlog/devices/razer-deathadder-v3.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://aimswamp.github.io/aimlog/devices/hitscan-hyperlight-x.html</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -241,6 +241,12 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://aimswamp.github.io/aimlog/devices/atk-a9.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://aimswamp.github.io/aimlog/devices/pulsar-superglide-glass-mousepad.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
@@ -254,6 +260,12 @@
   </url>
   <url>
     <loc>https://aimswamp.github.io/aimlog/devices/x-raypad-aqua-control-2.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://aimswamp.github.io/aimlog/devices/vxe-r1.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -325,12 +337,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://aimswamp.github.io/aimlog/devices/atk-a9.html</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://aimswamp.github.io/aimlog/devices/skypad-3-0.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -381,12 +387,6 @@
   <url>
     <loc>https://aimswamp.github.io/aimlog/devices/zowie-u2.html</loc>
     <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://aimswamp.github.io/aimlog/devices/vxe-r1.html</loc>
-    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -611,6 +611,24 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://aimswamp.github.io/aimlog/articles/1ylbe8x.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aimswamp.github.io/aimlog/articles/1ylbjio.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aimswamp.github.io/aimlog/articles/1ykkrmv.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aimswamp.github.io/aimlog/articles/1yjhb6u.html</loc>

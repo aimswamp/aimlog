@@ -5,10 +5,34 @@
   <id>https://aimswamp.github.io/aimlog/</id>
   <link href="https://aimswamp.github.io/aimlog/" rel="alternate" type="text/html"/>
   <link href="https://aimswamp.github.io/aimlog/feed.xml" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-15T06:00:24Z</updated>
+  <updated>2026-12-15T16:05:43Z</updated>
   <author>
     <name>エイム沼の海外ログ</name>
   </author>
+  <entry>
+    <title>VXE R1とATK A9の比較：手のサイズが17.5x8cmの場合どちらが適しているか</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1ylbe8x.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1ylbe8x.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-15T16:05:43Z</updated>
+    <category term="マウス"/>
+    <summary type="text">手のサイズ17.5x8cmでつかみ持ちをするユーザーが、VXE R1とATK A9で迷っている現状を整理。形状の汎用性と疲労軽減の観点から推奨される選択肢を解説します。</summary>
+  </entry>
+  <entry>
+    <title>DeathAdder V2の代替機を探し中：有線・エルゴ形状・高耐久なマウスへの買い替え相談</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1ylbjio.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1ylbjio.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-15T16:05:27Z</updated>
+    <category term="マウス"/>
+    <summary type="text">DeathAdder V2を10年愛用したユーザーが、同等のサイズ感と有線接続、信頼性を求めて代替機を模索しています。海外コミュニティからは、ハードウェアとしての信頼性が高いZOWIEのエルゴノミクス形状が有力候補として挙げられました。</summary>
+  </entry>
+  <entry>
+    <title>KovaaK'sのDevTS練習が原因？ピストル戦でエイムが硬直してしまう現象への対策</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1ykkrmv.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1ykkrmv.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-15T16:04:56Z</updated>
+    <category term="AIM練習・理論"/>
+    <summary type="text">特定の練習メニューが実戦のエイムに悪影響を及ぼしているという悩みに対し、海外勢がDynamicへの切り替えと緊張緩和の重要性を説く。</summary>
+  </entry>
   <entry>
     <title>【海外勢が選ぶ】ARTISANやZOWIE級なのにコスパ抜群な過小評価マウスパッド</title>
     <id>https://aimswamp.github.io/aimlog/articles/1yjhb6u.html</id>
@@ -3829,7 +3853,7 @@
     <title>デバイス別・海外評判まとめ一覧 | エイム沼の海外ログ</title>
     <id>https://aimswamp.github.io/aimlog/devices/</id>
     <link href="https://aimswamp.github.io/aimlog/devices/" rel="alternate" type="text/html"/>
-    <updated>2026-12-15T06:00:24Z</updated>
+    <updated>2026-12-15T16:05:43Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで複数回議論されたゲーミングマウス・マウスパッド・ソール全99機種の評判まとめ一覧。</summary>
   </entry>
@@ -3845,9 +3869,9 @@
     <title>Razer Viper V3 Pro の海外評判・レビューまとめ</title>
     <id>https://aimswamp.github.io/aimlog/devices/razer-viper-v3-pro.html</id>
     <link href="https://aimswamp.github.io/aimlog/devices/razer-viper-v3-pro.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-11T00:00:00Z</updated>
+    <updated>2026-12-15T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで32件のスレッドに登場した Razer Viper V3 Pro の評価・比較まとめ。</summary>
+    <summary type="text">海外Redditで33件のスレッドに登場した Razer Viper V3 Pro の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>ARTISAN 零 の海外評判・レビューまとめ</title>
@@ -4026,20 +4050,20 @@
     <summary type="text">海外Redditで7件のスレッドに登場した X-raypad Obsidian Skates の評価・比較まとめ。</summary>
   </entry>
   <entry>
+    <title>Razer DeathAdder V3 の海外評判・レビューまとめ</title>
+    <id>https://aimswamp.github.io/aimlog/devices/razer-deathadder-v3.html</id>
+    <link href="https://aimswamp.github.io/aimlog/devices/razer-deathadder-v3.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="デバイスまとめ"/>
+    <summary type="text">海外Redditで7件のスレッドに登場した Razer DeathAdder V3 の評価・比較まとめ。</summary>
+  </entry>
+  <entry>
     <title>Hitscan Hyperlight X の海外評判・レビューまとめ</title>
     <id>https://aimswamp.github.io/aimlog/devices/hitscan-hyperlight-x.html</id>
     <link href="https://aimswamp.github.io/aimlog/devices/hitscan-hyperlight-x.html" rel="alternate" type="text/html"/>
     <updated>2026-12-12T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで6件のスレッドに登場した Hitscan Hyperlight X の評価・比較まとめ。</summary>
-  </entry>
-  <entry>
-    <title>Razer DeathAdder V3 の海外評判・レビューまとめ</title>
-    <id>https://aimswamp.github.io/aimlog/devices/razer-deathadder-v3.html</id>
-    <link href="https://aimswamp.github.io/aimlog/devices/razer-deathadder-v3.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで6件のスレッドに登場した Razer DeathAdder V3 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>Lamzu Thorn の海外評判・レビューまとめ</title>
@@ -4130,6 +4154,14 @@
     <summary type="text">海外Redditで5件のスレッドに登場した Endgame Gear OP1 の評価・比較まとめ。</summary>
   </entry>
   <entry>
+    <title>ATK A9 の海外評判・レビューまとめ</title>
+    <id>https://aimswamp.github.io/aimlog/devices/atk-a9.html</id>
+    <link href="https://aimswamp.github.io/aimlog/devices/atk-a9.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="デバイスまとめ"/>
+    <summary type="text">海外Redditで5件のスレッドに登場した ATK A9 の評価・比較まとめ。</summary>
+  </entry>
+  <entry>
     <title>Pulsar Superglide Glass Mousepad の海外評判・レビューまとめ</title>
     <id>https://aimswamp.github.io/aimlog/devices/pulsar-superglide-glass-mousepad.html</id>
     <link href="https://aimswamp.github.io/aimlog/devices/pulsar-superglide-glass-mousepad.html" rel="alternate" type="text/html"/>
@@ -4152,6 +4184,14 @@
     <updated>2026-12-15T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで5件のスレッドに登場した X-raypad Aqua Control 2 の評価・比較まとめ。</summary>
+  </entry>
+  <entry>
+    <title>VXE R1 の海外評判・レビューまとめ</title>
+    <id>https://aimswamp.github.io/aimlog/devices/vxe-r1.html</id>
+    <link href="https://aimswamp.github.io/aimlog/devices/vxe-r1.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="デバイスまとめ"/>
+    <summary type="text">海外Redditで5件のスレッドに登場した VXE R1 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>Razer Basilisk の海外評判・レビューまとめ</title>
@@ -4242,14 +4282,6 @@
     <summary type="text">海外Redditで4件のスレッドに登場した ATK A9 Mini の評価・比較まとめ。</summary>
   </entry>
   <entry>
-    <title>ATK A9 の海外評判・レビューまとめ</title>
-    <id>https://aimswamp.github.io/aimlog/devices/atk-a9.html</id>
-    <link href="https://aimswamp.github.io/aimlog/devices/atk-a9.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで4件のスレッドに登場した ATK A9 の評価・比較まとめ。</summary>
-  </entry>
-  <entry>
     <title>Skypad 3.0 の海外評判・レビューまとめ</title>
     <id>https://aimswamp.github.io/aimlog/devices/skypad-3-0.html</id>
     <link href="https://aimswamp.github.io/aimlog/devices/skypad-3-0.html" rel="alternate" type="text/html"/>
@@ -4320,14 +4352,6 @@
     <updated>2026-12-09T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで4件のスレッドに登場した ZOWIE U2 の評価・比較まとめ。</summary>
-  </entry>
-  <entry>
-    <title>VXE R1 の海外評判・レビューまとめ</title>
-    <id>https://aimswamp.github.io/aimlog/devices/vxe-r1.html</id>
-    <link href="https://aimswamp.github.io/aimlog/devices/vxe-r1.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで4件のスレッドに登場した VXE R1 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>Razer Strider の海外評判・レビューまとめ</title>
