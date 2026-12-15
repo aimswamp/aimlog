@@ -163115,7 +163115,7 @@
         "score": 1,
         "body_en": "Yessir let’s get it",
         "depth": 0,
-        "body_ja": "よしキタ！その調子でいこうぜ！"
+        "body_ja": "よっしゃ、その調子で行こうぜ！"
       },
       {
         "id": "19u0qm6iau3yd",
@@ -163126,7 +163126,7 @@
         "score": 1,
         "body_en": "Unironically take at least a day break or few. Helped me.",
         "depth": 1,
-        "body_ja": "冗談抜きで、少なくとも1日か数日間の休みを取ることだね。それが俺には効いたよ。"
+        "body_ja": "皮肉とかじゃなくマジで、最低1日か数日休むことかな。俺にはそれが効いたよ。"
       },
       {
         "id": "19u0krck0t8qo",
@@ -163137,7 +163137,7 @@
         "score": 1,
         "body_en": "sheeeeesh first nova & bro has barely played jade palace ground. nice my brah 😎 keep grinding u can go far in this fr",
         "depth": 0,
-        "body_ja": "ヤバすぎ！初Novaなのに、Jade Palace Groundをほとんどやり込んでないじゃん。ナイスだ兄弟😎 グラインドを続ければマジでもっと上まで行けるよ。"
+        "body_ja": "うおおお、初のNova達成なのにJade Palace Groundをほとんどプレイしてないとか凄いな。ナイスだぜブラザー😎 このまま続けたらマジでどこまでも行けるぞ。"
       },
       {
         "id": "19u0j7cn2lytg",
@@ -163148,7 +163148,7 @@
         "score": 1,
         "body_en": "Congrats! Any particular tips that helped you break a plateau?",
         "depth": 0,
-        "body_ja": "おめでとう！停滞期を抜けるのに特に役立ったコツとかって何かある？"
+        "body_ja": "おめでとう！停滞期を抜け出すのに役立った特定のコツとかってある？"
       },
       {
         "id": "19u086f5ta6pw",
@@ -163159,7 +163159,7 @@
         "score": 1,
         "body_en": "ah ok actually played that benchmark myself for a day last week. Crazy though that you are only top 88 % with Nova here",
         "depth": 2,
-        "body_ja": "あーなるほど、先週俺もそのベンチマークを1日やってみたんだよね。それにしてもここでNova取ってても上位88%にしかならないなんてヤバすぎるな。"
+        "body_ja": "ああ、なるほど。実は先週自分もそのベンチマークを1日だけプレイしたんだよね。それにしても、Novaを取って上位88%にしかならないってヤバいな。"
       },
       {
         "id": "19u083nu9mkcj",
@@ -163181,20 +163181,20 @@
         "score": 1,
         "body_en": "In Which Benchmark is this task if i may ask?",
         "depth": 0,
-        "body_ja": "差し支えなければ、これがどのベンチマークのタスクなのか教えてもらえる？"
+        "body_ja": "よろしければ、このタスクがどのベンチマークのものか教えてもらえますか？"
       }
     ],
     "title_ja": "KovaaK'sで初のNovaランク達成！伸び悩みを打破する休息の重要性とシナリオ情報",
     "hook_ja": "Voltaic最高峰のNovaスコアを初達成したプレイヤーが話題に。停滞期を抜ける最大のコツとして「数日間の休養」を挙げています。",
     "op_post_ja": "",
     "consensus_points": [
-      "エイム練習で伸び悩んだ（プラトーに陥った）ときは、皮肉抜きで1日から数日間の完全な休息を取ることが非常に効果的。",
-      "達成シナリオはJade Palace Ground（KovaaKsStartingLavenderArmorshard）。",
-      "高難度ベンチマークではNovaスコアであっても上位88%前後に留まるなど、上位層の競争レベルが極めて高い。"
+      "停滞期（プラトー）を打破するには、最低1日〜数日の休息を取ることが効果的",
+      "該当タスク「Jade Palace Ground」はNovaランクでも上位88%に入るほど全体のレベルが高い",
+      "プレイ回数が少ない状態でNovaに到達しており、今後のさらなる成長が期待されている"
     ],
-    "detailed_analysis_ja": "本スレッドは、エイム練習ソフト「KovaaK's」において、エイムコミュニティ「Voltaic」の最上位ティアの一つである「Nova」ランクのスコアを初めて達成したプレイヤーによる報告と、それに対するコミュニティの反応です。\n\n【1. プラトー（停滞期）打破における休息の生理学的効果】\nスレ主は「伸び悩みを打破するために何が役立ったか」という質問に対し、「冗談抜きで少なくとも1日、あるいは数日間の休息を取ること」と回答しています。エイムトレーニングは神経系（中枢神経系）の疲労が蓄積しやすく、毎日長時間の反復練習を過剰に行うと、無意識のうちに悪い癖の固定化や反応速度の低下を招きます。適度な休息期間を設けることで、筋肉や神経の疲労が抜けるだけでなく、運動学習の固定（コンソリデーション）が進み、復帰後に急激なパフォーマンス向上を体感できるケースが多く報告されています。\n\n【2. シナリオ「Jade Palace Ground」とベンチマークの競技性】\n達成したシナリオは「Jade Palace Ground」（シェアコード：KovaaKsStartingLavenderArmorshard）。海外コミュニティでプレイされている高難度ベンチマークであり、グラウンド系のボット挙動に対する緻密なマウスコントロールが要求されます。コメントでは「Novaクラスのスコアを出しているにもかかわらず全体の上位88%程度に位置している」という過酷な上位層の厚さに驚く声も上がっており、挑戦者のレベルの高さが浮き彫りになっています。",
+    "detailed_analysis_ja": "【1. 「Nova」ランク達成の意義】\nKovaaK'sにおけるベンチマーク（Voltaicなどのコミュニティ基準）において、「Nova」は極めて高いエイム力を示す上位ランクの一つです。日々の継続的なトレーニングと高い精度が求められるため、初めてNovaに到達することはエイム勢にとって大きなマイルストーンとなります。\n\n【2. 「Jade Palace Ground」のレベル感】\nスレ主がプレイしていたのは「Jade Palace Ground（KovaaKsStartingLavenderArmorshard）」というタスクです。コメント欄では、あまりこのタスクをやり込んでいない状態でNovaに到達したことが称賛されています。一方で、別のユーザーからは「先週自分も1日だけプレイしたが、Novaランクを取っても上位88%にしかならないのはヤバい」という驚きの声も上がっており、このベンチマークに挑戦しているプレイヤー層のレベルが非常に高いことがうかがえます。\n\n【3. 停滞期（プラトー）を打破する「休息」の重要性】\n「停滞期を乗り越えるためのコツはあるか？」という質問に対し、スレ主は「皮肉抜きで、最低1日か数日休むこと。自分には効果があった」と回答しています。エイム練習において、毎日休まずプレイし続けると、知らず知らずのうちに手首や腕の疲労が蓄積したり、無意識の悪癖が定着してしまったりすることがあります。あえてマウスから離れて脳と筋肉を休ませることで、感覚がリフレッシュされ、復帰後に自己ベストを更新できるケースは多くの競技勢の間でも知られています。スランプに陥ったときほど「練習量を増やす」のではなく「勇気を持って休む」ことが有効な選択肢と言えるでしょう。",
     "devices": [],
-    "x_main_post": "KovaaK'sで最上位Novaランクを初達成した海外勢の停滞期打破法\n\n・伸び悩んだら冗談抜きで数日休むのが一番効く\n・神経疲労を抜き運動学習を定着させる\n・Jade Palace Groundで達成",
+    "x_main_post": "KovaaK'sで初のNovaランクを達成した海外勢が、停滞期を抜け出したコツを共有。\n・皮肉抜きで「最低1日〜数日の休息」を取ること\n・シナリオはJade Palace Ground\n・Novaでも上位88%というハイレベルな環境",
     "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
     "short_script": [
       {
@@ -163247,7 +163247,7 @@
         "flair": "",
         "is_op": false,
         "score": 1,
-        "text": "よしキタ！その調子でいこうぜ！"
+        "text": "よっしゃ、その調子で行こうぜ！"
       },
       {
         "id": "19u0qm6iau3yd",
@@ -163257,7 +163257,7 @@
         "flair": "",
         "is_op": true,
         "score": 1,
-        "text": "冗談抜きで、少なくとも1日か数日間の休みを取ることだね。それが俺には効いたよ。"
+        "text": "皮肉とかじゃなくマジで、最低1日か数日休むことかな。俺にはそれが効いたよ。"
       },
       {
         "id": "19u0krck0t8qo",
@@ -163267,7 +163267,7 @@
         "flair": "",
         "is_op": false,
         "score": 1,
-        "text": "ヤバすぎ！初Novaなのに、Jade Palace Groundをほとんどやり込んでないじゃん。ナイスだ兄弟😎 グラインドを続ければマジでもっと上まで行けるよ。"
+        "text": "うおおお、初のNova達成なのにJade Palace Groundをほとんどプレイしてないとか凄いな。ナイスだぜブラザー😎 このまま続けたらマジでどこまでも行けるぞ。"
       },
       {
         "id": "19u0j7cn2lytg",
@@ -163277,7 +163277,7 @@
         "flair": "",
         "is_op": false,
         "score": 1,
-        "text": "おめでとう！停滞期を抜けるのに特に役立ったコツとかって何かある？"
+        "text": "おめでとう！停滞期を抜け出すのに役立った特定のコツとかってある？"
       },
       {
         "id": "19u086f5ta6pw",
@@ -163287,7 +163287,7 @@
         "flair": "",
         "is_op": false,
         "score": 1,
-        "text": "あーなるほど、先週俺もそのベンチマークを1日やってみたんだよね。それにしてもここでNova取ってても上位88%にしかならないなんてヤバすぎるな。"
+        "text": "ああ、なるほど。実は先週自分もそのベンチマークを1日だけプレイしたんだよね。それにしても、Novaを取って上位88%にしかならないってヤバいな。"
       },
       {
         "id": "19u083nu9mkcj",
@@ -163307,13 +163307,13 @@
         "flair": "",
         "is_op": false,
         "score": 1,
-        "text": "差し支えなければ、これがどのベンチマークのタスクなのか教えてもらえる？"
+        "text": "よろしければ、このタスクがどのベンチマークのものか教えてもらえますか？"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1yj02tw.html",
-    "x_intent_url": "https://x.com/intent/tweet?text=KovaaK%27s%E3%81%A7%E6%9C%80%E4%B8%8A%E4%BD%8DNova%E3%83%A9%E3%83%B3%E3%82%AF%E3%82%92%E5%88%9D%E9%81%94%E6%88%90%E3%81%97%E3%81%9F%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%AE%E5%81%9C%E6%BB%9E%E6%9C%9F%E6%89%93%E7%A0%B4%E6%B3%95%0A%0A%E3%83%BB%E4%BC%B8%E3%81%B3%E6%82%A9%E3%82%93%E3%81%A0%E3%82%89%E5%86%97%E8%AB%87%E6%8A%9C%E3%81%8D%E3%81%A7%E6%95%B0%E6%97%A5%E4%BC%91%E3%82%80%E3%81%AE%E3%81%8C%E4%B8%80%E7%95%AA%E5%8A%B9%E3%81%8F%0A%E3%83%BB%E7%A5%9E%E7%B5%8C%E7%96%B2%E5%8A%B4%E3%82%92%E6%8A%9C%E3%81%8D%E9%81%8B%E5%8B%95%E5%AD%A6%E7%BF%92%E3%82%92%E5%AE%9A%E7%9D%80%E3%81%95%E3%81%9B%E3%82%8B%0A%E3%83%BBJade%20Palace%20Ground%E3%81%A7%E9%81%94%E6%88%90%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yj02tw.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=KovaaK%27s%E3%81%A7%E5%88%9D%E3%81%AENova%E3%83%A9%E3%83%B3%E3%82%AF%E3%82%92%E9%81%94%E6%88%90%E3%81%97%E3%81%9F%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%8C%E3%80%81%E5%81%9C%E6%BB%9E%E6%9C%9F%E3%82%92%E6%8A%9C%E3%81%91%E5%87%BA%E3%81%97%E3%81%9F%E3%82%B3%E3%83%84%E3%82%92%E5%85%B1%E6%9C%89%E3%80%82%0A%E3%83%BB%E7%9A%AE%E8%82%89%E6%8A%9C%E3%81%8D%E3%81%A7%E3%80%8C%E6%9C%80%E4%BD%8E1%E6%97%A5%E3%80%9C%E6%95%B0%E6%97%A5%E3%81%AE%E4%BC%91%E6%81%AF%E3%80%8D%E3%82%92%E5%8F%96%E3%82%8B%E3%81%93%E3%81%A8%0A%E3%83%BB%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA%E3%81%AFJade%20Palace%20Ground%0A%E3%83%BBNova%E3%81%A7%E3%82%82%E4%B8%8A%E4%BD%8D88%25%E3%81%A8%E3%81%84%E3%81%86%E3%83%8F%E3%82%A4%E3%83%AC%E3%83%99%E3%83%AB%E3%81%AA%E7%92%B0%E5%A2%83%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yj02tw.html",
     "created_at": "2026-12-14T09:58:51.002140+00:00"
   },
   {
@@ -163521,7 +163521,7 @@
         "text": "サヴィル、こんにちは。素晴らしいプレイリストをありがとう！:D"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1yiwws0.html",
     "x_intent_url": "https://x.com/intent/tweet?text=%E3%83%9E%E3%83%AB%E3%83%81FPS%E3%80%8ETHE%20FINALS%E3%80%8F%E3%81%AE%E6%88%A6%E9%97%98%E3%82%92%E5%86%8D%E7%8F%BE%E3%81%99%E3%82%8BKovaaK%27s%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%83%97%E3%83%AC%E3%82%A4%E3%83%AA%E3%82%B9%E3%83%88%E3%81%8C%E5%85%AC%E9%96%8B%EF%BC%81%0A%E3%83%BB%E7%AB%8B%E4%BD%93%E7%9A%84%E3%81%AA%E7%A9%BA%E4%B8%AD%E6%88%A6%E3%82%92%E6%83%B3%E5%AE%9A%E3%81%97%E3%81%9F%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA%E9%81%B8%E5%AE%9A%0A%E3%83%BB%E3%81%A4%E3%81%BE%E3%81%BF%E6%8C%81%E3%81%A1%E5%90%91%E3%81%91%E3%81%AE%E7%B4%B0%E3%81%8B%E3%81%84%E5%BE%AE%E8%AA%BF%E6%95%B4%E3%82%84Smooth%20Tracking%E3%82%92%E5%BC%B7%E5%8C%96%0A%E3%83%BB%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BA%A4%E6%88%A6%E8%B7%9D%E9%9B%A2%E3%81%AB%E5%90%88%E3%82%8F%E3%81%9B%E3%81%9F%E7%B7%B4%E7%BF%92%E6%96%B9%E6%B3%95%E3%81%AE%E5%85%B1%E6%9C%89%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yiwws0.html",
@@ -163755,7 +163755,7 @@
         "text": "Pulsar Xlite Crazylight Mediumは実質的に同じシェイプでずっと軽いし、70ドル前後でよく見かけるよ。私なら150ドルのE1は選ばないね。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1yiy3i8.html",
     "x_intent_url": "https://x.com/intent/tweet?text=VAXEE%20E1%E3%81%AF%E4%BB%8A%E3%81%95%E3%82%89150%E3%83%89%E3%83%AB%E5%87%BA%E3%81%99%E4%BE%A1%E5%80%A4%E3%81%8C%E3%81%82%E3%82%8B%E3%81%8B%EF%BC%9F%0A%E3%83%BB150%E3%83%89%E3%83%AB%E3%81%AEE1%E3%82%88%E3%82%8AZOWIE%20EC2-EW%E3%81%8C%E5%9C%A7%E5%80%92%E7%9A%84%E3%81%AB%E3%81%8A%E3%81%99%E3%81%99%E3%82%81%0A%E3%83%BB%E5%BD%A2%E7%8A%B6%E9%87%8D%E8%A6%96%E3%81%AA%E3%82%89Pulsar%20Xlite%20Crazylight%E3%81%8C%E5%8D%8A%E9%A1%8D%E4%BB%A5%E4%B8%8B%E3%81%A7%E8%B2%B7%E3%81%88%E3%81%A6%E8%BB%BD%E9%87%8F%0A%E3%83%BB%E9%AB%98%E4%BE%A1%E6%A0%BC%E5%B8%AF%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AF%E3%82%B3%E3%82%B9%E3%83%91%E3%81%AE%E5%8E%B3%E3%81%97%E3%81%95%E3%81%8C%E5%A2%97%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yiy3i8.html",
@@ -164029,7 +164029,7 @@
         "text": "RapooとATKにはいくつか良い中型マウスがあるよ。Rapoo VT0 Air MaxかATK F1 v3はかなり優秀だね。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1yiujph.html",
     "x_intent_url": "https://x.com/intent/tweet?text=MCHOSE%20L7%20Ultra%E3%81%AE%E5%BD%A2%E7%8A%B6%E3%81%AF%E5%A5%BD%E3%81%8D%E3%81%A0%E3%81%8C%E5%B0%8F%E3%81%95%E3%81%84%E2%80%A6%E3%81%9D%E3%82%93%E3%81%AA%E6%82%A9%E3%81%BF%E3%81%AB%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%8C%E5%9B%9E%E7%AD%94%EF%BC%81%0A%E3%83%BB%E3%82%B5%E3%82%A4%E3%82%BA%E3%82%A2%E3%83%83%E3%83%97%E3%81%AB%E3%81%AFATK%20Zero%E3%81%8C%E6%9C%80%E3%82%82%E6%9C%89%E5%8A%9B%E3%81%AA%E5%80%99%E8%A3%9C%0A%E3%83%BB%E3%83%9C%E3%82%BF%E3%83%B3%E3%81%AE%E5%82%BE%E6%96%9C%E8%A7%92%E3%81%8C%E3%82%B0%E3%83%AA%E3%83%83%E3%83%97%E3%81%AE%E5%AE%89%E5%AE%9A%E6%84%9F%E3%82%92%E5%B7%A6%E5%8F%B3%E3%81%99%E3%82%8B%0A%E3%83%BBVXE%20Mad%20R%E3%82%84R1%E3%81%AA%E3%81%A9%E3%83%95%E3%83%A9%E3%83%83%E3%83%88%E3%81%AA%E3%83%9C%E3%82%BF%E3%83%B3%E3%82%92%E5%A5%BD%E3%82%80%E5%B1%A4%E5%90%91%E3%81%91%E3%81%AE%E9%81%B8%E6%8A%9E%E8%82%A2%E3%81%8C%E4%BA%BA%E6%B0%97%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yiujph.html",
@@ -164241,10 +164241,2060 @@
         "text": "自分は1枚をArbiter Studioで、もう1枚をLethal.ggで買ったよ。ただ今のLethalは送料が高すぎて無理だけどね。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1yji3no.html",
     "x_intent_url": "https://x.com/intent/tweet?text=%E3%82%AC%E3%83%A9%E3%82%B9%E8%A3%BD%E3%83%9E%E3%82%A6%E3%82%B9%E3%83%91%E3%83%83%E3%83%89%E3%81%AE%E6%B5%B7%E5%A4%96%E8%BC%B8%E5%85%A5%E3%81%AF%E7%9B%B4%E9%80%81%E3%83%AB%E3%83%BC%E3%83%88%E3%81%AE%E6%AF%94%E8%BC%83%E3%81%8C%E9%8D%B5%E3%81%A7%E3%81%99%E3%80%82%0A%0A%E3%83%BBAmazon%E3%81%AE%E9%85%8D%E9%80%81%E9%81%85%E5%BB%B6%E3%82%84%E5%9B%BD%E5%86%85%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%AE%E9%AB%98%E9%A8%B0%E3%82%92%E9%81%BF%E3%81%91%E3%82%8B%E3%81%AA%E3%82%89%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%0A%E3%83%BBAbyss%20Gaming%E3%82%84Arbiter%20Studio%E3%81%AF%E4%B8%AD%E5%8D%97%E7%B1%B3%E7%9B%B4%E9%80%81%E3%81%AB%E3%82%82%E5%AF%BE%E5%BF%9C%0A%E3%83%BB%E5%9B%BD%E9%9A%9B%E9%80%81%E6%96%99%E3%81%AB%E5%8A%A0%E3%81%88%E8%BF%BD%E5%8A%A0%E3%81%AE%E9%96%A2%E7%A8%8E%E3%83%AA%E3%82%B9%E3%82%AF%E3%81%AB%E6%B3%A8%E6%84%8F%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yji3no.html",
     "created_at": "2026-12-14T10:11:21.322814+00:00"
+  },
+  {
+    "id": "1yjaz2n",
+    "subreddit": "FPSAimTrainer",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "why aim training doesn't fix your aim",
+    "selftext_en": "a few months ago i posted [finally master complete - but is aim training actually worth it?](https://www.reddit.com/r/FPSAimTrainer/s/rwiJxcKjtZ) and ended it with basically \"it's a tool and i still need it\". since then i hit gm in voltaic and indigo complete in viscose s2 with a couple of fuchsia scores\n\ntoday sqbon (bob on youtube, co-owner of x76) uploaded **[your aim training rank is practically meaningless](https://www.youtube.com/watch?v=guOumX1RMBo)** and i think everyone who aim trains or wants to start should watch it. it's 34 min but worth it\n\n(side info: the video part below is summarized with ai, the numbers are all from the video. if something sounds off, watch it yourself)\n\n## what the video is about\n\nhe looked at the two things aim training usually gets sold with:\n\n1. you aim train and your aim in game gets better\n2. your benchmark rank shows how good your aim is in game\n\nand then he tested both with actual data. he took ~3.4 million kovaak's scores from 230k+ accounts, calculated everyone's voltaic rank and looked up ~50k of them in apex. he compared voltaic **tracking** rank with apex rank on purpose, because apex is a tracking heavy game and that's the fairest test aim trainers can get\n\n## the data\n\nquick explanation because the whole video is about **correlation**. it shows how much two things move together. 1 means when one goes up the other always goes up too, 0 means they have nothing to do with each other. everything under ~0.3 is pretty weak\n\n- **voltaic tracking rank vs apex rank: 0.17.** for players with account lvl 500+ the typical voltaic iron is gold in apex and the typical voltaic master is plat. so from iron to master in voltaic gets you one apex rank lol. at lvl 1000+ it's even worse, there the typical jade is ranked higher in apex than the typical master\n- **apex hours vs apex rank: 0.67.** this is what a strong correlation looks like. under 250 hours the typical player is bronze, at 1000+ hours plat, 2000+ diamond, 4000+ master\n- **kovaak's hours vs apex rank: 0.12.** and if you only compare people with the same apex hours, the ones with 500+ hours in kovaak's are ranked the same or even lower than the ones who barely played it\n- **kovaak's hours vs voltaic rank: 0.69.** so the hours do something, they just make you better at kovaak's\n- **86%** of the ~2000 apex master/pred players in the data are jade or lower in voltaic, almost half of them gold or lower\n- **the 80/20 rule** (max 20% aim trainer, rest in game): of the apex players who actually spend ~20% in kovaak's, 59% peaked plat or higher. of the ones who basically never open it, 71%. the typical voltaic master in that group is closer to 30% kovaak's time btw\n- **pros:** he checked 12 apex pros who are known for crazy mechanics. none of them has a voltaic rank this season, and the ones he could estimate land somewhere between gold and jade\n\n## why he thinks it's like this\n\n- **aim in game is way more than mouse control.** you have to read a real person who dodges you, aim while you move yourself, control recoil, hold good crosshair placement. a bot moving in a set pattern doesn't teach you most of that\n- **too many rules.** sens, finger tension, session length, which scenarios, how much of your playtime. half of the advice contradicts the other half, so when it doesn't work for you it's always \"you did it wrong\"\n- **marketing.** aimlabs raised almost 120 million from investors and is free, so they need growth. after they bought pro guides, that channel told people to play gridshot, while viscose calls scenarios like gridshot effectively useless. aimlabs can also link your riot account with your aimlabs data, so they could easily show if aim training improves your valorant rank. they never published anything like that and didn't answer when he asked\n\nhe doesn't say aim trainers are useless btw. he even thinks they're good for learning isolated stuff like anti-mirroring. his point is more that aim training should be its own esport and stop being sold as the fix for your in-game aim\n\n## my experience\n\nin my last post i wrote \"aim training did help me. it got me here.\" and \"here\" was master complete, so a benchmark rank. pretty much his point lmao. also in 2024 i hit master in apex while being jade in voltaic and barely touching kovaak's, so i'm one of his 86% anyway\n\nmy main game right now is overwatch. i play ql lg duels daily and do ow 1v1s, and since i started that i improve way faster than before\n\ni still play a lot of benchmarks though, mostly because of this logic in my head: if i pb my scores, my aim has to be getting better. after this video i don't really buy that anymore. so i want to cut the benchmark time down and put it into lg duels and more time in game\n\nsqbon also says the people grinding benchmarks and the people who want better aim in their game are in the same community but want different things. i want the second one, i just spent a lot of time doing the first\n\n## what i'd do instead\n\n- **play your actual game more.** apex hours vs apex rank was 0.67, that says enough\n- **1v1s in your own game.** most bigger games have 1v1 modes, custom games or a range now, so you can practice almost everything in the game itself. for ow i do 1v1s and they carry over way more than any scenario, because it's the same characters, movement and hitboxes\n- **lg duels in quake live.** [x76](https://x76.gg) is the community for that. you track a real person who's trying to dodge you while you have to move and not die yourself. for me that's the closest thing to real fights outside of my actual game. sqbon himself says nobody has proven lg duels make you better at other games and he won't promise that, which i respect. it's just what works for me\n- **record your games and watch them back.** same thing i said in my last post about aim training sessions, just for your actual games now. you see way faster if you're losing fights because of aim or because of positioning\n- **aim trainer still makes sense for some stuff.** learning one specific technique in isolation, or when you have nobody to play with. and if you just enjoy benchmarks as their own game, that's completely fine, just know that's what you're doing\n\n## everyone is different\n\nthis is data from tens of thousands of players, so it's an average. some people get more out of aim trainers than others, serf says that in the video too. viscose for example says aim trainers helped her overall. so if you actually notice it in game, keep doing it. i just don't trust \"my scores went up so my aim got better\" anymore",
+    "image_urls": [],
+    "score": 0,
+    "num_comments": 29,
+    "permalink": "https://www.reddit.com/r/FPSAimTrainer/comments/1yjaz2n/why_aim_training_doesnt_fix_your_aim/",
+    "comments": [
+      "[+12] But how else am I supposed to cope",
+      "[+12] I mean i think there's a lot more to aiming than just tracking. Even in track heavy games you might find yourself using skills for other aiming areas. I've played a fair bit of apex and my aim has always been better with tracking both in aim training and in game. When I practiced my aim and it got more well rounded my general tracking consistency etc got better. \nThat being said I think some people over estimate how far aiming will take you in a game especially one like apex where controller AA is quite strong at a baseline. Aiming is like 20% of being good at a game and things like timing, positioning and gamesense will be more effective at helping you actually rank up",
+      "[+19] The biggest problem I have with this analysis is that Apex is deeply flawed in terms of a \"in game aim benchmark\" with it's heavy heavy aim assist for rollers and the fact that it is a BR style game. Honestly about the only game with a high aim to rank correlation I can think of would be a afps (maybe the finals...but problems with that too) of which there is.....not much right now. Most FPS games do not reward raw aim like they used to. And quite frankly once you invest time to push high ranks in aim trainers, you are likely investing more time in them then the games you are theoretically \"training\" for, but that is alright. Aim trainers are fun, high scores are fun. A proper comparison that puts the \"usefulness\" of aim trainers would require much more considered variables, such as time in each.",
+      "[+3] Apex legit rewards mechanics more than games like Overwatch. It's definitely on the higher end of the spectrum and nearly every single top player will tell you that if you can mech gap players, you will literally be Masters bare minimum and Pred with enough time. I've played with and against so many Pred players that are genuinely braindead but have the mechs to back themselves. In Apex, damage is the one defining thing that actually win fights within ranked. A team that makes the perfect play will always lose if the other team out-trades them in damage. Your mechanics are the most important thing in Apex then your gamesense. The current state of ranked is an int-fest and always has been. It is not the optimal \"sit in-zone and wait for the next ring pull\" type of game.\n\nI'm also ngl, Apex being a controller dominated game gives a bigger reason as to why M&K players actually need good aim to play the game. It arguably pushes the floor higher cause legit, the average M&K player will never beat the average roller player in a duel. M&K only matches controller at the highest level.",
+      "[+1] I kind of see what you’re getting at but the nature of the game chosen is a BR which is highly variable, think drop locations, loot, ammo availability. The degree of having an even playing field to determine winning or losing purely based on skill or mechanics is extremely low in BRs. \n\nI’m sure mechanics play a big part in winning in every game there is but compared to other shooters apex has to be one of the worst to look for correlation of aim skill and high rank / winning a lot within the game.",
+      "[+10] I think the approach is wrong if you demand a rank up just from a bit of aim practice. You are working only on your aim so measure how your aim improves, not if you rank up. \nI think that basketball is a good analogy. Imagine there is a decent basketball player that has average shooting skills. He can work on his shot in many ways. 3 pointers, cornet shots, midrange, of the dribble, catch and shoot, all that. \nThere are few ways this can go from here: \n- he only grinds 3 point shooting from 3-4 places on the court on slow pace. He gets better but good workout does not transition to the game, but damn he looks good in practice with zero pressure shooting from his favorite spot\n- he works on all kinds of 3pt shots on the match pace and tries to replicate shots from spots the coach setups the plays for. He becomes amazing in game shooter but somehow does not become Ellie basketball player because ... Let's say he can't play defense and he can't memorize tactical schemes like breaking the defence playing the zone. \n\nIn both cases, the basketball player practiced his shooting a lot, but the hours he put in shooting didn't make him become an elite player.",
+      "[+3] Apex while it may sound like the perfect game to test this, it is extremely easy to hit masters if you three stack and put in the hours into the season. For example, I can have terrible mechanics but if I play a lot with the same 3-stack squad, master is pretty much guaranteed. And that only requires 100-200 hours. This is pretty much why rank on apex is no longer taken seriously due to an insane gap of solo queue and three stack. And most of the times, that three stack will include controller players. This applies in all ranks where three-stacking makes climbing extremely easy. A silver player can hit plat easily with a stack. Rank is a bit bloated in this game for a very long time. \n\nI didn't watch the video yet but as someone who put in thousands of hours onto apex, yeah the game requires every type of aim to be at high level to win duels, but 99% of the time, I am not actually duel-ing and forcing 2vs1s by playing with my teammate. If I don't force 2vs1, there is no hope against an average controller player. You can even see this on MNK pros streams. So as weird as it sounds, aim isnt that important as much as game sense to force that 2vs1.",
+      "[+1] any tips for masters apex solo queue mnk? It would be a really cool goal for me but I doubt I can ever get there. Did diamond solo queue couple times and then start playing other games again. Feel like I need to stick with it (Apex) to have a chance but it sounds impossible for me personally.",
+      "[+4] The difference between diamond and master solo queue is actually convincing your team that macros matter more than chasing kills. Like predicting zone early or being able to comm for hitting beacon/console. And also being able to effectively pump in huge amount of damage before your teammates even go for a play. As MNK, close range fights are your weakness (despite almost all fights ending in close range), so you just dump insane amount of damage med/long range while playing as anchor and go in to help clean up kills for your team.",
+      "[+1] Thats exactly what I figured out to be most effective. Being a med range anchor.  Try to do as much as dmg as possible and if 2 go down try to escape and reset (not always possible). I mainly use r301 and volt as they are very easy to use on mnk. Sometimes flatline. With legends like conduit, valk, loba, gibby. \n\nWhat guns and legends do you run?",
+      "[+1] i think it doesnt matter here tbf. i feel like apex is probably one of the games that are less objective in the sense you cant really rely much on your mechanics (battle royale in general). more so on strategy and positioning and your understanding of the game itself. cause like others said theres other factors (movement, controller aim assist) and i also feel like aim training is not something that just get you better instantly but that can help boost already good aimers fundamentally. Also i feel like no aim training is gonna make you better at the game at a fundamental level, i think grinding the game is way more important than any kind of training ever",
+      "[+3] There are a lot of things in Apex that filters out the skill gains you have in the Aim Trainer. Recoil being a big issue even with recoil smoothing. In the Trainer, you effectively don't have to deal with recoil at all. Then there is the choice of hipfire and ADS. For most of the weapons, choosing to ADS slows your movement speed while increasing your accuracy. You would want increased accuracy if you aim train, but if you die while doing it, it could be a detriment. When you hipfire, you decrease at accuracy at the benefit of move speed, but aim doesn't matter nearly as much. Then there is all the other game decision factors that are significantly more important in Apex than pure aim.",
+      "[+4] I don't think that the data is  very relevant considering that apex is mostly reactive tracking focused, and that there's 3 scenarios that are really reactive in voltaic which mean that even if they're good in reactive they could be bad in other cat/sub cat, also it's written that pros are known to have crzy mechanics but they're not aim training or low rank, i don't see any link between having good kovaak's rank and knowing how to play a game, also u say that playing kovaak's just make u better at kovaak's but not apex, which the data say it's correct but it again depend of game knowledge and mechanics, like i'm reading more and more and just by logic u can tell this is wrong, like ofc someone who put more time in the game itself will be better than someone who has less time but more kovaak's, kovaak's is a game in itself that improve aim not mechanics or game knowledge, neither ur capability to read a human, i still agree on most of ur what i'd do instead part if you want to improve in a game, but it feels like ur really saying aim trainer are like \"bad\" or near useless, which is really not true, thankfully the everyone is different part is there, but it just feel like aim",
+      "[+2] Aim training for games is almost exactly like the gym for athletes. if someone plays football, theyre not going to get better at football by spending 90% of their time in the gym. Theyll increase their potential, more strength will be able to facilitate crazier plays, but they still need to put tons of time into improving AT football or its almost meaningless. Infact, too much time in the gym without equivalent or more time practicing football will likely cause them to regress in the actual sport.\n\nIts the exact same in games, there are SO many factors that go into being good at a game and ranking up. Things like awareness, util usage, positioning, or movement can essentially only be practiced in game. You wont learn how to clutch a cs 1v2 in pasu. \n\nTheres a common figure i see expressed here whenever people ask how long they should realistically spend in kovaaks which is to play your main game 3x more than you aim train. For instance: If you can only play for 40 mins a day, you should probably only spend 10 minutes aim training.",
+      "[+12] Tl;dr: aim trainer scores do not equate to similar amounts of progress in your in-game skill level. \n\nShocking.",
+      "[+1] For me, I've always looked at aim training as a supplementary tool. If someone has put 10k hours into CS and I've only put in 3-4k, one way for me to close that gap would be to isolate and work on one of the major aspects of the game, i.e. aim. And this applies not just to CS, but pretty much any FPS game.\n\nGiven that you're not maining the aim trainer itself, it allows you to get significantly more meaningful repetitions in a much shorter amount of time. for ex in CS or tacFPS, you're spending a considerable amount of time rotating, holding angles, using utility or waiting for something to happen, whereas in an aim trainer, you're constantly engaging and developing a specific mechanical skill.\n\nThis approach has actually helped me climb out of the rank/ELO I used to be stuck in, despite having considerably fewer hours than a lot of the people I get matched with.",
+      "[+4] I see a lot of criticism in the comments, however, I enjoyed your video. I really dont like how a lot of aim training community advice is essentially anecdotal and opinion based. \n\nOf course this data can be interpreted in so many ways but I like the idea of bringing in data to support your argument. I wish we had more data analysis to investigate the efficacy of aim training or even studies designed to answer that question. \n\nA strength of your data is that the sample size is huge so individual variance is less impactful. I really wish you did a similar analysis for other games as well. Imagine if EVERY single game has a similar trend? How would the aim training community respond if every game tested had zero correlation with aim trainer hours and VT benchmarks?",
+      "[+1] Disagree personally. Spent 6 months playing just my main game, r6. Ranked daily plus many deathmatch games. In the past 2 months ive spent aim training I've improved so much more in aim than I had in those 6 months",
+      "[+2] I hardly doubt you were working on solely and actually improving your aim while playing ranked and in death match. Especially since r6 has very little to do with aim when it comes to your skill or rank in the game. Either way the video the post discussed talks about whether Voltaic ranks determine or correlate to in game improvement/rank ups. Which is what most players turn to aim trainers for",
+      "[+1] Playing deathmatches is literally just trying to improve my aim. Theres nothing else to it other than taking fights over and over, no objective or consequences. Also saying aim training is useless because it doesnt directly equal higher rank is silly. Ofc it doesnt. Aim isnt all fps games are theres also game sense and strategy. I aim train simply to improve my aim in game, which works. All the other stuff has to be learnt by playing the game. Its why you'll see high rank players that have bad aim. Its like complaining that lifting weights in the gym daily doesnt make you win all your basketball games.",
+      "[+2] Yeah brother you dont bother reading. I never said aim training was useless. Nobody had madr that point. Also taking fights over and over again in deathmatches doesn't improve your aim. There's no intent or though process behind it so of course you didn't improve. Aim training worked better for you because it applied some structure you couldn't apply yourself, however you are missing the point of the post and videos. You wanted better aim you got it and aim trainers helped, most people want better aim to rank up which is what aim trainers are overstated to bring",
+      "[+1] I misunderstood your point then, but the op is clearly saying aim training doesn't fix your aim and uses ranking up as proof of that claim as if better aim automatically equals higher rank.",
+      "[+0] You are basically comparing peoples 100 yard dash time to their soccer skill and somehow making the claim that track and field isn’t helping your running.",
+      "[+1] Anecdotally, aim training has aided my in game improvement in Valorant by a lot. I went from a player who was a more supportive element of the team to one who is the main driver of success. I don't grind Voltaic Benchmarks though, for me they're just like a fun ranking system. I spent a considerable amount of time finding scenarios I believe are most applicable to TacFPS. I also do the Viscose and Voltaic Valorant benchmarks. I'm not even placed on Viscose and I'm Immortal on the Valorant benchmarks. I train what I find helpful. I was in a slump, 3 seasons with mediocre stats while hardstuck Diamond and now I'm regularly Ascendant with 1.2+ KD.",
+      "[+3] Its uncomfortable for these people to admit that they know you are right and are practicing to get better at aim trainers rarher then the game they originally started aim training for in the first place.  No one wants to admit they sunk 100s or 1000s of hours into the wrong thing.",
+      "[+1] Aim training (correctly) makes your aim better. \n\nHowever, at some point in competitive games, aim will only take you so far before game sense starts to become more important. \n\nIt’s as simple as that.",
+      "[+1] >here's how your rank in a controller game shows that aim training isn't very useful\n\nlmao",
+      "[+1] skill issue. it works very well but if you can’t convert in game, you are not applying the skills correctly",
+      "[+0] Apex genuinely might be the worst game he could've picked to try and gauge aim skill by rank alone. If this tracked damage, accuracy, or knocks/kills per game over time *after* starting aim training, then it would be an actually relevant analysis of what improvement aim training can actually offer in the current Apex ranked system.   \n  \nTaking the claims:\n\n>you aim train and your aim in game gets better\n\n>your benchmark rank shows how good your aim is in game\n\n, and equating that to \"Voltaic rank should have a positive correlation with ingame rank\" is such a gross misappropriation of what aim training is used for and the fact that it is the load bearing premise of the video makes the whole thing ridiculous."
+    ],
+    "comment_tree": [
+      {
+        "id": "19u0w71dh3i80",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 12,
+        "body_en": "But how else am I supposed to cope",
+        "depth": 0,
+        "body_ja": "じゃあ僕はどうやって現実逃避（コープ）すればいいんだよ"
+      },
+      {
+        "id": "19u0wgvpa2xhg",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 12,
+        "body_en": "I mean i think there's a lot more to aiming than just tracking. Even in track heavy games you might find yourself using skills for other aiming areas. I've played a fair bit of apex and my aim has always been better with tracking both in aim training and in game. When I practiced my aim and it got more well rounded my general tracking consistency etc got better. \nThat being said I think some people over estimate how far aiming will take you in a game especially one like apex where controller AA is quite strong at a baseline. Aiming is like 20% of being good at a game and things like timing, positioning and gamesense will be more effective at helping you actually rank up",
+        "depth": 0,
+        "body_ja": "エイムには単なるトラッキング以上の要素がたくさんあると思うんだよね。トラッキング重視のゲームであっても、他のエイム領域のスキルを使う場面はあるし。僕もApexをかなりやり込んできたけど、エイム練習でもゲーム内でもトラッキングが得意だった。エイム全般を練習してバランスが整ったら、全体的なトラッキングの安定感も上がったよ。\nとは言言っても、エイムがゲームでどこまで連れて行ってくれるかを過大評価しすぎている人がいるのも事実だと思う。特にApexみたいに、元からコントローラーのエイムアシストが強烈なゲームではね。エイムなんてゲームの上手さの20%程度で、タイミングやポジショニング、立ち回り（ゲームセンス）の方が実際にランクを上げるには遥かに効果的だよ。"
+      },
+      {
+        "id": "19u0wnh69tiio",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 19,
+        "body_en": "The biggest problem I have with this analysis is that Apex is deeply flawed in terms of a \"in game aim benchmark\" with it's heavy heavy aim assist for rollers and the fact that it is a BR style game. Honestly about the only game with a high aim to rank correlation I can think of would be a afps (maybe the finals...but problems with that too) of which there is.....not much right now. Most FPS games do not reward raw aim like they used to. And quite frankly once you invest time to push high ranks in aim trainers, you are likely investing more time in them then the games you are theoretically \"training\" for, but that is alright. Aim trainers are fun, high scores are fun. A proper comparison that puts the \"usefulness\" of aim trainers would require much more considered variables, such as time in each.",
+        "depth": 0,
+        "body_ja": "この分析に対する最大の問題点は、「ゲーム内エイムのベンチマーク」としてApexを選ぶこと自体に大きな欠陥があるって点だな。パッドの超強力なエイムアシストがあるし、そもそもバトロワ形式のゲームだからね。正直、エイムとランクの相関が高いゲームなんてAFPS（あるいはギリギリThe Finals…これも問題はあるけど）くらいしか思いつかないし、今やそのジャンル自体がほぼ絶滅している。大半のFPSは昔ほど純粋なエイム力を報いてくれないんだ。そしてぶっちゃけ、エイムトレーナーで高ランクを目指して時間を投資し始めた時点で、本来「練習」しているはずのゲーム本体よりもトレーナーに時間を注ぎ込むことになりがちだけど、それはそれでいいんだよ。エイムトレーナーは楽しいしハイスコアを出すのも楽しいからね。エイムトレーナーの「有用性」を正しく比較するには、それぞれのプレイ時間などもっと考慮された変数を組み込む必要があるよ。"
+      },
+      {
+        "id": "19u0zb8btks1x",
+        "parent_id": "19u0wnh69tiio",
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "Apex legit rewards mechanics more than games like Overwatch. It's definitely on the higher end of the spectrum and nearly every single top player will tell you that if you can mech gap players, you will literally be Masters bare minimum and Pred with enough time. I've played with and against so many Pred players that are genuinely braindead but have the mechs to back themselves. In Apex, damage is the one defining thing that actually win fights within ranked. A team that makes the perfect play will always lose if the other team out-trades them in damage. Your mechanics are the most important thing in Apex then your gamesense. The current state of ranked is an int-fest and always has been. It is not the optimal \"sit in-zone and wait for the next ring pull\" type of game.\n\nI'm also ngl, Apex being a controller dominated game gives a bigger reason as to why M&K players actually need good aim to play the game. It arguably pushes the floor higher cause legit, the average M&K player will never beat the average roller player in a duel. M&K only matches controller at the highest level.\n\nI'm basically saying that there is correlation between someone's aim and their rank because you legit wouldn't even survive as a M&K player in pred lobbies if you didn't have good raw aim. The only other excuse you could even make is making ur way into these ranks via boosting. That on its own honestly makes me question the analysis and data thinking about it now. Idk\n\nAlso Masters isn't really that hard to hit either, it's more reasonable to only look at Pred players. Though idk if the size of the pool would even make it an accurate dataset",
+        "depth": 1,
+        "body_ja": "過小評価されがちだけど、ApexはOverwatchとかのゲームよりもマジでメカニクスが報われるゲームだよ。間違いなくメカニクス重視のトップクラスに位置しているし、トッププレイヤーのほぼ全員が「メカニクスで相手を圧倒できれば、最低でもMaster、時間をかければPredatorまでいける」って言うはず。実際、立ち回りは完全に頭悪いけどメカニクスだけでゴリ押してPredatorにいるプレイヤーと何度も一緒にプレイしたり戦ったりしてきた。Apexのランク戦において、戦闘に勝つための唯一絶対の要素はダメージ量なんだ。完璧な立ち回りをしたチームでも、ダメージトレードで負けたら絶対に勝てない。Apexではメカニクスが最も重要で、その次がゲームセンス。今のランク環境なんて突撃（int）の押し売りだし昔からそう。ゾーンにこもって次の安地寄りを待つような最適な立ち回りのゲームじゃないんだよ。\n\nあと嘘偽りなく言うと、Apexがパッド支配型のゲームであることこそが、キーマウプレイヤーが生き残るために卓越したエイムを必要とする最大の理由なんだよね。平均的なキーマウプレイヤーが平均的なパッドプレイヤーに撃ち合いで勝つことは絶対に不可能なんだから、下限の基準が引き上げられる。キーマウがパッドに対抗できるのは最高峰のレベルだけだ。\n\n要するに、キーマウでPredatorロビーで生き残るには純粋なエイム力が必須なんだから、エイムとランクには相関があるはずなんだよ。他に考えられる理由としては、ブースティングでそのランクに上がったくらい。そう考えると、この分析とデータ自体に疑問を感じてしまうな。うーん。\n\nあとMasterに行くのもそこまで難しくないから、Predatorプレイヤーだけに絞って調べる方が合理的だと思う。まあプールが小さすぎて正確なデータセットになるかは分からないけど。"
+      },
+      {
+        "id": "19u18hx8oxfcw",
+        "parent_id": "19u0zb8btks1x",
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I kind of see what you’re getting at but the nature of the game chosen is a BR which is highly variable, think drop locations, loot, ammo availability. The degree of having an even playing field to determine winning or losing purely based on skill or mechanics is extremely low in BRs. \n\nI’m sure mechanics play a big part in winning in every game there is but compared to other shooters apex has to be one of the worst to look for correlation of aim skill and high rank / winning a lot within the game.",
+        "depth": 2,
+        "body_ja": "言いたいことは分かるけど、選ばれたゲームの本質がバトロワである以上、降下地点や物資、弾薬の状況など変数が多すぎるんだよね。スキルの高さやメカニクスだけで勝敗が決まるような「公平な環境」の度合いは、バトロワでは極めて低い。どのようなゲームでもメカニクスが勝利に大きく寄与するのは間違いないけど、他のシューターと比べてもApexは「エイム力と高ランク/勝利の相関」を調べる対象としては最も適していない部類に入るよ。"
+      },
+      {
+        "id": "19u0wtq00kav7",
+        "parent_id": null,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 10,
+        "body_en": "I think the approach is wrong if you demand a rank up just from a bit of aim practice. You are working only on your aim so measure how your aim improves, not if you rank up. \nI think that basketball is a good analogy. Imagine there is a decent basketball player that has average shooting skills. He can work on his shot in many ways. 3 pointers, cornet shots, midrange, of the dribble, catch and shoot, all that. \nThere are few ways this can go from here: \n- he only grinds 3 point shooting from 3-4 places on the court on slow pace. He gets better but good workout does not transition to the game, but damn he looks good in practice with zero pressure shooting from his favorite spot\n- he works on all kinds of 3pt shots on the match pace and tries to replicate shots from spots the coach setups the plays for. He becomes amazing in game shooter but somehow does not become Ellie basketball player because ... Let's say he can't play defense and he can't memorize tactical schemes like breaking the defence playing the zone. \n\nIn both cases, the basketball player practiced his shooting a lot, but the hours he put in shooting didn't make him become an elite player. \n\nI think the same applies to aim training. Just train but look at aim specific stats in your game and work on other areas of your game just the same. Good aim won't be enough to go pro in any given game, almost no matter how good you get.",
+        "depth": 0,
+        "body_ja": "ちょっとエイム練習しただけでランクが上がることを期待するアプローチ自体が間違っていると思う。鍛えているのはエイムだけなんだから、測定すべきはランクの上がり幅ではなくエイムがどう上達したかであるべき。バスケットボールが良い例えになると思う。平均的なシュート力を持ったそこそこのバスケ選手がいるとする。彼は様々な方法でシュート練習ができる（3ポイント、コーナー、ミドルレンジ、ドリブルからのシュート、キャッチ＆シュートなど）。\nここからの展開としていくつかのパターンが考えられる：\n- 彼はコート上の3〜4箇所からゆっくりしたペースで3ポイントシュートだけを周回練習する。上達はするが、プレッシャーのない得意な場所から打つ練習は実戦に活きない。\n- 彼は試合と同じ速度で全種類の3ポイントを練習し、コーチの指示するセットプレイの場所からのシュートを再現する。試合での素晴らしいシューターになるが、守備ができなかったりゾーンディフェンスを崩す戦術を覚えられないため、エリート選手にはなれない。\n\nどちらのケースでも、選手はシュートを大量に練習したけれど、シュートに費やした時間が彼をエリート選手に変えたわけではない。\nエイム練習も全く同じだと思う。単に練習するだけでなく、ゲーム内のエイム特有のスタッツを確認しつつ、ゲームの他の領域も同様に鍛えるべき。どんなにエイムが上手くなろうと、それだけでプロになれるゲームなんてほぼ存在しないんだから。"
+      },
+      {
+        "id": "19u0x2fk2glqd",
+        "parent_id": null,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "Apex while it may sound like the perfect game to test this, it is extremely easy to hit masters if you three stack and put in the hours into the season. For example, I can have terrible mechanics but if I play a lot with the same 3-stack squad, master is pretty much guaranteed. And that only requires 100-200 hours. This is pretty much why rank on apex is no longer taken seriously due to an insane gap of solo queue and three stack. And most of the times, that three stack will include controller players. This applies in all ranks where three-stacking makes climbing extremely easy. A silver player can hit plat easily with a stack. Rank is a bit bloated in this game for a very long time. \n\nI didn't watch the video yet but as someone who put in thousands of hours onto apex, yeah the game requires every type of aim to be at high level to win duels, but 99% of the time, I am not actually duel-ing and forcing 2vs1s by playing with my teammate. If I don't force 2vs1, there is no hope against an average controller player. You can even see this on MNK pros streams. So as weird as it sounds, aim isnt that important as much as game sense to force that 2vs1. \n\nMe personally, aim training fixed a lot of my awkward posture and grips that I would have never noticed unless i isolated aim on kovaaks. Smoothing is also one crucial skill that I learned. \"Trust the strafe and flick back when they change direction\" went a long way for me. \n\nNowadays I aim train because I don't have the spare time to play out full ranked games but have time to play one minute scenarios and then have to go do something else really quickly. I enjoy it a lot after all these years of burning myself out on the ranked ladder lmao.\n\nFor reference, GM soldier one trick on ow, master on apex solo queue, and celestial punisher and phoenix on marvel solo queue. And only diamond complete on s5 voltaic.",
+        "depth": 0,
+        "body_ja": "Apexは検証に最適なゲームに思えるかもしれないけど、3フルパーティー（フルパ）を組んでシーズン中に時間を投資すれば、Masterに行くのはめちゃくちゃ簡単なんだよね。例えば僕のメカニクスが全くだめでも、固定の3人フルパでプレイしまくればMasterはほぼ確実に行ける。それも100〜200時間程度でね。これが、ソロキューとフルパの絶望的な格差のせいでApexのランクが長年あてにならないと言われている理由だよ。フルパを組めばSilverのプレイヤーでも余裕でPlatに行ける。このゲームのランクはずっとインフレを起こしているんだ。\n\n動画はまだ見ていないけど、Apexに数千時間を捧げてきた人間として言うと、確かにデュエルに勝つにはあらゆる種類のエイムが高水準で求められるけど、99%の場面で僕はタイマンなんてしておらず、味方と協力して2v1の状況を強制的に作っている。2v1を作らなければ、平均的なパッドプレイヤー相手に勝ち目はないからね。キーマウプロの配信を見ていてもこれは分かる。だから奇妙に聞こえるかもしれないけど、2v1を作るためのゲームセンスに比べたらエイムの重要性なんてそこまで高くないんだ。\n\n個人的には、エイム練習のおかげでKovaaK'sで孤立させて練習しなければ気づかなかったであろう変な姿勢やグリップの癖が改善されたよ。Smoothnessも学べた重要なスキル。「敵のストレイフを信頼し、切り返した時に切り返し返す」という感覚はすごく役に立った。\n\n最近はランク戦をフルで回すまとまった時間が取れないけど、1分間のシナリオをプレイしてサッと別の用事に取り掛かる時間はあるからエイム練習をやっている。長年ランクのラダーで燃え尽きた後だから、純粋にめちゃくちゃ楽しめているよ。\n\n参考までに、僕はOWのソルジャー1トラックでGM、ApexソロでMaster、Marvel RivalsソロでCelestial PunisherとPhoenix。でもVoltaic S5ベンチマークではDiamond Complete止まりだよ。"
+      },
+      {
+        "id": "19u0y3ucrl4ar",
+        "parent_id": "19u0x2fk2glqd",
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "any tips for masters apex solo queue mnk? It would be a really cool goal for me but I doubt I can ever get there. Did diamond solo queue couple times and then start playing other games again. Feel like I need to stick with it (Apex) to have a chance but it sounds impossible for me personally.",
+        "depth": 1,
+        "body_ja": "ApexのキーマウソロフルでMasterに行くためのコツってある？僕にとってすごく魅力的な目標だけど、達成できる気がしないんだよね。Diamondソロは何度か行ったけど、そこから他のゲームに移っちゃって。やっぱりApexに専念し続けないと無理そうだけど、個人的には不可能に思えてさ。"
+      },
+      {
+        "id": "19u12pdh0n01w",
+        "parent_id": "19u0y3ucrl4ar",
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "body_en": "The difference between diamond and master solo queue is actually convincing your team that macros matter more than chasing kills. Like predicting zone early or being able to comm for hitting beacon/console. And also being able to effectively pump in huge amount of damage before your teammates even go for a play. As MNK, close range fights are your weakness (despite almost all fights ending in close range), so you just dump insane amount of damage med/long range while playing as anchor and go in to help clean up kills for your team.",
+        "depth": 2,
+        "body_ja": "ソロキューでのDiamondとMasterの差は、キルを追うことよりも大まかな立ち回り（マクロ）の方が重要だとチームメイトを納得させられるかどうかにあるよ。早い段階で安地を予想したり、調査機/コンソールを触る指示を出すこと。それと、味方が突っ込む前に遠距離から狂ったようなダメージ量を叩き込むことだね。キーマウにとって近距離の撃ち合いは弱点だから（ほぼ全ての戦闘が最終的に近距離で決着するにもかかわらず）、アンカーとして中〜遠距離から頭おかしいくらいのダメージを垂れ流し、味方のキルの回収を手伝う動きに徹するのが吉。"
+      },
+      {
+        "id": "19u12w46c7zls",
+        "parent_id": "19u12pdh0n01w",
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Thats exactly what I figured out to be most effective. Being a med range anchor.  Try to do as much as dmg as possible and if 2 go down try to escape and reset (not always possible). I mainly use r301 and volt as they are very easy to use on mnk. Sometimes flatline. With legends like conduit, valk, loba, gibby. \n\nWhat guns and legends do you run?",
+        "depth": 3,
+        "body_ja": "まさにそれが一番効果的だと気づいた立ち回りだったよ。中距離のアンカー役。可能な限りダメージを与えて、味方2人がダウンしたら逃げてリセットを狙う（常にできるわけじゃないけど）。キーマウで扱いやすいR-301やVoltをメインで使ってる。たまにFlatline。レジェンドはConduit、Valkyrie、Loba、Gibraltarあたり。\n君はどんな武器とレジェンドを使ってる？"
+      },
+      {
+        "id": "19u0x9cdclpfm",
+        "parent_id": null,
+        "author": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "i think it doesnt matter here tbf. i feel like apex is probably one of the games that are less objective in the sense you cant really rely much on your mechanics (battle royale in general). more so on strategy and positioning and your understanding of the game itself. cause like others said theres other factors (movement, controller aim assist) and i also feel like aim training is not something that just get you better instantly but that can help boost already good aimers fundamentally. Also i feel like no aim training is gonna make you better at the game at a fundamental level, i think grinding the game is way more important than any kind of training ever",
+        "depth": 0,
+        "body_ja": "正直ここではあまり関係ないと思うな。Apexはメカニクスだけに頼れない（バトロワ全般に言えるけど）客観性に欠けるゲームの一つだと感じている。戦略やポジショニング、ゲーム自体の理解度の方が遥かに重要。他の人も言っているようにキャラコンやパッドのエイムアシストみたいな要素もあるし、エイム練習は即座に上手くなる魔法ではなく、既に上手い人の基礎エイムを底上げするためのものだと思う。あと、どんなエイム練習もゲームの根本的な上手さを向上させてはくれないから、どんなトレーニングよりもゲーム本編をやり込むことの方が遥かに重要だよ。"
+      },
+      {
+        "id": "19u0xguxj64n7",
+        "parent_id": null,
+        "author": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "There are a lot of things in Apex that filters out the skill gains you have in the Aim Trainer. Recoil being a big issue even with recoil smoothing. In the Trainer, you effectively don't have to deal with recoil at all. Then there is the choice of hipfire and ADS. For most of the weapons, choosing to ADS slows your movement speed while increasing your accuracy. You would want increased accuracy if you aim train, but if you die while doing it, it could be a detriment. When you hipfire, you decrease at accuracy at the benefit of move speed, but aim doesn't matter nearly as much. Then there is all the other game decision factors that are significantly more important in Apex than pure aim.",
+        "depth": 0,
+        "body_ja": "Apexには、エイムトレーナーで得たスキル成果を削ぎ落としてしまう要素がたくさんある。リコイル・スモーシングがあってもリコイル制御は大きな問題だしね。エイムトレーナーでは実質的にリコイルを対処する必要が一切ない。それに腰撃ちとADSの選択もある。多くの武器でADSを選ぶと移動速度が落ちる代わりに精度が上がる。エイム練習の成果を出したいなら精度を上げたいところだけど、それで移動が遅くなって死んだら本末転倒。腰撃ちなら精度は落ちる代わりに移動速度が得られるけど、エイムの精密さはそこまで重要じゃなくなる。それにApexでは純粋なエイムよりも遥かに重要なゲーム上の判断要素がたくさんあるからね。"
+      },
+      {
+        "id": "19u0xndw6bxfl",
+        "parent_id": null,
+        "author": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "body_en": "I don't think that the data is  very relevant considering that apex is mostly reactive tracking focused, and that there's 3 scenarios that are really reactive in voltaic which mean that even if they're good in reactive they could be bad in other cat/sub cat, also it's written that pros are known to have crzy mechanics but they're not aim training or low rank, i don't see any link between having good kovaak's rank and knowing how to play a game, also u say that playing kovaak's just make u better at kovaak's but not apex, which the data say it's correct but it again depend of game knowledge and mechanics, like i'm reading more and more and just by logic u can tell this is wrong, like ofc someone who put more time in the game itself will be better than someone who has less time but more kovaak's, kovaak's is a game in itself that improve aim not mechanics or game knowledge, neither ur capability to read a human, i still agree on most of ur what i'd do instead part if you want to improve in a game, but it feels like ur really saying aim trainer are like \"bad\" or near useless, which is really not true, thankfully the everyone is different part is there, but it just feel like aim trainer won't make ur aim better at all which is not true, i don't think ur trying to say that but the beginning of the vid which i didn't watch entirely and the reddit text are not well formulated, and if u indeed tried to say that i disagree, since i aimtrain my aim look much more robotic and i get acused of cheating so much more than a few months prior",
+        "depth": 0,
+        "body_ja": "Apexが主にReactive Tracking（反発的トラッキング）に特化したゲームであるのに対し、Voltaicで本当にReactiveと言えるシナリオは3つくらいしかないことを考えると、このデータがそこまで妥当だとは思えないな。つまりReactiveが得意でも他のカテゴリ/サブカテゴリが苦手な可能性はある。あと、プロは凄まじいメカニクスを持っているのにエイム練習をしていないかランクが低いって書いてあるけど、KovaaK'sのランクが高いこととゲームのプレイ方を知っていることの間に直接的な関係はないでしょ。それにKovaaK'sをプレイすることはKovaaK'sを上手くするだけでApexは上手くならないと言っているけど、それもゲームの知識やメカニクス次第。論理的に考えれば考えるほど、この主張はおかしいと感じる。もちろん、エイムトレーナーばかりやってゲーム本編の時間が少ない人より、ゲーム本体に時間を費やしている人の方が上手くなるのは当然。KovaaK'sはメカニクスやゲーム知識、対戦相手の人間を読む力を鍛えるわけではなく、エイム単体を向上させるゲームなのだから。「代わりにやること」の大部分には同意するけど、まるでエイムトレーナーが「悪」でほぼ無意味かのように言っている気がして、それは絶対に違うと思う。最後の方で「人それぞれ」と補足してくれてはいるけど、エイムトレーナーがエイムを全く良くしないかのように受け取れちゃう文章になってる。あなたがそう言いたいわけじゃないと信じたいけど、動画の序盤やRedditの文章は言葉足らずだし、もし本当にそう主張したいなら僕は反対だな。エイム練習を始めてから、僕のエイムは遥かにロボットみたいに精確になったし、数ヶ月前よりチート扱いされることがずっと増えたからね。"
+      },
+      {
+        "id": "19u0zgridcjr9",
+        "parent_id": null,
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Aim training for games is almost exactly like the gym for athletes. if someone plays football, theyre not going to get better at football by spending 90% of their time in the gym. Theyll increase their potential, more strength will be able to facilitate crazier plays, but they still need to put tons of time into improving AT football or its almost meaningless. Infact, too much time in the gym without equivalent or more time practicing football will likely cause them to regress in the actual sport.\n\nIts the exact same in games, there are SO many factors that go into being good at a game and ranking up. Things like awareness, util usage, positioning, or movement can essentially only be practiced in game. You wont learn how to clutch a cs 1v2 in pasu. \n\nTheres a common figure i see expressed here whenever people ask how long they should realistically spend in kovaaks which is to play your main game 3x more than you aim train. For instance: If you can only play for 40 mins a day, you should probably only spend 10 minutes aim training. \n\nPersonally, it stopped being about other games at some point. I find aim training enjoyable by it self, and i don’t really expect much when i play other games. Im sure that if i applied half the effort and mental focus towards any of them as i do in kovaaks id climb, but i just dont really want to. If you asked any of my friends i queue with, theyd probably tell you i hard feed half the time because i’m mostly concerned with clicking heads and make very … *questionable* plays.\n\nI’m cool with it and i’m having fun, just dont expect me to clutch any rounds out. I’m usually spectating by that point anyway 😭",
+        "depth": 0,
+        "body_ja": "ゲームのためのエイム練習って、アスリートにとってのジム（筋トレ）と全く同じなんだよね。サッカー選手が時間の90%をジムで過ごしてもサッカーは上手くならない。潜在能力は上がるし、筋力がつけばより激しいプレーが可能になるけど、サッカー自体の練習に膨大な時間をかけなければほぼ無意味。実際、サッカーの練習と同等以上の時間をかけずにジムばかり行っていたら、実際の競技力は低下してしまう。\n\nゲームでも全く同じ。ゲームで成果を出しランクを上げるには、あまりにも多くの要素が絡んでくる。クリアリング、アビリティの使い方、ポジショニング、キャラクターコンなどは、実務のゲーム内でしか練習できない。Pasu（※静的・Dynamic Clickingシナリオ）をいくらやっても、CSで1v2のクラッチを決める方法は学べないんだ。\n\nKovaaK'sにどれくらい時間を割くべきかという質問に対して、ここでよく見かける共通の数値は「メインゲームをエイム練習の3倍プレイする」というもの。例えば1日40分しかプレイできないなら、エイム練習は10分程度に留めるべきだね。\n\n個人的には、ある時点で他のゲームのためという目的ではなくなった。エイム練習それ自体が楽しくなったし、他のゲームをするときも多くを期待していない。KovaaK'sに注いでいる情熱と集中力の半分でも他のゲームに向けたらランクは上がるんだろうけど、単純にそこまでしたくないんだ。一緒にパーティーを組む友達に言わせれば、僕は頭を撃ち抜くことばかり考えていて、かなり…「怪しい」立ち回りをするから半分くらいトロールしてるように見えるらしい（笑）。\n\n僕はそれで納得しているし楽しんでいるよ。ただクラッチを期待しないでくれってだけ。その頃には大抵観戦画面に回っているからね😭"
+      },
+      {
+        "id": "19u12fwlxy8eb",
+        "parent_id": null,
+        "author": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 12,
+        "body_en": "Tl;dr: aim trainer scores do not equate to similar amounts of progress in your in-game skill level. \n\nShocking.",
+        "depth": 0,
+        "body_ja": "要約：エイムトレーナーのスコアは、ゲーム内スキルの上達量とは一致しない。\n\n衝撃の事実だな（皮肉）。"
+      },
+      {
+        "id": "19u133aqsc7b4",
+        "parent_id": null,
+        "author": "海外ユーザー14",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "For me, I've always looked at aim training as a supplementary tool. If someone has put 10k hours into CS and I've only put in 3-4k, one way for me to close that gap would be to isolate and work on one of the major aspects of the game, i.e. aim. And this applies not just to CS, but pretty much any FPS game.\n\nGiven that you're not maining the aim trainer itself, it allows you to get significantly more meaningful repetitions in a much shorter amount of time. for ex in CS or tacFPS, you're spending a considerable amount of time rotating, holding angles, using utility or waiting for something to happen, whereas in an aim trainer, you're constantly engaging and developing a specific mechanical skill.\n\nThis approach has actually helped me climb out of the rank/ELO I used to be stuck in, despite having considerably fewer hours than a lot of the people I get matched with.\n\nI've personally noticed is that I don't consciously think about my aim anymore. I can dedicate more of my attention to positioning, decision-making, reading the enemy and understanding what's happening around me, while relying on my instincts and reflexes for the mechanical aspect of the game. There are situations where my crosshair isn't even remotely on the enemy, and despite only seeing them for a fraction of a second, my hand instinctively flicks towards them before I even consciously process what happened.\n\nAnd I don't just mean to train aim in isolation either. I also work on other specifics as well (talking about cs) like counter-strafing, pre-aiming, crosshair placement, recoil control, movement and understanding map timings. Aim training is just one part of the entire process, and the better you become at each of these individual skills, the less conscious effort you have to put into executing them together.\n\nI think there's a difference between putting hours into a game and putting hours into improving at the game. Someone could play 2k hours while constantly repeating the same mistakes and reinforcing bad habits, whereas someone else could spend considerably fewer hours identifying their weaknesses and actively working on them.\n\nIf two people are putting in similar amounts of time, but one is just playing and the other is actively trying to improve through deliberate practice, I'd argue that the latter will eventually outperform the former in most cases. Obviously, genetics, natural aptitude and individual learning rates also play a role.\n\nThe point isn't that aim training replaces playing the actual game, or that being Master in an benchmark automatically makes you a better player. It's about making more efficient use of the time you have, developing individual skills to the point where they become second nature, rather than solely relying on accumulating hours and hoping to improve naturally.",
+        "depth": 0,
+        "body_ja": "僕にとってエイム練習は常に「補佐的なツール」だった。誰かがCSに10,000時間を費やしていて、僕が3,000〜4,000時間しかやっていない場合、その格差を埋める一つの方法は、ゲームの主要な要素の一つである「エイム」を隔離して鍛えること。これはCSに限らず、ほぼすべてのFPSゲームに当てはまる。\n\nエイムトレーナー自体をメインにしない前提なら、短い時間で遥かに濃密な反復練習ができる。例えばCSやタクトシューターでは、ローテーション、アングル保持、アビリティ使用、展開待ちにかなりの時間を費やすけど、エイムトレーナーなら常に敵と対峙し続け、特定のメカニカルスキルを集中開発できるからね。\n\nこのアプローチのおかげで、マッチングする周囲のプレイヤーよりプレイ時間が遥かに少なくても、以前ハマっていたスタック状態のランク/MMRから脱出することができた。\n\n個人として実感しているのは、エイムについて意識して考えなくなったこと。エイムというメカニクスを本能と反射神経に任せられるようになった分、ポジショニングや意思決定、敵の行動予測、状況把握に意識を割けるようになった。クロスヘアが敵から全く外れた位置にあって、ほんの一瞬しか見えなかった場面でも、頭で認識する前に手が反射的にフリックして対応できるようになるんだ。\n\nもちろんエイムだけを隔離して練習すればいいという話ではない。カウンター・ストレイフ（逆ストレイフ）、プリエイム、クロスヘア置く位置、リコイル制御、キャラコン、マップのタイミング把握など、他の要素も徹底的に鍛えている。エイム練習はその全体プロセスの一部に過ぎず、個々のスキルが高まるほど、それらを組み合わせる際の意識的な負荷が減っていく。\n\n単に「プレイ時間を積むこと」と「上達のために時間を注ぐこと」には違いがあると思う。同じ間違いを繰り返して悪い癖を強めながら2,000時間プレイする人もいれば、自分の弱点を特定して意図的な練習（Deliberate Practice）で効率よく改善する人もいる。\n\n似たような時間を費やす2人がいたとして、片方がただ遊んでいるだけで、もう片方が意図的な練習でアクティブに上達を目指しているなら、大抵のケースで後者が前者を上回るはず。もちろん遺伝や適性、学習速度の違いもあるけどね。\n\n重要なのは「エイム練習がゲーム本編に取って代わる」とか「ベンチマークでMasterになれば自動的に強くなる」ということではない。限られた時間をより効率的に使い、個々のスキルが無意識に発動するレベルまで磨き上げることで、ただプレイ時間を積み重ねて自然な上達を祈る状態から脱却することなんだ。"
+      },
+      {
+        "id": "19u13edr5oooy",
+        "parent_id": null,
+        "author": "海外ユーザー15",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "body_en": "I see a lot of criticism in the comments, however, I enjoyed your video. I really dont like how a lot of aim training community advice is essentially anecdotal and opinion based. \n\nOf course this data can be interpreted in so many ways but I like the idea of bringing in data to support your argument. I wish we had more data analysis to investigate the efficacy of aim training or even studies designed to answer that question. \n\nA strength of your data is that the sample size is huge so individual variance is less impactful. I really wish you did a similar analysis for other games as well. Imagine if EVERY single game has a similar trend? How would the aim training community respond if every game tested had zero correlation with aim trainer hours and VT benchmarks?",
+        "depth": 0,
+        "body_ja": "コメント欄には批判も多いけど、僕は君の動画を楽しめたよ。エイム練習コミュニティのアドバイスの多くが、基本的に主観や個人的な経験談に基づいているのがずっと嫌だったんだよね。\n\nもちろんこのデータの解釈方法はいくらでもあるけれど、主張を裏付けるために実際のデータを取り入れたアプローチは素晴らしいと思う。エイム練習の有効性を調査するデータ分析や研究がもっと増えればいいのにね。\n\nこのデータの強みはサンプルサイズが膨大なことで、個人差の影響が薄まっている点にある。他のゲームでも同じような分析をしてほしいな。もしあらゆるゲームで「エイムトレーナーの時間やVoltaicベンチマークとの相関がゼロ」という同じ傾向が出たら、エイム練習コミュニティはどう反応するんだろうね？"
+      },
+      {
+        "id": "19u13eijloc1s",
+        "parent_id": null,
+        "author": "海外ユーザー16",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Disagree personally. Spent 6 months playing just my main game, r6. Ranked daily plus many deathmatch games. In the past 2 months ive spent aim training I've improved so much more in aim than I had in those 6 months",
+        "depth": 0,
+        "body_ja": "個人的には同意できないな。メインゲームのRainbow Six Siegeだけを6ヶ月間プレイして、毎日ランク戦と大容量のデスマッチをやっていた。でもこの2ヶ月間エイム練習に時間を割いたら、過去6ヶ月間よりも遥かにエイムが上達したよ。"
+      },
+      {
+        "id": "19u16wu32efia",
+        "parent_id": "19u13eijloc1s",
+        "author": "海外ユーザー17",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "I hardly doubt you were working on solely and actually improving your aim while playing ranked and in death match. Especially since r6 has very little to do with aim when it comes to your skill or rank in the game. Either way the video the post discussed talks about whether Voltaic ranks determine or correlate to in game improvement/rank ups. Which is what most players turn to aim trainers for",
+        "depth": 1,
+        "body_ja": "ランク戦やデスマッチをやっている時に、純粋かつ効果的にエイム向上だけに集中して練習できていたとは到底思えないな。特にR6Sはゲーム内のスキルやランクにおいてエイムの占める割合がかなり低いゲームだし。いずれにせよ、スレ主が言及している動画は「Voltaicのランクがゲーム内の上達やランクアップと相関しているか」という話であって、多くのプレイヤーがそれを期待してエイムトレーナーに手を出しているという背景があるんだ。"
+      },
+      {
+        "id": "19u18vlaylqmd",
+        "parent_id": "19u16wu32efia",
+        "author": "海外ユーザー16",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Playing deathmatches is literally just trying to improve my aim. Theres nothing else to it other than taking fights over and over, no objective or consequences. Also saying aim training is useless because it doesnt directly equal higher rank is silly. Ofc it doesnt. Aim isnt all fps games are theres also game sense and strategy. I aim train simply to improve my aim in game, which works. All the other stuff has to be learnt by playing the game. Its why you'll see high rank players that have bad aim. Its like complaining that lifting weights in the gym daily doesnt make you win all your basketball games.",
+        "depth": 2,
+        "body_ja": "デスマッチを回すのは文字通りエイムを向上させるためだけにやってるんだよ。勝敗も目的もペナルティもなく、撃ち合いを何度も繰り返すだけだからね。あと「直接的なランクアップに繋がらないからエイム練習は無意味」と結論付けるのはナンセンス。当たり前でしょ。FPSゲームはエイムが全てではなく、ゲームセンスや戦略もある。僕は純粋に「ゲーム内のエイムを良くするため」に練習していて、実際に効果が出ている。他の要素はゲーム本編をプレイして学ぶしかない。エイムが下手でも高ランクにいるプレイヤーが存在するのはそれが理由。毎日ジムでウエイトトレーニングしてもバスケの試合で勝てるようにはならない、と文句を言っているようなものだよ。"
+      },
+      {
+        "id": "19u1937llydxf",
+        "parent_id": "19u18vlaylqmd",
+        "author": "海外ユーザー17",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Yeah brother you dont bother reading. I never said aim training was useless. Nobody had madr that point. Also taking fights over and over again in deathmatches doesn't improve your aim. There's no intent or though process behind it so of course you didn't improve. Aim training worked better for you because it applied some structure you couldn't apply yourself, however you are missing the point of the post and videos. You wanted better aim you got it and aim trainers helped, most people want better aim to rank up which is what aim trainers are overstated to bring",
+        "depth": 3,
+        "body_ja": "君は文章をちゃんと読んでいないね。誰も「エイム練習が無意味」なんて言っていない。それに、デスマッチで思考もなく撃ち合いを繰り返すだけじゃエイムは上達しないよ。意図や思考プロセスがないんだから当然上達しなかったわけだ。君に足りていなかった「構造化された練習」をエイムトレーナーが提供してくれたから効果が出ただけで、君はこの投稿と動画の本質を見落としている。君はエイム向上を望んでそれを手に入れ、トレーナーが役立った。でも多くの人は「ランクを上げるためのエイム向上」を期待しており、エイムトレーナーはそこが過大評価されているという話なんだ。"
+      },
+      {
+        "id": "19u1amcc7s2ro",
+        "parent_id": "19u1937llydxf",
+        "author": "海外ユーザー16",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I misunderstood your point then, but the op is clearly saying aim training doesn't fix your aim and uses ranking up as proof of that claim as if better aim automatically equals higher rank.",
+        "depth": 4,
+        "body_ja": "僕の理解がズレていたみたいだね。でもスレ主は明らかに「エイム練習は実戦エイムを改善しない」と主張していて、あたかも「エイムが良くなれば自動的にランクが上がるはずだ」と言わんばかりにランクの上昇をその証拠として使っているように見えたんだ。"
+      },
+      {
+        "id": "19u14lbxts3yc",
+        "parent_id": null,
+        "author": "海外ユーザー18",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "body_en": "You are basically comparing peoples 100 yard dash time to their soccer skill and somehow making the claim that track and field isn’t helping your running.",
+        "depth": 0,
+        "body_ja": "100メートル走のタイムをサッカーのスキルと比較して、「陸上競技は走力を高めるのに役立たない」って主張しているようなものだぞ。"
+      },
+      {
+        "id": "19u15nwaol6gw",
+        "parent_id": null,
+        "author": "海外ユーザー19",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Anecdotally, aim training has aided my in game improvement in Valorant by a lot. I went from a player who was a more supportive element of the team to one who is the main driver of success. I don't grind Voltaic Benchmarks though, for me they're just like a fun ranking system. I spent a considerable amount of time finding scenarios I believe are most applicable to TacFPS. I also do the Viscose and Voltaic Valorant benchmarks. I'm not even placed on Viscose and I'm Immortal on the Valorant benchmarks. I train what I find helpful. I was in a slump, 3 seasons with mediocre stats while hardstuck Diamond and now I'm regularly Ascendant with 1.2+ KD.",
+        "depth": 0,
+        "body_ja": "個人的な経験談だけど、エイム練習はVALORANTでの上達にめちゃくちゃ役立ったよ。チームのサポート役に過ぎなかった僕が、勝利を牽引するメインアタッカーになれた。Voltaicのベンチマーク周回はしていなくて、単に楽しいランクシステムとして見ている。代わりにタクトシューターに最も応用できると思うシナリオを厳選して時間を費やした。ViscoseやVoltaicのVALORANT用ベンチマークもやっているよ。Viscoseのランクはついてすらいないけど、VALORANT用ベンチマークではImmortalだ。自分に役立つと思うものだけを練習している。Diamondでスランプに陥り、3シーズン不振だったけど、今では安定してAscendantにいてKDも1.2以上ある。"
+      },
+      {
+        "id": "19u16qokabk02",
+        "parent_id": null,
+        "author": "海外ユーザー20",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "Its uncomfortable for these people to admit that they know you are right and are practicing to get better at aim trainers rarher then the game they originally started aim training for in the first place.  No one wants to admit they sunk 100s or 1000s of hours into the wrong thing.",
+        "depth": 0,
+        "body_ja": "最初にエイム練習を始めた目的（本編ゲームの上達）ではなく、「エイムトレーナー自体が上手くなるための練習」になってしまっている事実を認めるのは、彼らにとって不快なんだよ。何百、何千時間もかけて間違った努力をしてきたなんて誰も認めたくないからね。"
+      },
+      {
+        "id": "19u17lzoywhs0",
+        "parent_id": null,
+        "author": "海外ユーザー21",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Aim training (correctly) makes your aim better. \n\nHowever, at some point in competitive games, aim will only take you so far before game sense starts to become more important. \n\nIt’s as simple as that.",
+        "depth": 0,
+        "body_ja": "（正しく行えば）エイム練習によってエイム自体は間違いなく良くなる。\n\nしかし競技ゲームのある段階においては、ゲームセンスの方が重要になり始め、エイムだけでは限界が来る。\n\nただそれだけのこと。"
+      },
+      {
+        "id": "19u17sk8z8cg5",
+        "parent_id": null,
+        "author": "海外ユーザー22",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": ">here's how your rank in a controller game shows that aim training isn't very useful\n\nlmao",
+        "depth": 0,
+        "body_ja": "「パッド（コントローラー）優勢のゲームのランクを引き合いに出して、エイム練習が無意味だと主張する」\n\nウケるな（笑）。"
+      },
+      {
+        "id": "19u187g5i02rn",
+        "parent_id": null,
+        "author": "海外ユーザー23",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "skill issue. it works very well but if you can’t convert in game, you are not applying the skills correctly",
+        "depth": 0,
+        "body_ja": "完全に本人のスキル不足（Skill issue）だな。エイム練習はめちゃくちゃ効果的だけど、それをゲーム内に還元できないなら、単に得たスキルを正しく適用できていないだけ。"
+      },
+      {
+        "id": "19u1elyo0vpqb",
+        "parent_id": null,
+        "author": "海外ユーザー24",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "body_en": "Apex genuinely might be the worst game he could've picked to try and gauge aim skill by rank alone. If this tracked damage, accuracy, or knocks/kills per game over time *after* starting aim training, then it would be an actually relevant analysis of what improvement aim training can actually offer in the current Apex ranked system.   \n  \nTaking the claims:\n\n>you aim train and your aim in game gets better\n\n>your benchmark rank shows how good your aim is in game\n\n, and equating that to \"Voltaic rank should have a positive correlation with ingame rank\" is such a gross misappropriation of what aim training is used for and the fact that it is the load bearing premise of the video makes the whole thing ridiculous.",
+        "depth": 0,
+        "body_ja": "ランクだけでエイムスキルを測ろうとする対象として、Apexはマジで最悪のゲームチョイスかもしれない。エイム練習を始めた*後*のダメージ量や命中率、1試合あたりのノックダウン/キル数の推移を追跡したなら、現在のApexのランクシステムにおけるエイム練習の実際の効果として妥当な分析になっただろうに。\n\n「エイム練習をすればゲーム内のエイムが良くなる」\n「ベンチマークのランクはゲーム内でのエイムの良さを示している」\nという主張を、「Voltaicのランクはゲーム内のランクと正の相関を持つべきだ」とすげ替えるのは、エイム練習の用途に対する酷い誤解であり、それがこの動画の前提になっている時点で全体がナンセンスだよ。"
+      }
+    ],
+    "title_ja": "エイム練習は実戦エイムを改善しない？データ分析で分かった実態と対策",
+    "hook_ja": "エイムトレーナーのランクやプレイ時間は、ゲーム本編のランク昇格にほとんど相関しないことが大規模データ分析で判明しました。実戦エイム向上に本当に必要な練習法と、エイムトレーナーの効果的な活用法を解説します。",
+    "op_post_ja": "数ヶ月前、私は「ついにMaster Completeを達成——でもエイム練習って本当にやる価値ある？」という記事を投稿し、「エイム練習はあくまでツールであり、自分にはまだ必要だ」と締めくくりました。それ以来、VoltaicでGM（Grandmaster）に到達し、Viscose S2ではFuchsiaのスコアをいくつか取りつつIndigo Completeを達成しました。\n\n今日、sqbon（YouTubeのbob名義、x76の共同所有者）が「あなたのエイム練習ランクは実質的に無意味である」という動画を公開しました。エイム練習をしている人や、これから始めようと考えているすべての人が見るべき内容だと思います。34分の動画ですが、見る価値は十分にあります。\n\n（補足情報：以下の動画要約セクションはAIによって要約されたもので、数値はすべて動画内のものです。違和感がある場合はご自身で動画を確認してください）\n\n## 動画の概要\n\n彼はエイム練習が一般的にアピールされている以下の2つの主張について検証しました：\n\n1. エイム練習をすればゲーム内のエイムが良くなる\n2. ベンチマークのランクはゲーム内でのエイムの良さを示している\n\nそして、実際のデータを用いて両者をテストしました。彼は23万人以上のアカウントから約340万件のKovaaK'sスコアを取得し、全員のVoltaicランクを算出、そのうち約5万人をApex Legends内で検索しました。Apexはトラッキング性能が重視されるゲームであり、エイムトレーナーにとって最も公平なテストとなるため、あえてVoltaicのTrackingランクとApexのランクを比較しました。\n\n## データ分析の結果\n\n動画全体が「相関関係」に関するものなので、簡単に説明します。相関とは、2つの数値がどれだけ連動して変化するかを示します。「1」は片方が上がればもう片方も必ず上がることを意味し、「0」はお互いに無関係であることを示します。約0.3未満の値はかなり弱い相関です。\n\n- **Voltaic Trackingランク vs Apexランク：0.17。** アカウントレベル500以上のプレイヤーの場合、Voltaicの標準的なIronランクはApexのGoldランクであり、Voltaicの標準的なMasterはApexのPlatinumランクです。つまり、VoltaicでIronからMasterまで上げても、Apexでは1ランク分しか上がらない計算になります（笑）。レベル1000以上ではさらに酷く、標準的なJadeの方が標準的なMasterよりもApexのランクが高いという逆転現象が起きています。\n- **Apexプレイ時間 vs Apexランク：0.67。** これこそが強い相関関係です。250時間未満の標準的プレイヤーはBronze、1000時間以上でPlatinum、2000時間以上でDiamond、4000時間以上でMasterとなっています。\n- **KovaaK'sプレイ時間 vs Apexランク：0.12。** さらに、同じApexプレイ時間の人同士で比較した場合、KovaaK'sを500時間以上プレイしている人は、KovaaK'sをほとんどプレイしていない人と同じか、むしろ低いランクに位置していました。\n- **KovaaK'sプレイ時間 vs Voltaicランク：0.69。** したがって、練習時間は無駄になっておらず、単に「KovaaK'sが上手くなる」効果を発揮しています。\n- データに含まれる約2000人のApex Master/Predatorプレイヤーの**86%**がVoltaicでJade以下であり、半数近くがGold以下でした。\n- **80/20ルール**（エイムトレーナーは最大20%、残りはゲーム本体）：Apexのプレイ時間のうち約20%をKovaaK'sに費やしているプレイヤーのうち、最高ランクがPlatinum以上に達したのは59%でした。一方、KovaaK'sをほぼ起動しないプレイヤーでは71%がPlatinum以上に達していました。ちなみに、このグループにおける標準的なVoltaic Masterは、プレイ時間の30%近くをKovaaK'sに費やす傾向にあります。\n- **プロ選手：** 彼は凄まじいメカニクスで知られる12人のApexプロ選手を調査しました。今シーズンVoltaicランクを所有している選手は一人もおらず、推定できた選手もGoldからJadeの間に収まりました。\n\n## なぜこのような結果になるのか（考察）\n\n- **ゲーム内のエイムはマウスコントロール以上の要素が多すぎる。** 回避行動をとる現実の人間を読み、自ら動きながらエイムし、リコイルを制御し、適切なクロスヘア置く（プリエイム）必要があります。決まったパターンで動くボット相手では、これらの大部分を学ぶことができません。\n- **ルールが多すぎる。** センシ、指の力み、セッションの長さ、どのシナリオをやるべきか、プレイ時間の割合など。アドバイスの半分はもう半分と矛盾しており、上手くいかないと「やり方が悪い」で片付けられてしまいます。\n- **マーケティング的側面。** Aimlabsは投資家から約1億2000万ドルを調達した無料ソフトであるため、成長が必要です。Pro Guidesを買収した後、そのチャンネルではGridshotをやるよう勧め始めましたが、ViscoseのようなトップランカーはGridshotのようなシナリオを事実上無意味だと評しています。またAimlabsはRiotアカウントとデータを連携できるため、エイム練習がVALORANTのランクを向上させるか簡単に証明できるはずですが、そうしたデータを公開したことはなく、問い合わせにも回答しませんでした。\n\n彼もエイムトレーナーが完全に無意味と言っているわけではありません。アンチミラーリングなどの特定の要素を孤立して学ぶには良いツールだと考えています。彼の主張は、エイム練習は独自のeスポーツとして扱われるべきであり、「実戦エイムを向上させる特効薬」として売るのをやめるべきだということです。\n\n## 私自身の経験\n\n前回の投稿で私は「エイム練習は役に立った。私をここまで導いてくれた」と書きました。ここで言う「ここ」とはMaster Complete、つまりベンチマークのランクのことでした。まさに彼の指摘通りだったわけです（笑）。また2024年に、私はVoltaicでJadeランクであり、KovaaK'sにほとんど触れていなかった時期にApexでMasterに到達しました。つまり、私は彼の言う「86%」の当事者だったのです。\n\n現在私のメインゲームはOverwatchです。毎日Quake LiveのLG Duels（ライトガン対決）をやったり、OW内で1v1を行っていますが、これらを始めてから以前よりも遥かに速いペースで上達しています。\n\nそれでも私は今でもベンチマークをたくさんプレイしています。頭の中に「自己ベスト（PB）が出れば、エイムも良くなっているはずだ」という論理があったからです。しかしこの動画を見てから、それをあまり信じなくなりました。そのため、ベンチマークに使う時間を減らし、LG Duelsやゲーム本編のプレイ時間に充てたいと考えています。\n\nsqbonも言っていますが、ベンチマークを周回する人と、ゲーム内のエイムを良くしたい人は、同じコミュニティにいながら求めているものが異なります。私は後者を望んでいるのに、前者に多くの時間を費やしてしまっていました。\n\n## 代わりに私がやること\n\n- **メインのゲーム自体をもっとプレイする。** Apexのプレイ時間とランクの相関が0.67だったことからも、それだけで十分な理由になります。\n- **ゲーム内での1v1。** 最近の主要なゲームには1v1モードやカスタムゲーム、射撃場があり、ゲーム内のほぼすべての要素を練習できます。OWでは1v1を行っていますが、同じキャラクター、キャラクター移動、ヒットボックスを使うため、どんなシナリオよりも実戦に活きています。\n- **Quake LiveでのLG Duels。** x76コミュニティが有名です。被弾を避けようと回避行動を取る本物の人間をトラッキングしながら、自分も動いて生き残る必要があります。私にとって、これはゲーム本編以外で最も実際の撃ち合いに近い練習です。sqbon自身も「LG Duelsが他のゲームを上手くさせる証明はされておらず、それを保証するつもりはない」と言っており、その誠実さをリスペクトしています。単純に私にとって効果があったということです。\n- **自分のプレイを録画して見返す。** 前回の投稿でエイム練習セクションについて言ったことと同じですが、今度は実際のゲームプレイで行います。負けた原因がエイムなのか、ポジショニングなのかがより素早く明確になります。\n- **エイムトレーナーも特定の用途には有用。** 単一の技術を孤立させて学ぶ場合や、一緒に遊ぶ相手がいない場合です。また、ベンチマーク自体を一つのゲームとして楽しんでいるのであれば全く問題ありません。単に「自分はそういうゲームをしているのだ」と理解しておけば良いのです。\n\n## 人それぞれ異なる\n\nこれは何万人ものプレイヤーから得たデータであり、あくまで平均値です。Serfも動画で言っているように、エイムトレーナーからより大きな恩恵を受ける人もいます。例えばViscoseは、エイムトレーナーが全体的に役に立ったと述べています。ですので、実際にゲーム内で効果を実感しているなら、そのまま続けてください。ただ私自身は、「スコアが上がったからエイムが良くなった」という考え方を盲信することはもうありません。",
+    "consensus_points": [
+      "エイムトレーナーのベンチマークランクや練習時間は、ゲーム本編のランク昇格とほとんど相関しない（相関係数0.12〜0.17程度）。",
+      "ゲーム本編の強さには立ち回り、ポジショニング、敵の立ち回り予測、ゲーム内特有の動きやリコイル制御が圧倒的に重要である。",
+      "エイム練習ソフトは完全に無意味ではなく、特定の操作（アンチミラーリング等）の分離練習やマウス操作の調整には有効だが、ゲーム上達のためにはゲーム本編のプレイ時間やゲーム内1v1を最優先すべきである。"
+    ],
+    "detailed_analysis_ja": "本スレッドは、エイムトレーナー（KovaaK's / Aimlabs）におけるランク向上や練習時間が、実際のFPSゲーム（特にApex LegendsやOverwatchなど）におけるランクや強さに直結するのかという、コミュニティの根本的な疑問をテーマにした大議論です。\n\n【1. データに基づく「相関の低さ」とコミュニティの反応】\nスレ主が紹介したアナリストsqbon氏のデータ分析によると、KovaaK'sでのVoltaic TrackingランクとApex Legendsのランクの相関関係は「0.17」、KovaaK'sのプレイ時間とApexランクの相関は「0.12」と極めて低い数値が示されました。一方で「Apexのプレイ時間とApexランク」の相関は「0.67」と非常に強力であり、ゲーム本編をプレイすることが上達へのもっとも確実な道であることが定量的に証明されています。これに対しコミュニティからは「ショックだが薄々気づいていた」「エイム練習ソフト自体が1つの独立したゲーム（eスポーツ）になっている」といった納得の声が多く寄せられています。\n\n【2. Apex Legendsを検証対象とすることの議論】\nコメント欄で最も盛んに議論されたのは「Apex Legendsを指標とすることの妥当性」です。Apexはコントローラー（Pad）の強烈なエイムアシスト（AA）が存在する環境であり、キーマウ（M&K）プレイヤーが純粋なエイム力だけで勝ち上がるのが困難である点、またバトルロイヤル（BR）特有のドロップ運やサードパーティ（漁夫の利）、3スタック（パーティーを組むこと）によるランク昇格の容易さが指摘されています。しかし同時に、「Apexはトラッキング性能が最も要求されるゲームの一つであり、もしエイムトレーナーの効果が出るならApexが最適のはずだ」という反論もあり、立ち回りや立ち回り予測の重要性がエイム力を凌駕するという結論に至っています。\n\n【3. 筋トレと競技の比喩に見るエイムトレーナーの位置付け】\n多くの猛者プレイヤーが口を揃えて挙げているのが「ジム（筋トレ）と競技スポーツ」の比喩です。KovaaK'sやAimlabsは「マウスコントロールという筋力を鍛えるジム」であり、どれだけベンチプレスが強くてもサッカーやバスケットボールの試合で勝てるわけではないという解釈です。過度なベンチマーク周回は「ジムの数値を上げるための練習」になりがちであり、実戦エイムを向上させたい場合はゲーム内での1v1、Quake LiveでのLG Duels、あるいはゲーム本編のプレイ時間をメインに据え、エイムトレーナーは補足的なウォームアップや特定の癖修正（アンチミラーリングやSmoothnessの向上）に留めるのが最適であるという合意が形成されています。",
+    "devices": [
+      {
+        "name": "KovaaK's",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "純粋なマウスコントロール能力を高めるエイムトレーナー。ゲーム本編のランク向上との相関は低いものの、単一技術の分離練習や特定の癖の修正には有効と評価されている。"
+      },
+      {
+        "name": "Aimlabs",
+        "category": "mouse",
+        "sentiment": "negative",
+        "comment_ja": "投資家から資金調達を行い拡大した無料エイムトレーナー。Gridshotなどの人気シナリオが実戦エイム向上に寄与しない点や、実効性を示すデータを公表していない点が批判されている。"
+      }
+    ],
+    "x_main_post": "エイム練習ソフトのランクは実戦の強さにほぼ無相関（相関係数0.17）との衝撃データが話題に！\n\n・KovaaK'sの練習時間も本編ランクに非相関\n・立ち回りやゲーム内1v1、プレイ時間が圧倒的に重要\n・エイム練習はジムでの筋トレ位置付けが最適",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "エイム練習を頑張ってもゲームが上手くならないのだ？",
+        "caption": "エイム練習は無意味？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "海外のデータ分析でエイムソフトのランクと本編の強さはほぼ無相関って出たんだよ！",
+        "caption": "本編ランクとほぼ無相関！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "ええーっ！あんなに練習したのに相関がないのだ！？",
+        "caption": "なぜ相関がない？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ゲーム本編は立ち回りやリコイル制御、敵の動きを読む要素が大きすぎるからなんだよね！",
+        "caption": "実戦は要素が多すぎる"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "エイムソフトは筋トレと同じで、ゲーム本編のプレイ時間や1v1を増やすのが一番効果的だよ！",
+        "caption": "本編のプレイが最優先"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "なるほど！ソフトのハイスコアばかり狙ってもダメなのだ！",
+        "caption": "ハイスコア＝強さではない"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ操作の癖を治したりウォームアップには最適だから上手く活用してね！",
+        "caption": "ウォームアップに最適"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19u0w71dh3i80",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 12,
+        "text": "じゃあ僕はどうやって現実逃避（コープ）すればいいんだよ"
+      },
+      {
+        "id": "19u0wgvpa2xhg",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 12,
+        "text": "エイムには単なるトラッキング以上の要素がたくさんあると思うんだよね。トラッキング重視のゲームであっても、他のエイム領域のスキルを使う場面はあるし。僕もApexをかなりやり込んできたけど、エイム練習でもゲーム内でもトラッキングが得意だった。エイム全般を練習してバランスが整ったら、全体的なトラッキングの安定感も上がったよ。\nとは言言っても、エイムがゲームでどこまで連れて行ってくれるかを過大評価しすぎている人がいるのも事実だと思う。特にApexみたいに、元からコントローラーのエイムアシストが強烈なゲームではね。エイムなんてゲームの上手さの20%程度で、タイミングやポジショニング、立ち回り（ゲームセンス）の方が実際にランクを上げるには遥かに効果的だよ。"
+      },
+      {
+        "id": "19u0wnh69tiio",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 19,
+        "text": "この分析に対する最大の問題点は、「ゲーム内エイムのベンチマーク」としてApexを選ぶこと自体に大きな欠陥があるって点だな。パッドの超強力なエイムアシストがあるし、そもそもバトロワ形式のゲームだからね。正直、エイムとランクの相関が高いゲームなんてAFPS（あるいはギリギリThe Finals…これも問題はあるけど）くらいしか思いつかないし、今やそのジャンル自体がほぼ絶滅している。大半のFPSは昔ほど純粋なエイム力を報いてくれないんだ。そしてぶっちゃけ、エイムトレーナーで高ランクを目指して時間を投資し始めた時点で、本来「練習」しているはずのゲーム本体よりもトレーナーに時間を注ぎ込むことになりがちだけど、それはそれでいいんだよ。エイムトレーナーは楽しいしハイスコアを出すのも楽しいからね。エイムトレーナーの「有用性」を正しく比較するには、それぞれのプレイ時間などもっと考慮された変数を組み込む必要があるよ。"
+      },
+      {
+        "id": "19u0zb8btks1x",
+        "parent_id": "19u0wnh69tiio",
+        "depth": 1,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "過小評価されがちだけど、ApexはOverwatchとかのゲームよりもマジでメカニクスが報われるゲームだよ。間違いなくメカニクス重視のトップクラスに位置しているし、トッププレイヤーのほぼ全員が「メカニクスで相手を圧倒できれば、最低でもMaster、時間をかければPredatorまでいける」って言うはず。実際、立ち回りは完全に頭悪いけどメカニクスだけでゴリ押してPredatorにいるプレイヤーと何度も一緒にプレイしたり戦ったりしてきた。Apexのランク戦において、戦闘に勝つための唯一絶対の要素はダメージ量なんだ。完璧な立ち回りをしたチームでも、ダメージトレードで負けたら絶対に勝てない。Apexではメカニクスが最も重要で、その次がゲームセンス。今のランク環境なんて突撃（int）の押し売りだし昔からそう。ゾーンにこもって次の安地寄りを待つような最適な立ち回りのゲームじゃないんだよ。\n\nあと嘘偽りなく言うと、Apexがパッド支配型のゲームであることこそが、キーマウプレイヤーが生き残るために卓越したエイムを必要とする最大の理由なんだよね。平均的なキーマウプレイヤーが平均的なパッドプレイヤーに撃ち合いで勝つことは絶対に不可能なんだから、下限の基準が引き上げられる。キーマウがパッドに対抗できるのは最高峰のレベルだけだ。\n\n要するに、キーマウでPredatorロビーで生き残るには純粋なエイム力が必須なんだから、エイムとランクには相関があるはずなんだよ。他に考えられる理由としては、ブースティングでそのランクに上がったくらい。そう考えると、この分析とデータ自体に疑問を感じてしまうな。うーん。\n\nあとMasterに行くのもそこまで難しくないから、Predatorプレイヤーだけに絞って調べる方が合理的だと思う。まあプールが小さすぎて正確なデータセットになるかは分からないけど。"
+      },
+      {
+        "id": "19u18hx8oxfcw",
+        "parent_id": "19u0zb8btks1x",
+        "depth": 2,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "言いたいことは分かるけど、選ばれたゲームの本質がバトロワである以上、降下地点や物資、弾薬の状況など変数が多すぎるんだよね。スキルの高さやメカニクスだけで勝敗が決まるような「公平な環境」の度合いは、バトロワでは極めて低い。どのようなゲームでもメカニクスが勝利に大きく寄与するのは間違いないけど、他のシューターと比べてもApexは「エイム力と高ランク/勝利の相関」を調べる対象としては最も適していない部類に入るよ。"
+      },
+      {
+        "id": "19u0wtq00kav7",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 10,
+        "text": "ちょっとエイム練習しただけでランクが上がることを期待するアプローチ自体が間違っていると思う。鍛えているのはエイムだけなんだから、測定すべきはランクの上がり幅ではなくエイムがどう上達したかであるべき。バスケットボールが良い例えになると思う。平均的なシュート力を持ったそこそこのバスケ選手がいるとする。彼は様々な方法でシュート練習ができる（3ポイント、コーナー、ミドルレンジ、ドリブルからのシュート、キャッチ＆シュートなど）。\nここからの展開としていくつかのパターンが考えられる：\n- 彼はコート上の3〜4箇所からゆっくりしたペースで3ポイントシュートだけを周回練習する。上達はするが、プレッシャーのない得意な場所から打つ練習は実戦に活きない。\n- 彼は試合と同じ速度で全種類の3ポイントを練習し、コーチの指示するセットプレイの場所からのシュートを再現する。試合での素晴らしいシューターになるが、守備ができなかったりゾーンディフェンスを崩す戦術を覚えられないため、エリート選手にはなれない。\n\nどちらのケースでも、選手はシュートを大量に練習したけれど、シュートに費やした時間が彼をエリート選手に変えたわけではない。\nエイム練習も全く同じだと思う。単に練習するだけでなく、ゲーム内のエイム特有のスタッツを確認しつつ、ゲームの他の領域も同様に鍛えるべき。どんなにエイムが上手くなろうと、それだけでプロになれるゲームなんてほぼ存在しないんだから。"
+      },
+      {
+        "id": "19u0x2fk2glqd",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "Apexは検証に最適なゲームに思えるかもしれないけど、3フルパーティー（フルパ）を組んでシーズン中に時間を投資すれば、Masterに行くのはめちゃくちゃ簡単なんだよね。例えば僕のメカニクスが全くだめでも、固定の3人フルパでプレイしまくればMasterはほぼ確実に行ける。それも100〜200時間程度でね。これが、ソロキューとフルパの絶望的な格差のせいでApexのランクが長年あてにならないと言われている理由だよ。フルパを組めばSilverのプレイヤーでも余裕でPlatに行ける。このゲームのランクはずっとインフレを起こしているんだ。\n\n動画はまだ見ていないけど、Apexに数千時間を捧げてきた人間として言うと、確かにデュエルに勝つにはあらゆる種類のエイムが高水準で求められるけど、99%の場面で僕はタイマンなんてしておらず、味方と協力して2v1の状況を強制的に作っている。2v1を作らなければ、平均的なパッドプレイヤー相手に勝ち目はないからね。キーマウプロの配信を見ていてもこれは分かる。だから奇妙に聞こえるかもしれないけど、2v1を作るためのゲームセンスに比べたらエイムの重要性なんてそこまで高くないんだ。\n\n個人的には、エイム練習のおかげでKovaaK'sで孤立させて練習しなければ気づかなかったであろう変な姿勢やグリップの癖が改善されたよ。Smoothnessも学べた重要なスキル。「敵のストレイフを信頼し、切り返した時に切り返し返す」という感覚はすごく役に立った。\n\n最近はランク戦をフルで回すまとまった時間が取れないけど、1分間のシナリオをプレイしてサッと別の用事に取り掛かる時間はあるからエイム練習をやっている。長年ランクのラダーで燃え尽きた後だから、純粋にめちゃくちゃ楽しめているよ。\n\n参考までに、僕はOWのソルジャー1トラックでGM、ApexソロでMaster、Marvel RivalsソロでCelestial PunisherとPhoenix。でもVoltaic S5ベンチマークではDiamond Complete止まりだよ。"
+      },
+      {
+        "id": "19u0y3ucrl4ar",
+        "parent_id": "19u0x2fk2glqd",
+        "depth": 1,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ApexのキーマウソロフルでMasterに行くためのコツってある？僕にとってすごく魅力的な目標だけど、達成できる気がしないんだよね。Diamondソロは何度か行ったけど、そこから他のゲームに移っちゃって。やっぱりApexに専念し続けないと無理そうだけど、個人的には不可能に思えてさ。"
+      },
+      {
+        "id": "19u12pdh0n01w",
+        "parent_id": "19u0y3ucrl4ar",
+        "depth": 2,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "text": "ソロキューでのDiamondとMasterの差は、キルを追うことよりも大まかな立ち回り（マクロ）の方が重要だとチームメイトを納得させられるかどうかにあるよ。早い段階で安地を予想したり、調査機/コンソールを触る指示を出すこと。それと、味方が突っ込む前に遠距離から狂ったようなダメージ量を叩き込むことだね。キーマウにとって近距離の撃ち合いは弱点だから（ほぼ全ての戦闘が最終的に近距離で決着するにもかかわらず）、アンカーとして中〜遠距離から頭おかしいくらいのダメージを垂れ流し、味方のキルの回収を手伝う動きに徹するのが吉。"
+      },
+      {
+        "id": "19u12w46c7zls",
+        "parent_id": "19u12pdh0n01w",
+        "depth": 3,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "まさにそれが一番効果的だと気づいた立ち回りだったよ。中距離のアンカー役。可能な限りダメージを与えて、味方2人がダウンしたら逃げてリセットを狙う（常にできるわけじゃないけど）。キーマウで扱いやすいR-301やVoltをメインで使ってる。たまにFlatline。レジェンドはConduit、Valkyrie、Loba、Gibraltarあたり。\n君はどんな武器とレジェンドを使ってる？"
+      },
+      {
+        "id": "19u0x9cdclpfm",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "正直ここではあまり関係ないと思うな。Apexはメカニクスだけに頼れない（バトロワ全般に言えるけど）客観性に欠けるゲームの一つだと感じている。戦略やポジショニング、ゲーム自体の理解度の方が遥かに重要。他の人も言っているようにキャラコンやパッドのエイムアシストみたいな要素もあるし、エイム練習は即座に上手くなる魔法ではなく、既に上手い人の基礎エイムを底上げするためのものだと思う。あと、どんなエイム練習もゲームの根本的な上手さを向上させてはくれないから、どんなトレーニングよりもゲーム本編をやり込むことの方が遥かに重要だよ。"
+      },
+      {
+        "id": "19u0xguxj64n7",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "Apexには、エイムトレーナーで得たスキル成果を削ぎ落としてしまう要素がたくさんある。リコイル・スモーシングがあってもリコイル制御は大きな問題だしね。エイムトレーナーでは実質的にリコイルを対処する必要が一切ない。それに腰撃ちとADSの選択もある。多くの武器でADSを選ぶと移動速度が落ちる代わりに精度が上がる。エイム練習の成果を出したいなら精度を上げたいところだけど、それで移動が遅くなって死んだら本末転倒。腰撃ちなら精度は落ちる代わりに移動速度が得られるけど、エイムの精密さはそこまで重要じゃなくなる。それにApexでは純粋なエイムよりも遥かに重要なゲーム上の判断要素がたくさんあるからね。"
+      },
+      {
+        "id": "19u0xndw6bxfl",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "text": "Apexが主にReactive Tracking（反発的トラッキング）に特化したゲームであるのに対し、Voltaicで本当にReactiveと言えるシナリオは3つくらいしかないことを考えると、このデータがそこまで妥当だとは思えないな。つまりReactiveが得意でも他のカテゴリ/サブカテゴリが苦手な可能性はある。あと、プロは凄まじいメカニクスを持っているのにエイム練習をしていないかランクが低いって書いてあるけど、KovaaK'sのランクが高いこととゲームのプレイ方を知っていることの間に直接的な関係はないでしょ。それにKovaaK'sをプレイすることはKovaaK'sを上手くするだけでApexは上手くならないと言っているけど、それもゲームの知識やメカニクス次第。論理的に考えれば考えるほど、この主張はおかしいと感じる。もちろん、エイムトレーナーばかりやってゲーム本編の時間が少ない人より、ゲーム本体に時間を費やしている人の方が上手くなるのは当然。KovaaK'sはメカニクスやゲーム知識、対戦相手の人間を読む力を鍛えるわけではなく、エイム単体を向上させるゲームなのだから。「代わりにやること」の大部分には同意するけど、まるでエイムトレーナーが「悪」でほぼ無意味かのように言っている気がして、それは絶対に違うと思う。最後の方で「人それぞれ」と補足してくれてはいるけど、エイムトレーナーがエイムを全く良くしないかのように受け取れちゃう文章になってる。あなたがそう言いたいわけじゃないと信じたいけど、動画の序盤やRedditの文章は言葉足らずだし、もし本当にそう主張したいなら僕は反対だな。エイム練習を始めてから、僕のエイムは遥かにロボットみたいに精確になったし、数ヶ月前よりチート扱いされることがずっと増えたからね。"
+      },
+      {
+        "id": "19u0zgridcjr9",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "ゲームのためのエイム練習って、アスリートにとってのジム（筋トレ）と全く同じなんだよね。サッカー選手が時間の90%をジムで過ごしてもサッカーは上手くならない。潜在能力は上がるし、筋力がつけばより激しいプレーが可能になるけど、サッカー自体の練習に膨大な時間をかけなければほぼ無意味。実際、サッカーの練習と同等以上の時間をかけずにジムばかり行っていたら、実際の競技力は低下してしまう。\n\nゲームでも全く同じ。ゲームで成果を出しランクを上げるには、あまりにも多くの要素が絡んでくる。クリアリング、アビリティの使い方、ポジショニング、キャラクターコンなどは、実務のゲーム内でしか練習できない。Pasu（※静的・Dynamic Clickingシナリオ）をいくらやっても、CSで1v2のクラッチを決める方法は学べないんだ。\n\nKovaaK'sにどれくらい時間を割くべきかという質問に対して、ここでよく見かける共通の数値は「メインゲームをエイム練習の3倍プレイする」というもの。例えば1日40分しかプレイできないなら、エイム練習は10分程度に留めるべきだね。\n\n個人的には、ある時点で他のゲームのためという目的ではなくなった。エイム練習それ自体が楽しくなったし、他のゲームをするときも多くを期待していない。KovaaK'sに注いでいる情熱と集中力の半分でも他のゲームに向けたらランクは上がるんだろうけど、単純にそこまでしたくないんだ。一緒にパーティーを組む友達に言わせれば、僕は頭を撃ち抜くことばかり考えていて、かなり…「怪しい」立ち回りをするから半分くらいトロールしてるように見えるらしい（笑）。\n\n僕はそれで納得しているし楽しんでいるよ。ただクラッチを期待しないでくれってだけ。その頃には大抵観戦画面に回っているからね😭"
+      },
+      {
+        "id": "19u12fwlxy8eb",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 12,
+        "text": "要約：エイムトレーナーのスコアは、ゲーム内スキルの上達量とは一致しない。\n\n衝撃の事実だな（皮肉）。"
+      },
+      {
+        "id": "19u133aqsc7b4",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー14",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "僕にとってエイム練習は常に「補佐的なツール」だった。誰かがCSに10,000時間を費やしていて、僕が3,000〜4,000時間しかやっていない場合、その格差を埋める一つの方法は、ゲームの主要な要素の一つである「エイム」を隔離して鍛えること。これはCSに限らず、ほぼすべてのFPSゲームに当てはまる。\n\nエイムトレーナー自体をメインにしない前提なら、短い時間で遥かに濃密な反復練習ができる。例えばCSやタクトシューターでは、ローテーション、アングル保持、アビリティ使用、展開待ちにかなりの時間を費やすけど、エイムトレーナーなら常に敵と対峙し続け、特定のメカニカルスキルを集中開発できるからね。\n\nこのアプローチのおかげで、マッチングする周囲のプレイヤーよりプレイ時間が遥かに少なくても、以前ハマっていたスタック状態のランク/MMRから脱出することができた。\n\n個人として実感しているのは、エイムについて意識して考えなくなったこと。エイムというメカニクスを本能と反射神経に任せられるようになった分、ポジショニングや意思決定、敵の行動予測、状況把握に意識を割けるようになった。クロスヘアが敵から全く外れた位置にあって、ほんの一瞬しか見えなかった場面でも、頭で認識する前に手が反射的にフリックして対応できるようになるんだ。\n\nもちろんエイムだけを隔離して練習すればいいという話ではない。カウンター・ストレイフ（逆ストレイフ）、プリエイム、クロスヘア置く位置、リコイル制御、キャラコン、マップのタイミング把握など、他の要素も徹底的に鍛えている。エイム練習はその全体プロセスの一部に過ぎず、個々のスキルが高まるほど、それらを組み合わせる際の意識的な負荷が減っていく。\n\n単に「プレイ時間を積むこと」と「上達のために時間を注ぐこと」には違いがあると思う。同じ間違いを繰り返して悪い癖を強めながら2,000時間プレイする人もいれば、自分の弱点を特定して意図的な練習（Deliberate Practice）で効率よく改善する人もいる。\n\n似たような時間を費やす2人がいたとして、片方がただ遊んでいるだけで、もう片方が意図的な練習でアクティブに上達を目指しているなら、大抵のケースで後者が前者を上回るはず。もちろん遺伝や適性、学習速度の違いもあるけどね。\n\n重要なのは「エイム練習がゲーム本編に取って代わる」とか「ベンチマークでMasterになれば自動的に強くなる」ということではない。限られた時間をより効率的に使い、個々のスキルが無意識に発動するレベルまで磨き上げることで、ただプレイ時間を積み重ねて自然な上達を祈る状態から脱却することなんだ。"
+      },
+      {
+        "id": "19u13edr5oooy",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー15",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "text": "コメント欄には批判も多いけど、僕は君の動画を楽しめたよ。エイム練習コミュニティのアドバイスの多くが、基本的に主観や個人的な経験談に基づいているのがずっと嫌だったんだよね。\n\nもちろんこのデータの解釈方法はいくらでもあるけれど、主張を裏付けるために実際のデータを取り入れたアプローチは素晴らしいと思う。エイム練習の有効性を調査するデータ分析や研究がもっと増えればいいのにね。\n\nこのデータの強みはサンプルサイズが膨大なことで、個人差の影響が薄まっている点にある。他のゲームでも同じような分析をしてほしいな。もしあらゆるゲームで「エイムトレーナーの時間やVoltaicベンチマークとの相関がゼロ」という同じ傾向が出たら、エイム練習コミュニティはどう反応するんだろうね？"
+      },
+      {
+        "id": "19u13eijloc1s",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー16",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "個人的には同意できないな。メインゲームのRainbow Six Siegeだけを6ヶ月間プレイして、毎日ランク戦と大容量のデスマッチをやっていた。でもこの2ヶ月間エイム練習に時間を割いたら、過去6ヶ月間よりも遥かにエイムが上達したよ。"
+      },
+      {
+        "id": "19u16wu32efia",
+        "parent_id": "19u13eijloc1s",
+        "depth": 1,
+        "speaker": "海外ユーザー17",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "ランク戦やデスマッチをやっている時に、純粋かつ効果的にエイム向上だけに集中して練習できていたとは到底思えないな。特にR6Sはゲーム内のスキルやランクにおいてエイムの占める割合がかなり低いゲームだし。いずれにせよ、スレ主が言及している動画は「Voltaicのランクがゲーム内の上達やランクアップと相関しているか」という話であって、多くのプレイヤーがそれを期待してエイムトレーナーに手を出しているという背景があるんだ。"
+      },
+      {
+        "id": "19u18vlaylqmd",
+        "parent_id": "19u16wu32efia",
+        "depth": 2,
+        "speaker": "海外ユーザー16",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "デスマッチを回すのは文字通りエイムを向上させるためだけにやってるんだよ。勝敗も目的もペナルティもなく、撃ち合いを何度も繰り返すだけだからね。あと「直接的なランクアップに繋がらないからエイム練習は無意味」と結論付けるのはナンセンス。当たり前でしょ。FPSゲームはエイムが全てではなく、ゲームセンスや戦略もある。僕は純粋に「ゲーム内のエイムを良くするため」に練習していて、実際に効果が出ている。他の要素はゲーム本編をプレイして学ぶしかない。エイムが下手でも高ランクにいるプレイヤーが存在するのはそれが理由。毎日ジムでウエイトトレーニングしてもバスケの試合で勝てるようにはならない、と文句を言っているようなものだよ。"
+      },
+      {
+        "id": "19u1937llydxf",
+        "parent_id": "19u18vlaylqmd",
+        "depth": 3,
+        "speaker": "海外ユーザー17",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "君は文章をちゃんと読んでいないね。誰も「エイム練習が無意味」なんて言っていない。それに、デスマッチで思考もなく撃ち合いを繰り返すだけじゃエイムは上達しないよ。意図や思考プロセスがないんだから当然上達しなかったわけだ。君に足りていなかった「構造化された練習」をエイムトレーナーが提供してくれたから効果が出ただけで、君はこの投稿と動画の本質を見落としている。君はエイム向上を望んでそれを手に入れ、トレーナーが役立った。でも多くの人は「ランクを上げるためのエイム向上」を期待しており、エイムトレーナーはそこが過大評価されているという話なんだ。"
+      },
+      {
+        "id": "19u1amcc7s2ro",
+        "parent_id": "19u1937llydxf",
+        "depth": 4,
+        "speaker": "海外ユーザー16",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "僕の理解がズレていたみたいだね。でもスレ主は明らかに「エイム練習は実戦エイムを改善しない」と主張していて、あたかも「エイムが良くなれば自動的にランクが上がるはずだ」と言わんばかりにランクの上昇をその証拠として使っているように見えたんだ。"
+      },
+      {
+        "id": "19u14lbxts3yc",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー18",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "text": "100メートル走のタイムをサッカーのスキルと比較して、「陸上競技は走力を高めるのに役立たない」って主張しているようなものだぞ。"
+      },
+      {
+        "id": "19u15nwaol6gw",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー19",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "個人的な経験談だけど、エイム練習はVALORANTでの上達にめちゃくちゃ役立ったよ。チームのサポート役に過ぎなかった僕が、勝利を牽引するメインアタッカーになれた。Voltaicのベンチマーク周回はしていなくて、単に楽しいランクシステムとして見ている。代わりにタクトシューターに最も応用できると思うシナリオを厳選して時間を費やした。ViscoseやVoltaicのVALORANT用ベンチマークもやっているよ。Viscoseのランクはついてすらいないけど、VALORANT用ベンチマークではImmortalだ。自分に役立つと思うものだけを練習している。Diamondでスランプに陥り、3シーズン不振だったけど、今では安定してAscendantにいてKDも1.2以上ある。"
+      },
+      {
+        "id": "19u16qokabk02",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー20",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "最初にエイム練習を始めた目的（本編ゲームの上達）ではなく、「エイムトレーナー自体が上手くなるための練習」になってしまっている事実を認めるのは、彼らにとって不快なんだよ。何百、何千時間もかけて間違った努力をしてきたなんて誰も認めたくないからね。"
+      },
+      {
+        "id": "19u17lzoywhs0",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー21",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "（正しく行えば）エイム練習によってエイム自体は間違いなく良くなる。\n\nしかし競技ゲームのある段階においては、ゲームセンスの方が重要になり始め、エイムだけでは限界が来る。\n\nただそれだけのこと。"
+      },
+      {
+        "id": "19u17sk8z8cg5",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー22",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "「パッド（コントローラー）優勢のゲームのランクを引き合いに出して、エイム練習が無意味だと主張する」\n\nウケるな（笑）。"
+      },
+      {
+        "id": "19u187g5i02rn",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー23",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "完全に本人のスキル不足（Skill issue）だな。エイム練習はめちゃくちゃ効果的だけど、それをゲーム内に還元できないなら、単に得たスキルを正しく適用できていないだけ。"
+      },
+      {
+        "id": "19u1elyo0vpqb",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー24",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "text": "ランクだけでエイムスキルを測ろうとする対象として、Apexはマジで最悪のゲームチョイスかもしれない。エイム練習を始めた*後*のダメージ量や命中率、1試合あたりのノックダウン/キル数の推移を追跡したなら、現在のApexのランクシステムにおけるエイム練習の実際の効果として妥当な分析になっただろうに。\n\n「エイム練習をすればゲーム内のエイムが良くなる」\n「ベンチマークのランクはゲーム内でのエイムの良さを示している」\nという主張を、「Voltaicのランクはゲーム内のランクと正の相関を持つべきだ」とすげ替えるのは、エイム練習の用途に対する酷い誤解であり、それがこの動画の前提になっている時点で全体がナンセンスだよ。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1yjaz2n.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E3%82%A8%E3%82%A4%E3%83%A0%E7%B7%B4%E7%BF%92%E3%82%BD%E3%83%95%E3%83%88%E3%81%AE%E3%83%A9%E3%83%B3%E3%82%AF%E3%81%AF%E5%AE%9F%E6%88%A6%E3%81%AE%E5%BC%B7%E3%81%95%E3%81%AB%E3%81%BB%E3%81%BC%E7%84%A1%E7%9B%B8%E9%96%A2%EF%BC%88%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B00.17%EF%BC%89%E3%81%A8%E3%81%AE%E8%A1%9D%E6%92%83%E3%83%87%E3%83%BC%E3%82%BF%E3%81%8C%E8%A9%B1%E9%A1%8C%E3%81%AB%EF%BC%81%0A%0A%E3%83%BBKovaaK%27s%E3%81%AE%E7%B7%B4%E7%BF%92%E6%99%82%E9%96%93%E3%82%82%E6%9C%AC%E7%B7%A8%E3%83%A9%E3%83%B3%E3%82%AF%E3%81%AB%E9%9D%9E%E7%9B%B8%E9%96%A2%0A%E3%83%BB%E7%AB%8B%E3%81%A1%E5%9B%9E%E3%82%8A%E3%82%84%E3%82%B2%E3%83%BC%E3%83%A0%E5%86%851v1%E3%80%81%E3%83%97%E3%83%AC%E3%82%A4%E6%99%82%E9%96%93%E3%81%8C%E5%9C%A7%E5%80%92%E7%9A%84%E3%81%AB%E9%87%8D%E8%A6%81%0A%E3%83%BB%E3%82%A8%E3%82%A4%E3%83%A0%E7%B7%B4%E7%BF%92%E3%81%AF%E3%82%B8%E3%83%A0%E3%81%A7%E3%81%AE%E7%AD%8B%E3%83%88%E3%83%AC%E4%BD%8D%E7%BD%AE%E4%BB%98%E3%81%91%E3%81%8C%E6%9C%80%E9%81%A9%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yjaz2n.html",
+    "created_at": "2026-12-15T05:55:32.964263+00:00"
+  },
+  {
+    "id": "1yj8af9",
+    "subreddit": "FPSAimTrainer",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "How do you actually improve your static technique?",
+    "selftext_en": "https://reddit.com/link/1yj8af9/video/th6b62wns57i1/player\n\nhttps://i.redd.it/sfarzczqs57i1.png\n\nI've got around 600h in Kovaaks and train static multiple times a week also take breaks ofc, but it's still by far my weakest category\n\nthere's something fundamentally wrong with my approach fosho, especially when it comes to larger flicks.\n\nTried pretty much every mousepad at this point (Raiden, Type-99, Glass, Zero), got an OP1 8K and worked on my shoulder tension issues. I used to lock up quite a bit, but that's improved massivly.\n\nAnyone got some good guides, videos, coaches or other resources worth checking out? Looking for something beyond the usual tension advice.",
+    "image_urls": [
+      "https://i.redd.it/sfarzczqs57i1.png"
+    ],
+    "score": 10,
+    "num_comments": 6,
+    "permalink": "https://www.reddit.com/r/FPSAimTrainer/comments/1yj8af9/how_do_you_actually_improve_your_static_technique/",
+    "comments": [
+      "[+10] going to link my guide. u can follow if 1:1, but imo people should just see what they can apply to their own practice. i’m also gonna link a specific post i made on how i would setup a routine specifically for hitting master static scores (also has vods)\n\nfrom the vid, try this\n\n* bigger crosshair, basically should cover the target fully\n* only take 1 shot per bot, ur losing time by missing & waiting for the confirmation\n* pathing needs work, you’re not planning ahead imo\n\nfull guide: [https://www.reddit.com/r/FPSAimTrainer/s/8ZeUnLB4Mk](https://www.reddit.com/r/FPSAimTrainer/s/8ZeUnLB4Mk)\n\nmaster static routine: [https://www.reddit.com/r/FPSAimTrainer/s/LJuKnLjQ3n](https://www.reddit.com/r/FPSAimTrainer/s/LJuKnLjQ3n)",
+      "[+2] Wow, that's fantastic, thank you! I'll read through it all! :)",
+      "[+1] np if u need help don’t be afraid to ask, msg me on twitter im more active on there",
+      "[+2] The linked guides are excellent. I look back to these every now and then when I feel like I'm having trouble with static scenarios. Now they're conveniently in one post.",
+      "[+1] glad it helped! soon i will make a real guide, havent grinded static since this summer so its on my radar",
+      "[+1] Push speed. I tried this. Set goal, make targets 150% size, then try to hit goal. Then make targets 5% smaller. Repeat. Idk if this worked or I just grinded enough but it worked for me and is sound in logic.\n\nShould also progress micros at the same time. There are a billion scenarios for micro pressure scenarios.\n\nYou also need to find a way to train each muscle group separately if you are super stuck, and then final scenario the blends them together. This needs to be a high tension/pressure scenario."
+    ],
+    "comment_tree": [
+      {
+        "id": "19u0r6w3z004g",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 10,
+        "body_en": "going to link my guide. u can follow if 1:1, but imo people should just see what they can apply to their own practice. i’m also gonna link a specific post i made on how i would setup a routine specifically for hitting master static scores (also has vods)\n\nfrom the vid, try this\n\n* bigger crosshair, basically should cover the target fully\n* only take 1 shot per bot, ur losing time by missing & waiting for the confirmation\n* pathing needs work, you’re not planning ahead imo\n\nfull guide: [https://www.reddit.com/r/FPSAimTrainer/s/8ZeUnLB4Mk](https://www.reddit.com/r/FPSAimTrainer/s/8ZeUnLB4Mk)\n\nmaster static routine: [https://www.reddit.com/r/FPSAimTrainer/s/LJuKnLjQ3n](https://www.reddit.com/r/FPSAimTrainer/s/LJuKnLjQ3n)",
+        "depth": 0,
+        "body_ja": "自分のガイドのリンクを貼っておくよ。1対1でそのまま真似してもいいけど、個人的には自分の練習に活かせそうな部分を取り入れるのがいいと思う。MasterランクのStaticスコアを出すための具体的なルーティン構築について書いた投稿（VOD付き）も貼っておくね。\n\n動画を見た限り、これを試してみて：\n・もっと大きいクロスヘアにする。基本的にはターゲットを完全に覆うくらいがいい。\n・1ボットにつき1発だけ撃つ。外してヒット確認を待つことで時間をロスしてる。\n・パシング（ルート取り）の改善が必要。先読みができていないと思う。\n\nフルガイド: https://www.reddit.com/r/FPSAimTrainer/s/8ZeUnLB4Mk\n\nMaster Staticルーティン: https://www.reddit.com/r/FPSAimTrainer/s/LJuKnLjQ3n"
+      },
+      {
+        "id": "19u0vma5ob99e",
+        "parent_id": "19u0r6w3z004g",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 2,
+        "body_en": "Wow, that's fantastic, thank you! I'll read through it all! :)",
+        "depth": 1,
+        "body_ja": "わあ、素晴らしいです、ありがとうございます！全部読んでみます！ :)"
+      },
+      {
+        "id": "19u1chqnu5k84",
+        "parent_id": "19u0vma5ob99e",
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "np if u need help don’t be afraid to ask, msg me on twitter im more active on there",
+        "depth": 2,
+        "body_ja": "どういたしまして。もし助けが必要なら遠慮なく聞いてね。Twitter（X）の方がよく動かしてるからそっちでDMしてくれてもいいよ。"
+      },
+      {
+        "id": "19u1k1m4tmhls",
+        "parent_id": "19u0r6w3z004g",
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "The linked guides are excellent. I look back to these every now and then when I feel like I'm having trouble with static scenarios. Now they're conveniently in one post.",
+        "depth": 1,
+        "body_ja": "リンク先のガイドは素晴らしいですね。Staticのシナリオで詰まったと感じたとき、時々見返しています。こうして1つの投稿にまとまっていて便利です。"
+      },
+      {
+        "id": "19u3szf2oekki",
+        "parent_id": "19u1k1m4tmhls",
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "glad it helped! soon i will make a real guide, havent grinded static since this summer so its on my radar",
+        "depth": 2,
+        "body_ja": "役に立ってよかった！今年の夏以来Staticをやり込めてないから、近いうちにちゃんとしたガイドを作る予定でいるよ。"
+      },
+      {
+        "id": "19u11c9dwiun8",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Push speed. I tried this. Set goal, make targets 150% size, then try to hit goal. Then make targets 5% smaller. Repeat. Idk if this worked or I just grinded enough but it worked for me and is sound in logic.\n\nShould also progress micros at the same time. There are a billion scenarios for micro pressure scenarios.\n\nYou also need to find a way to train each muscle group separately if you are super stuck, and then final scenario the blends them together. This needs to be a high tension/pressure scenario.",
+        "depth": 0,
+        "body_ja": "スピードを押し上げてみて。自分が試したのは、目標を決めてターゲットサイズを150%にし、その目標を達成すること。そしたらターゲットを5%小さくして繰り返す。これが効いたのか、単に十分やり込んだだけなのかは分からないけど、自分には効果があったし理屈にもかなってる。\n\n同時にマイクロ（Micro）も進めるべき。マイクロのプレッシャー系シナリオは無数にあるよ。\n\nもし本当に行き詰まっているなら、各筋肉群を別々に鍛える方法を見つけて、最後にそれらを統合するシナリオをやる必要もある。これは高い緊張感・プレッシャーがかかるシナリオである必要があるね。"
+      }
+    ],
+    "title_ja": "600時間でもStaticが伸び悩む…根本的な技術改善法と海外猛者のアドバイス",
+    "hook_ja": "KovaaK'sを600時間プレイし、マウスやパッドを替えてもStaticだけが伸び悩むスレ主。海外勢からは「大きめのクロスヘア」「1ボット1発の徹底」「ターゲットサイズを段階的に小さくするスピード練習」など、具体的な技術改善策が寄せられた。",
+    "op_post_ja": "https://reddit.com/link/1yj8af9/video/th6b62wns57i1/player\n\nhttps://i.redd.it/sfarzczqs57i1.png\n\nKovaaK'sのプレイ時間は約600時間で、Staticも週に複数回練習し、もちろん休憩も挟んでいますが、いまだにぶっちぎりで一番苦手なカテゴリーです。\n\n特に大きなフリックにおいて、自分のアプローチに何か根本的な間違いがあるのは確実です。\n\nこれまでにマウスパッドもほぼ一通り試しましたし（ARTISAN 雷電、ARTISAN 99式、ガラスパッド、ARTISAN 零）、OP1 8Kも導入して肩の力み（テンション）の問題にも取り組みました。以前はかなり腕が固まっていましたが、そこは大幅に改善されています。\n\nよくある「力みを抜く」といったアドバイス以外に、チェックする価値のある良いガイドや動画、コーチ、その他のリソースを知っている方はいませんか？",
+    "consensus_points": [
+      "大きめのクロスヘア（ターゲットを完全に覆うサイズ）を使い、1ボットにつき1発だけ撃つ意識でミスと確認待ちのロスを減らす",
+      "次のターゲットを事前に計画する「パシング（Pathing）」を改善する",
+      "ターゲットサイズを150%にして目標スコアを出し、5%ずつ小さくしながらスピードを押し上げる段階的練習を取り入れる"
+    ],
+    "detailed_analysis_ja": "本スレッドは、KovaaK'sを約600時間プレイし、デバイス面（Endgame Gear OP1 8KやARTISAN 雷電、ARTISAN 99式、ARTISAN 零、ガラスパッドなど）や肩の力み対策にも取り組んだにもかかわらず、Static（Static Clicking）だけが極端に苦手だというプレイヤーからの相談です。\n\n【1. 動画から指摘された3つの技術的課題】\nトップコメント（海外ユーザー1）では、スレ主のプレイ動画に対する具体的な修正点として「大きめのクロスヘア」「1ボット1発」「パシング（Pathing）」の3点が挙げられています。Staticでは小さな点（ドット）のクロスヘアを好むプレイヤーも多いですが、ターゲットを完全に覆う程度の大きめのクロスヘアにすることで視認性とヒット確認の迷いを減らすアプローチが推奨されています。また、外した後に撃ち直して「当たったかどうかの確認待ち」をする時間はスコアを大きく削る要因になるため、1ターゲット1ショットの徹底が求められます。\n\n【2. パシング（Pathing）と先読みの重要性】\nStaticの高スコア（Master帯など）を狙う上では、1つ目のターゲットを撃つ瞬間にすでに次のターゲットの位置を認識し、最短・効率的なルートを描く「パシング」が不可欠です。スレ主が「大きなフリックで根本的に何かがおかしい」と感じている点に対し、先読み不足による無駄な動きが指摘されています。\n\n【3. スピードを押し上げる段階的練習と部位別の切り分け】\n別のコメント（海外ユーザー3）では、ターゲットサイズを150%に拡大して目標スコアを達成し、そこから5%ずつ縮小していく「スピード重視の段階的アプローチ」が提案されています。同時にマイクロフリック（Micro）の練習も並行し、行き詰まっている場合は腕・手首・指などの各筋肉群を別々に鍛えた上で、最後にそれらを統合する高負荷なシナリオで仕上げる方法が有効とされています。",
+    "devices": [
+      {
+        "name": "Endgame Gear OP1 8K",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "Staticの伸び悩み解消と肩の力み対策の過程で導入された有線マウスとして言及されている。"
+      },
+      {
+        "name": "ARTISAN 雷電",
+        "category": "mousepad",
+        "sentiment": "neutral",
+        "comment_ja": "Static改善のために試されたスピード系マウスパッドの一つとして挙げられている。"
+      },
+      {
+        "name": "ARTISAN 99式",
+        "category": "mousepad",
+        "sentiment": "neutral",
+        "comment_ja": "Static改善のために試されたコントロール系マウスパッドの一つとして挙げられている。"
+      },
+      {
+        "name": "ARTISAN 零",
+        "category": "mousepad",
+        "sentiment": "neutral",
+        "comment_ja": "Static改善のために試されたバランス系マウスパッドの一つとして挙げられている。"
+      }
+    ],
+    "x_main_post": "KovaaK's 600時間でもStaticが伸びない理由はデバイスではなく「撃ち方」と「先読み」にある。\n\n・ターゲットを覆う大きめクロスヘア\n・1ボット1発で迷い時間を削減\n・150%サイズから5%刻みで縮小し速度強化",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "KovaaK'sを600時間やってもStaticが伸びないのだ！",
+        "caption": "600時間でも伸び悩み"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "海外猛者いわく、デバイスより撃ち方と先読みが原因なんだよね！",
+        "caption": "海外猛者の結論"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "どういうことなのだ？詳しく教えてほしいのだ！",
+        "caption": "なぜ伸びない？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "まずクロスヘアをターゲットが覆われるくらい大きくして、1ボット1発に絞るといいんだよ！",
+        "caption": "①大きめクロスヘア"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "あと、ターゲットを150%サイズから5%ずつ小さくしてスピードを上げる練習もおすすめされてるよ！",
+        "caption": "②段階的スピード練習"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "なるほどなのだ！外した後の確認待ちがロスになってたのだな！",
+        "caption": "目からウロコ！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ、次の的を先読みするパシングも意識しないとスコアが伸びないから気をつけてね！",
+        "caption": "パシングも重要"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19u0r6w3z004g",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 10,
+        "text": "自分のガイドのリンクを貼っておくよ。1対1でそのまま真似してもいいけど、個人的には自分の練習に活かせそうな部分を取り入れるのがいいと思う。MasterランクのStaticスコアを出すための具体的なルーティン構築について書いた投稿（VOD付き）も貼っておくね。\n\n動画を見た限り、これを試してみて：\n・もっと大きいクロスヘアにする。基本的にはターゲットを完全に覆うくらいがいい。\n・1ボットにつき1発だけ撃つ。外してヒット確認を待つことで時間をロスしてる。\n・パシング（ルート取り）の改善が必要。先読みができていないと思う。\n\nフルガイド: https://www.reddit.com/r/FPSAimTrainer/s/8ZeUnLB4Mk\n\nMaster Staticルーティン: https://www.reddit.com/r/FPSAimTrainer/s/LJuKnLjQ3n"
+      },
+      {
+        "id": "19u0vma5ob99e",
+        "parent_id": "19u0r6w3z004g",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 2,
+        "text": "わあ、素晴らしいです、ありがとうございます！全部読んでみます！ :)"
+      },
+      {
+        "id": "19u1chqnu5k84",
+        "parent_id": "19u0vma5ob99e",
+        "depth": 2,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "どういたしまして。もし助けが必要なら遠慮なく聞いてね。Twitter（X）の方がよく動かしてるからそっちでDMしてくれてもいいよ。"
+      },
+      {
+        "id": "19u1k1m4tmhls",
+        "parent_id": "19u0r6w3z004g",
+        "depth": 1,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "リンク先のガイドは素晴らしいですね。Staticのシナリオで詰まったと感じたとき、時々見返しています。こうして1つの投稿にまとまっていて便利です。"
+      },
+      {
+        "id": "19u3szf2oekki",
+        "parent_id": "19u1k1m4tmhls",
+        "depth": 2,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "役に立ってよかった！今年の夏以来Staticをやり込めてないから、近いうちにちゃんとしたガイドを作る予定でいるよ。"
+      },
+      {
+        "id": "19u11c9dwiun8",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "スピードを押し上げてみて。自分が試したのは、目標を決めてターゲットサイズを150%にし、その目標を達成すること。そしたらターゲットを5%小さくして繰り返す。これが効いたのか、単に十分やり込んだだけなのかは分からないけど、自分には効果があったし理屈にもかなってる。\n\n同時にマイクロ（Micro）も進めるべき。マイクロのプレッシャー系シナリオは無数にあるよ。\n\nもし本当に行き詰まっているなら、各筋肉群を別々に鍛える方法を見つけて、最後にそれらを統合するシナリオをやる必要もある。これは高い緊張感・プレッシャーがかかるシナリオである必要があるね。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1yj8af9.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=KovaaK%27s%20600%E6%99%82%E9%96%93%E3%81%A7%E3%82%82Static%E3%81%8C%E4%BC%B8%E3%81%B3%E3%81%AA%E3%81%84%E7%90%86%E7%94%B1%E3%81%AF%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E3%80%8C%E6%92%83%E3%81%A1%E6%96%B9%E3%80%8D%E3%81%A8%E3%80%8C%E5%85%88%E8%AA%AD%E3%81%BF%E3%80%8D%E3%81%AB%E3%81%82%E3%82%8B%E3%80%82%0A%0A%E3%83%BB%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%83%E3%83%88%E3%82%92%E8%A6%86%E3%81%86%E5%A4%A7%E3%81%8D%E3%82%81%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%98%E3%82%A2%0A%E3%83%BB1%E3%83%9C%E3%83%83%E3%83%881%E7%99%BA%E3%81%A7%E8%BF%B7%E3%81%84%E6%99%82%E9%96%93%E3%82%92%E5%89%8A%E6%B8%9B%0A%E3%83%BB150%25%E3%82%B5%E3%82%A4%E3%82%BA%E3%81%8B%E3%82%895%25%E5%88%BB%E3%81%BF%E3%81%A7%E7%B8%AE%E5%B0%8F%E3%81%97%E9%80%9F%E5%BA%A6%E5%BC%B7%E5%8C%96%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yj8af9.html",
+    "created_at": "2026-12-15T05:57:53.653261+00:00"
+  },
+  {
+    "id": "1ykekrb",
+    "subreddit": "MouseReview",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Is this good for fps games",
+    "selftext_en": "",
+    "image_urls": [
+      "https://i.redd.it/n6hbufyuig7i1.jpeg"
+    ],
+    "score": 0,
+    "num_comments": 8,
+    "permalink": "https://www.reddit.com/r/MouseReview/comments/1ykekrb/is_this_good_for_fps_games/",
+    "comments": [
+      "[+-1] Yes, it might even be better than the Bugha mouse which is the most goated of all time",
+      "[+7] no",
+      "[+4] look at mchose, wlmouse or ark for cheap but good mice",
+      "[+1] No check out atk, rapoo or mchoose for budget mice",
+      "[+1] It's one of those garbage wannabe gaming mice. The shape is probably horrible, the wire stiff as hell and the sensor crap.",
+      "[+1] No",
+      "[+1] No",
+      "[+1] sensor is important for FPS gaming"
+    ],
+    "comment_tree": [
+      {
+        "id": "19u3fog7hqq9u",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": -1,
+        "body_en": "Yes, it might even be better than the Bugha mouse which is the most goated of all time",
+        "depth": 0,
+        "body_ja": "使えるよ、史上最高峰であるBughaマウスよりもさらに優れているかもしれないね（※皮肉）"
+      },
+      {
+        "id": "19u3fogjhr62t",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 7,
+        "body_en": "no",
+        "depth": 0,
+        "body_ja": "ダメだね"
+      },
+      {
+        "id": "19u3fzwg785fo",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "body_en": "look at mchose, wlmouse or ark for cheap but good mice",
+        "depth": 0,
+        "body_ja": "安くて良いマウスなら、Mchose、WLmouse、あるいはATKあたりを見てみるといいよ"
+      },
+      {
+        "id": "19u3gjknyl6yr",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "No check out atk, rapoo or mchoose for budget mice",
+        "depth": 0,
+        "body_ja": "いやダメだ。低予算向けならATK、Rapoo、Mchoseをチェックしてみて"
+      },
+      {
+        "id": "19u3gv9f5v3id",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "It's one of those garbage wannabe gaming mice. The shape is probably horrible, the wire stiff as hell and the sensor crap.",
+        "depth": 0,
+        "body_ja": "よくあるゴミみたいなゲーミングもどきマウスの一つだな。形状はおそらく最悪だし、ケーブルはとんでもなく硬く、センサーもクソ仕様だ。"
+      },
+      {
+        "id": "19u3hxbatyl50",
+        "parent_id": null,
+        "author": "海外ユーザー6",
+        "flair": "Razer Viper Mini V4 Wired 8khz pls",
+        "is_op": false,
+        "score": 1,
+        "body_en": "No",
+        "depth": 0,
+        "body_ja": "ダメ"
+      },
+      {
+        "id": "19u3n89851xfp",
+        "parent_id": null,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "No",
+        "depth": 0,
+        "body_ja": "無理"
+      },
+      {
+        "id": "19u3nqovo4kg0",
+        "parent_id": null,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "sensor is important for FPS gaming",
+        "depth": 0,
+        "body_ja": "FPSゲームではセンサーが重要だよ"
+      }
+    ],
+    "title_ja": "無名格安マウスはFPSで使える？海外勢が満場一致で拒否しコスパ中華系を勧める理由",
+    "hook_ja": "無名の格安「自称ゲーミングマウス」はFPSで通用するのかという疑問に対し、コミュニティは満場一致で否定しました。劣悪なセンサーや硬いケーブルを避け、同価格帯なら定評ある新興ブランドを選ぶべきだと推奨されています。",
+    "op_post_ja": "",
+    "consensus_points": [
+      "安価な自称ゲーミングマウスはセンサー性能、ケーブルの硬さ、ビルドクオリティが劣悪であり、FPS用途には全く推奨されない。",
+      "低予算であっても無名製品に手を出さず、実績のあるMchose、ATK、Rapooなどの高コスパ中華ブランドを選ぶべきである。",
+      "FPSゲームにおいては精密なトラッキングを左右するセンサー性能が極めて重要である。"
+    ],
+    "detailed_analysis_ja": "本スレッドは、画像で提示されたと思われる安価でノーブランドに近い「自称ゲーミングマウス」がFPSタイトル（VALORANTやApex Legendsなど）に適しているかを問う投稿に対するコミュニティの反応です。\n\n【1. 無名・格安ゲーミングマウスが否定される理由】\nコメント欄では複数のユーザーが単刀直入に「No」と即答しています。海外ユーザー5が指摘するように、この手の製品は見た目だけをゲーミング風に派手にしただけであり、内部の光学センサーはオフィス向け以下の粗悪品であることがほとんどです。FPSにおいて不可欠な素早いマウス移動（フリック）時にセンサーが追従しきれずポインタが飛ぶ（スピンアウトする）現象や、トラッキングの遅延、ポーリングレートの不安定さ、硬く取り回しの悪いビニールケーブルなど、競技エイムにおいて致命的な欠点を抱えています。\n\n【2. 近年の予算帯における選択肢の劇的な進化】\nコミュニティの推奨は「安物を買うくらいなら、実績のある高コスパブランドを選べ」という点に集約されています。現在の中華マウス市場では、PAW3395などのフラグシップ級センサーを搭載し、軽量かつ柔軟なワイヤレス接続に対応した製品が数千円から1万円未満の低価格で流通しています。コメントではMchose、ATK、Rapoo、さらにはマグネシウム合金製で評価の高いWLmouseなどが具体的な代替案として挙げられました。これにより、無名マウスを買う理由は完全に消失しているのが現在のデバイスシーンの共通認識です。\n\n【3. 皮肉として言及された「Bugha mouse」】\n海外ユーザー1が言及している「Bugha mouse」は、フォートナイトの世界王者Bughaの名を冠して米国の格安ディスカウント店などで販売された超低価格マウスを指したネットミーム・皮肉です。「史上最高（GOAT）」と呼ぶのは完全なジョークであり、低価格帯の粗悪品を揶揄する文脈で使われています。",
+    "devices": [
+      {
+        "name": "Mchose A5",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "安価でありながら優れたビルドとセンサー性能を備えた低予算向けのおすすめブランドとして挙げられている。"
+      },
+      {
+        "name": "ATK F1",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "手頃な価格帯で高性能なセンサーを搭載する高コスパマウスの代表格として推奨されている。"
+      },
+      {
+        "name": "WLmouse Beast X",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "品質が高く優れたゲーミングマウスを提供するおすすめブランドの一つとして提示されている。"
+      },
+      {
+        "name": "Rapoo VT9 PRO",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "限られた予算内で購入できる信頼性の高いバジェットマウスとして挙げられている。"
+      }
+    ],
+    "x_main_post": "無名の格安「自称ゲーミングマウス」はFPSで絶対にNG。\n\n・粗悪センサーでフリック時にスピンアウト頻発\n・ケーブルが硬くエイムを著しく阻害\n・同予算ならMchoseやATKなどの中華高コスパ機一択",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "通販で見かける激安マウスってFPSで使えるのだ？",
+        "caption": "激安マウスはFPSで使える？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "海外勢は満場一致で『絶対ナシ！』って即答してるよ！",
+        "caption": "海外勢は絶対ナシと即答！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "見た目はゲーミングっぽいのに何がダメなのだ？",
+        "caption": "何がダメなの？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "センサーが粗悪で、素早く振るとポインタが飛んじゃうんだよね。",
+        "caption": "センサーが粗悪で飛ぶ！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "安く済ませたいならATKやMchoseを選ぶのがおすすめだよ！",
+        "caption": "ATKやMchoseがおすすめ"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "今の中華高コスパ機ならちゃんとしたセンサーが載ってるのだ！",
+        "caption": "最新の中華マウスが優秀！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "安物買いの銭失いにならないようスペックは確認してね！",
+        "caption": "スペック確認が必須！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19u3fog7hqq9u",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": -1,
+        "text": "使えるよ、史上最高峰であるBughaマウスよりもさらに優れているかもしれないね（※皮肉）"
+      },
+      {
+        "id": "19u3fogjhr62t",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 7,
+        "text": "ダメだね"
+      },
+      {
+        "id": "19u3fzwg785fo",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "text": "安くて良いマウスなら、Mchose、WLmouse、あるいはATKあたりを見てみるといいよ"
+      },
+      {
+        "id": "19u3gjknyl6yr",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "いやダメだ。低予算向けならATK、Rapoo、Mchoseをチェックしてみて"
+      },
+      {
+        "id": "19u3gv9f5v3id",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "よくあるゴミみたいなゲーミングもどきマウスの一つだな。形状はおそらく最悪だし、ケーブルはとんでもなく硬く、センサーもクソ仕様だ。"
+      },
+      {
+        "id": "19u3hxbatyl50",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "Razer Viper Mini V4 Wired 8khz pls",
+        "is_op": false,
+        "score": 1,
+        "text": "ダメ"
+      },
+      {
+        "id": "19u3n89851xfp",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "無理"
+      },
+      {
+        "id": "19u3nqovo4kg0",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "FPSゲームではセンサーが重要だよ"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1ykekrb.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E7%84%A1%E5%90%8D%E3%81%AE%E6%A0%BC%E5%AE%89%E3%80%8C%E8%87%AA%E7%A7%B0%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%9E%E3%82%A6%E3%82%B9%E3%80%8D%E3%81%AFFPS%E3%81%A7%E7%B5%B6%E5%AF%BE%E3%81%ABNG%E3%80%82%0A%0A%E3%83%BB%E7%B2%97%E6%82%AA%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E3%81%A7%E3%83%95%E3%83%AA%E3%83%83%E3%82%AF%E6%99%82%E3%81%AB%E3%82%B9%E3%83%94%E3%83%B3%E3%82%A2%E3%82%A6%E3%83%88%E9%A0%BB%E7%99%BA%0A%E3%83%BB%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%81%8C%E7%A1%AC%E3%81%8F%E3%82%A8%E3%82%A4%E3%83%A0%E3%82%92%E8%91%97%E3%81%97%E3%81%8F%E9%98%BB%E5%AE%B3%0A%E3%83%BB%E5%90%8C%E4%BA%88%E7%AE%97%E3%81%AA%E3%82%89Mchose%E3%82%84ATK%E3%81%AA%E3%81%A9%E3%81%AE%E4%B8%AD%E8%8F%AF%E9%AB%98%E3%82%B3%E3%82%B9%E3%83%91%E6%A9%9F%E4%B8%80%E6%8A%9E%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1ykekrb.html",
+    "created_at": "2026-12-15T05:59:47.591112+00:00"
+  },
+  {
+    "id": "1ykdpri",
+    "subreddit": "MouseReview",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "What is the most silent mouse you've tried?",
+    "selftext_en": "I'm trying to build the quietest possible setup for myself right now, and I've figured out my keyboard finally, but wanted to see if there is a quieter mouse out there. \n\n  \nRight now I use a MX anywhere 3S, and I'll be happy to send a sound demo because for whatever reason this subreddit disallows video. \n\n  \nThanks ;3",
+    "image_urls": [],
+    "score": 2,
+    "num_comments": 20,
+    "permalink": "https://www.reddit.com/r/MouseReview/comments/1ykdpri/what_is_the_most_silent_mouse_youve_tried/",
+    "comments": [
+      "[+0] op1 with i think they were kailh silent switches, felt like the haptics from logitech",
+      "[+4] Superstrike main clicks",
+      "[+-3] I checked them out before but the side buttons are so loud :(",
+      "[+2] Superstrike 3. The mushy side buttons are pretty quiet too. Overall liking it better than the. Viper V4 Pro. V4’s button have a satisfying tactile feedback but probably one of the loudest mice out there in the mainstream at least.",
+      "[+1] oh they have a 3rd generation out now? i'll give them a look, thank you",
+      "[+1] Yes but $200. If you don’t want the latest and greatest the Superstrike 2 is out for a discount currently. Both are less than a year old.",
+      "[+2] superstrike",
+      "[+1] What keyboard you thinking??",
+      "[+5] I have a topre realforce R3S tkl with 30g topre silent switches which I gave a bit more lubricant and am very satisfied with it",
+      "[+-1] My omron switch is so quiet",
+      "[+1] x3 superstrike, 0 noise because it does not have a physical click, and the haptics feel soooo good",
+      "[+1] how are the presses of the other buttons? with the x2 I found the side buttons had too much click, though it may have been a bad sample",
+      "[+2] u probably got a bad sample because mine's pretty quiet even for the side buttons",
+      "[+1] $200 for a Superstrike 3 is steep. The discounted Gen 2 seems like a smarter test purchase.",
+      "[+2] Superstrike x3 if you want an alternative check out the keychron m6 all silent",
+      "[+1] Probably the Superstrike, but i sent it back since its way to heavy for me",
+      "[+1] If you are willing to overpay for it, Superstrike 3.",
+      "[+1] I have the Keychron M6 with all silent switches and a metal scroll wheel. I use it mainly for work, but it's a very nice and quiet mouse",
+      "[+1] OP1w 4k v2 with kailh silents.",
+      "[+1] EM11 NL"
+    ],
+    "comment_tree": [
+      {
+        "id": "19u3d3aur7pgg",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "body_en": "op1 with i think they were kailh silent switches, felt like the haptics from logitech",
+        "depth": 0,
+        "body_ja": "Kailhの静音スイッチだったと思うけど、それを載せたOP1かな。Logicoolのハプティクスみたいな感触だったよ。"
+      },
+      {
+        "id": "19u3d4l20lq5e",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": ":karma:",
+        "is_op": false,
+        "score": 4,
+        "body_en": "Superstrike main clicks",
+        "depth": 0,
+        "body_ja": "Superstrikeのメインクリックだね。"
+      },
+      {
+        "id": "19u3dgj6yndsx",
+        "parent_id": "19u3d4l20lq5e",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": -3,
+        "body_en": "I checked them out before but the side buttons are so loud :(",
+        "depth": 1,
+        "body_ja": "前にチェックしたことがあるんだけど、サイドボタンがすごくうるさいんだよね :("
+      },
+      {
+        "id": "19u3dgaxjzlpd",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Superstrike 3. The mushy side buttons are pretty quiet too. Overall liking it better than the. Viper V4 Pro. V4’s button have a satisfying tactile feedback but probably one of the loudest mice out there in the mainstream at least.",
+        "depth": 0,
+        "body_ja": "Superstrike 3だね。柔らかめのサイドボタンもかなり静かだよ。全体的にはViper V4 Proより気に入ってる。V4のボタンは満足感のあるタクタイルなフィードバックがあるけど、少なくとも主流のマウスの中では一番うるさい部類に入ると思う。"
+      },
+      {
+        "id": "19u3dlph1auu9",
+        "parent_id": "19u3dgaxjzlpd",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "oh they have a 3rd generation out now? i'll give them a look, thank you",
+        "depth": 1,
+        "body_ja": "えっ、今は第3世代が出てるんですか？チェックしてみます、ありがとう！"
+      },
+      {
+        "id": "19u3do1bi3p28",
+        "parent_id": "19u3dlph1auu9",
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Yes but $200. If you don’t want the latest and greatest the Superstrike 2 is out for a discount currently. Both are less than a year old.",
+        "depth": 2,
+        "body_ja": "そうだよ、でも200ドルするんだ。最新・最高のものにこだわらないなら、今はSuperstrike 2が割引で買えるよ。どちらも発売から1年未満だしね。"
+      },
+      {
+        "id": "19u3dk0k8fr8h",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "superstrike",
+        "depth": 0,
+        "body_ja": "Superstrike一択。"
+      },
+      {
+        "id": "19u3dktjn0uxx",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "What keyboard you thinking??",
+        "depth": 0,
+        "body_ja": "キーボードは何を考えてるの？？"
+      },
+      {
+        "id": "19u3dnpcbmobl",
+        "parent_id": "19u3dktjn0uxx",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 5,
+        "body_en": "I have a topre realforce R3S tkl with 30g topre silent switches which I gave a bit more lubricant and am very satisfied with it",
+        "depth": 1,
+        "body_ja": "東プレのREALFORCE R3S TKL（30gの静音スイッチ）を持っていて、それに少しルブを追加したんですが、すごく満足しています。"
+      },
+      {
+        "id": "19u3dpw4j389w",
+        "parent_id": null,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": -1,
+        "body_en": "My omron switch is so quiet",
+        "depth": 0,
+        "body_ja": "自分のオムロンスイッチはすごく静かだよ。"
+      },
+      {
+        "id": "19u3g7n8arc10",
+        "parent_id": null,
+        "author": "海外ユーザー7",
+        "flair": "logitech gpx2 superstike, finalmouse ulx",
+        "is_op": false,
+        "score": 1,
+        "body_en": "x3 superstrike, 0 noise because it does not have a physical click, and the haptics feel soooo good",
+        "depth": 0,
+        "body_ja": "Superstrikeに3票。物理的なクリックがないからノイズがゼロだし、ハプティクスの感触が最高に気持ちいいんだよね。"
+      },
+      {
+        "id": "19u3gr5lhxi8y",
+        "parent_id": "19u3g7n8arc10",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "how are the presses of the other buttons? with the x2 I found the side buttons had too much click, though it may have been a bad sample",
+        "depth": 1,
+        "body_ja": "他のボタンの押し心地はどうですか？第2世代（x2）ではサイドボタンのクリック感が強すぎると感じたのですが、ハズレ個体だったのかもしれません。"
+      },
+      {
+        "id": "19u3gz0kukjvk",
+        "parent_id": "19u3gr5lhxi8y",
+        "author": "海外ユーザー7",
+        "flair": "logitech gpx2 superstike, finalmouse ulx",
+        "is_op": false,
+        "score": 2,
+        "body_en": "u probably got a bad sample because mine's pretty quiet even for the side buttons",
+        "depth": 2,
+        "body_ja": "たぶんハズレ個体を引いたんだと思うよ。自分のはサイドボタンも含めてかなり静かだから。"
+      },
+      {
+        "id": "19u3gu0gzmw80",
+        "parent_id": null,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "$200 for a Superstrike 3 is steep. The discounted Gen 2 seems like a smarter test purchase.",
+        "depth": 0,
+        "body_ja": "Superstrike 3に200ドルはちょっと高いね。割引されてる第2世代をお試しで買う方が賢い選択だと思う。"
+      },
+      {
+        "id": "19u3hwivek1pg",
+        "parent_id": null,
+        "author": "海外ユーザー9",
+        "flair": "Razer Viper Mini V4 Wired 8khz pls",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Superstrike x3 if you want an alternative check out the keychron m6 all silent",
+        "depth": 0,
+        "body_ja": "Superstrikeに3票。別の選択肢が欲しいなら、Keychron M6のオールサイレント仕様をチェックしてみて。"
+      },
+      {
+        "id": "19u3ov3si17s1",
+        "parent_id": null,
+        "author": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Probably the Superstrike, but i sent it back since its way to heavy for me",
+        "depth": 0,
+        "body_ja": "たぶんSuperstrikeだろうけど、自分には重すぎて返品しちゃったよ。"
+      },
+      {
+        "id": "19u3uiimeygtd",
+        "parent_id": null,
+        "author": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "If you are willing to overpay for it, Superstrike 3.",
+        "depth": 0,
+        "body_ja": "高いお金を払う気があるなら、Superstrike 3だね。"
+      },
+      {
+        "id": "19u43062rhg9x",
+        "parent_id": null,
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I have the Keychron M6 with all silent switches and a metal scroll wheel. I use it mainly for work, but it's a very nice and quiet mouse",
+        "depth": 0,
+        "body_ja": "オールサイレントスイッチと金属製スクロールホイールを搭載したKeychron M6を持ってるよ。主に仕事用で使ってるけど、すごく良くて静かなマウスだね。"
+      },
+      {
+        "id": "19u43mrarok9v",
+        "parent_id": null,
+        "author": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "OP1w 4k v2 with kailh silents.",
+        "depth": 0,
+        "body_ja": "Kailh静音スイッチを載せたOP1w 4k v2。"
+      },
+      {
+        "id": "19u4cd1wy40ww",
+        "parent_id": null,
+        "author": "海外ユーザー14",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "EM11 NL",
+        "depth": 0,
+        "body_ja": "EM11 NL"
+      }
+    ],
+    "title_ja": "海外勢が選ぶ「史上最も静かなマウス」は？MX Anywhere 3S超えを求めた議論の結論",
+    "hook_ja": "究極の静音環境を目指すスレ主が、現在使用中のMX Anywhere 3Sより静かなマウスを求めて海外掲示板で質問。コメント欄では物理クリックを持たない「Superstrike」シリーズが圧倒的な支持を集めたほか、Kailh静音スイッチ換装やKeychron M6も有力候補として挙げられました。",
+    "op_post_ja": "今、自分にとって可能な限り静かなデスク環境を作ろうとしていて、ようやくキーボードは決まったのですが、もっと静かなマウスがないか知りたいです。\n\n現在はMX Anywhere 3Sを使っていて、なぜかこのサブレディットでは動画が禁止されているので、必要ならサウンドデモを送ります。\n\nよろしくお願いします ;3",
+    "consensus_points": [
+      "物理クリックを廃しハプティクス（触覚フィードバック）を採用した「Superstrike」シリーズが最も静かという意見が多数",
+      "最新のSuperstrike 3は約200ドルと高価なため、割引中の第2世代（Superstrike 2）を試すのが賢明という声もある",
+      "代替案としてEndgame Gear OP1系へのKailh静音スイッチ換装や、Keychron M6のオールサイレント仕様も推奨されている"
+    ],
+    "detailed_analysis_ja": "【1. 究極の静音環境を求める背景とスレ主のこだわり】\n今回のスレッドでは、キーボードに東プレの「REALFORCE R3S TKL（30g静音スイッチ＋追加ルブ）」を採用するほど静音性にこだわるユーザーが、現在使用しているLogicool MX Anywhere 3Sを上回る静音マウスを模索しました。一般的なオフィス向け静音マウスでも十分に静かですが、さらにクリック音を抑えたモデルや、ゲーミング用途にも耐えうる選択肢が議論されています。\n\n【2. 圧倒的多数が推した「Superstrike」シリーズ】\nコメント欄で最も多く名前が挙がったのが「Superstrike」です。物理的なマイクロスイッチによるクリック機構を持たず、ハプティクス（振動による触覚フィードバック）でクリック感を再現しているため、メインクリックの動作音がゼロに近く、それでいて押し心地が非常に良いと絶賛されています。一方で、最新の第3世代（Superstrike 3）は200ドルという高額な価格設定がネックとされており、コストを抑えて試したい場合は割引されている第2世代（Superstrike 2）が推奨されています。また、本体重量が重すぎて返品したという意見や、個体差によってサイドボタンのクリック音が目立つ場合がある点も指摘されました。\n\n【3. カスタム派と実用派の代替案】\nSuperstrike以外の選択肢として支持されたのが、Endgame GearのOP1シリーズ（OP1やOP1w 4k v2）にKailh製の静音スイッチを組み込むカスタムです。スイッチ交換が容易なOP1系の構造を活かし、Logicoolのハプティクスに近い感覚と静音性を両立できる点が評価されています。また、改造不要の市販品としては、全ボタンに静音スイッチと金属製スクロールホイールを搭載した「Keychron M6」のオールサイレント仕様が、仕事用としても非常に静かで優秀な選択肢として挙げられました。",
+    "devices": [
+      {
+        "name": "Logicool MX Anywhere 3S",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "静音マウスとして既に高い評価を得ているが、さらなる静音性を求める比較基準として挙げられている。"
+      },
+      {
+        "name": "Superstrike 3",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "物理クリックがなくハプティクスで動作するため無音に近く、サイドボタンも静かと絶賛されている一方、200ドルという価格の高さや重さがネックとされている。"
+      },
+      {
+        "name": "Superstrike 2",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "最新世代より割引価格で入手できるため、コスパ良く静音性を試したい場合の賢明な選択肢として推奨されている。"
+      },
+      {
+        "name": "Endgame Gear OP1w 4k v2",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "Kailh製の静音スイッチに換装することで、ハプティクスに近い感触と高い静音性を両立できるカスタムベースとして支持されている。"
+      },
+      {
+        "name": "Keychron M6 (オールサイレント仕様)",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "全スイッチ静音化と金属製スクロールホイールを備え、改造なしで使える仕事用・日常用の静かなマウスとして高く評価されている。"
+      },
+      {
+        "name": "Razer Viper V4 Pro",
+        "category": "mouse",
+        "sentiment": "negative",
+        "comment_ja": "タクタイルな押し心地は良いものの、主流マウスの中では最もクリック音が大きい部類に入ると言及されている。"
+      }
+    ],
+    "x_main_post": "海外勢が選ぶ「史上最も静かなマウス」は物理クリックを廃したSuperstrikeが圧倒的1位。\n\n・ハプティクス採用でクリック音ほぼゼロ\n・約200ドルの第3世代より割引中の第2世代が狙い目\n・代替案はOP1w 4k v2の静音スイッチ換装やKeychron M6",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "史上最も静かなマウスって結局どれなのだ？",
+        "caption": "一番静かなマウスは？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "海外勢の結論は、物理クリックがないSuperstrike一択だよ！",
+        "caption": "海外勢の結論"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "物理クリックがないってどういうことなのだ？",
+        "caption": "なぜそんなに静か？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ハプティクスっていう振動でクリック感を再現してるから、動作音がほぼゼロなんだよね！",
+        "caption": "ポイント①"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "他にはOP1w 4k v2の静音スイッチ換装や、Keychron M6もおすすめされてるよ！",
+        "caption": "ポイント②"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "ハプティクスなら確かに無音に近くなるのだ！",
+        "caption": "目からウロコ！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただSuperstrike 3は200ドルと高めだし、重さやサイドボタンの個体差には気をつけてね！",
+        "caption": "注意点"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19u3d3aur7pgg",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "text": "Kailhの静音スイッチだったと思うけど、それを載せたOP1かな。Logicoolのハプティクスみたいな感触だったよ。"
+      },
+      {
+        "id": "19u3d4l20lq5e",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": ":karma:",
+        "is_op": false,
+        "score": 4,
+        "text": "Superstrikeのメインクリックだね。"
+      },
+      {
+        "id": "19u3dgj6yndsx",
+        "parent_id": "19u3d4l20lq5e",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": -3,
+        "text": "前にチェックしたことがあるんだけど、サイドボタンがすごくうるさいんだよね :("
+      },
+      {
+        "id": "19u3dgaxjzlpd",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "Superstrike 3だね。柔らかめのサイドボタンもかなり静かだよ。全体的にはViper V4 Proより気に入ってる。V4のボタンは満足感のあるタクタイルなフィードバックがあるけど、少なくとも主流のマウスの中では一番うるさい部類に入ると思う。"
+      },
+      {
+        "id": "19u3dlph1auu9",
+        "parent_id": "19u3dgaxjzlpd",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "えっ、今は第3世代が出てるんですか？チェックしてみます、ありがとう！"
+      },
+      {
+        "id": "19u3do1bi3p28",
+        "parent_id": "19u3dlph1auu9",
+        "depth": 2,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "そうだよ、でも200ドルするんだ。最新・最高のものにこだわらないなら、今はSuperstrike 2が割引で買えるよ。どちらも発売から1年未満だしね。"
+      },
+      {
+        "id": "19u3dk0k8fr8h",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "Superstrike一択。"
+      },
+      {
+        "id": "19u3dktjn0uxx",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "キーボードは何を考えてるの？？"
+      },
+      {
+        "id": "19u3dnpcbmobl",
+        "parent_id": "19u3dktjn0uxx",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 5,
+        "text": "東プレのREALFORCE R3S TKL（30gの静音スイッチ）を持っていて、それに少しルブを追加したんですが、すごく満足しています。"
+      },
+      {
+        "id": "19u3dpw4j389w",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": -1,
+        "text": "自分のオムロンスイッチはすごく静かだよ。"
+      },
+      {
+        "id": "19u3g7n8arc10",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "logitech gpx2 superstike, finalmouse ulx",
+        "is_op": false,
+        "score": 1,
+        "text": "Superstrikeに3票。物理的なクリックがないからノイズがゼロだし、ハプティクスの感触が最高に気持ちいいんだよね。"
+      },
+      {
+        "id": "19u3gr5lhxi8y",
+        "parent_id": "19u3g7n8arc10",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "他のボタンの押し心地はどうですか？第2世代（x2）ではサイドボタンのクリック感が強すぎると感じたのですが、ハズレ個体だったのかもしれません。"
+      },
+      {
+        "id": "19u3gz0kukjvk",
+        "parent_id": "19u3gr5lhxi8y",
+        "depth": 2,
+        "speaker": "海外ユーザー7",
+        "flair": "logitech gpx2 superstike, finalmouse ulx",
+        "is_op": false,
+        "score": 2,
+        "text": "たぶんハズレ個体を引いたんだと思うよ。自分のはサイドボタンも含めてかなり静かだから。"
+      },
+      {
+        "id": "19u3gu0gzmw80",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Superstrike 3に200ドルはちょっと高いね。割引されてる第2世代をお試しで買う方が賢い選択だと思う。"
+      },
+      {
+        "id": "19u3hwivek1pg",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー9",
+        "flair": "Razer Viper Mini V4 Wired 8khz pls",
+        "is_op": false,
+        "score": 2,
+        "text": "Superstrikeに3票。別の選択肢が欲しいなら、Keychron M6のオールサイレント仕様をチェックしてみて。"
+      },
+      {
+        "id": "19u3ov3si17s1",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "たぶんSuperstrikeだろうけど、自分には重すぎて返品しちゃったよ。"
+      },
+      {
+        "id": "19u3uiimeygtd",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "高いお金を払う気があるなら、Superstrike 3だね。"
+      },
+      {
+        "id": "19u43062rhg9x",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "オールサイレントスイッチと金属製スクロールホイールを搭載したKeychron M6を持ってるよ。主に仕事用で使ってるけど、すごく良くて静かなマウスだね。"
+      },
+      {
+        "id": "19u43mrarok9v",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Kailh静音スイッチを載せたOP1w 4k v2。"
+      },
+      {
+        "id": "19u4cd1wy40ww",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー14",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "EM11 NL"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1ykdpri.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%8C%E9%81%B8%E3%81%B6%E3%80%8C%E5%8F%B2%E4%B8%8A%E6%9C%80%E3%82%82%E9%9D%99%E3%81%8B%E3%81%AA%E3%83%9E%E3%82%A6%E3%82%B9%E3%80%8D%E3%81%AF%E7%89%A9%E7%90%86%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%82%92%E5%BB%83%E3%81%97%E3%81%9FSuperstrike%E3%81%8C%E5%9C%A7%E5%80%92%E7%9A%841%E4%BD%8D%E3%80%82%0A%0A%E3%83%BB%E3%83%8F%E3%83%97%E3%83%86%E3%82%A3%E3%82%AF%E3%82%B9%E6%8E%A1%E7%94%A8%E3%81%A7%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E9%9F%B3%E3%81%BB%E3%81%BC%E3%82%BC%E3%83%AD%0A%E3%83%BB%E7%B4%84200%E3%83%89%E3%83%AB%E3%81%AE%E7%AC%AC3%E4%B8%96%E4%BB%A3%E3%82%88%E3%82%8A%E5%89%B2%E5%BC%95%E4%B8%AD%E3%81%AE%E7%AC%AC2%E4%B8%96%E4%BB%A3%E3%81%8C%E7%8B%99%E3%81%84%E7%9B%AE%0A%E3%83%BB%E4%BB%A3%E6%9B%BF%E6%A1%88%E3%81%AFOP1w%204k%20v2%E3%81%AE%E9%9D%99%E9%9F%B3%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E6%8F%9B%E8%A3%85%E3%82%84Keychron%20M6%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1ykdpri.html",
+    "created_at": "2026-12-15T06:00:04.284572+00:00"
+  },
+  {
+    "id": "1yjhb6u",
+    "subreddit": "MousepadReview",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Underrated Mousepads",
+    "selftext_en": "We all know about the efficency and effectiveness and well as the price that comes with premium pads like Artisans, Steelseries Qck, LGG, Zowie, etc.\n\nBut putting aside from those top tier pads, what would you think based on your knowledge or experiences, are niche pads that should get more recognition. Pads that are performing well, or even on par with premium pads while having their prices that gives you a bang for your buck?",
+    "image_urls": [],
+    "score": 0,
+    "num_comments": 6,
+    "permalink": "https://www.reddit.com/r/MousepadReview/comments/1yjhb6u/underrated_mousepads/",
+    "comments": [
+      "[+1] Attack Shark CM02 perhaps?",
+      "[+1] I dont know if they're truly underrated but I never see them mentioned, xraypads are great. The AC2 and aqua speed are probably some of my favourite cloth pads of all time. \n\nI also never hear much about abyss gaming but I have their scarlet glass pad and it's easily my favourite pad of all time",
+      "[+2] Pulsar Paracontrol v2. Perfect speed and very good specs.",
+      "[+1] tenta x jinsoku edgeless",
+      "[+1] Used glass pads. Might be icky for some people to buy used, but you can pretty easily get a glass pad for half off the original price (\\~50-60$). Incredible value at that price point, and doesn’t hurt your wallet as much if you end up not liking it.",
+      "[+1] the xraypad origin pro cerberus once went for like 17 bucks on maxgaming, it's a p decent surface, great base and artisan level stitching, i bought it for artisan prices and i still wasn't disappointed. 17 for it is straight theft"
+    ],
+    "comment_tree": [
+      {
+        "id": "19u1cukzpuagy",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "Razer Atlas / Firefly v2 Pro / Trelyna TR500 White",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Attack Shark CM02 perhaps?",
+        "depth": 0,
+        "body_ja": "Attack Shark CM02とかかな？"
+      },
+      {
+        "id": "19u1fstjdtx1h",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I dont know if they're truly underrated but I never see them mentioned, xraypads are great. The AC2 and aqua speed are probably some of my favourite cloth pads of all time. \n\nI also never hear much about abyss gaming but I have their scarlet glass pad and it's easily my favourite pad of all time",
+        "depth": 0,
+        "body_ja": "本当に過小評価されているのかは分からないけど、話題に上がっているのを全く見ないという意味ではX-raypadは素晴らしいよ。AC2とAqua Speedはおそらく歴代のお気に入り布製パッドに入るね。\n\nあとAbyss Gamingについてもあまり聞かないけど、ここのScarletガラスパッドを持っていて、文句なしで歴代一番のお気に入りパッドだよ。"
+      },
+      {
+        "id": "19u1hh983q6bl",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Pulsar Paracontrol v2. Perfect speed and very good specs.",
+        "depth": 0,
+        "body_ja": "Pulsar Paracontrol v2。完璧なスピードでスペックも非常に優秀。"
+      },
+      {
+        "id": "19u1jjku3sl8j",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "tenta x jinsoku edgeless",
+        "depth": 0,
+        "body_ja": "Tenta-X Jinsoku Edgeless"
+      },
+      {
+        "id": "19u1w5jrhwcqo",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Used glass pads. Might be icky for some people to buy used, but you can pretty easily get a glass pad for half off the original price (\\~50-60$). Incredible value at that price point, and doesn’t hurt your wallet as much if you end up not liking it.",
+        "depth": 0,
+        "body_ja": "中古のガラスパッド。中古で買うことに抵抗がある人もいるかもしれないけど、元の価格の半額（約50〜60ドル）でかなり簡単に手に入るよ。その価格帯なら信じられないほどコスパが良いし、もし気に入らなくても財布へのダメージが少なくて済む。"
+      },
+      {
+        "id": "19u1zm21cvt6r",
+        "parent_id": null,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "the xraypad origin pro cerberus once went for like 17 bucks on maxgaming, it's a p decent surface, great base and artisan level stitching, i bought it for artisan prices and i still wasn't disappointed. 17 for it is straight theft",
+        "depth": 0,
+        "body_ja": "X-raypad Origin Pro Cerberusは以前MaxGamingで17ドルくらいで売られていたことがあるんだ。表面はまずまずで、ベースが素晴らしく、ARTISANレベルのステッチ加工がされている。自分はARTISAN並みの価格で買ったけどそれでもガッカリしなかったよ。17ドルで買えるならもはや泥棒レベルのお得さだね。"
+      }
+    ],
+    "title_ja": "【海外勢が選ぶ】ARTISANやZOWIE級なのにコスパ抜群な過小評価マウスパッド",
+    "hook_ja": "ARTISANやLGGなどの定番ハイエンド品以外で、価格以上の性能を発揮する隠れた名作マウスパッドを海外勢が議論。X-raypadやPulsarの高コスパモデルに加え、中古のガラスパッドという賢い選択肢も挙げられた。",
+    "op_post_ja": "ARTISAN、SteelSeries QcK、LGG、ZOWIEといったプレミアムなマウスパッドの性能や効果、そしてそれに伴う価格については誰もが知っています。\n\nしかし、そうしたトップティアの製品を脇に置いて考えたとき、あなたの知識や経験に基づいて、もっと評価されるべきニッチなマウスパッドは何だと思いますか？プレミアム製品と同等かそれ以上の性能を発揮しながら、コスパに優れた価格帯のパッドはありますか？",
+    "consensus_points": [
+      "X-raypad（AC2、Aqua Speed、Origin Pro Cerberus）はARTISAN並みの品質やステッチを持ちつつコスパに優れる",
+      "Pulsar Paracontrol v2やAttack Shark CM02、Tenta-X Jinsoku Edgelessなどのマイナー・安価な製品も高性能",
+      "中古のガラスパッドは半額程度（50〜60ドル）で入手でき、合わなかった際のリスクも抑えられる"
+    ],
+    "detailed_analysis_ja": "本スレッドは、ARTISANやLGG（Lethal Gaming Gear）、ZOWIE、SteelSeries QcKといった定番のトップティア製品を除き、価格対性能比（コスパ）に優れた「過小評価されている（Underrated）マウスパッド」を募った議論である。\n\n【1. X-raypadの高い評価とコスパ】\n複数のコメントで名前が挙がったのがX-raypadだ。Aqua Control 2（AC2）やAqua Speedといった布製パッドに加え、Origin Pro Cerberusが特に高く評価されている。Origin Pro CerberusはARTISANレベルのステッチ加工や優れたベース（裏面）を備えており、セール時には17ドル程度で販売されたこともあるなど、価格破壊レベルの完成度が支持された。\n\n【2. その他のニッチ・高コスパ布製パッド】\nPulsar Paracontrol v2は「完璧なスピードと非常に優れたスペック」として推奨されている。また、格安ゲーミングデバイスで知られるAttack SharkのCM02や、Tenta-XのJinsoku Edgelessなど、日本国内ではあまり話題に上らないニッチなモデルも選択肢として挙げられた。\n\n【3. ガラスパッドを安く試す現実的なアプローチ】\n製品名だけでなく、購入戦略として「中古のガラスパッド」を推す意見も登場した。新品では高額になりがちなガラスパッドも、中古市場であれば半額程度の50〜60ドル前後で入手可能。布製と異なり摩耗による劣化が極めて少ないガラス製だからこそ、中古で試して合わなくても財布へのダメージを抑えられるという合理的なメリットが語られた。また、Abyss GamingのScarletガラスパッドを歴代最高と評する声もあった。",
+    "devices": [
+      {
+        "name": "Attack Shark CM02",
+        "category": "mousepad",
+        "sentiment": "positive",
+        "comment_ja": "過小評価されているコスパの良いマウスパッドの候補として挙げられている。"
+      },
+      {
+        "name": "X-raypad Aqua Control 2",
+        "category": "mousepad",
+        "sentiment": "positive",
+        "comment_ja": "あまり話題に上がらないものの、歴代のお気に入り布製パッドに入るほど高く評価されている。"
+      },
+      {
+        "name": "X-raypad Aqua Speed",
+        "category": "mousepad",
+        "sentiment": "positive",
+        "comment_ja": "AC2と並び、歴代のお気に入り布製パッドとして推奨されている。"
+      },
+      {
+        "name": "Abyss Gaming Scarlet",
+        "category": "mousepad",
+        "sentiment": "positive",
+        "comment_ja": "知名度は高くないものの、所有ユーザーからは歴代一番のお気に入りガラスパッドとして絶賛されている。"
+      },
+      {
+        "name": "Pulsar Paracontrol v2",
+        "category": "mousepad",
+        "sentiment": "positive",
+        "comment_ja": "完璧なスピードと非常に優秀なスペックを持つ高コスパモデルとして評価されている。"
+      },
+      {
+        "name": "Tenta-X Jinsoku Edgeless",
+        "category": "mousepad",
+        "sentiment": "positive",
+        "comment_ja": "もっと評価されるべきニッチなマウスパッドの一つとして名前が挙げられている。"
+      },
+      {
+        "name": "X-raypad Origin Pro Cerberus",
+        "category": "mousepad",
+        "sentiment": "positive",
+        "comment_ja": "優れたベースとARTISANレベルのステッチ加工を備え、定価でも満足でき、セール時の17ドルは破格と評価されている。"
+      }
+    ],
+    "x_main_post": "ARTISANやZOWIE級でコスパ最強の「隠れ名作マウスパッド」を海外勢が厳選。\n\n・X-raypad Origin Pro Cerberus（ARTISAN並みのステッチ）\n・Pulsar Paracontrol v2\n・中古のガラスパッド（半額で試せる）",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "ARTISAN以外にもコスパ最強のパッドはあるのだ？",
+        "caption": "隠れた名作パッドは？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "海外勢のおすすめはX-raypadやPulsarのコスパモデルだよ！",
+        "caption": "海外勢の結論"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "X-raypadの何がそんなにすごいのだ？",
+        "caption": "なぜ高評価？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "Origin Pro CerberusはARTISAN並みのステッチで品質が超高いんだよね。",
+        "caption": "ポイント①"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "あとPulsar Paracontrol v2も完璧なスピードでおすすめされてるよ！",
+        "caption": "ポイント②"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "どちらも価格を抑えつつ高性能なのだ！",
+        "caption": "コスパ抜群！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ちなみに中古のガラスパッドなら半額で試せるけど、抵抗がない人向けだね！",
+        "caption": "裏ワザと注意点"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19u1cukzpuagy",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "Razer Atlas / Firefly v2 Pro / Trelyna TR500 White",
+        "is_op": false,
+        "score": 1,
+        "text": "Attack Shark CM02とかかな？"
+      },
+      {
+        "id": "19u1fstjdtx1h",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "本当に過小評価されているのかは分からないけど、話題に上がっているのを全く見ないという意味ではX-raypadは素晴らしいよ。AC2とAqua Speedはおそらく歴代のお気に入り布製パッドに入るね。\n\nあとAbyss Gamingについてもあまり聞かないけど、ここのScarletガラスパッドを持っていて、文句なしで歴代一番のお気に入りパッドだよ。"
+      },
+      {
+        "id": "19u1hh983q6bl",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "Pulsar Paracontrol v2。完璧なスピードでスペックも非常に優秀。"
+      },
+      {
+        "id": "19u1jjku3sl8j",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Tenta-X Jinsoku Edgeless"
+      },
+      {
+        "id": "19u1w5jrhwcqo",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "中古のガラスパッド。中古で買うことに抵抗がある人もいるかもしれないけど、元の価格の半額（約50〜60ドル）でかなり簡単に手に入るよ。その価格帯なら信じられないほどコスパが良いし、もし気に入らなくても財布へのダメージが少なくて済む。"
+      },
+      {
+        "id": "19u1zm21cvt6r",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "X-raypad Origin Pro Cerberusは以前MaxGamingで17ドルくらいで売られていたことがあるんだ。表面はまずまずで、ベースが素晴らしく、ARTISANレベルのステッチ加工がされている。自分はARTISAN並みの価格で買ったけどそれでもガッカリしなかったよ。17ドルで買えるならもはや泥棒レベルのお得さだね。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1yjhb6u.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=ARTISAN%E3%82%84ZOWIE%E7%B4%9A%E3%81%A7%E3%82%B3%E3%82%B9%E3%83%91%E6%9C%80%E5%BC%B7%E3%81%AE%E3%80%8C%E9%9A%A0%E3%82%8C%E5%90%8D%E4%BD%9C%E3%83%9E%E3%82%A6%E3%82%B9%E3%83%91%E3%83%83%E3%83%89%E3%80%8D%E3%82%92%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%8C%E5%8E%B3%E9%81%B8%E3%80%82%0A%0A%E3%83%BBX-raypad%20Origin%20Pro%20Cerberus%EF%BC%88ARTISAN%E4%B8%A6%E3%81%BF%E3%81%AE%E3%82%B9%E3%83%86%E3%83%83%E3%83%81%EF%BC%89%0A%E3%83%BBPulsar%20Paracontrol%20v2%0A%E3%83%BB%E4%B8%AD%E5%8F%A4%E3%81%AE%E3%82%AC%E3%83%A9%E3%82%B9%E3%83%91%E3%83%83%E3%83%89%EF%BC%88%E5%8D%8A%E9%A1%8D%E3%81%A7%E8%A9%A6%E3%81%9B%E3%82%8B%EF%BC%89%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yjhb6u.html",
+    "created_at": "2026-12-15T06:00:24.571051+00:00"
   }
 ]
