@@ -163107,59 +163107,15 @@
     ],
     "comment_tree": [
       {
-        "id": "19u11fg51c0at",
+        "id": "19u081qt4e9vm",
         "parent_id": null,
         "author": "海外ユーザー1",
         "flair": "",
         "is_op": false,
         "score": 1,
-        "body_en": "Yessir let’s get it",
+        "body_en": "In Which Benchmark is this task if i may ask?",
         "depth": 0,
-        "body_ja": "よっしゃ、その調子で行こうぜ！"
-      },
-      {
-        "id": "19u0qm6iau3yd",
-        "parent_id": "19u0j7cn2lytg",
-        "author": "スレ主",
-        "flair": "",
-        "is_op": true,
-        "score": 1,
-        "body_en": "Unironically take at least a day break or few. Helped me.",
-        "depth": 1,
-        "body_ja": "皮肉とかじゃなくマジで、最低1日か数日休むことかな。俺にはそれが効いたよ。"
-      },
-      {
-        "id": "19u0krck0t8qo",
-        "parent_id": null,
-        "author": "海外ユーザー2",
-        "flair": "",
-        "is_op": false,
-        "score": 1,
-        "body_en": "sheeeeesh first nova & bro has barely played jade palace ground. nice my brah 😎 keep grinding u can go far in this fr",
-        "depth": 0,
-        "body_ja": "うおおお、初のNova達成なのにJade Palace Groundをほとんどプレイしてないとか凄いな。ナイスだぜブラザー😎 このまま続けたらマジでどこまでも行けるぞ。"
-      },
-      {
-        "id": "19u0j7cn2lytg",
-        "parent_id": null,
-        "author": "海外ユーザー3",
-        "flair": "",
-        "is_op": false,
-        "score": 1,
-        "body_en": "Congrats! Any particular tips that helped you break a plateau?",
-        "depth": 0,
-        "body_ja": "おめでとう！停滞期を抜け出すのに役立った特定のコツとかってある？"
-      },
-      {
-        "id": "19u086f5ta6pw",
-        "parent_id": "19u083nu9mkcj",
-        "author": "海外ユーザー4",
-        "flair": "",
-        "is_op": false,
-        "score": 1,
-        "body_en": "ah ok actually played that benchmark myself for a day last week. Crazy though that you are only top 88 % with Nova here",
-        "depth": 2,
-        "body_ja": "ああ、なるほど。実は先週自分もそのベンチマークを1日だけプレイしたんだよね。それにしても、Novaを取って上位88%にしかならないってヤバいな。"
+        "body_ja": "差し支えなければ、これはどのベンチマークのタスクか教えてもらえますか？"
       },
       {
         "id": "19u083nu9mkcj",
@@ -163170,31 +163126,75 @@
         "score": 1,
         "body_en": "Jade Palace Ground - KovaaKsStartingLavenderArmorshard",
         "depth": 1,
-        "body_ja": "Jade Palace Ground - KovaaKsStartingLavenderArmorshard だよ。"
+        "body_ja": "Jade Palace Ground - KovaaKsStartingLavenderArmorshard です。"
       },
       {
-        "id": "19u081qt4e9vm",
+        "id": "19u086f5ta6pw",
+        "parent_id": "19u083nu9mkcj",
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "ah ok actually played that benchmark myself for a day last week. Crazy though that you are only top 88 % with Nova here",
+        "depth": 2,
+        "body_ja": "ああ、なるほど。先週1日だけ自分もそのベンチマークをプレイしました。そこでNovaランクに到達してトップ88％以内に入っているのは凄まじいですね。"
+      },
+      {
+        "id": "19u0j7cn2lytg",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Congrats! Any particular tips that helped you break a plateau?",
+        "depth": 0,
+        "body_ja": "おめでとう！停滞を突破するのに役立った具体的なコツはありますか？"
+      },
+      {
+        "id": "19u0qm6iau3yd",
+        "parent_id": "19u0j7cn2lytg",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Unironically take at least a day break or few. Helped me.",
+        "depth": 1,
+        "body_ja": "冗談抜きで、少なくとも1日か数日、休憩を取ること。これが助けになりました。"
+      },
+      {
+        "id": "19u0krck0t8qo",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "sheeeeesh first nova & bro has barely played jade palace ground. nice my brah 😎 keep grinding u can go far in this fr",
+        "depth": 0,
+        "body_ja": "すげえ、初めてのNova達成か。しかも Jade Palace Ground をほとんどプレイしていないのにこれとは。素晴らしいよ、相棒。これからも練習を続けていけば、もっと先まで行けるはずだ。"
+      },
+      {
+        "id": "19u11fg51c0at",
         "parent_id": null,
         "author": "海外ユーザー4",
         "flair": "",
         "is_op": false,
         "score": 1,
-        "body_en": "In Which Benchmark is this task if i may ask?",
+        "body_en": "Yessir let’s get it",
         "depth": 0,
-        "body_ja": "よろしければ、このタスクがどのベンチマークのものか教えてもらえますか？"
+        "body_ja": "最高だ、その調子でいこうぜ。"
       }
     ],
     "title_ja": "KovaaK'sで初のNovaランク達成！伸び悩みを打破する休息の重要性とシナリオ情報",
     "hook_ja": "Voltaic最高峰のNovaスコアを初達成したプレイヤーが話題に。停滞期を抜ける最大のコツとして「数日間の休養」を挙げています。",
-    "op_post_ja": "",
+    "op_post_ja": "（スレ主による本文投稿なし）",
     "consensus_points": [
-      "停滞期（プラトー）を打破するには、最低1日〜数日の休息を取ることが効果的",
-      "該当タスク「Jade Palace Ground」はNovaランクでも上位88%に入るほど全体のレベルが高い",
-      "プレイ回数が少ない状態でNovaに到達しており、今後のさらなる成長が期待されている"
+      "Novaランク到達には休息が不可欠である",
+      "「Jade Palace Ground」は非常に難易度が高いシナリオである",
+      "短期間の練習でも、適切な休養を挟むことで成長の停滞を脱することができる"
     ],
-    "detailed_analysis_ja": "【1. 「Nova」ランク達成の意義】\nKovaaK'sにおけるベンチマーク（Voltaicなどのコミュニティ基準）において、「Nova」は極めて高いエイム力を示す上位ランクの一つです。日々の継続的なトレーニングと高い精度が求められるため、初めてNovaに到達することはエイム勢にとって大きなマイルストーンとなります。\n\n【2. 「Jade Palace Ground」のレベル感】\nスレ主がプレイしていたのは「Jade Palace Ground（KovaaKsStartingLavenderArmorshard）」というタスクです。コメント欄では、あまりこのタスクをやり込んでいない状態でNovaに到達したことが称賛されています。一方で、別のユーザーからは「先週自分も1日だけプレイしたが、Novaランクを取っても上位88%にしかならないのはヤバい」という驚きの声も上がっており、このベンチマークに挑戦しているプレイヤー層のレベルが非常に高いことがうかがえます。\n\n【3. 停滞期（プラトー）を打破する「休息」の重要性】\n「停滞期を乗り越えるためのコツはあるか？」という質問に対し、スレ主は「皮肉抜きで、最低1日か数日休むこと。自分には効果があった」と回答しています。エイム練習において、毎日休まずプレイし続けると、知らず知らずのうちに手首や腕の疲労が蓄積したり、無意識の悪癖が定着してしまったりすることがあります。あえてマウスから離れて脳と筋肉を休ませることで、感覚がリフレッシュされ、復帰後に自己ベストを更新できるケースは多くの競技勢の間でも知られています。スランプに陥ったときほど「練習量を増やす」のではなく「勇気を持って休む」ことが有効な選択肢と言えるでしょう。",
+    "detailed_analysis_ja": "1. **Novaランクの重要性**: KovaaK'sおよびVoltaicのベンチマークにおいて、Novaランクは最上位のカテゴリーに位置する実力指標。Static / Clicking / Tracking / Target Switchingといった全てのスキルの総合的な練度が求められる難関である。\n\n2. **Jade Palace Groundの特性**: 本スレで話題に挙がった「Jade Palace Ground」は、Voltaicのベンチマーク群の中でも極めて高い精度を要求するシナリオ。このシナリオでの高スコアは、視覚情報に対する指先の緻密な同期能力を証明するものであり、多くのプレイヤーがここで停滞（プラトー）を経験する。\n\n3. **休養によるパフォーマンス向上**: 上達の停滞を感じた際、無理に練習を継続するのではなく「最低1日以上の完全な休息」を取ることが推奨されている。これは脳の神経可塑性を利用したアプローチであり、疲労が蓄積した状態で反復練習を行うよりも、回復後の集中力向上の方が圧倒的に高いパフォーマンスを引き出せるという知見に基づく。\n\n4. **コミュニティのサポート**: 掲示板内ではNovaランク到達を称える文化が強く、特に練習量がまだ少ない段階での到達に対しては「ポテンシャルが高い」と評価される傾向がある。タックシューターだけでなく、エイムトレーナー自体を競技として楽しむ層にとって、休息とモチベーション維持のバランスが上達の鍵となっている。",
     "devices": [],
-    "x_main_post": "KovaaK'sで初のNovaランクを達成した海外勢が、停滞期を抜け出したコツを共有。\n・皮肉抜きで「最低1日〜数日の休息」を取ること\n・シナリオはJade Palace Ground\n・Novaでも上位88%というハイレベルな環境",
+    "x_main_post": "KovaaK'sの難関タスク「Jade Palace Ground」でNovaランクに到達！\n停滞期を打破した唯一の秘訣は「練習を休むこと」だった。\n・無理な反復より休養が神経系を回復させる\n・トッププレイヤーも停滞打破に数日の休息を活用\n・継続的な休息こそが最高スコアへの近道",
     "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
     "short_script": [
       {
@@ -163240,54 +163240,14 @@
     ],
     "dialogue": [
       {
-        "id": "19u11fg51c0at",
+        "id": "19u081qt4e9vm",
         "parent_id": null,
         "depth": 0,
         "speaker": "海外ユーザー1",
         "flair": "",
         "is_op": false,
         "score": 1,
-        "text": "よっしゃ、その調子で行こうぜ！"
-      },
-      {
-        "id": "19u0qm6iau3yd",
-        "parent_id": "19u0j7cn2lytg",
-        "depth": 1,
-        "speaker": "スレ主",
-        "flair": "",
-        "is_op": true,
-        "score": 1,
-        "text": "皮肉とかじゃなくマジで、最低1日か数日休むことかな。俺にはそれが効いたよ。"
-      },
-      {
-        "id": "19u0krck0t8qo",
-        "parent_id": null,
-        "depth": 0,
-        "speaker": "海外ユーザー2",
-        "flair": "",
-        "is_op": false,
-        "score": 1,
-        "text": "うおおお、初のNova達成なのにJade Palace Groundをほとんどプレイしてないとか凄いな。ナイスだぜブラザー😎 このまま続けたらマジでどこまでも行けるぞ。"
-      },
-      {
-        "id": "19u0j7cn2lytg",
-        "parent_id": null,
-        "depth": 0,
-        "speaker": "海外ユーザー3",
-        "flair": "",
-        "is_op": false,
-        "score": 1,
-        "text": "おめでとう！停滞期を抜け出すのに役立った特定のコツとかってある？"
-      },
-      {
-        "id": "19u086f5ta6pw",
-        "parent_id": "19u083nu9mkcj",
-        "depth": 2,
-        "speaker": "海外ユーザー4",
-        "flair": "",
-        "is_op": false,
-        "score": 1,
-        "text": "ああ、なるほど。実は先週自分もそのベンチマークを1日だけプレイしたんだよね。それにしても、Novaを取って上位88%にしかならないってヤバいな。"
+        "text": "差し支えなければ、これはどのベンチマークのタスクか教えてもらえますか？"
       },
       {
         "id": "19u083nu9mkcj",
@@ -163297,23 +163257,63 @@
         "flair": "",
         "is_op": true,
         "score": 1,
-        "text": "Jade Palace Ground - KovaaKsStartingLavenderArmorshard だよ。"
+        "text": "Jade Palace Ground - KovaaKsStartingLavenderArmorshard です。"
       },
       {
-        "id": "19u081qt4e9vm",
+        "id": "19u086f5ta6pw",
+        "parent_id": "19u083nu9mkcj",
+        "depth": 2,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ああ、なるほど。先週1日だけ自分もそのベンチマークをプレイしました。そこでNovaランクに到達してトップ88％以内に入っているのは凄まじいですね。"
+      },
+      {
+        "id": "19u0j7cn2lytg",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "おめでとう！停滞を突破するのに役立った具体的なコツはありますか？"
+      },
+      {
+        "id": "19u0qm6iau3yd",
+        "parent_id": "19u0j7cn2lytg",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "冗談抜きで、少なくとも1日か数日、休憩を取ること。これが助けになりました。"
+      },
+      {
+        "id": "19u0krck0t8qo",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "すげえ、初めてのNova達成か。しかも Jade Palace Ground をほとんどプレイしていないのにこれとは。素晴らしいよ、相棒。これからも練習を続けていけば、もっと先まで行けるはずだ。"
+      },
+      {
+        "id": "19u11fg51c0at",
         "parent_id": null,
         "depth": 0,
         "speaker": "海外ユーザー4",
         "flair": "",
         "is_op": false,
         "score": 1,
-        "text": "よろしければ、このタスクがどのベンチマークのものか教えてもらえますか？"
+        "text": "最高だ、その調子でいこうぜ。"
       }
     ],
     "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1yj02tw.html",
-    "x_intent_url": "https://x.com/intent/tweet?text=KovaaK%27s%E3%81%A7%E5%88%9D%E3%81%AENova%E3%83%A9%E3%83%B3%E3%82%AF%E3%82%92%E9%81%94%E6%88%90%E3%81%97%E3%81%9F%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%8C%E3%80%81%E5%81%9C%E6%BB%9E%E6%9C%9F%E3%82%92%E6%8A%9C%E3%81%91%E5%87%BA%E3%81%97%E3%81%9F%E3%82%B3%E3%83%84%E3%82%92%E5%85%B1%E6%9C%89%E3%80%82%0A%E3%83%BB%E7%9A%AE%E8%82%89%E6%8A%9C%E3%81%8D%E3%81%A7%E3%80%8C%E6%9C%80%E4%BD%8E1%E6%97%A5%E3%80%9C%E6%95%B0%E6%97%A5%E3%81%AE%E4%BC%91%E6%81%AF%E3%80%8D%E3%82%92%E5%8F%96%E3%82%8B%E3%81%93%E3%81%A8%0A%E3%83%BB%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA%E3%81%AFJade%20Palace%20Ground%0A%E3%83%BBNova%E3%81%A7%E3%82%82%E4%B8%8A%E4%BD%8D88%25%E3%81%A8%E3%81%84%E3%81%86%E3%83%8F%E3%82%A4%E3%83%AC%E3%83%99%E3%83%AB%E3%81%AA%E7%92%B0%E5%A2%83%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yj02tw.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=KovaaK%27s%E3%81%AE%E9%9B%A3%E9%96%A2%E3%82%BF%E3%82%B9%E3%82%AF%E3%80%8CJade%20Palace%20Ground%E3%80%8D%E3%81%A7Nova%E3%83%A9%E3%83%B3%E3%82%AF%E3%81%AB%E5%88%B0%E9%81%94%EF%BC%81%0A%E5%81%9C%E6%BB%9E%E6%9C%9F%E3%82%92%E6%89%93%E7%A0%B4%E3%81%97%E3%81%9F%E5%94%AF%E4%B8%80%E3%81%AE%E7%A7%98%E8%A8%A3%E3%81%AF%E3%80%8C%E7%B7%B4%E7%BF%92%E3%82%92%E4%BC%91%E3%82%80%E3%81%93%E3%81%A8%E3%80%8D%E3%81%A0%E3%81%A3%E3%81%9F%E3%80%82%0A%E3%83%BB%E7%84%A1%E7%90%86%E3%81%AA%E5%8F%8D%E5%BE%A9%E3%82%88%E3%82%8A%E4%BC%91%E9%A4%8A%E3%81%8C%E7%A5%9E%E7%B5%8C%E7%B3%BB%E3%82%92%E5%9B%9E%E5%BE%A9%E3%81%95%E3%81%9B%E3%82%8B%0A%E3%83%BB%E3%83%88%E3%83%83%E3%83%97%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%82%E5%81%9C%E6%BB%9E%E6%89%93%E7%A0%B4%E3%81%AB%E6%95%B0%E6%97%A5%E3%81%AE%E4%BC%91%E6%81%AF%E3%82%92%E6%B4%BB%E7%94%A8%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yj02tw.html",
     "created_at": "2026-12-14T09:58:51.002140+00:00"
   },
   {
@@ -164969,7 +164969,7 @@
         "text": "ランクだけでエイムスキルを測ろうとする対象として、Apexはマジで最悪のゲームチョイスかもしれない。エイム練習を始めた*後*のダメージ量や命中率、1試合あたりのノックダウン/キル数の推移を追跡したなら、現在のApexのランクシステムにおけるエイム練習の実際の効果として妥当な分析になっただろうに。\n\n「エイム練習をすればゲーム内のエイムが良くなる」\n「ベンチマークのランクはゲーム内でのエイムの良さを示している」\nという主張を、「Voltaicのランクはゲーム内のランクと正の相関を持つべきだ」とすげ替えるのは、エイム練習の用途に対する酷い誤解であり、それがこの動画の前提になっている時点で全体がナンセンスだよ。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1yjaz2n.html",
     "x_intent_url": "https://x.com/intent/tweet?text=%E3%82%A8%E3%82%A4%E3%83%A0%E7%B7%B4%E7%BF%92%E3%82%BD%E3%83%95%E3%83%88%E3%81%AE%E3%83%A9%E3%83%B3%E3%82%AF%E3%81%AF%E5%AE%9F%E6%88%A6%E3%81%AE%E5%BC%B7%E3%81%95%E3%81%AB%E3%81%BB%E3%81%BC%E7%84%A1%E7%9B%B8%E9%96%A2%EF%BC%88%E7%9B%B8%E9%96%A2%E4%BF%82%E6%95%B00.17%EF%BC%89%E3%81%A8%E3%81%AE%E8%A1%9D%E6%92%83%E3%83%87%E3%83%BC%E3%82%BF%E3%81%8C%E8%A9%B1%E9%A1%8C%E3%81%AB%EF%BC%81%0A%0A%E3%83%BBKovaaK%27s%E3%81%AE%E7%B7%B4%E7%BF%92%E6%99%82%E9%96%93%E3%82%82%E6%9C%AC%E7%B7%A8%E3%83%A9%E3%83%B3%E3%82%AF%E3%81%AB%E9%9D%9E%E7%9B%B8%E9%96%A2%0A%E3%83%BB%E7%AB%8B%E3%81%A1%E5%9B%9E%E3%82%8A%E3%82%84%E3%82%B2%E3%83%BC%E3%83%A0%E5%86%851v1%E3%80%81%E3%83%97%E3%83%AC%E3%82%A4%E6%99%82%E9%96%93%E3%81%8C%E5%9C%A7%E5%80%92%E7%9A%84%E3%81%AB%E9%87%8D%E8%A6%81%0A%E3%83%BB%E3%82%A8%E3%82%A4%E3%83%A0%E7%B7%B4%E7%BF%92%E3%81%AF%E3%82%B8%E3%83%A0%E3%81%A7%E3%81%AE%E7%AD%8B%E3%83%88%E3%83%AC%E4%BD%8D%E7%BD%AE%E4%BB%98%E3%81%91%E3%81%8C%E6%9C%80%E9%81%A9%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yjaz2n.html",
@@ -165205,7 +165205,7 @@
         "text": "スピードを押し上げてみて。自分が試したのは、目標を決めてターゲットサイズを150%にし、その目標を達成すること。そしたらターゲットを5%小さくして繰り返す。これが効いたのか、単に十分やり込んだだけなのかは分からないけど、自分には効果があったし理屈にもかなってる。\n\n同時にマイクロ（Micro）も進めるべき。マイクロのプレッシャー系シナリオは無数にあるよ。\n\nもし本当に行き詰まっているなら、各筋肉群を別々に鍛える方法を見つけて、最後にそれらを統合するシナリオをやる必要もある。これは高い緊張感・プレッシャーがかかるシナリオである必要があるね。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1yj8af9.html",
     "x_intent_url": "https://x.com/intent/tweet?text=KovaaK%27s%20600%E6%99%82%E9%96%93%E3%81%A7%E3%82%82Static%E3%81%8C%E4%BC%B8%E3%81%B3%E3%81%AA%E3%81%84%E7%90%86%E7%94%B1%E3%81%AF%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E3%80%8C%E6%92%83%E3%81%A1%E6%96%B9%E3%80%8D%E3%81%A8%E3%80%8C%E5%85%88%E8%AA%AD%E3%81%BF%E3%80%8D%E3%81%AB%E3%81%82%E3%82%8B%E3%80%82%0A%0A%E3%83%BB%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%83%E3%83%88%E3%82%92%E8%A6%86%E3%81%86%E5%A4%A7%E3%81%8D%E3%82%81%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%98%E3%82%A2%0A%E3%83%BB1%E3%83%9C%E3%83%83%E3%83%881%E7%99%BA%E3%81%A7%E8%BF%B7%E3%81%84%E6%99%82%E9%96%93%E3%82%92%E5%89%8A%E6%B8%9B%0A%E3%83%BB150%25%E3%82%B5%E3%82%A4%E3%82%BA%E3%81%8B%E3%82%895%25%E5%88%BB%E3%81%BF%E3%81%A7%E7%B8%AE%E5%B0%8F%E3%81%97%E9%80%9F%E5%BA%A6%E5%BC%B7%E5%8C%96%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yj8af9.html",
@@ -165236,130 +165236,130 @@
     ],
     "comment_tree": [
       {
-        "id": "19u3fog7hqq9u",
-        "parent_id": null,
-        "author": "海外ユーザー1",
-        "flair": "",
-        "is_op": false,
-        "score": -1,
-        "body_en": "Yes, it might even be better than the Bugha mouse which is the most goated of all time",
-        "depth": 0,
-        "body_ja": "使えるよ、史上最高峰であるBughaマウスよりもさらに優れているかもしれないね（※皮肉）"
-      },
-      {
-        "id": "19u3fogjhr62t",
-        "parent_id": null,
-        "author": "海外ユーザー2",
-        "flair": "",
-        "is_op": false,
-        "score": 7,
-        "body_en": "no",
-        "depth": 0,
-        "body_ja": "ダメだね"
-      },
-      {
-        "id": "19u3fzwg785fo",
-        "parent_id": null,
-        "author": "海外ユーザー3",
-        "flair": "",
-        "is_op": false,
-        "score": 4,
-        "body_en": "look at mchose, wlmouse or ark for cheap but good mice",
-        "depth": 0,
-        "body_ja": "安くて良いマウスなら、Mchose、WLmouse、あるいはATKあたりを見てみるといいよ"
-      },
-      {
-        "id": "19u3gjknyl6yr",
-        "parent_id": null,
-        "author": "海外ユーザー4",
-        "flair": "",
-        "is_op": false,
-        "score": 1,
-        "body_en": "No check out atk, rapoo or mchoose for budget mice",
-        "depth": 0,
-        "body_ja": "いやダメだ。低予算向けならATK、Rapoo、Mchoseをチェックしてみて"
-      },
-      {
-        "id": "19u3gv9f5v3id",
-        "parent_id": null,
-        "author": "海外ユーザー5",
-        "flair": "",
-        "is_op": false,
-        "score": 1,
-        "body_en": "It's one of those garbage wannabe gaming mice. The shape is probably horrible, the wire stiff as hell and the sensor crap.",
-        "depth": 0,
-        "body_ja": "よくあるゴミみたいなゲーミングもどきマウスの一つだな。形状はおそらく最悪だし、ケーブルはとんでもなく硬く、センサーもクソ仕様だ。"
-      },
-      {
-        "id": "19u3hxbatyl50",
-        "parent_id": null,
-        "author": "海外ユーザー6",
-        "flair": "Razer Viper Mini V4 Wired 8khz pls",
-        "is_op": false,
-        "score": 1,
-        "body_en": "No",
-        "depth": 0,
-        "body_ja": "ダメ"
-      },
-      {
-        "id": "19u3n89851xfp",
-        "parent_id": null,
-        "author": "海外ユーザー7",
-        "flair": "",
-        "is_op": false,
-        "score": 1,
-        "body_en": "No",
-        "depth": 0,
-        "body_ja": "無理"
-      },
-      {
         "id": "19u3nqovo4kg0",
         "parent_id": null,
-        "author": "海外ユーザー8",
+        "author": "海外ユーザー1",
         "flair": "",
         "is_op": false,
         "score": 1,
         "body_en": "sensor is important for FPS gaming",
         "depth": 0,
-        "body_ja": "FPSゲームではセンサーが重要だよ"
+        "body_ja": "FPSをやるならセンサーは重要だよ。"
+      },
+      {
+        "id": "19u3n89851xfp",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "No",
+        "depth": 0,
+        "body_ja": "いいえ。"
+      },
+      {
+        "id": "19u3hxbatyl50",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "Razer Viper Mini V4 Wired 8khz pls",
+        "is_op": false,
+        "score": 1,
+        "body_en": "No",
+        "depth": 0,
+        "body_ja": "いいえ。"
+      },
+      {
+        "id": "19u3gv9f5v3id",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "It's one of those garbage wannabe gaming mice. The shape is probably horrible, the wire stiff as hell and the sensor crap.",
+        "depth": 0,
+        "body_ja": "それはゲーミングマウス気取りのゴミ製品の一つだね。形状はたぶん最悪だし、ケーブルは死ぬほど硬いし、センサーもクソだよ。"
+      },
+      {
+        "id": "19u3gjknyl6yr",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "No check out atk, rapoo or mchoose for budget mice",
+        "depth": 0,
+        "body_ja": "いいえ。予算重視ならATKやRapoo、Mchoseをチェックしてみて。"
+      },
+      {
+        "id": "19u3fzwg785fo",
+        "parent_id": null,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "body_en": "look at mchose, wlmouse or ark for cheap but good mice",
+        "depth": 0,
+        "body_ja": "安くて良いマウスを探しているなら、MchoseやWLmouse、ATKを見てみるといいよ。"
+      },
+      {
+        "id": "19u3fogjhr62t",
+        "parent_id": null,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 7,
+        "body_en": "no",
+        "depth": 0,
+        "body_ja": "いいえ。"
+      },
+      {
+        "id": "19u3fog7hqq9u",
+        "parent_id": null,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": -1,
+        "body_en": "Yes, it might even be better than the Bugha mouse which is the most goated of all time",
+        "depth": 0,
+        "body_ja": "はい。もしかしたら史上最強のBughaマウスより優れているかもしれないよ。"
       }
     ],
     "title_ja": "無名格安マウスはFPSで使える？海外勢が満場一致で拒否しコスパ中華系を勧める理由",
     "hook_ja": "無名の格安「自称ゲーミングマウス」はFPSで通用するのかという疑問に対し、コミュニティは満場一致で否定しました。劣悪なセンサーや硬いケーブルを避け、同価格帯なら定評ある新興ブランドを選ぶべきだと推奨されています。",
-    "op_post_ja": "",
+    "op_post_ja": "これってFPSゲームに向いていますか？",
     "consensus_points": [
-      "安価な自称ゲーミングマウスはセンサー性能、ケーブルの硬さ、ビルドクオリティが劣悪であり、FPS用途には全く推奨されない。",
-      "低予算であっても無名製品に手を出さず、実績のあるMchose、ATK、Rapooなどの高コスパ中華ブランドを選ぶべきである。",
-      "FPSゲームにおいては精密なトラッキングを左右するセンサー性能が極めて重要である。"
+      "詳細不明の安価なマウスはセンサーや形状、ケーブルの品質が劣悪である可能性が高い",
+      "FPSで使用するなら、実用性の低い製品よりも信頼できる新興ブランドの低価格モデルを選ぶべき",
+      "WLmouseやMchose、ATKといったブランドがコストパフォーマンスの高い選択肢として挙げられる"
     ],
-    "detailed_analysis_ja": "本スレッドは、画像で提示されたと思われる安価でノーブランドに近い「自称ゲーミングマウス」がFPSタイトル（VALORANTやApex Legendsなど）に適しているかを問う投稿に対するコミュニティの反応です。\n\n【1. 無名・格安ゲーミングマウスが否定される理由】\nコメント欄では複数のユーザーが単刀直入に「No」と即答しています。海外ユーザー5が指摘するように、この手の製品は見た目だけをゲーミング風に派手にしただけであり、内部の光学センサーはオフィス向け以下の粗悪品であることがほとんどです。FPSにおいて不可欠な素早いマウス移動（フリック）時にセンサーが追従しきれずポインタが飛ぶ（スピンアウトする）現象や、トラッキングの遅延、ポーリングレートの不安定さ、硬く取り回しの悪いビニールケーブルなど、競技エイムにおいて致命的な欠点を抱えています。\n\n【2. 近年の予算帯における選択肢の劇的な進化】\nコミュニティの推奨は「安物を買うくらいなら、実績のある高コスパブランドを選べ」という点に集約されています。現在の中華マウス市場では、PAW3395などのフラグシップ級センサーを搭載し、軽量かつ柔軟なワイヤレス接続に対応した製品が数千円から1万円未満の低価格で流通しています。コメントではMchose、ATK、Rapoo、さらにはマグネシウム合金製で評価の高いWLmouseなどが具体的な代替案として挙げられました。これにより、無名マウスを買う理由は完全に消失しているのが現在のデバイスシーンの共通認識です。\n\n【3. 皮肉として言及された「Bugha mouse」】\n海外ユーザー1が言及している「Bugha mouse」は、フォートナイトの世界王者Bughaの名を冠して米国の格安ディスカウント店などで販売された超低価格マウスを指したネットミーム・皮肉です。「史上最高（GOAT）」と呼ぶのは完全なジョークであり、低価格帯の粗悪品を揶揄する文脈で使われています。",
+    "detailed_analysis_ja": "1. ゲーミングマウスにおける「安物買いの銭失い」のリスク\nFPSの競技シーンにおいて、マウスの形状、重量バランス、そしてセンサーの精度は非常に重要です。スレッドで批判されているのは、主に無名のメーカーが「ゲーミング」と銘打って販売している低品質な製品です。これらは多くの場合、遅延の大きいセンサーや剛性の低い筐体、取り回しの悪い硬いケーブルを採用しており、正確なTrackingやClickingが求められる環境には不向きです。\n\n2. 近年の予算向けマウスの潮流\nかつては安価なマウスといえば低品質が常識でしたが、現在はATK（VXE）、Mchose、WLmouseといったブランドが高性能なPixArt製センサーや最新のMCUを搭載し、価格を抑えつつも競技レベルで通用する製品を投入しています。これらはZOWIEやLogicool、VAXEEといったハイエンド製品の有力な代替候補となっています。\n\n3. センサーと形状の重要性\nコメント欄で指摘されている通り、特にFPSではセンサーの挙動がプレイの質を左右します。また、マウスソールや形状も自身の持ち方（かぶせ持ち、つかみ持ち、つまみ持ち）とマッチしている必要があります。単に「ゲーミング」と書かれた製品を買うのではなく、信頼できるコミュニティで評価されているブランドを選択することが重要です。",
     "devices": [
       {
-        "name": "Mchose A5",
+        "name": "ATK マウス",
         "category": "mouse",
         "sentiment": "positive",
-        "comment_ja": "安価でありながら優れたビルドとセンサー性能を備えた低予算向けのおすすめブランドとして挙げられている。"
+        "comment_ja": "コストパフォーマンスに優れた低価格なゲーミングマウスとして推奨されている。"
       },
       {
-        "name": "ATK F1",
+        "name": "Mchose マウス",
         "category": "mouse",
         "sentiment": "positive",
-        "comment_ja": "手頃な価格帯で高性能なセンサーを搭載する高コスパマウスの代表格として推奨されている。"
+        "comment_ja": "安価でありながら品質が良い選択肢として名前が挙がっている。"
       },
       {
-        "name": "WLmouse Beast X",
+        "name": "WLmouse マウス",
         "category": "mouse",
         "sentiment": "positive",
-        "comment_ja": "品質が高く優れたゲーミングマウスを提供するおすすめブランドの一つとして提示されている。"
+        "comment_ja": "競技性の高い環境でも使用できる、コストに優れたマウスとして評価されている。"
       },
       {
-        "name": "Rapoo VT9 PRO",
+        "name": "Rapoo マウス",
         "category": "mouse",
-        "sentiment": "positive",
-        "comment_ja": "限られた予算内で購入できる信頼性の高いバジェットマウスとして挙げられている。"
+        "sentiment": "neutral",
+        "comment_ja": "予算内で購入できるブランドとして名前が言及された。"
       }
     ],
-    "x_main_post": "無名の格安「自称ゲーミングマウス」はFPSで絶対にNG。\n\n・粗悪センサーでフリック時にスピンアウト頻発\n・ケーブルが硬くエイムを著しく阻害\n・同予算ならMchoseやATKなどの中華高コスパ機一択",
+    "x_main_post": "謎の格安マウスを買うのは危険？海外勢の結論は「ノー」。\n・無名メーカーはセンサーと形状が壊滅的\n・安価でも性能を求めるならATK、Mchose、WLmouseが現在の鉄板\n・競技FPSにおいてマウスセンサーの精度は絶対に妥協してはいけない要素",
     "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
     "short_script": [
       {
@@ -165405,90 +165405,90 @@
     ],
     "dialogue": [
       {
-        "id": "19u3fog7hqq9u",
+        "id": "19u3nqovo4kg0",
         "parent_id": null,
         "depth": 0,
         "speaker": "海外ユーザー1",
         "flair": "",
         "is_op": false,
-        "score": -1,
-        "text": "使えるよ、史上最高峰であるBughaマウスよりもさらに優れているかもしれないね（※皮肉）"
+        "score": 1,
+        "text": "FPSをやるならセンサーは重要だよ。"
       },
       {
-        "id": "19u3fogjhr62t",
+        "id": "19u3n89851xfp",
         "parent_id": null,
         "depth": 0,
         "speaker": "海外ユーザー2",
         "flair": "",
         "is_op": false,
-        "score": 7,
-        "text": "ダメだね"
+        "score": 1,
+        "text": "いいえ。"
       },
       {
-        "id": "19u3fzwg785fo",
+        "id": "19u3hxbatyl50",
         "parent_id": null,
         "depth": 0,
         "speaker": "海外ユーザー3",
-        "flair": "",
+        "flair": "Razer Viper Mini V4 Wired 8khz pls",
         "is_op": false,
-        "score": 4,
-        "text": "安くて良いマウスなら、Mchose、WLmouse、あるいはATKあたりを見てみるといいよ"
+        "score": 1,
+        "text": "いいえ。"
       },
       {
-        "id": "19u3gjknyl6yr",
+        "id": "19u3gv9f5v3id",
         "parent_id": null,
         "depth": 0,
         "speaker": "海外ユーザー4",
         "flair": "",
         "is_op": false,
         "score": 1,
-        "text": "いやダメだ。低予算向けならATK、Rapoo、Mchoseをチェックしてみて"
+        "text": "それはゲーミングマウス気取りのゴミ製品の一つだね。形状はたぶん最悪だし、ケーブルは死ぬほど硬いし、センサーもクソだよ。"
       },
       {
-        "id": "19u3gv9f5v3id",
+        "id": "19u3gjknyl6yr",
         "parent_id": null,
         "depth": 0,
         "speaker": "海外ユーザー5",
         "flair": "",
         "is_op": false,
         "score": 1,
-        "text": "よくあるゴミみたいなゲーミングもどきマウスの一つだな。形状はおそらく最悪だし、ケーブルはとんでもなく硬く、センサーもクソ仕様だ。"
+        "text": "いいえ。予算重視ならATKやRapoo、Mchoseをチェックしてみて。"
       },
       {
-        "id": "19u3hxbatyl50",
+        "id": "19u3fzwg785fo",
         "parent_id": null,
         "depth": 0,
         "speaker": "海外ユーザー6",
-        "flair": "Razer Viper Mini V4 Wired 8khz pls",
+        "flair": "",
         "is_op": false,
-        "score": 1,
-        "text": "ダメ"
+        "score": 4,
+        "text": "安くて良いマウスを探しているなら、MchoseやWLmouse、ATKを見てみるといいよ。"
       },
       {
-        "id": "19u3n89851xfp",
+        "id": "19u3fogjhr62t",
         "parent_id": null,
         "depth": 0,
         "speaker": "海外ユーザー7",
         "flair": "",
         "is_op": false,
-        "score": 1,
-        "text": "無理"
+        "score": 7,
+        "text": "いいえ。"
       },
       {
-        "id": "19u3nqovo4kg0",
+        "id": "19u3fog7hqq9u",
         "parent_id": null,
         "depth": 0,
         "speaker": "海外ユーザー8",
         "flair": "",
         "is_op": false,
-        "score": 1,
-        "text": "FPSゲームではセンサーが重要だよ"
+        "score": -1,
+        "text": "はい。もしかしたら史上最強のBughaマウスより優れているかもしれないよ。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1ykekrb.html",
-    "x_intent_url": "https://x.com/intent/tweet?text=%E7%84%A1%E5%90%8D%E3%81%AE%E6%A0%BC%E5%AE%89%E3%80%8C%E8%87%AA%E7%A7%B0%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%9E%E3%82%A6%E3%82%B9%E3%80%8D%E3%81%AFFPS%E3%81%A7%E7%B5%B6%E5%AF%BE%E3%81%ABNG%E3%80%82%0A%0A%E3%83%BB%E7%B2%97%E6%82%AA%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E3%81%A7%E3%83%95%E3%83%AA%E3%83%83%E3%82%AF%E6%99%82%E3%81%AB%E3%82%B9%E3%83%94%E3%83%B3%E3%82%A2%E3%82%A6%E3%83%88%E9%A0%BB%E7%99%BA%0A%E3%83%BB%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%81%8C%E7%A1%AC%E3%81%8F%E3%82%A8%E3%82%A4%E3%83%A0%E3%82%92%E8%91%97%E3%81%97%E3%81%8F%E9%98%BB%E5%AE%B3%0A%E3%83%BB%E5%90%8C%E4%BA%88%E7%AE%97%E3%81%AA%E3%82%89Mchose%E3%82%84ATK%E3%81%AA%E3%81%A9%E3%81%AE%E4%B8%AD%E8%8F%AF%E9%AB%98%E3%82%B3%E3%82%B9%E3%83%91%E6%A9%9F%E4%B8%80%E6%8A%9E%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1ykekrb.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E8%AC%8E%E3%81%AE%E6%A0%BC%E5%AE%89%E3%83%9E%E3%82%A6%E3%82%B9%E3%82%92%E8%B2%B7%E3%81%86%E3%81%AE%E3%81%AF%E5%8D%B1%E9%99%BA%EF%BC%9F%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%AE%E7%B5%90%E8%AB%96%E3%81%AF%E3%80%8C%E3%83%8E%E3%83%BC%E3%80%8D%E3%80%82%0A%E3%83%BB%E7%84%A1%E5%90%8D%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%AF%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E3%81%A8%E5%BD%A2%E7%8A%B6%E3%81%8C%E5%A3%8A%E6%BB%85%E7%9A%84%0A%E3%83%BB%E5%AE%89%E4%BE%A1%E3%81%A7%E3%82%82%E6%80%A7%E8%83%BD%E3%82%92%E6%B1%82%E3%82%81%E3%82%8B%E3%81%AA%E3%82%89ATK%E3%80%81Mchose%E3%80%81WLmouse%E3%81%8C%E7%8F%BE%E5%9C%A8%E3%81%AE%E9%89%84%E6%9D%BF%0A%E3%83%BB%E7%AB%B6%E6%8A%80FPS%E3%81%AB%E3%81%8A%E3%81%84%E3%81%A6%E3%83%9E%E3%82%A6%E3%82%B9%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%AF%E7%B5%B6%E5%AF%BE%E3%81%AB%E5%A6%A5%E5%8D%94%E3%81%97%E3%81%A6%E3%81%AF%E3%81%84%E3%81%91%E3%81%AA%E3%81%84%E8%A6%81%E7%B4%A0%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1ykekrb.html",
     "created_at": "2026-12-15T05:59:47.591112+00:00"
   },
   {
@@ -166039,7 +166039,7 @@
         "text": "EM11 NL"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1ykdpri.html",
     "x_intent_url": "https://x.com/intent/tweet?text=%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%8C%E9%81%B8%E3%81%B6%E3%80%8C%E5%8F%B2%E4%B8%8A%E6%9C%80%E3%82%82%E9%9D%99%E3%81%8B%E3%81%AA%E3%83%9E%E3%82%A6%E3%82%B9%E3%80%8D%E3%81%AF%E7%89%A9%E7%90%86%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%82%92%E5%BB%83%E3%81%97%E3%81%9FSuperstrike%E3%81%8C%E5%9C%A7%E5%80%92%E7%9A%841%E4%BD%8D%E3%80%82%0A%0A%E3%83%BB%E3%83%8F%E3%83%97%E3%83%86%E3%82%A3%E3%82%AF%E3%82%B9%E6%8E%A1%E7%94%A8%E3%81%A7%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E9%9F%B3%E3%81%BB%E3%81%BC%E3%82%BC%E3%83%AD%0A%E3%83%BB%E7%B4%84200%E3%83%89%E3%83%AB%E3%81%AE%E7%AC%AC3%E4%B8%96%E4%BB%A3%E3%82%88%E3%82%8A%E5%89%B2%E5%BC%95%E4%B8%AD%E3%81%AE%E7%AC%AC2%E4%B8%96%E4%BB%A3%E3%81%8C%E7%8B%99%E3%81%84%E7%9B%AE%0A%E3%83%BB%E4%BB%A3%E6%9B%BF%E6%A1%88%E3%81%AFOP1w%204k%20v2%E3%81%AE%E9%9D%99%E9%9F%B3%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E6%8F%9B%E8%A3%85%E3%82%84Keychron%20M6%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1ykdpri.html",
@@ -166291,10 +166291,745 @@
         "text": "X-raypad Origin Pro Cerberusは以前MaxGamingで17ドルくらいで売られていたことがあるんだ。表面はまずまずで、ベースが素晴らしく、ARTISANレベルのステッチ加工がされている。自分はARTISAN並みの価格で買ったけどそれでもガッカリしなかったよ。17ドルで買えるならもはや泥棒レベルのお得さだね。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.github.io/aimlog/articles/1yjhb6u.html",
     "x_intent_url": "https://x.com/intent/tweet?text=ARTISAN%E3%82%84ZOWIE%E7%B4%9A%E3%81%A7%E3%82%B3%E3%82%B9%E3%83%91%E6%9C%80%E5%BC%B7%E3%81%AE%E3%80%8C%E9%9A%A0%E3%82%8C%E5%90%8D%E4%BD%9C%E3%83%9E%E3%82%A6%E3%82%B9%E3%83%91%E3%83%83%E3%83%89%E3%80%8D%E3%82%92%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%8C%E5%8E%B3%E9%81%B8%E3%80%82%0A%0A%E3%83%BBX-raypad%20Origin%20Pro%20Cerberus%EF%BC%88ARTISAN%E4%B8%A6%E3%81%BF%E3%81%AE%E3%82%B9%E3%83%86%E3%83%83%E3%83%81%EF%BC%89%0A%E3%83%BBPulsar%20Paracontrol%20v2%0A%E3%83%BB%E4%B8%AD%E5%8F%A4%E3%81%AE%E3%82%AC%E3%83%A9%E3%82%B9%E3%83%91%E3%83%83%E3%83%89%EF%BC%88%E5%8D%8A%E9%A1%8D%E3%81%A7%E8%A9%A6%E3%81%9B%E3%82%8B%EF%BC%89%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yjhb6u.html",
     "created_at": "2026-12-15T06:00:24.571051+00:00"
+  },
+  {
+    "id": "1ykkrmv",
+    "subreddit": "FPSAimTrainer",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Ever since I started doing devts static in Kovaaks, I lock up on pistol rounds. I used to be a glock demon (and only the glock xD) and the last few days it almost feels like I \"lock up\". I do fine in Aimbotz tracking them .",
+    "selftext_en": "",
+    "image_urls": [
+      "https://v.redd.it/3gallt7igi7i1"
+    ],
+    "score": 0,
+    "num_comments": 9,
+    "permalink": "https://www.reddit.com/r/FPSAimTrainer/comments/1ykkrmv/ever_since_i_started_doing_devts_static_in/",
+    "comments": [
+      "[+1] 0.88/800",
+      "[+1] What sens do you play?",
+      "[+1] Oh im for sure to tense, but idk what to do about it. I physically cannot release all the tension, ive tried . And if i do relax to much i have zero control . \n\nIt feels like I'm just fucked in this regard . Like Idk how to fix it. Its just like I'm biologically unable to have no tension",
+      "[+2] I'm going to be blunt, but purely based off this clip, your micros are not good. To me, it looks like you just have too much tension. Even when you're just holding the corner of the wall as you strafe coming at long doors, it's jittery. Then when the enemy peeks you, you just overflick back and forth like 3x.\n\nYou aren't reading the enemy well, and you have poor mouse control with this micro adjustments. Stop playing static micro scenarios, and play dynamic ones. Focus on slow deliberate mouse movements, and properly reading the target. Don't just flick your mouse, move your mouse to the target.",
+      "[+0] Sorry I meant i cant maintain anything I've tried previously . So rn im just DevTS Angelic, but all the time I spent on like Microshot Avasive is just gone .",
+      "[+1] I hate to say it but if grinding that task is hurting ur in-game, the simplest solution is just to stop grinding it. Your statements \"but it seems to just stick with me\" and \"I just can't maintain anything I've done\" directly contradict each other. \n\nTo me, it seems like the DevTS is in fact sticking with you. Unfortunately, I don't think DevTS sticking with you is a good thing in this case.",
+      "[+0] Idk I do it at the end of the night after playing but it seems to just stick with me.\n\nJust tryna get Molecule rank but ill play CS for like 6-7 hours and Kovaaks another 2 after, go to bed, wake up and try to play CS and just absolutely can not aim for the life of me. Its just something about my glock is just not there right now and it started when I tried to get the DevTS Static Angel one and ive been on it about a week now.\n\nIdk every time i sit at my desk I feel off i stg. Like its like no matter how much i practice, i just can't maintain anything ive done",
+      "[+1] Static switching can be a nice like warmup task, but it doesn't really translate due to the tension that often builds while playing it. Dynamic switching scenarios are much better for replacating in-game movement.\n\nGround Sparky V3 (+ varients) - good for building initial flick accuracy w/out tension\n\nVT domiClick - good for wider initial flicks while maintaining target confirmation\n\nsenseRawControl - obscure task I found on twitter with like 20 players but I personally think it's great for tacfps. Single tiny target (think 1w3ts sized) that moves mostly horizontally, and strafes left/right in small amounts every few seconds. Very frustrating at first but is amazing for building up control over those small flicks that you have to do against strafing enemies, especially for CS2.",
+      "[+0] Try reading their strafe pattern a bit more, also be mindful of tension, it can make you over correct.\nViscose had an interesting video on reading movements in video games, I can't remember the exact title but its about how people react in seemingly impossible times to strafes"
+    ],
+    "comment_tree": [
+      {
+        "id": "19u4868jmlg02",
+        "parent_id": "19u46186puudg",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "0.88/800",
+        "depth": 6,
+        "body_ja": "0.88cm/360度（約800DPI）"
+      },
+      {
+        "id": "19u46186puudg",
+        "parent_id": "19u426v73oj7k",
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "What sens do you play?",
+        "depth": 6,
+        "body_ja": "普段どのくらいの感度でプレイしてるの？"
+      },
+      {
+        "id": "19u426v73oj7k",
+        "parent_id": "19u4112bzm91e",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Oh im for sure to tense, but idk what to do about it. I physically cannot release all the tension, ive tried . And if i do relax to much i have zero control . \n\nIt feels like I'm just fucked in this regard . Like Idk how to fix it. Its just like I'm biologically unable to have no tension",
+        "depth": 5,
+        "body_ja": "確かに力みすぎているのは自覚しているけど、どうすればいいか分からないんだ。物理的に緊張を解くことができなくて、色々試したけど無理だった。かといってリラックスしすぎると全くコントロールが効かなくなる。どうしようもない感覚で、根本的に力まない状態を作ることができない体質なんじゃないかとさえ思えるよ。"
+      },
+      {
+        "id": "19u4112bzm91e",
+        "parent_id": "19u40p6o3y98l",
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "I'm going to be blunt, but purely based off this clip, your micros are not good. To me, it looks like you just have too much tension. Even when you're just holding the corner of the wall as you strafe coming at long doors, it's jittery. Then when the enemy peeks you, you just overflick back and forth like 3x.\n\nYou aren't reading the enemy well, and you have poor mouse control with this micro adjustments. Stop playing static micro scenarios, and play dynamic ones. Focus on slow deliberate mouse movements, and properly reading the target. Don't just flick your mouse, move your mouse to the target.",
+        "depth": 4,
+        "body_ja": "はっきり言うけど、君のクリップを見る限りマイクロフリックは良くない。力みすぎているのが原因だ。ロングドア付近で壁をクリアリングしている時ですら、エイムがジタバタしている。敵がピークしてくると3回くらい激しくオーバーフリックしてるね。敵の動きを読めていないし、マイクロアジャストの制御もできていない。Staticのマイクロシナリオは一旦やめて、Dynamicのシナリオをやるべきだ。ゆっくりと慎重なマウスの動きに集中して、正しくターゲットを認識すること。フリックするのではなく、マウスをターゲットへ運ぶ意識を持つんだ。"
+      },
+      {
+        "id": "19u40p6o3y98l",
+        "parent_id": "19u40n7uiu9mp",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 0,
+        "body_en": "Sorry I meant i cant maintain anything I've tried previously . So rn im just DevTS Angelic, but all the time I spent on like Microshot Avasive is just gone .",
+        "depth": 3,
+        "body_ja": "ごめん、以前試したことは何も維持できていないって言いたかったんだ。今はDevTS Angelicをやってるけど、Microshot Avasiveに費やした時間は全部無駄になってしまった気がする。"
+      },
+      {
+        "id": "19u40n7uiu9mp",
+        "parent_id": "19u406b90y5vk",
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I hate to say it but if grinding that task is hurting ur in-game, the simplest solution is just to stop grinding it. Your statements \"but it seems to just stick with me\" and \"I just can't maintain anything I've done\" directly contradict each other. \n\nTo me, it seems like the DevTS is in fact sticking with you. Unfortunately, I don't think DevTS sticking with you is a good thing in this case.",
+        "depth": 2,
+        "body_ja": "言いにくいけど、そのタスクをやり込むことで実戦に悪影響が出ているなら、単純にやめるのが一番の解決策だよ。君が言っている「練習が体に染み付いている」ということと「練習成果を何も維持できていない」というのは矛盾している。僕から見ればDevTSは君に染み付いているようだけど、残念ながら今の状況ではそれが良いこととは思えないな。"
+      },
+      {
+        "id": "19u406b90y5vk",
+        "parent_id": "19u3z22v7hef4",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 0,
+        "body_en": "Idk I do it at the end of the night after playing but it seems to just stick with me.\n\nJust tryna get Molecule rank but ill play CS for like 6-7 hours and Kovaaks another 2 after, go to bed, wake up and try to play CS and just absolutely can not aim for the life of me. Its just something about my glock is just not there right now and it started when I tried to get the DevTS Static Angel one and ive been on it about a week now.\n\nIdk every time i sit at my desk I feel off i stg. Like its like no matter how much i practice, i just can't maintain anything ive done",
+        "depth": 1,
+        "body_ja": "夜、練習の最後にやっているんだけど、体に残る感覚があるんだ。Moleculeランクを目指して毎日CSを6〜7時間、そのあとKovaaK'sを2時間やってから寝るんだけど、朝起きてCSをプレイするとどうしてもエイムが合わない。特にグロックの調子が悪くて、DevTS Static Angelを練習し始めてからこうなったんだ。デスクに座るたびに違和感があって、どれだけ練習しても感覚を維持できないんだよ。"
+      },
+      {
+        "id": "19u3z22v7hef4",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Static switching can be a nice like warmup task, but it doesn't really translate due to the tension that often builds while playing it. Dynamic switching scenarios are much better for replacating in-game movement.\n\nGround Sparky V3 (+ varients) - good for building initial flick accuracy w/out tension\n\nVT domiClick - good for wider initial flicks while maintaining target confirmation\n\nsenseRawControl - obscure task I found on twitter with like 20 players but I personally think it's great for tacfps. Single tiny target (think 1w3ts sized) that moves mostly horizontally, and strafes left/right in small amounts every few seconds. Very frustrating at first but is amazing for building up control over those small flicks that you have to do against strafing enemies, especially for CS2.",
+        "depth": 0,
+        "body_ja": "Static Switchingはウォーミングアップにはいいけど、緊張が蓄積しやすいから実戦にはあまり結びつかないよ。Dynamic Switchingの方が実戦の動きを再現できるからずっといい。『Ground Sparky V3』は力まずにフリック精度を高めるのにいいし、『VT domiClick』はターゲットを確認しながら広範囲にフリックするのに最適。あと『senseRawControl』はマイナーだけどタックシューター向けで最高だよ。小さいターゲットが左右に小さくストレイフする動きに対応するコントロールを養える。"
+      },
+      {
+        "id": "19u3ybc5d1ykg",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "body_en": "Try reading their strafe pattern a bit more, also be mindful of tension, it can make you over correct.\nViscose had an interesting video on reading movements in video games, I can't remember the exact title but its about how people react in seemingly impossible times to strafes",
+        "depth": 0,
+        "body_ja": "敵のストレイフパターンをもっとよく読む練習をしてみるといいよ。あと緊張にも気を配って。過度な緊張は修正のしすぎ（オーバーコレクション）を招くからね。Viscoseという人が動画でゲーム内の動きをどう読むかを解説していたはずだから、探してみるといいよ。"
+      }
+    ],
+    "title_ja": "KovaaK'sのDevTS練習が原因？ピストル戦でエイムが硬直してしまう現象への対策",
+    "hook_ja": "特定の練習メニューが実戦のエイムに悪影響を及ぼしているという悩みに対し、海外勢がDynamicへの切り替えと緊張緩和の重要性を説く。",
+    "op_post_ja": "KovaaK'sでDevTS（Target Switching）の練習を始めてから、VALORANTやCSなどのピストル戦でエイムが「硬直」するようになってしまった。以前はグロック（Glock）の神と呼ばれていたほど得意だったのに、ここ数日は本当にエイムが固まってしまう。Aimbotzでのトラッキング練習は問題なくこなせているのに、なぜか実戦だけダメなんだ。",
+    "consensus_points": [
+      "DevTSのような特定の練習が過度な緊張を生み、実戦のエイムに悪影響を及ぼしている可能性がある",
+      "緊張を物理的に消すことは困難だが、Staticな練習を減らし、Dynamicなシナリオを取り入れることで改善が図れる",
+      "敵の動きを先読みし、フリックで合わせるのではなく、マウスをターゲットへ「運ぶ」意識が重要"
+    ],
+    "detailed_analysis_ja": "1. 練習と実戦の乖離（Transferability）\n多くのプレイヤーが陥る罠として、エイムトレーナーでのスコア向上を目的化しすぎて、実戦で必要な「余裕」や「動体視力」を忘れてしまう点がある。特にStatic系の練習をやりすぎると、マウスを止める意識が強すぎて腕や指が硬直し、反応が遅れる（Lock up）。\n\n2. 緊張（Tension）のマネジメント\nスレ主が言及している「緊張してしまう」問題は多くの競技プレイヤーの悩みである。コメントでは、力むことを完全に排除するのは不可能としつつ、Dynamicなシナリオでマウスの微調整（Micro adjustment）を練習することを推奨している。Staticで止める練習ばかりしていると、移動する敵に対して過度な補正（Overflick）をしてしまい、結果的にクロスヘアが揺れてしまう。\n\n3. 練習メニューの再考\nスレ主が取り組んでいたDevTS（Target Switching）は高度なエイム練習だが、実戦のピストル戦にはより「追従性」が求められる。推奨されている『Ground Sparky V3』や『VT domiClick』は、フリック後の正確性とターゲットの読みを養うのに適している。また、小刻みな動きに対してマウスを制御する『senseRawControl』のようなニッチなシナリオも評価されており、実戦的なマウスコントロールの再構築が議論されている。",
+    "devices": [],
+    "x_main_post": "KovaaK'sの特定の練習でエイムが硬直する現象を解説\n・Static練習のやりすぎで腕や指に余計な緊張が蓄積\n・ピストル戦ではDynamic系シナリオでマウス運搬を意識\n・フリックの勢いではなくターゲットの動きを読む重要性\n海外猛者が指摘する練習の弊害とは？",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "エイム練習を頑張りすぎて、実戦でエイムが固まって動かなくなるのだ…",
+        "caption": "エイムの硬直問題"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "それ、練習メニューが実戦と噛み合ってない可能性大だよ！",
+        "caption": "練習内容を見直せ！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "なぜStaticばかりやってると実戦で力んでしまうのだ？",
+        "caption": "なぜ力むの？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "Staticは止める練習だから、マウスを制御しようとして筋肉が硬直するんだよね。",
+        "caption": "Staticの弊害"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "Dynamic系のシナリオで敵の動きを「追う」練習をするのがおすすめだよ！",
+        "caption": "解決策はこれ！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "なるほど！マウスを運ぶ意識に変えるだけで改善しそうなのだ！",
+        "caption": "意識改革！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ、練習のしすぎで自分を追い込みすぎないように注意してね！",
+        "caption": "やりすぎ厳禁！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19u4868jmlg02",
+        "parent_id": "19u46186puudg",
+        "depth": 6,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "0.88cm/360度（約800DPI）"
+      },
+      {
+        "id": "19u46186puudg",
+        "parent_id": "19u426v73oj7k",
+        "depth": 6,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "普段どのくらいの感度でプレイしてるの？"
+      },
+      {
+        "id": "19u426v73oj7k",
+        "parent_id": "19u4112bzm91e",
+        "depth": 5,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "確かに力みすぎているのは自覚しているけど、どうすればいいか分からないんだ。物理的に緊張を解くことができなくて、色々試したけど無理だった。かといってリラックスしすぎると全くコントロールが効かなくなる。どうしようもない感覚で、根本的に力まない状態を作ることができない体質なんじゃないかとさえ思えるよ。"
+      },
+      {
+        "id": "19u4112bzm91e",
+        "parent_id": "19u40p6o3y98l",
+        "depth": 4,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "はっきり言うけど、君のクリップを見る限りマイクロフリックは良くない。力みすぎているのが原因だ。ロングドア付近で壁をクリアリングしている時ですら、エイムがジタバタしている。敵がピークしてくると3回くらい激しくオーバーフリックしてるね。敵の動きを読めていないし、マイクロアジャストの制御もできていない。Staticのマイクロシナリオは一旦やめて、Dynamicのシナリオをやるべきだ。ゆっくりと慎重なマウスの動きに集中して、正しくターゲットを認識すること。フリックするのではなく、マウスをターゲットへ運ぶ意識を持つんだ。"
+      },
+      {
+        "id": "19u40p6o3y98l",
+        "parent_id": "19u40n7uiu9mp",
+        "depth": 3,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 0,
+        "text": "ごめん、以前試したことは何も維持できていないって言いたかったんだ。今はDevTS Angelicをやってるけど、Microshot Avasiveに費やした時間は全部無駄になってしまった気がする。"
+      },
+      {
+        "id": "19u40n7uiu9mp",
+        "parent_id": "19u406b90y5vk",
+        "depth": 2,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "言いにくいけど、そのタスクをやり込むことで実戦に悪影響が出ているなら、単純にやめるのが一番の解決策だよ。君が言っている「練習が体に染み付いている」ということと「練習成果を何も維持できていない」というのは矛盾している。僕から見ればDevTSは君に染み付いているようだけど、残念ながら今の状況ではそれが良いこととは思えないな。"
+      },
+      {
+        "id": "19u406b90y5vk",
+        "parent_id": "19u3z22v7hef4",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 0,
+        "text": "夜、練習の最後にやっているんだけど、体に残る感覚があるんだ。Moleculeランクを目指して毎日CSを6〜7時間、そのあとKovaaK'sを2時間やってから寝るんだけど、朝起きてCSをプレイするとどうしてもエイムが合わない。特にグロックの調子が悪くて、DevTS Static Angelを練習し始めてからこうなったんだ。デスクに座るたびに違和感があって、どれだけ練習しても感覚を維持できないんだよ。"
+      },
+      {
+        "id": "19u3z22v7hef4",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Static Switchingはウォーミングアップにはいいけど、緊張が蓄積しやすいから実戦にはあまり結びつかないよ。Dynamic Switchingの方が実戦の動きを再現できるからずっといい。『Ground Sparky V3』は力まずにフリック精度を高めるのにいいし、『VT domiClick』はターゲットを確認しながら広範囲にフリックするのに最適。あと『senseRawControl』はマイナーだけどタックシューター向けで最高だよ。小さいターゲットが左右に小さくストレイフする動きに対応するコントロールを養える。"
+      },
+      {
+        "id": "19u3ybc5d1ykg",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "text": "敵のストレイフパターンをもっとよく読む練習をしてみるといいよ。あと緊張にも気を配って。過度な緊張は修正のしすぎ（オーバーコレクション）を招くからね。Viscoseという人が動画でゲーム内の動きをどう読むかを解説していたはずだから、探してみるといいよ。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1ykkrmv.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=KovaaK%27s%E3%81%AE%E7%89%B9%E5%AE%9A%E3%81%AE%E7%B7%B4%E7%BF%92%E3%81%A7%E3%82%A8%E3%82%A4%E3%83%A0%E3%81%8C%E7%A1%AC%E7%9B%B4%E3%81%99%E3%82%8B%E7%8F%BE%E8%B1%A1%E3%82%92%E8%A7%A3%E8%AA%AC%0A%E3%83%BBStatic%E7%B7%B4%E7%BF%92%E3%81%AE%E3%82%84%E3%82%8A%E3%81%99%E3%81%8E%E3%81%A7%E8%85%95%E3%82%84%E6%8C%87%E3%81%AB%E4%BD%99%E8%A8%88%E3%81%AA%E7%B7%8A%E5%BC%B5%E3%81%8C%E8%93%84%E7%A9%8D%0A%E3%83%BB%E3%83%94%E3%82%B9%E3%83%88%E3%83%AB%E6%88%A6%E3%81%A7%E3%81%AFDynamic%E7%B3%BB%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA%E3%81%A7%E3%83%9E%E3%82%A6%E3%82%B9%E9%81%8B%E6%90%AC%E3%82%92%E6%84%8F%E8%AD%98%0A%E3%83%BB%E3%83%95%E3%83%AA%E3%83%83%E3%82%AF%E3%81%AE%E5%8B%A2%E3%81%84%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%83%E3%83%88%E3%81%AE%E5%8B%95%E3%81%8D%E3%82%92%E8%AA%AD%E3%82%80%E9%87%8D%E8%A6%81%E6%80%A7%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1ykkrmv.html",
+    "created_at": "2026-12-15T16:04:56.227791+00:00"
+  },
+  {
+    "id": "1ylbjio",
+    "subreddit": "MouseReview",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Looking for a replacement mouse for a Deathadder V2",
+    "selftext_en": "Recently my deathadder v2 has been having some issues and I’m really looking for a good replacement. I like the fact that it’s wired and I’m not too interested in a wireless mouse and I like the weight and size of it(I’ve been using it for almost 10 years). I’m looking for a mouse that’s similar in shape weight and reliability. \n\nIn the bit of research I’ve done I’ve heard some of the new Razer mice haven’t been as durable and break pretty quickly\n\nAny help would be greatly appreciated",
+    "image_urls": [],
+    "score": 2,
+    "num_comments": 7,
+    "permalink": "https://www.reddit.com/r/MouseReview/comments/1ylbjio/looking_for_a_replacement_mouse_for_a_deathadder/",
+    "comments": [
+      "[+1] I also like the dpi buttons as I don’t have to mess around with an app to change it",
+      "[+1] glad someone else appreciates a good wired mouse. the deathadder shape is hard to walk away from once it clicks for your hand. razer's quality control has gotten spotty yeah, some of their newer stuff feels like it was built in a rush.\n\n  \nthe zowie ec1-c or ec2-c are worth a look. same ergo feel, no software nonsense, dpi button on the bottom. built like a tank too, not pretty but it'll outlast most things on your desk.",
+      "[+1] Take a look at the EC1/EC2 by Zowie. They are one of the last remaining unadorned companies that keep their mice simple and clean. No extra bullshit software or webapp to tinker with so this is a perfect fit for you. Just plug and play because they just work and that’s how they roll.\n\nJust FYI, 3 of the 5 players of the team that won the most recent CS major in Singapore (FURIA) are using this mouse series.",
+      "[+1] I also really like the shape of the deathadder so I bought the Deathadder V3 wired. The sensor, the weight and the lightweight cable was really good. But it really felt cheap to be honest.  The shape is the typical deathadder shape as we know it. But then I switched to the Viper v3 pro because I wanted a wireless mouse. So basically If you dont care about the kind of \"cheap feeling\" get the V3",
+      "[+1] I was looking at the V3 a little bit but found the cobra gen 3 which looks pretty solid",
+      "[+2] MCHOSE V7 is almost a 1:1 clone with a web app\n\nthere's no point looking for a wired DA-ish mouse specificially since wireless options became so cheap",
+      "[+1] Mchose v7 is the closest to being a lightweight clone of the original Deathadder shape with modern specs, though it's not a top tier Mchose offering in terms of quality, performance and specs"
+    ],
+    "comment_tree": [
+      {
+        "id": "19u5hd3fwsd5u",
+        "parent_id": null,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "I also like the dpi buttons as I don’t have to mess around with an app to change it",
+        "depth": 0,
+        "body_ja": "DPIボタンがあることも気に入っています。設定を変更するためにアプリをいじる必要がないので。"
+      },
+      {
+        "id": "19u5i78b2yun4",
+        "parent_id": "19u5hd3fwsd5u",
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "glad someone else appreciates a good wired mouse. the deathadder shape is hard to walk away from once it clicks for your hand. razer's quality control has gotten spotty yeah, some of their newer stuff feels like it was built in a rush.\n\n  \nthe zowie ec1-c or ec2-c are worth a look. same ergo feel, no software nonsense, dpi button on the bottom. built like a tank too, not pretty but it'll outlast most things on your desk.",
+        "depth": 1,
+        "body_ja": "良い有線マウスを評価してくれる人がいて嬉しいよ。DeathAdderの形状は一度手に馴染むと、なかなか離れられないよね。Razerの品質管理には確かにバラつきが出てきているね。最近の製品は急いで作られたような感触のものもあるよ。\n\nZOWIEのEC1-CかEC2-Cを見てみる価値はあると思う。同じエルゴ形状だし、厄介なソフトウェアもなし、DPIボタンも底面にある。戦車のように頑丈だから、デスクトップにあるほとんどのデバイスより長持ちするはずだよ。"
+      },
+      {
+        "id": "19u5j6exz5e3l",
+        "parent_id": "19u5hd3fwsd5u",
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Take a look at the EC1/EC2 by Zowie. They are one of the last remaining unadorned companies that keep their mice simple and clean. No extra bullshit software or webapp to tinker with so this is a perfect fit for you. Just plug and play because they just work and that’s how they roll.\n\nJust FYI, 3 of the 5 players of the team that won the most recent CS major in Singapore (FURIA) are using this mouse series.",
+        "depth": 1,
+        "body_ja": "ZOWIEのEC1かEC2をチェックしてみて。彼らはマウスをシンプルでクリーンに保っている、数少ない飾らない会社の一つだね。余計なクソみたいなソフトウェアやウェブアプリをいじる必要もないから、あなたにぴったりだと思う。繋ぐだけですぐに動く、それが彼らの流儀だよ。\n\nちなみに、最近シンガポールで開催されたCSのメジャー大会で優勝したチームの選手5人のうち3人が、このシリーズのマウスを使っていたよ。"
+      },
+      {
+        "id": "19u5joywpnwkj",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I also really like the shape of the deathadder so I bought the Deathadder V3 wired. The sensor, the weight and the lightweight cable was really good. But it really felt cheap to be honest.  The shape is the typical deathadder shape as we know it. But then I switched to the Viper v3 pro because I wanted a wireless mouse. So basically If you dont care about the kind of \"cheap feeling\" get the V3",
+        "depth": 0,
+        "body_ja": "自分もDeathAdderの形状が本当に好きだから、DeathAdder V3の有線モデルを買ったよ。センサーや重量、軽量ケーブルは本当に良かった。でも正直、安っぽく感じたんだ。形状は馴染みのあるDeathAdderそのものなんだけどね。結局、ワイヤレスが欲しくなったからViper V3 Proに乗り換えたよ。だから、「安っぽい感触」を気にしないならV3でいいと思うよ。"
+      },
+      {
+        "id": "19u5ke3j63u79",
+        "parent_id": "19u5joywpnwkj",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "I was looking at the V3 a little bit but found the cobra gen 3 which looks pretty solid",
+        "depth": 1,
+        "body_ja": "V3も少し調べていたんだけど、Cobra Gen 3も見つけて、そっちも結構良さそうだった。"
+      },
+      {
+        "id": "19u5krptxm2zk",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "MCHOSE V7 is almost a 1:1 clone with a web app\n\nthere's no point looking for a wired DA-ish mouse specificially since wireless options became so cheap",
+        "depth": 0,
+        "body_ja": "MCHOSE V7はほぼ1:1のコピーで、ウェブアプリもあるよ。\n\nワイヤレスの選択肢がこれだけ安くなった今、あえて有線のDAっぽいマウスをピンポイントで探す意味はあまりないと思うな。"
+      },
+      {
+        "id": "19u5lmb0peopu",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "Zaopin ZPW | Beast G med | Kysona Uranus Pro | A9 mini+",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Mchose v7 is the closest to being a lightweight clone of the original Deathadder shape with modern specs, though it's not a top tier Mchose offering in terms of quality, performance and specs",
+        "depth": 0,
+        "body_ja": "MCHOSE V7は、現代的なスペックを備えた軽量なDeathAdder形状のコピーとしては一番近い存在だね。ただ、品質や性能、仕様の面ではMCHOSEのトップティア製品とは言えないけれどね。"
+      }
+    ],
+    "title_ja": "DeathAdder V2の代替機を探し中：有線・エルゴ形状・高耐久なマウスへの買い替え相談",
+    "hook_ja": "DeathAdder V2を10年愛用したユーザーが、同等のサイズ感と有線接続、信頼性を求めて代替機を模索しています。海外コミュニティからは、ハードウェアとしての信頼性が高いZOWIEのエルゴノミクス形状が有力候補として挙げられました。",
+    "op_post_ja": "最近DeathAdder V2の調子が悪く、良い代替機を探しています。有線であることが気に入っているのでワイヤレスにはあまり興味がなく、10年近く使い続けてきた今のマウスの重量やサイズ感も好ましいです。DeathAdder V2に近い形状、重量、そして信頼性を持つマウスを探しています。\n\n少し調べてみたところ、最近のRazer製品は耐久性が落ちており、すぐに壊れてしまうこともあるという噂を聞きました。\n\n何か助言をいただけると大変助かります。\n\nまた、DPI変更用のボタンがあることも気に入っています。アプリをいじらなくても設定を変更できるので便利なんです。",
+    "consensus_points": [
+      "ZOWIEのEC1-CおよびEC2-Cが、DeathAdderのエルゴノミクス形状を継承しつつ、高い耐久性を誇る代替機として強く推奨されている。",
+      "ZOWIE製品はソフトウェア不要のプラグアンドプレイ設計で、アプリを介さず本体のみで設定が完結するため、求める条件に合致する。",
+      "DeathAdder V3有線モデルは形状こそ引き継いでいるものの、製品の質感（ビルドクオリティ）が安っぽく感じられるという意見がある。"
+    ],
+    "detailed_analysis_ja": "1. 形状の継承とエルゴノミクス：DeathAdderは長年、右手用エルゴノミクス形状の金字塔として君臨してきました。本スレッドで推奨されたZOWIEのECシリーズは、まさにその「シンプルかつ高耐久なエルゴ」の代名詞です。特にEC1はDAに近いサイズ感を持っており、長年慣れ親しんだグリップを崩したくないユーザーにとって最適解となります。\n\n2. 「有線至上主義」と信頼性のトレンド：ワイヤレス化が進むゲーミングマウス業界において、あえて有線を選ぶユーザーの動機は「充電の手間がない」「アプリの常駐を避けたい」「軽量かつ安価である」という点に集約されます。Razer近年のラインナップに対する「ビルドクオリティへの懸念」はコミュニティで度々議論されるトピックであり、特に耐久性を重視するユーザーは、機能詰め込み型よりも、ZOWIEのような「堅牢性重視」のブランドに回帰する傾向があります。\n\n3. 近年のトレンドとクローン製品：MCHOSE V7のような「クローンマウス」の存在も無視できません。DeathAdderの形状を現代のスペックで再構築した製品ですが、価格相応の質感であるという評価が定着しています。最新のワイヤレス技術と比較すると有線はマイナーな選択肢になりつつありますが、競技シーンでは依然として「余計なソフトウェアを介さない」という点が、安定性を求めるハイレベルプレイヤーから評価されています。今回の議論では、センサーやスペックよりも「長期間、同じ感触で使い続けられる」という信頼性が、相談者にとっての最重要事項であることが強調されました。",
+    "devices": [
+      {
+        "name": "Razer DeathAdder V2",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "10年近く愛用されている名機。形状と重量バランスが非常に高く評価されている。"
+      },
+      {
+        "name": "ZOWIE EC1-C",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "DeathAdderの形状を継承し、耐久性が高く、ソフトウェア不要で使えるため非常に推奨されている。"
+      },
+      {
+        "name": "ZOWIE EC2-C",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "EC1-C同様、高い堅牢性とシンプルなプラグアンドプレイ設計で評価が高い。"
+      },
+      {
+        "name": "Razer DeathAdder V3",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "形状は良好だが、ビルドクオリティの面で安っぽさを感じさせるという指摘がある。"
+      },
+      {
+        "name": "Razer Viper V3 Pro",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "ワイヤレスへの移行先として言及された高品質なマウス。"
+      },
+      {
+        "name": "MCHOSE V7",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "DeathAdderの形状を模した安価なクローンマウス。現代的スペックを持つが品質面での妥協が必要。"
+      }
+    ],
+    "x_main_post": "DeathAdder V2愛好家が選ぶべき次の一手は？\n\n海外コミュニティの議論で浮上した答えは「ZOWIE ECシリーズ」。\n・有線かつソフトウェア不要の究極シンプル設計\n・10年使えるレベルの圧倒的な耐久性\n・DAと同等のエルゴ形状で乗り換えもスムーズ",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "愛用マウスが壊れたのだ。有線で同じ形状のやつ、何かないのだ？",
+        "caption": "愛用マウスの寿命"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "それならZOWIEのECシリーズがおすすめだよ！",
+        "caption": "海外勢の回答"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "なんでZOWIEがおすすめなのだ？",
+        "caption": "なぜそうなる？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "形状がDeathAdderに近くて、耐久性が抜群だからなんだよね！",
+        "caption": "ポイント①"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ソフト不要で設定できるのもポイントが高いよ！",
+        "caption": "ポイント②"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "ソフトいらずなのはシンプルで助かるのだ！",
+        "caption": "目からウロコ！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ最新の軽量ワイヤレス機と比べると有線は選択肢が減ってるから気をつけてね！",
+        "caption": "注意点"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19u5hd3fwsd5u",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "DPIボタンがあることも気に入っています。設定を変更するためにアプリをいじる必要がないので。"
+      },
+      {
+        "id": "19u5i78b2yun4",
+        "parent_id": "19u5hd3fwsd5u",
+        "depth": 1,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "良い有線マウスを評価してくれる人がいて嬉しいよ。DeathAdderの形状は一度手に馴染むと、なかなか離れられないよね。Razerの品質管理には確かにバラつきが出てきているね。最近の製品は急いで作られたような感触のものもあるよ。\n\nZOWIEのEC1-CかEC2-Cを見てみる価値はあると思う。同じエルゴ形状だし、厄介なソフトウェアもなし、DPIボタンも底面にある。戦車のように頑丈だから、デスクトップにあるほとんどのデバイスより長持ちするはずだよ。"
+      },
+      {
+        "id": "19u5j6exz5e3l",
+        "parent_id": "19u5hd3fwsd5u",
+        "depth": 1,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ZOWIEのEC1かEC2をチェックしてみて。彼らはマウスをシンプルでクリーンに保っている、数少ない飾らない会社の一つだね。余計なクソみたいなソフトウェアやウェブアプリをいじる必要もないから、あなたにぴったりだと思う。繋ぐだけですぐに動く、それが彼らの流儀だよ。\n\nちなみに、最近シンガポールで開催されたCSのメジャー大会で優勝したチームの選手5人のうち3人が、このシリーズのマウスを使っていたよ。"
+      },
+      {
+        "id": "19u5joywpnwkj",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "自分もDeathAdderの形状が本当に好きだから、DeathAdder V3の有線モデルを買ったよ。センサーや重量、軽量ケーブルは本当に良かった。でも正直、安っぽく感じたんだ。形状は馴染みのあるDeathAdderそのものなんだけどね。結局、ワイヤレスが欲しくなったからViper V3 Proに乗り換えたよ。だから、「安っぽい感触」を気にしないならV3でいいと思うよ。"
+      },
+      {
+        "id": "19u5ke3j63u79",
+        "parent_id": "19u5joywpnwkj",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "V3も少し調べていたんだけど、Cobra Gen 3も見つけて、そっちも結構良さそうだった。"
+      },
+      {
+        "id": "19u5krptxm2zk",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "MCHOSE V7はほぼ1:1のコピーで、ウェブアプリもあるよ。\n\nワイヤレスの選択肢がこれだけ安くなった今、あえて有線のDAっぽいマウスをピンポイントで探す意味はあまりないと思うな。"
+      },
+      {
+        "id": "19u5lmb0peopu",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "Zaopin ZPW | Beast G med | Kysona Uranus Pro | A9 mini+",
+        "is_op": false,
+        "score": 1,
+        "text": "MCHOSE V7は、現代的なスペックを備えた軽量なDeathAdder形状のコピーとしては一番近い存在だね。ただ、品質や性能、仕様の面ではMCHOSEのトップティア製品とは言えないけれどね。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1ylbjio.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=DeathAdder%20V2%E6%84%9B%E5%A5%BD%E5%AE%B6%E3%81%8C%E9%81%B8%E3%81%B6%E3%81%B9%E3%81%8D%E6%AC%A1%E3%81%AE%E4%B8%80%E6%89%8B%E3%81%AF%EF%BC%9F%0A%0A%E6%B5%B7%E5%A4%96%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%81%AE%E8%AD%B0%E8%AB%96%E3%81%A7%E6%B5%AE%E4%B8%8A%E3%81%97%E3%81%9F%E7%AD%94%E3%81%88%E3%81%AF%E3%80%8CZOWIE%20EC%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%80%8D%E3%80%82%0A%E3%83%BB%E6%9C%89%E7%B7%9A%E3%81%8B%E3%81%A4%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E4%B8%8D%E8%A6%81%E3%81%AE%E7%A9%B6%E6%A5%B5%E3%82%B7%E3%83%B3%E3%83%97%E3%83%AB%E8%A8%AD%E8%A8%88%0A%E3%83%BB10%E5%B9%B4%E4%BD%BF%E3%81%88%E3%82%8B%E3%83%AC%E3%83%99%E3%83%AB%E3%81%AE%E5%9C%A7%E5%80%92%E7%9A%84%E3%81%AA%E8%80%90%E4%B9%85%E6%80%A7%0A%E3%83%BBDA%E3%81%A8%E5%90%8C%E7%AD%89%E3%81%AE%E3%82%A8%E3%83%AB%E3%82%B4%E5%BD%A2%E7%8A%B6%E3%81%A7%E4%B9%97%E3%82%8A%E6%8F%9B%E3%81%88%E3%82%82%E3%82%B9%E3%83%A0%E3%83%BC%E3%82%BA%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1ylbjio.html",
+    "created_at": "2026-12-15T16:05:27.970650+00:00"
+  },
+  {
+    "id": "1ylbe8x",
+    "subreddit": "MouseReview",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "vxe r1 series vs atk a9 series",
+    "selftext_en": "i can't choose between these 2 mice my hand size is 17.5x8 cm and i use relaxed claw grip normally everyone would say to get the r1 and the a9 is too big but the thing is i dont find the a9 or other similar mice big for some reason and i also don't have problems with small mice so im quite confused",
+    "image_urls": [],
+    "score": 2,
+    "num_comments": 4,
+    "permalink": "https://www.reddit.com/r/MouseReview/comments/1ylbe8x/vxe_r1_series_vs_atk_a9_series/",
+    "comments": [
+      "[+1] ty",
+      "[+1] i tried an ajazz aj139 v2 mc mouse which is quite similar to the a9 and also i used to use a bloody a70 which is quite larger than the a9",
+      "[+1] both are decent but the r1 shape is just safer for relaxed claw with your hand size, the a9 has that more dramatic hump that can feel like it's forcing your hand into one position if you've tried similar shapes and they don't bother you then maybe it works but the r1 is way less likely to cause fatigue over long sessions\n\n  \ni'd say go r1 unless you're really drawn to the a9's features or looks",
+      "[+1] How do you know that you won't find the A9 too big or not? I have 18x10cm hands and although I can grip it fine, it is a bit awkward also using relaxed claw. I'd go for the R1 if I were you."
+    ],
+    "comment_tree": [
+      {
+        "id": "19u5kbfqe1vnk",
+        "parent_id": "19u5i0ep5n3wk",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "ty",
+        "depth": 2,
+        "body_ja": "ありがとう。"
+      },
+      {
+        "id": "19u5kb5uyi0ed",
+        "parent_id": "19u5grdi2bfcy",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "i tried an ajazz aj139 v2 mc mouse which is quite similar to the a9 and also i used to use a bloody a70 which is quite larger than the a9",
+        "depth": 1,
+        "body_ja": "A9とかなり似ているAjazz AJ139 V2を試したことがあるし、以前はA9よりもかなり大きいBloody A70を使っていました。"
+      },
+      {
+        "id": "19u5i0ep5n3wk",
+        "parent_id": "19u5grdi2bfcy",
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "both are decent but the r1 shape is just safer for relaxed claw with your hand size, the a9 has that more dramatic hump that can feel like it's forcing your hand into one position if you've tried similar shapes and they don't bother you then maybe it works but the r1 is way less likely to cause fatigue over long sessions\n\n  \ni'd say go r1 unless you're really drawn to the a9's features or looks",
+        "depth": 1,
+        "body_ja": "どちらも悪くはありませんが、あなたの手のサイズならリラックスしたつかみ持ちにはR1の方が形状として無難です。A9はコブがより劇的で、手に特定の持ち方を強いるように感じることがあります。もし似たような形状を試したことがあって気にならないなら良いかもしれませんが、R1の方が長時間のセッションで疲労を引き起こす可能性がはるかに低いです。A9のデザインや機能に強く惹かれていない限りは、R1をおすすめします。"
+      },
+      {
+        "id": "19u5grdi2bfcy",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "How do you know that you won't find the A9 too big or not? I have 18x10cm hands and although I can grip it fine, it is a bit awkward also using relaxed claw. I'd go for the R1 if I were you.",
+        "depth": 0,
+        "body_ja": "なぜ自分がA9を大きすぎると感じないって断言できるの？ 私の手は18x10cmだけど、問題なく握れるとはいえ、リラックスしたつかみ持ちで使うには少し扱いづらいよ。私ならR1を選ぶね。"
+      }
+    ],
+    "title_ja": "VXE R1とATK A9の比較：手のサイズが17.5x8cmの場合どちらが適しているか",
+    "hook_ja": "手のサイズ17.5x8cmでつかみ持ちをするユーザーが、VXE R1とATK A9で迷っている現状を整理。形状の汎用性と疲労軽減の観点から推奨される選択肢を解説します。",
+    "op_post_ja": "この2つのマウスの間で選べなくて困っています。手のサイズは17.5x8cmで、普段はリラックスしたつかみ持ちをしています。普通ならみんなVXE R1を買うべきだと言い、ATK A9は大きすぎると言うはずですが、なぜか自分はATK A9やそれに似た形状のマウスを大きく感じることがありません。一方で、小さいマウスを使っても問題を感じないので、かなり混乱しています。",
+    "consensus_points": [
+      "VXE R1は形状が汎用的で、リラックスしたつかみ持ちに適しており長時間の使用でも疲労しにくい。",
+      "ATK A9はコブ（ハンプ）が特徴的で、手に特定の持ち方を強いる傾向があるため注意が必要。",
+      "過去に似た形状のマウスで違和感がなかったとしても、長時間運用での疲労感の違いを考慮すべき。"
+    ],
+    "detailed_analysis_ja": "1. 形状と疲労のトレードオフ：今回比較されているVXE R1とATK A9は、ゲーミングマウス界隈でコストパフォーマンスに優れたモデルとして頻繁に名前が挙がる機種です。VXE R1は比較的小型で癖の少ない形状をしており、多くのユーザーにとって適応しやすい「セーフな形状」と評価されます。一方、ATK A9はコブの主張が強く、手のひらへの接触面積やホールド感が独特です。特にリラックスしたつかみ持ちにおいては、コブが手のひらの中央から後方にかけてどう当たるかが疲労の蓄積に直結します。\n\n2. 手のサイズと握り方の相性：手のサイズが17.5x8cmの場合、R1は標準的な選択肢となります。ユーザーが「A9を大きく感じない」という感覚を持っているのは、これまで使用してきたマウスが大型モデル（Bloody A70など）であったことが影響している可能性が高いです。しかし、過去に違和感がなかったからといって、現在のAIMのスタイルにおいて最適なホールド感であるとは限りません。特にタックシューターのように細かいエイムが求められる環境では、マウスの微細なコントロール性が重要になるため、より操作の自由度が高いR1が選ばれやすい傾向にあります。\n\n3. 選択の基準：最終的な判断基準としては、マウスの見た目やスペックよりも、「長時間プレイした後に手のひらや指に力みが残っていないか」を重視すべきです。A9のような形状は、一度ハマると手に吸い付くような感覚が得られますが、合わない場合は特定のポジションに固定されるストレスが生じます。汎用性を優先するならR1、特定のホールド感に魅力を感じるならA9を選択するのが合理的です。",
+    "devices": [
+      {
+        "name": "VXE R1",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "形状に癖がなく汎用的で、リラックスしたつかみ持ちにおいて長時間の使用でも疲労しにくいと評価されている。"
+      },
+      {
+        "name": "ATK A9",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "コブが特徴的な形状をしており、特定の持ち方を手に強いる感覚があるため、好みが分かれる。"
+      },
+      {
+        "name": "Ajazz AJ139 V2",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "ATK A9に近い形状のベンチマークとして言及された。"
+      },
+      {
+        "name": "Bloody A70",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "ユーザーが以前使用していたモデルで、ATK A9よりも大型のサイズ感として挙げられた。"
+      }
+    ],
+    "x_main_post": "ゲーミングマウス選びの落とし穴。VXE R1とATK A9で迷うならココをチェック！\n・形状の汎用性ならVXE R1が無難\n・ATK A9はコブが特徴的で持ち方に癖が出る\n・過去の大型マウス使用歴を過信せず、長時間運用での疲労感で選ぶのが正解",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "マウスの形状選びで迷ってるのだ。VXE R1とATK A9、どっちが良いのだ？",
+        "caption": "どっちのマウスがいい？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "手のサイズが17.5cmなら、断然VXE R1が安定で人気なんだよね！",
+        "caption": "VXE R1がおすすめ！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "でもATK A9を大きく感じない自分もいるのだ。なぜR1が推奨されるのだ？",
+        "caption": "なぜR1が選ばれる？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "A9はコブが独特だから、長時間プレイすると手に疲れが出やすいからなんだよね。",
+        "caption": "コブによる疲労"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "その点、R1は持ち方を選ばない癖のない形状だから、誰にでもおすすめされてるよ！",
+        "caption": "癖のない形状"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "なるほど、過去のマウスが平気だったからって、今の持ち方に最適とは限らないのだ！",
+        "caption": "思い込みは危険！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "そうだよ！自分の手の疲労感に正直に選ぶのが一番大切なんだよね。",
+        "caption": "疲労感を確認して"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19u5kbfqe1vnk",
+        "parent_id": "19u5i0ep5n3wk",
+        "depth": 2,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "ありがとう。"
+      },
+      {
+        "id": "19u5kb5uyi0ed",
+        "parent_id": "19u5grdi2bfcy",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "A9とかなり似ているAjazz AJ139 V2を試したことがあるし、以前はA9よりもかなり大きいBloody A70を使っていました。"
+      },
+      {
+        "id": "19u5i0ep5n3wk",
+        "parent_id": "19u5grdi2bfcy",
+        "depth": 1,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "どちらも悪くはありませんが、あなたの手のサイズならリラックスしたつかみ持ちにはR1の方が形状として無難です。A9はコブがより劇的で、手に特定の持ち方を強いるように感じることがあります。もし似たような形状を試したことがあって気にならないなら良いかもしれませんが、R1の方が長時間のセッションで疲労を引き起こす可能性がはるかに低いです。A9のデザインや機能に強く惹かれていない限りは、R1をおすすめします。"
+      },
+      {
+        "id": "19u5grdi2bfcy",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "なぜ自分がA9を大きすぎると感じないって断言できるの？ 私の手は18x10cmだけど、問題なく握れるとはいえ、リラックスしたつかみ持ちで使うには少し扱いづらいよ。私ならR1を選ぶね。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1ylbe8x.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%9E%E3%82%A6%E3%82%B9%E9%81%B8%E3%81%B3%E3%81%AE%E8%90%BD%E3%81%A8%E3%81%97%E7%A9%B4%E3%80%82VXE%20R1%E3%81%A8ATK%20A9%E3%81%A7%E8%BF%B7%E3%81%86%E3%81%AA%E3%82%89%E3%82%B3%E3%82%B3%E3%82%92%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%EF%BC%81%0A%E3%83%BB%E5%BD%A2%E7%8A%B6%E3%81%AE%E6%B1%8E%E7%94%A8%E6%80%A7%E3%81%AA%E3%82%89VXE%20R1%E3%81%8C%E7%84%A1%E9%9B%A3%0A%E3%83%BBATK%20A9%E3%81%AF%E3%82%B3%E3%83%96%E3%81%8C%E7%89%B9%E5%BE%B4%E7%9A%84%E3%81%A7%E6%8C%81%E3%81%A1%E6%96%B9%E3%81%AB%E7%99%96%E3%81%8C%E5%87%BA%E3%82%8B%0A%E3%83%BB%E9%81%8E%E5%8E%BB%E3%81%AE%E5%A4%A7%E5%9E%8B%E3%83%9E%E3%82%A6%E3%82%B9%E4%BD%BF%E7%94%A8%E6%AD%B4%E3%82%92%E9%81%8E%E4%BF%A1%E3%81%9B%E3%81%9A%E3%80%81%E9%95%B7%E6%99%82%E9%96%93%E9%81%8B%E7%94%A8%E3%81%A7%E3%81%AE%E7%96%B2%E5%8A%B4%E6%84%9F%E3%81%A7%E9%81%B8%E3%81%B6%E3%81%AE%E3%81%8C%E6%AD%A3%E8%A7%A3%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1ylbe8x.html",
+    "created_at": "2026-12-15T16:05:43.109944+00:00"
   }
 ]

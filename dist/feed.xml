@@ -5,10 +5,50 @@
   <id>https://aimswamp.github.io/aimlog/</id>
   <link href="https://aimswamp.github.io/aimlog/" rel="alternate" type="text/html"/>
   <link href="https://aimswamp.github.io/aimlog/feed.xml" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-14T10:11:21Z</updated>
+  <updated>2026-12-15T06:00:24Z</updated>
   <author>
     <name>エイム沼の海外ログ</name>
   </author>
+  <entry>
+    <title>【海外勢が選ぶ】ARTISANやZOWIE級なのにコスパ抜群な過小評価マウスパッド</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1yjhb6u.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1yjhb6u.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-15T06:00:24Z</updated>
+    <category term="マウスパッド・ソール"/>
+    <summary type="text">ARTISANやLGGなどの定番ハイエンド品以外で、価格以上の性能を発揮する隠れた名作マウスパッドを海外勢が議論。X-raypadやPulsarの高コスパモデルに加え、中古のガラスパッドという賢い選択肢も挙げられた。</summary>
+  </entry>
+  <entry>
+    <title>海外勢が選ぶ「史上最も静かなマウス」は？MX Anywhere 3S超えを求めた議論の結論</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1ykdpri.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1ykdpri.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-15T06:00:04Z</updated>
+    <category term="マウス"/>
+    <summary type="text">究極の静音環境を目指すスレ主が、現在使用中のMX Anywhere 3Sより静かなマウスを求めて海外掲示板で質問。コメント欄では物理クリックを持たない「Superstrike」シリーズが圧倒的な支持を集めたほか、Kailh静音スイッチ換装やKeychron M6も有力候補として挙げられました。</summary>
+  </entry>
+  <entry>
+    <title>無名格安マウスはFPSで使える？海外勢が満場一致で拒否しコスパ中華系を勧める理由</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1ykekrb.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1ykekrb.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-15T05:59:47Z</updated>
+    <category term="マウス"/>
+    <summary type="text">無名の格安「自称ゲーミングマウス」はFPSで通用するのかという疑問に対し、コミュニティは満場一致で否定しました。劣悪なセンサーや硬いケーブルを避け、同価格帯なら定評ある新興ブランドを選ぶべきだと推奨されています。</summary>
+  </entry>
+  <entry>
+    <title>600時間でもStaticが伸び悩む…根本的な技術改善法と海外猛者のアドバイス</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1yj8af9.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1yj8af9.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-15T05:57:53Z</updated>
+    <category term="AIM練習・理論"/>
+    <summary type="text">KovaaK'sを600時間プレイし、マウスやパッドを替えてもStaticだけが伸び悩むスレ主。海外勢からは「大きめのクロスヘア」「1ボット1発の徹底」「ターゲットサイズを段階的に小さくするスピード練習」など、具体的な技術改善策が寄せられた。</summary>
+  </entry>
+  <entry>
+    <title>エイム練習は実戦エイムを改善しない？データ分析で分かった実態と対策</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1yjaz2n.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1yjaz2n.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-15T05:55:32Z</updated>
+    <category term="AIM練習・理論"/>
+    <summary type="text">エイムトレーナーのランクやプレイ時間は、ゲーム本編のランク昇格にほとんど相関しないことが大規模データ分析で判明しました。実戦エイム向上に本当に必要な練習法と、エイムトレーナーの効果的な活用法を解説します。</summary>
+  </entry>
   <entry>
     <title>メキシコでガラスパッドはどこで買うべき？関税や公式直販の選択肢まとめ</title>
     <id>https://aimswamp.github.io/aimlog/articles/1yji3no.html</id>
@@ -3789,7 +3829,7 @@
     <title>デバイス別・海外評判まとめ一覧 | エイム沼の海外ログ</title>
     <id>https://aimswamp.github.io/aimlog/devices/</id>
     <link href="https://aimswamp.github.io/aimlog/devices/" rel="alternate" type="text/html"/>
-    <updated>2026-12-14T10:11:21Z</updated>
+    <updated>2026-12-15T06:00:24Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで複数回議論されたゲーミングマウス・マウスパッド・ソール全99機種の評判まとめ一覧。</summary>
   </entry>
@@ -3813,9 +3853,9 @@
     <title>ARTISAN 零 の海外評判・レビューまとめ</title>
     <id>https://aimswamp.github.io/aimlog/devices/artisan-zero.html</id>
     <link href="https://aimswamp.github.io/aimlog/devices/artisan-zero.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-13T00:00:00Z</updated>
+    <updated>2026-12-15T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで28件のスレッドに登場した ARTISAN 零 の評価・比較まとめ。</summary>
+    <summary type="text">海外Redditで29件のスレッドに登場した ARTISAN 零 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>Wallhack SP-004 の海外評判・レビューまとめ</title>
@@ -3845,17 +3885,17 @@
     <title>ARTISAN 99式 の海外評判・レビューまとめ</title>
     <id>https://aimswamp.github.io/aimlog/devices/artisan-type-99.html</id>
     <link href="https://aimswamp.github.io/aimlog/devices/artisan-type-99.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-13T00:00:00Z</updated>
+    <updated>2026-12-15T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで18件のスレッドに登場した ARTISAN 99式 の評価・比較まとめ。</summary>
+    <summary type="text">海外Redditで19件のスレッドに登場した ARTISAN 99式 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>Endgame Gear OP1 8K の海外評判・レビューまとめ</title>
     <id>https://aimswamp.github.io/aimlog/devices/endgame-gear-op1-8k.html</id>
     <link href="https://aimswamp.github.io/aimlog/devices/endgame-gear-op1-8k.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-07T00:00:00Z</updated>
+    <updated>2026-12-15T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで17件のスレッドに登場した Endgame Gear OP1 8K の評価・比較まとめ。</summary>
+    <summary type="text">海外Redditで18件のスレッドに登場した Endgame Gear OP1 8K の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>X-raypad Jade Skates の海外評判・レビューまとめ</title>
@@ -3874,6 +3914,14 @@
     <summary type="text">海外Redditで13件のスレッドに登場した Wallhack SP-005 の評価・比較まとめ。</summary>
   </entry>
   <entry>
+    <title>Razer Viper V4 Pro の海外評判・レビューまとめ</title>
+    <id>https://aimswamp.github.io/aimlog/devices/razer-viper-v4-pro.html</id>
+    <link href="https://aimswamp.github.io/aimlog/devices/razer-viper-v4-pro.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="デバイスまとめ"/>
+    <summary type="text">海外Redditで13件のスレッドに登場した Razer Viper V4 Pro の評価・比較まとめ。</summary>
+  </entry>
+  <entry>
     <title>Razer DeathAdder V3 Pro の海外評判・レビューまとめ</title>
     <id>https://aimswamp.github.io/aimlog/devices/razer-deathadder-v3-pro.html</id>
     <link href="https://aimswamp.github.io/aimlog/devices/razer-deathadder-v3-pro.html" rel="alternate" type="text/html"/>
@@ -3888,14 +3936,6 @@
     <updated>2026-12-13T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで12件のスレッドに登場した Lethal Gaming Gear Saturn Pro の評価・比較まとめ。</summary>
-  </entry>
-  <entry>
-    <title>Razer Viper V4 Pro の海外評判・レビューまとめ</title>
-    <id>https://aimswamp.github.io/aimlog/devices/razer-viper-v4-pro.html</id>
-    <link href="https://aimswamp.github.io/aimlog/devices/razer-viper-v4-pro.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで12件のスレッドに登場した Razer Viper V4 Pro の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>SteelSeries QcK Heavy の海外評判・レビューまとめ</title>
@@ -3917,9 +3957,9 @@
     <title>ARTISAN 雷電 の海外評判・レビューまとめ</title>
     <id>https://aimswamp.github.io/aimlog/devices/artisan-raiden.html</id>
     <link href="https://aimswamp.github.io/aimlog/devices/artisan-raiden.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-10T00:00:00Z</updated>
+    <updated>2026-12-15T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで9件のスレッドに登場した ARTISAN 雷電 の評価・比較まとめ。</summary>
+    <summary type="text">海外Redditで10件のスレッドに登場した ARTISAN 雷電 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>SteelSeries QcK の海外評判・レビューまとめ</title>
@@ -4106,6 +4146,14 @@
     <summary type="text">海外Redditで5件のスレッドに登場した Logicool G304 の評価・比較まとめ。</summary>
   </entry>
   <entry>
+    <title>X-raypad Aqua Control 2 の海外評判・レビューまとめ</title>
+    <id>https://aimswamp.github.io/aimlog/devices/x-raypad-aqua-control-2.html</id>
+    <link href="https://aimswamp.github.io/aimlog/devices/x-raypad-aqua-control-2.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="デバイスまとめ"/>
+    <summary type="text">海外Redditで5件のスレッドに登場した X-raypad Aqua Control 2 の評価・比較まとめ。</summary>
+  </entry>
+  <entry>
     <title>Razer Basilisk の海外評判・レビューまとめ</title>
     <id>https://aimswamp.github.io/aimlog/devices/razer-basilisk.html</id>
     <link href="https://aimswamp.github.io/aimlog/devices/razer-basilisk.html" rel="alternate" type="text/html"/>
@@ -4272,14 +4320,6 @@
     <updated>2026-12-09T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで4件のスレッドに登場した ZOWIE U2 の評価・比較まとめ。</summary>
-  </entry>
-  <entry>
-    <title>X-raypad Aqua Control 2 の海外評判・レビューまとめ</title>
-    <id>https://aimswamp.github.io/aimlog/devices/x-raypad-aqua-control-2.html</id>
-    <link href="https://aimswamp.github.io/aimlog/devices/x-raypad-aqua-control-2.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで4件のスレッドに登場した X-raypad Aqua Control 2 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>VXE R1 の海外評判・レビューまとめ</title>
