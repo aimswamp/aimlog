@@ -167061,5 +167061,2261 @@
     "article_url": "https://aimswamp.github.io/aimlog/articles/1ylbe8x.html",
     "x_intent_url": "https://x.com/intent/tweet?text=%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%9E%E3%82%A6%E3%82%B9%E9%81%B8%E3%81%B3%E3%81%AE%E8%90%BD%E3%81%A8%E3%81%97%E7%A9%B4%E3%80%82VXE%20R1%E3%81%A8ATK%20A9%E3%81%A7%E8%BF%B7%E3%81%86%E3%81%AA%E3%82%89%E3%82%B3%E3%82%B3%E3%82%92%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%EF%BC%81%0A%E3%83%BB%E5%BD%A2%E7%8A%B6%E3%81%AE%E6%B1%8E%E7%94%A8%E6%80%A7%E3%81%AA%E3%82%89VXE%20R1%E3%81%8C%E7%84%A1%E9%9B%A3%0A%E3%83%BBATK%20A9%E3%81%AF%E3%82%B3%E3%83%96%E3%81%8C%E7%89%B9%E5%BE%B4%E7%9A%84%E3%81%A7%E6%8C%81%E3%81%A1%E6%96%B9%E3%81%AB%E7%99%96%E3%81%8C%E5%87%BA%E3%82%8B%0A%E3%83%BB%E9%81%8E%E5%8E%BB%E3%81%AE%E5%A4%A7%E5%9E%8B%E3%83%9E%E3%82%A6%E3%82%B9%E4%BD%BF%E7%94%A8%E6%AD%B4%E3%82%92%E9%81%8E%E4%BF%A1%E3%81%9B%E3%81%9A%E3%80%81%E9%95%B7%E6%99%82%E9%96%93%E9%81%8B%E7%94%A8%E3%81%A7%E3%81%AE%E7%96%B2%E5%8A%B4%E6%84%9F%E3%81%A7%E9%81%B8%E3%81%B6%E3%81%AE%E3%81%8C%E6%AD%A3%E8%A7%A3%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1ylbe8x.html",
     "created_at": "2026-12-15T16:05:43.109944+00:00"
+  },
+  {
+    "id": "1ykzebi",
+    "subreddit": "FPSAimTrainer",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Any help with Whisphere ? I feel like it's hitting all my weaknesses in the right spot, and I'm not sure how to work on them.",
+    "selftext_en": "This is just a random run. I can see the mistakes, like having a hard time keeping pace with the target and some overcorrections here and there, but I'm not really sure how to work on these mistakes.",
+    "image_urls": [
+      "https://v.redd.it/93onnrxfkl7i1"
+    ],
+    "score": 10,
+    "num_comments": 11,
+    "permalink": "https://www.reddit.com/r/FPSAimTrainer/comments/1ykzebi/any_help_with_whisphere_i_feel_like_its_hitting/",
+    "comments": [
+      "[+1] i did 40 runs of whisphere this morning and also need some advice 😭 my pb is really close to yours! im at 19040",
+      "[+4] Force yourself to be smooth your micros should be curvy like my belly not sharp like knife",
+      "[+2] Seems a bit counter intuitive because of the motion (i know it's in arm category but I see a lot of folks using too much wrist) but try to use more arm and less wrist. Too much wrist will nuke you in this scen.\n\nLook for \"Whisphere Skybot\" scen, it's a goated targeted scen to work on when the bot is directly overhead.",
+      "[+4] What sensitivity do you play at? If you want to score farm then technically the Median/Mean are \\~35cm.\n\nSome tricks that you can try:\n\n1. Lory's trick - play several minutes of Freeplay, where you zoom in the FOV (makes your errors more visible), and slightly increase your sensitivity (increases the amount of errors that you make).\n\n2. While in Freeplay mode, play around with the parameters, depending on what you want to emphasize.\n\nExample 1: set the bot to adaptive speed, aiming for \\~75% accuracy. This will slow down the bot so you can focus on technique.\n\nExample 2: set the bot to be slightly larger, but also faster. This will help you focus on speed matching; though careful not to tune to variables too far else it becomes a Reactivity scenario.\n\nExample 3: set the bot to a smaller size; this will allow you to focus on precision.\n\nDo this for a couple hours, spread out over several days. By next week I can almost guarantee that you will PB.",
+      "[+5] So common misconception is that whisphere or control is a pure tracking exercise, it actually is not, it’s a switching exercise.\n\nOkay so imo u need to cleanly divide whipshere into 3 sections: smooth single direction farm section, change of direction, change in verticality.\n\nYou are meant to maximize farm when it’s moving in a single predictable direction, even if it means giving up on some on target time when it changes direction. Do not predict when it changes direction, like reactive if you predict you will waste valuable energy that can be directed towards being on target when it’s moving in an actually predictable way. But once you have identified new bot movement pattern after it changes direction, you then flick before bot like linear/dynamic clicking, slowing down naturally at the end of your flick back towards smoothness.\n\nThis only happens after you passively detect that bot has left your crosshair, this is a huge mental difference imo. It lets you put all energy into staying on target when it is moving in an actually predictable manner during its long strafes.",
+      "[+1] this is amazing advice actually that sparked a lightbulb in my head. i always seemed to struggle in this scenario when it came to the tracking category in viscose. thanks for this i have a better mental image of proper technique for this now.",
+      "[+2] Matty alludes to this on this raw reactivity video. I just take that and build my own understanding on top of it and it works.\n\nMost of what I said is a mental shift, it’s a shift of focus. Because if you fall behind (which you will) and you start to track mentally the last known spot of the bot you will always be behind it, instead giving time to reset and predict where it will be after direction change will get you back on target easily then the linear smoothness part is easy.\n\nIt’s some rng tho as if bot just does squiggly lines up and down for some segments the run is cooked. I find vertical change to be really hard esp when needing speed, but that’s just my weakness. Thankfully in most games most vertical movement is very minor and only require good smoothness",
+      "[+1] yeah i think the mental shift is what could help me because i tend to ALWAYS fall behind and feel like im always chasing, like always a tad bit just behind the bot. this applies to a lot of tracking scenarios i practice too. \n\nverticality will be the death of me in kovaaks i swear, that and dynamic clicking 💀",
+      "[+2] Pasu is just cooked thankfully score threshold isn’t super high imo. On some runs u can cheese by going mostly after targets in a more horizontal fov.",
+      "[+1] yeah score wise it seems decent, but i spam it alot because i play tacFPS and i need it's technique, sure doesn't get less frustrating tho"
+    ],
+    "comment_tree": [
+      {
+        "id": "19u4qrhpywg3p",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "i did 40 runs of whisphere this morning and also need some advice 😭 my pb is really close to yours! im at 19040",
+        "depth": 0,
+        "body_ja": "今朝Whisphereを40回プレイしたばかりで、私もアドバイスが欲しいです😭 私の自己ベスト（PB）はあなたとすごく近くて、19040です。"
+      },
+      {
+        "id": "19u4v6t3t3zi9",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "body_en": "Force yourself to be smooth your micros should be curvy like my belly not sharp like knife",
+        "depth": 0,
+        "body_ja": "強制的にでも滑らか（Smooth）に動かすようにして。マイクロ調整はナイフのように鋭くではなく、俺のお腹みたいにカーブを描くようにするんだ。"
+      },
+      {
+        "id": "19u4vlpfv8z9d",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Seems a bit counter intuitive because of the motion (i know it's in arm category but I see a lot of folks using too much wrist) but try to use more arm and less wrist. Too much wrist will nuke you in this scen.\n\nLook for \"Whisphere Skybot\" scen, it's a goated targeted scen to work on when the bot is directly overhead.",
+        "depth": 0,
+        "body_ja": "動き的に直感に反するかもしれないけど（腕エイムのカテゴリーにあるのは分かってるし、実際手首を使いすぎてる人をよく見る）、もっと腕を使って手首を減らすようにしてみて。このシナリオで手首を使いすぎると死ぬよ。\n\n「Whisphere Skybot」っていうシナリオを探してみて。ボットが真上に来たときの対策として最高の特化シナリオだよ。"
+      },
+      {
+        "id": "19u50rb7kjedd",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "body_en": "What sensitivity do you play at? If you want to score farm then technically the Median/Mean are \\~35cm.\n\nSome tricks that you can try:\n\n1. Lory's trick - play several minutes of Freeplay, where you zoom in the FOV (makes your errors more visible), and slightly increase your sensitivity (increases the amount of errors that you make).\n\n2. While in Freeplay mode, play around with the parameters, depending on what you want to emphasize.\n\nExample 1: set the bot to adaptive speed, aiming for \\~75% accuracy. This will slow down the bot so you can focus on technique.\n\nExample 2: set the bot to be slightly larger, but also faster. This will help you focus on speed matching; though careful not to tune to variables too far else it becomes a Reactivity scenario.\n\nExample 3: set the bot to a smaller size; this will allow you to focus on precision.\n\nDo this for a couple hours, spread out over several days. By next week I can almost guarantee that you will PB.",
+        "depth": 0,
+        "body_ja": "どの感度でプレイしてる？もしスコアを稼ぎたいなら、理論上の中央値・平均値は約35cm（/360°）だよ。\n\n試せるテクニックをいくつか紹介するね：\n\n1. Lory's trick（ローリーのトリック） - Freeplayモードで数分間プレイするんだけど、FOVをズームイン（狭く）して自分のミスをより見えやすくし、さらに感度を少し上げて（ミスの量を増やす）練習する。\n\n2. Freeplayモード中に、何を重点的に練習したいかに応じてパラメータをいじってみる。\n\n例1：ボットを「Adaptive speed（適応速度）」に設定し、命中率約75%を目指す。これでボットが遅くなるから、テクニックに集中できる。\n\n例2：ボットを少し大きく、かつ速く設定する。これは速度合わせ（Speed matching）に集中するのに役立つよ。ただし変数をいじりすぎるとReactive（反応系）のシナリオになっちゃうから注意してね。\n\n例3：ボットを小さいサイズに設定する。これで精密さ（Precision）に集中できる。\n\nこれを数日に分けてトータル数時間やってみて。来週までにはほぼ確実に自己ベスト（PB）を更新できると保証するよ。"
+      },
+      {
+        "id": "19u54xatfd8jk",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 5,
+        "body_en": "So common misconception is that whisphere or control is a pure tracking exercise, it actually is not, it’s a switching exercise.\n\nOkay so imo u need to cleanly divide whipshere into 3 sections: smooth single direction farm section, change of direction, change in verticality.\n\nYou are meant to maximize farm when it’s moving in a single predictable direction, even if it means giving up on some on target time when it changes direction. Do not predict when it changes direction, like reactive if you predict you will waste valuable energy that can be directed towards being on target when it’s moving in an actually predictable way. But once you have identified new bot movement pattern after it changes direction, you then flick before bot like linear/dynamic clicking, slowing down naturally at the end of your flick back towards smoothness.\n\nThis only happens after you passively detect that bot has left your crosshair, this is a huge mental difference imo. It lets you put all energy into staying on target when it is moving in an actually predictable manner during its long strafes.\n\nYour flicks lack speed and reading. Too much playing catch up trying to track it when it changes direction. Give up on that and this will allow yourself the time to actually read the target after it changed directions and then calculate an efficient flick onto target. You are tracking your flicks, which is a form of playing catch up, so by the time you get on target, your time left to farm its predictable movement has already elapsed so you always feel like you are playing catch up infinitely towards the end. I can tell once the movement of the bots become more rapid your time on target vs playing catch up increases dramatically as you are always 1 step behind. And this is huge mental loss because you are now cognitively behind the bot since you planned out the movement of where the bot WAS already rather than just purely reacting to where it is currently.\n\nImagine each time it changes direction it’s a new target spawning in switching scenario. That is the best analogy I got.\n\nChange in verticality is cooked, I’m not good enough for that. But doing these 2 got me half way to GM on vt from Diamond so it’s a start.",
+        "depth": 0,
+        "body_ja": "よくある誤解なんだけど、WhisphereやControl系は純粋なTrackingの練習ではなく、実はSwitchingの練習なんだよね。\n\nだから自分としては、Whisphereを「1. 一定方向への滑らかなスコア稼ぎ区間」「2. 方向転換」「3. 上下動（垂直方向の変化）」の3つに綺麗に切り分ける必要があると思う。\n\nボットが予測可能な一方向に動いているときにスコアを最大化すべきなんだ。たとえ方向転換の瞬間にターゲットから外れる時間を多少犠牲にすることになってもね。Reactiveみたいに「いつ方向転換するか」を予測しようとしてはいけない。予測しようとすると、実際に予測可能な動きをしている間にターゲットへ合わせ続けるための貴重なエネルギーを浪費してしまう。そうではなく、方向転換後の新しいボットの動きのパターンを視認したら、LinearやDynamic Clickingのようにボットの前方へフリックし、フリックの終わりに自然に減速して再びSmoothnessへと移行するんだ。\n\nこれは、ボットがクロスヘアから離れたことを受動的に検知した後にだけ起こるべきで、個人的にはこれがメンタル面での巨大な違いを生むと思う。これによって、ボットが長いストレイフで実際に予測可能な動きをしている間、すべてのエネルギーをターゲットに合わせ続けることに注げるようになる。\n\n君のフリックはスピードと読みが足りてない。方向転換したときに追いかけよう（Catch up）としすぎなんだ。追いかけるのは諦めて、そうすれば方向転換後のターゲットを実際に読んでから効率的なフリックを計算する時間が自分の中に生まれる。君はフリック中もTrackingしてしまっていて、それが「追いかけっこ」の一種になってる。だからターゲットに追いついた頃には、予測可能な動きでスコアを稼げる残り時間がすでに終わっていて、最後までずっと無限に追いかけ続けているように感じてしまうんだ。ボットの動きが速くなると、常に1歩遅れるせいで、ターゲットに合わせている時間に対して追いかけている時間の割合が劇的に増えているのが見て取れるよ。そしてこれはメンタル的にも大きな損失になる。なぜなら、今ボットが「どこにいるか」に純粋に反応するのではなく、ボットが「すでにいた場所」の動きを計画してしまっているから、認知的にボットの後ろに遅れてしまっているんだ。\n\nボットが方向転換するたびに、Switchingシナリオで新しいターゲットがスポーンしたのだと想像してみて。これが自分なりの一番分かりやすい例えかな。\n\n上下動の変化は無理ゲー（クソきつい）で、自分はまだそこが上手くない。でもこの2つをやることで、VoltaicのDiamondからGrandmasterの半分くらいまでは行けたから、取っ掛かりとしては十分だよ。"
+      },
+      {
+        "id": "19u5m5sstfn2b",
+        "parent_id": "19u54xatfd8jk",
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "this is amazing advice actually that sparked a lightbulb in my head. i always seemed to struggle in this scenario when it came to the tracking category in viscose. thanks for this i have a better mental image of proper technique for this now.",
+        "depth": 1,
+        "body_ja": "これ本当に素晴らしいアドバイスだね、頭の中で電球がピカーンと光ったよ。Viscose（のプレイリスト）のTrackingカテゴリーでこのシナリオをやるといつも苦戦してたんだ。おかげで適切なテクニックのメンタルイメージが掴めたよ、ありがとう。"
+      },
+      {
+        "id": "19u5mjku5jla8",
+        "parent_id": "19u5m5sstfn2b",
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Matty alludes to this on this raw reactivity video. I just take that and build my own understanding on top of it and it works.\n\nMost of what I said is a mental shift, it’s a shift of focus. Because if you fall behind (which you will) and you start to track mentally the last known spot of the bot you will always be behind it, instead giving time to reset and predict where it will be after direction change will get you back on target easily then the linear smoothness part is easy.\n\nIt’s some rng tho as if bot just does squiggly lines up and down for some segments the run is cooked. I find vertical change to be really hard esp when needing speed, but that’s just my weakness. Thankfully in most games most vertical movement is very minor and only require good smoothness",
+        "depth": 2,
+        "body_ja": "Matty（MattyOW）も彼の生のReactivity動画でこれに言及してるよ。俺はそれを自分なりに解釈して応用しただけなんだけど、これが効くんだよね。\n\n俺が言ったことのほとんどはメンタルの切り替え、つまり意識の向ける先のシフトなんだ。なぜなら（絶対にそうなるんだけど）ボットに遅れをとったとき、ボットの「最後に視認した位置」を頭の中で追いかけてしまうと、常にその後ろを追い続けることになるから。そうではなく、リセットする時間を取って方向転換後にどこへ行くかを予測すれば、簡単にターゲットへ戻れるし、その後の直線的なSmoothnessの部分は簡単になる。\n\nただ、ボットが一部区間で上下にグニャグニャ動くだけのときは運ゲー（RNG）になるけどね。特にスピードが必要なときの上下動は本当に難しいと感じるけど、それは俺の弱点なだけ。ありがたいことに、ほとんどのゲームでは上下の動きはごくわずかで、必要なのは優れたSmoothnessだけだからね。"
+      },
+      {
+        "id": "19u5nl0n274ar",
+        "parent_id": "19u5mjku5jla8",
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "yeah i think the mental shift is what could help me because i tend to ALWAYS fall behind and feel like im always chasing, like always a tad bit just behind the bot. this applies to a lot of tracking scenarios i practice too. \n\nverticality will be the death of me in kovaaks i swear, that and dynamic clicking 💀",
+        "depth": 3,
+        "body_ja": "うん、メンタルの切り替えが俺を助けてくれそうだと思う。俺はいつも遅れをとって、常にボットのほんの少し後ろを追いかけ続けているような感覚に陥りがちだから。これは自分が練習している多くのTrackingシナリオにも当てはまるよ。\n\nそれと上下動はKovaaK'sで俺を殺しにかかってくるよ、マジで。あとDynamic Clickingもね💀"
+      },
+      {
+        "id": "19u5o399yjgch",
+        "parent_id": "19u5nl0n274ar",
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Pasu is just cooked thankfully score threshold isn’t super high imo. On some runs u can cheese by going mostly after targets in a more horizontal fov.",
+        "depth": 4,
+        "body_ja": "Pasuはただのクソゲーだけど、ありがたいことにスコアの閾値（ボーダー）はそこまで高くないと思う。いくつかのプレイでは、主により水平なFOV内にいるターゲットばかりを狙うことでズル（チーズ）できるしね。"
+      },
+      {
+        "id": "19u5oxxxirfyc",
+        "parent_id": "19u5o399yjgch",
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "yeah score wise it seems decent, but i spam it alot because i play tacFPS and i need it's technique, sure doesn't get less frustrating tho",
+        "depth": 5,
+        "body_ja": "そうだね、スコア面ではそこそこ行けそうだけど、俺はタックシューターをプレイしていてそのテクニックが必要だからめちゃくちゃ周回してるんだ。それでもイライラが減るわけじゃないけどね。"
+      }
+    ],
+    "title_ja": "Whisphereのスコアが伸びない？海外勢が語る「純粋なTrackingではない」攻略法と練習メニュー",
+    "hook_ja": "KovaaK'sの人気シナリオ「Whisphere」で、ターゲットに追いつけず過剰補正（オーバーコレクション）してしまう悩みに、海外エイム勢が具体的な改善策を伝授。切り返しを「Target Switching」として捉える意識改革や、Freeplayモードを活用した実践的な練習法が共有されています。",
+    "op_post_ja": "これはただのランダムな1プレイです。ターゲットのペースに合わせるのが難しかったり、あちこちで過剰補正（オーバーコレクション）してしまったりと、自分のミスは見えているのですが、これらのミスをどうやって改善していけばいいのかよく分かりません。",
+    "consensus_points": [
+      "Whisphereは純粋なTrackingではなく、切り返しを「Target Switching」として捉え、予測ではなく視認後の素早いフリックで捉え直す意識が重要",
+      "手首に頼りすぎず、腕（Arm）を大きく使って滑らかに（Smoothness）追うことを意識する",
+      "FreeplayモードでFOVを狭めたり感度を少し上げたり、ボットの速度・サイズを調整して弱点に特化した練習を行う"
+    ],
+    "detailed_analysis_ja": "【1. スレッドの背景：Whisphereにおける「追いつけない」現象】\nこのスレッドは、KovaaK'sの代表的なControl Tracking系シナリオ「Whisphere」で行き詰まったスレ主に対し、Voltaicなどの高ランクプレイヤーが攻略のコツを伝授している議論です。Whisphereはボットが滑らかに移動しつつも不規則な切り返しや上下動を行うため、ターゲットのペースに合わせられず常に一歩後ろを追いかけてしまう（Playing catch up）プレイヤーが多く見られます。\n\n【2. 核心となる意識改革：ControlではなくSwitching】\n最も高く評価されたコメント（海外ユーザー5）では、「Whisphereを純粋なTrackingとして捉えるのは誤解であり、本質はTarget Switchingである」と指摘されています。ボットが一定方向に動いている間はSmoothnessを活かしてスコアを稼ぎ、切り返した瞬間は「新しいターゲットが出現した」と割り切って一度リセットし、動きのパターンを視認してから素早くフリックして再び滑らかに追う、という2段階の切り替えが推奨されています。\n\n【3. 具体的な練習テクニックと感度・腕の使い方】\n身体的なアプローチとしては、手首を使いすぎず腕を大きく使って滑らかに動かすこと、また真上（頭上）のボット対策として「Whisphere Skybot」のような特化シナリオを回すことが挙げられています。さらに、FreeplayモードでFOVをズーム（狭く）し、感度を少し上げてエラーを可視化する「Lory's trick」や、ボットのアダプティブ速度（Adaptive speed）を設定して技術習得に集中する手法も紹介されています。なお、スコア稼ぎにおける平均・中央値の感度は約35cm/360°とされています。",
+    "devices": [],
+    "x_main_post": "Whisphereは純粋なTrackingではない？海外猛者が明かす攻略の極意\n・切り返しは「Target Switching」として意識を切り替える\n・手首に頼りすぎず腕を大きく使ってSmoothnessを意識\n・FreeplayでFOVを狭めミスを可視化する練習法が有効",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "Whisphereでターゲットに追いつけないのだ！",
+        "caption": "Whisphereが難しい！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "それ、Trackingだと思ってるのが原因かもよ！",
+        "caption": "海外猛者の結論"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "どういうことなのだ？Trackingの練習じゃないのだ？",
+        "caption": "どういうこと？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "実は切り返しはTarget Switchingとして捉えるのが正解なんだよね！",
+        "caption": "本質はSwitching"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "方向転換したら一度リセットして、素早くフリックで合わせるのがおすすめだよ！",
+        "caption": "切り返しはフリック"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "なるほど！無理に追いかけなくていいのだ！",
+        "caption": "目からウロコ！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ、手首を使いすぎると崩れやすいから腕を大きく使うことには気をつけてね！",
+        "caption": "腕エイムを意識"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "詳細な練習法やスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19u4qrhpywg3p",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "今朝Whisphereを40回プレイしたばかりで、私もアドバイスが欲しいです😭 私の自己ベスト（PB）はあなたとすごく近くて、19040です。"
+      },
+      {
+        "id": "19u4v6t3t3zi9",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "text": "強制的にでも滑らか（Smooth）に動かすようにして。マイクロ調整はナイフのように鋭くではなく、俺のお腹みたいにカーブを描くようにするんだ。"
+      },
+      {
+        "id": "19u4vlpfv8z9d",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "動き的に直感に反するかもしれないけど（腕エイムのカテゴリーにあるのは分かってるし、実際手首を使いすぎてる人をよく見る）、もっと腕を使って手首を減らすようにしてみて。このシナリオで手首を使いすぎると死ぬよ。\n\n「Whisphere Skybot」っていうシナリオを探してみて。ボットが真上に来たときの対策として最高の特化シナリオだよ。"
+      },
+      {
+        "id": "19u50rb7kjedd",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "text": "どの感度でプレイしてる？もしスコアを稼ぎたいなら、理論上の中央値・平均値は約35cm（/360°）だよ。\n\n試せるテクニックをいくつか紹介するね：\n\n1. Lory's trick（ローリーのトリック） - Freeplayモードで数分間プレイするんだけど、FOVをズームイン（狭く）して自分のミスをより見えやすくし、さらに感度を少し上げて（ミスの量を増やす）練習する。\n\n2. Freeplayモード中に、何を重点的に練習したいかに応じてパラメータをいじってみる。\n\n例1：ボットを「Adaptive speed（適応速度）」に設定し、命中率約75%を目指す。これでボットが遅くなるから、テクニックに集中できる。\n\n例2：ボットを少し大きく、かつ速く設定する。これは速度合わせ（Speed matching）に集中するのに役立つよ。ただし変数をいじりすぎるとReactive（反応系）のシナリオになっちゃうから注意してね。\n\n例3：ボットを小さいサイズに設定する。これで精密さ（Precision）に集中できる。\n\nこれを数日に分けてトータル数時間やってみて。来週までにはほぼ確実に自己ベスト（PB）を更新できると保証するよ。"
+      },
+      {
+        "id": "19u54xatfd8jk",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 5,
+        "text": "よくある誤解なんだけど、WhisphereやControl系は純粋なTrackingの練習ではなく、実はSwitchingの練習なんだよね。\n\nだから自分としては、Whisphereを「1. 一定方向への滑らかなスコア稼ぎ区間」「2. 方向転換」「3. 上下動（垂直方向の変化）」の3つに綺麗に切り分ける必要があると思う。\n\nボットが予測可能な一方向に動いているときにスコアを最大化すべきなんだ。たとえ方向転換の瞬間にターゲットから外れる時間を多少犠牲にすることになってもね。Reactiveみたいに「いつ方向転換するか」を予測しようとしてはいけない。予測しようとすると、実際に予測可能な動きをしている間にターゲットへ合わせ続けるための貴重なエネルギーを浪費してしまう。そうではなく、方向転換後の新しいボットの動きのパターンを視認したら、LinearやDynamic Clickingのようにボットの前方へフリックし、フリックの終わりに自然に減速して再びSmoothnessへと移行するんだ。\n\nこれは、ボットがクロスヘアから離れたことを受動的に検知した後にだけ起こるべきで、個人的にはこれがメンタル面での巨大な違いを生むと思う。これによって、ボットが長いストレイフで実際に予測可能な動きをしている間、すべてのエネルギーをターゲットに合わせ続けることに注げるようになる。\n\n君のフリックはスピードと読みが足りてない。方向転換したときに追いかけよう（Catch up）としすぎなんだ。追いかけるのは諦めて、そうすれば方向転換後のターゲットを実際に読んでから効率的なフリックを計算する時間が自分の中に生まれる。君はフリック中もTrackingしてしまっていて、それが「追いかけっこ」の一種になってる。だからターゲットに追いついた頃には、予測可能な動きでスコアを稼げる残り時間がすでに終わっていて、最後までずっと無限に追いかけ続けているように感じてしまうんだ。ボットの動きが速くなると、常に1歩遅れるせいで、ターゲットに合わせている時間に対して追いかけている時間の割合が劇的に増えているのが見て取れるよ。そしてこれはメンタル的にも大きな損失になる。なぜなら、今ボットが「どこにいるか」に純粋に反応するのではなく、ボットが「すでにいた場所」の動きを計画してしまっているから、認知的にボットの後ろに遅れてしまっているんだ。\n\nボットが方向転換するたびに、Switchingシナリオで新しいターゲットがスポーンしたのだと想像してみて。これが自分なりの一番分かりやすい例えかな。\n\n上下動の変化は無理ゲー（クソきつい）で、自分はまだそこが上手くない。でもこの2つをやることで、VoltaicのDiamondからGrandmasterの半分くらいまでは行けたから、取っ掛かりとしては十分だよ。"
+      },
+      {
+        "id": "19u5m5sstfn2b",
+        "parent_id": "19u54xatfd8jk",
+        "depth": 1,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "これ本当に素晴らしいアドバイスだね、頭の中で電球がピカーンと光ったよ。Viscose（のプレイリスト）のTrackingカテゴリーでこのシナリオをやるといつも苦戦してたんだ。おかげで適切なテクニックのメンタルイメージが掴めたよ、ありがとう。"
+      },
+      {
+        "id": "19u5mjku5jla8",
+        "parent_id": "19u5m5sstfn2b",
+        "depth": 2,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "Matty（MattyOW）も彼の生のReactivity動画でこれに言及してるよ。俺はそれを自分なりに解釈して応用しただけなんだけど、これが効くんだよね。\n\n俺が言ったことのほとんどはメンタルの切り替え、つまり意識の向ける先のシフトなんだ。なぜなら（絶対にそうなるんだけど）ボットに遅れをとったとき、ボットの「最後に視認した位置」を頭の中で追いかけてしまうと、常にその後ろを追い続けることになるから。そうではなく、リセットする時間を取って方向転換後にどこへ行くかを予測すれば、簡単にターゲットへ戻れるし、その後の直線的なSmoothnessの部分は簡単になる。\n\nただ、ボットが一部区間で上下にグニャグニャ動くだけのときは運ゲー（RNG）になるけどね。特にスピードが必要なときの上下動は本当に難しいと感じるけど、それは俺の弱点なだけ。ありがたいことに、ほとんどのゲームでは上下の動きはごくわずかで、必要なのは優れたSmoothnessだけだからね。"
+      },
+      {
+        "id": "19u5nl0n274ar",
+        "parent_id": "19u5mjku5jla8",
+        "depth": 3,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "うん、メンタルの切り替えが俺を助けてくれそうだと思う。俺はいつも遅れをとって、常にボットのほんの少し後ろを追いかけ続けているような感覚に陥りがちだから。これは自分が練習している多くのTrackingシナリオにも当てはまるよ。\n\nそれと上下動はKovaaK'sで俺を殺しにかかってくるよ、マジで。あとDynamic Clickingもね💀"
+      },
+      {
+        "id": "19u5o399yjgch",
+        "parent_id": "19u5nl0n274ar",
+        "depth": 4,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "Pasuはただのクソゲーだけど、ありがたいことにスコアの閾値（ボーダー）はそこまで高くないと思う。いくつかのプレイでは、主により水平なFOV内にいるターゲットばかりを狙うことでズル（チーズ）できるしね。"
+      },
+      {
+        "id": "19u5oxxxirfyc",
+        "parent_id": "19u5o399yjgch",
+        "depth": 5,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "そうだね、スコア面ではそこそこ行けそうだけど、俺はタックシューターをプレイしていてそのテクニックが必要だからめちゃくちゃ周回してるんだ。それでもイライラが減るわけじゃないけどね。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1ykzebi.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=Whisphere%E3%81%AF%E7%B4%94%E7%B2%8B%E3%81%AATracking%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%EF%BC%9F%E6%B5%B7%E5%A4%96%E7%8C%9B%E8%80%85%E3%81%8C%E6%98%8E%E3%81%8B%E3%81%99%E6%94%BB%E7%95%A5%E3%81%AE%E6%A5%B5%E6%84%8F%0A%E3%83%BB%E5%88%87%E3%82%8A%E8%BF%94%E3%81%97%E3%81%AF%E3%80%8CTarget%20Switching%E3%80%8D%E3%81%A8%E3%81%97%E3%81%A6%E6%84%8F%E8%AD%98%E3%82%92%E5%88%87%E3%82%8A%E6%9B%BF%E3%81%88%E3%82%8B%0A%E3%83%BB%E6%89%8B%E9%A6%96%E3%81%AB%E9%A0%BC%E3%82%8A%E3%81%99%E3%81%8E%E3%81%9A%E8%85%95%E3%82%92%E5%A4%A7%E3%81%8D%E3%81%8F%E4%BD%BF%E3%81%A3%E3%81%A6Smoothness%E3%82%92%E6%84%8F%E8%AD%98%0A%E3%83%BBFreeplay%E3%81%A7FOV%E3%82%92%E7%8B%AD%E3%82%81%E3%83%9F%E3%82%B9%E3%82%92%E5%8F%AF%E8%A6%96%E5%8C%96%E3%81%99%E3%82%8B%E7%B7%B4%E7%BF%92%E6%B3%95%E3%81%8C%E6%9C%89%E5%8A%B9%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1ykzebi.html",
+    "created_at": "2026-12-16T04:00:52.217380+00:00"
+  },
+  {
+    "id": "1ykmpqq",
+    "subreddit": "FPSAimTrainer",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Does anyone else get tired of playing benchmarks all the time?",
+    "selftext_en": "i have played kovaaks since 2019 and it was always for in game improvement, nothing more. i would just play the same playlists over and over, which gave me great results in csgo and valorant\n\ni never played a single benchmark until this summer when i tried VT S5. it was really fun and also interesting to play the categories i ignore. i’ve been spamming benchmarks ever since, and ive improved a ton this year because of it\n\nbut recently im starting to get extremely bored with benchmarks. i’m grinding for ranks that i dont even care about, just go instantly move on to a new set of benchmarks. the cycle repeats itself, and im starting to see less improvement because now im just playing for ranks\n\nhas anyone else felt this way? i’m going to take a break and just push the scenarios that i enjoy, but i wanted to see what others thought about benchmarks. imo the community is currently way too focused on benchmarks",
+    "image_urls": [],
+    "score": 9,
+    "num_comments": 46,
+    "permalink": "https://www.reddit.com/r/FPSAimTrainer/comments/1ykmpqq/does_anyone_else_get_tired_of_playing_benchmarks/",
+    "comments": [
+      "[+1] I mean it’s essentially all the same. The main benefit of benchmarks imo is that in theory it allows you to more accurately compare between scenarios, as well as play scenarios of a correct difficulty. It’s also good to an extent for finding scenarios for newer players. . It’s mostly a benefit towards newer players who otherwise don’t know how to find good scenarios or people that like to compare across scenarios. \n\nLike ik personally I have quite high percentiles in some obscure scenarios but then when they come up in benchmarks I’m actually much worse at them than I thought I was. Similarly with super popular scenarios I can be quite good at them in a percentile but in reality I’m not that good at them.\n\nI mean personally I don’t really play for benchmark rank I just play scenarios and then if I notice I’m consistently weaker or lower ranked on some areas then I practice them more.",
+      "[+1] Yeah that’s what I used to do a lot. Playing all the scenarios from NFNT and Mirin",
+      "[+1] There's been an unfortunate trend in the aim training community to believe that benchmarks are somehow better than playlists, simply because benchmarks have shiny, colorful ranks that make people feel good. I feel like we've all lost of the plot of what aim training is supposed to be about:\n\n1. Identifying and fixing weaknesses, and improving yourself every time you sit down to aim train.\n\n2. Becoming a better aimer in the FPS game(s) that you play.",
+      "[+1] I really like the hard/expert difficulties in viscose s2 and find them very fun.\n\nI think kovaaks mains tend to not like viscose because the benchmark isn't a representation of pure well rounded aim like VT tries to be. As you know, viscose bench tries to get folks to improve in games so there's a lot more emphasis on reading, micros, wider angle scens, etc anddddd not much static at all.",
+      "[+1] Haven't been on kovaaks a bit but last I remembered you hadn't played Silo type scens yet or anything similar. You might find some enjoyment in those, they're some of my fav scens and so good for improving micros.",
+      "[+1] Idk. Everyone ive ever talked to says benches (especially VT) arent meant to be grinded like that. All I ever do is viscose tho so idk. Never really got the point of vt benches. Just play something else if youre not having fun.",
+      "[+1] fr bro like i started in 2019 as well & i feel like im crazy when i see everyone only play benchmarks\n\nbtw a friend recently gave me a tip. a great way to find scenarios is to find great scenario creators & search their name",
+      "[+3] There has been a great benchmarkization over the last few years to where now basically benchmarks have just become playlists with score targets. \n\nBut I guess that’s okay. I started playing summer of ‘19 when there were maybe like 2000 scenarios in the sandbox..now there are like what 60k? It’s hard to just browse and play like you used to be able to. \n\nUsed to be when I got sick of benchmark style grinding I would play movement scenarios..now there are movement benchmarks but I still play those for the change up.",
+      "[+1] Playing benchmarks is pointless, just look at what you want to improve in your aim and find/play scenarios that gonna help that aspect of aim.",
+      "[+2] yes, exact same sensitivity & also same FOV. sometimes i would practice on half of my sensitivity (so 25cm instead of my normal 50cm)",
+      "[+2] Did you copy your ingame settings (sense, fov) to kovaacs for those or did you have different?",
+      "[+8] https://xkcd.com/927/",
+      "[+2] KovaaKsTaggingGrayImpact - climbed to imm3 with this\n\nKovaaKsAdsingViscousFamas - this gave me crazy good aim last summer when i still played val\n\nfor csgo i was spamming 1wall6targets small only brah. maybe a little bit of “Close Long Strafes” but that scenario is super outdated atp",
+      "[+2] Which playlists gave you great results in Csgo and valorant? I’m new to aim training and trying to improve my aim in red sec and warzone",
+      "[+1] For me viscose makes the practise into benchmarks, which means I can practise fairly well without needing to waste time benchmarking",
+      "[+3] wow thanks for the response brah. tbh i did think it was “rude” at first but i just brushed it off as a miscommunication from talking thru text\n\ni feel you 100%, i have some scenarios with more than 1000 runs simply because i continue learning from them. they all have 1 thing in common: i was terrible at them when i started\n\nmy favorite benchmarks are usually from single creators, you make a lot of good points. in the future i will just treat them as a playlist, and check on my rank less. thanks brah :D",
+      "[+4] Sorry I think I was overly harsh in my initial comment. \n\n  \nI think you're just burnt out from chasing scores that you might feel are meaningless. Maybe you feel that the goalposts are constantly shifting, once you hit a certain rank, its no longer impressive and that you need to chase the next one and so on and so forth. Sometimes it helps to take a step back from the ranks and just play stuff that you enjoy. \n\n  \nI think one of the best things about benchmarks is the fact that it is just a playlist at the end of the day. But not just that, its better than a playlist of random scenarios someone has just thrown together. Its a collection of scenarios that someone has taken the time to try and understand each and every scenario and thought about what certain scores represent. What a certain score means in regards to mastery over that scenario.",
+      "[+1] maybe ur right, maybe i need to play every single set on evxl no joke. i play a decent amount but its possible i have tunnel vision",
+      "[+2] You must not be playing enough different benchmarks",
+      "[+1] don’t get me started brah like fr i hate them & wish people would branch out. i feel bad talking down on them publicly so often tho. i’ve never made a benchmark, i don’t want to disrespect viscose’s hard work, and i don’t want to make fun of what people choose to play",
+      "[+2] Any benchmark I play for a while loses its charm. Viscose benches especially since there are so many scenarios to get through. I don't feel like many of the scenarios offer enough unique aspects to justify their place.",
+      "[+1] nah ur 1000% right. like Ground Plaza Sparky v3 for example, i spent 1-2 days trying to PB on it, and it was extremely draining. 100+ runs and i did not improve at all (in fact i got worse because i started predicting)",
+      "[+2] I get it, I think sometimes it's possible to be forcing PBs at the edge of your skill, and not have much fun when you barely improve or don't meet expectations. Instead, you can relax into it and naturally improve with passage of time",
+      "[+1] i guess it depends on what needs you want met. benchmarks are a measure of skill in my eyes, they aren’t supposed to be played often. tbh i have so many hours in this game like i can judge things for myself, i think that’s what i mean\n\ns5 is pretty mid as well btw like dont get me started",
+      "[+3] I mean I won't shoot someone for having a different opinion. Personally I found the VT benchmark playlists had enough that I struggled to focus on individual scenario improvement. When it came time to do benchmarks I also felt that was a bit hit or miss. At least for me viscose benchmarks cover a wider set of bases and more importantly allows me to have an easier time focusing on individual thresholds. Also I think the thresholds got a lot better balanced by s2. I think s1 had some questionable ones. Although it will probably be hard to judge for all scenarios, the scenarios that are more popular or have a bunch of non viscose players using them will generally give you a higher percentile cause it has more casuals doing it",
+      "[+1] Is this not the same as any general benchmark like viscose or voltaic? Or do you mean something else by “digestible format”",
+      "[+2] ur right, its a weird feeling to put into words tbh idk. i can make my own playlist brah like idk why im forcing myself to play these",
+      "[+1] this is an extremely unpopular opinion on this sub but imo the viscose benchmarks suck. quite literally the least fun benchmark i have played this year, VT is better for me personally. i think 39 scenarios & 9 ranks in each tier is bad, the scenario choice is bad, the score thresholds are bad, idk why people play them\n\nif people enjoy them and they are improving in their game of choice, then they should continue playing them!!",
+      "[+4] You do realise that a benchmark is just a playlist with score thresholds attached. If you don’t like the fact that there are scores you can aim for, just treat it like a playlist, it’s functionally identical.",
+      "[+1] i like pushing PBs, i just want to do it on the scenarios that i enjoy. its hard to explain but ur right, i should just have fun playing stuff that i like",
+      "[+2] I felt this way, I moved to the viscose benchmarks and they solved my issue with the practice serving as benchmarks. I also feel they are more well rounded than the VT stuff, at least for me more enjoyable too",
+      "[+2] Yeah, you can burn out eventually if you only think about ranks. You get one, and now what? All in your mind is the jump-up from one score to another, without anything in-between.\n\nJust have fun playing. Put light intent on improving technique, or zone out and click some dots, listen to music or a podcast. You'll hit a limit if you always go for PBs and strain yourself"
+    ],
+    "comment_tree": [
+      {
+        "id": "19u597gluo19f",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I mean it’s essentially all the same. The main benefit of benchmarks imo is that in theory it allows you to more accurately compare between scenarios, as well as play scenarios of a correct difficulty. It’s also good to an extent for finding scenarios for newer players. . It’s mostly a benefit towards newer players who otherwise don’t know how to find good scenarios or people that like to compare across scenarios. \n\nLike ik personally I have quite high percentiles in some obscure scenarios but then when they come up in benchmarks I’m actually much worse at them than I thought I was. Similarly with super popular scenarios I can be quite good at them in a percentile but in reality I’m not that good at them.\n\nI mean personally I don’t really play for benchmark rank I just play scenarios and then if I notice I’m consistently weaker or lower ranked on some areas then I practice them more.",
+        "depth": 0,
+        "body_ja": "つまり基本的にはどれも同じようなものだよね。個人的にベンチマークの一番のメリットは、理論上シナリオ間の比較がより正確にできることと、適切な難易度のシナリオをプレイできることだと思う。それに初心者にとっては良いシナリオを見つけるのにもある程度役立つしね。そうでないと良いシナリオの見つけ方がわからない初心者や、シナリオ間で比較したい人向けのメリットが大きいかな。\n\n例えば自分自身、マイナーなシナリオではかなり高いパーセンタイルを出せることがあるけど、ベンチマークに出てくると自分が思っていたよりずっと下手だったりする。同じように超人気シナリオでも、パーセンタイル上は上手くても実際にはそこまで上手くないこともあるしね。\n\n個人的にはベンチマークのランクのためにプレイすることはあまりなくて、普通にシナリオをプレイして、特定の分野で安定して弱かったりランクが低かったりするのに気づいたら、そこを重点的に練習するようにしてるよ。"
+      },
+      {
+        "id": "19u52hbbzlbvk",
+        "parent_id": "19u4g4byo52zp",
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Yeah that’s what I used to do a lot. Playing all the scenarios from NFNT and Mirin",
+        "depth": 2,
+        "body_ja": "そうそう、俺も昔はよくそうしてたよ。NFNTやMirinのシナリオを全部プレイしたりしてね。"
+      },
+      {
+        "id": "19u50efbkmn36",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "There's been an unfortunate trend in the aim training community to believe that benchmarks are somehow better than playlists, simply because benchmarks have shiny, colorful ranks that make people feel good. I feel like we've all lost of the plot of what aim training is supposed to be about:\n\n1. Identifying and fixing weaknesses, and improving yourself every time you sit down to aim train.\n\n2. Becoming a better aimer in the FPS game(s) that you play.",
+        "depth": 0,
+        "body_ja": "エイムトレーニングのコミュニティでは、ベンチマークには人をいい気分にさせるキラキラしたカラフルなランクがあるという理由だけで、どういうわけかプレイリストよりベンチマークの方が優れていると信じる残念な風潮があるよね。エイムトレーニングが本来何のためのものなのか、みんな見失ってしまっている気がする：\n\n1. 自分の弱点を特定して修正し、エイム練習をするたびに自分自身を向上させること。\n\n2. 自分がプレイしているFPSゲームで、より優れたエイマーになること。"
+      },
+      {
+        "id": "19u4pf2t5op5x",
+        "parent_id": "19u44am6usxgg",
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I really like the hard/expert difficulties in viscose s2 and find them very fun.\n\nI think kovaaks mains tend to not like viscose because the benchmark isn't a representation of pure well rounded aim like VT tries to be. As you know, viscose bench tries to get folks to improve in games so there's a lot more emphasis on reading, micros, wider angle scens, etc anddddd not much static at all.",
+        "depth": 4,
+        "body_ja": "Viscose S2のHard/Expert難易度はすごく好きだし、とても楽しいと思うよ。\n\nKovaaK's勢がViscoseを好まない傾向があるのは、VTが目指しているような純粋でバランスの取れたエイムの指標ではないからだと思う。知っての通り、Viscoseのベンチマークはみんながゲームで上達できるように作られているから、リーディングやMicros、広角のシナリオなどが重視されていて、Staticはほとんどないんだよね。"
+      },
+      {
+        "id": "19u4p6htbv2ow",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Haven't been on kovaaks a bit but last I remembered you hadn't played Silo type scens yet or anything similar. You might find some enjoyment in those, they're some of my fav scens and so good for improving micros.",
+        "depth": 0,
+        "body_ja": "しばらくKovaaK'sをやってないけど、最後に記憶してる限りでは、君はまだSilo系のシナリオとかそれに類するものをプレイしてなかったよね。そういうのを楽しめるかもしれないよ、俺のお気に入りのシナリオの一つだし、Microsを鍛えるのにすごく良いんだ。"
+      },
+      {
+        "id": "19u4k5xtbbrdt",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Idk. Everyone ive ever talked to says benches (especially VT) arent meant to be grinded like that. All I ever do is viscose tho so idk. Never really got the point of vt benches. Just play something else if youre not having fun.",
+        "depth": 0,
+        "body_ja": "どうだろうね。俺が話した人はみんな、ベンチマーク（特にVT）はそういう風に周回するためのものじゃないって言ってるよ。まあ俺はViscoseしかやらないからよくわからないけど。VTのベンチマークの意味がいまいち理解できないんだよね。楽しくないなら別のものをプレイすればいいだけだよ。"
+      },
+      {
+        "id": "19u4g4byo52zp",
+        "parent_id": "19u4asyyi45er",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "fr bro like i started in 2019 as well & i feel like im crazy when i see everyone only play benchmarks\n\nbtw a friend recently gave me a tip. a great way to find scenarios is to find great scenario creators & search their name",
+        "depth": 1,
+        "body_ja": "マジでそれな。俺も2019年に始めたんだけど、みんながベンチマークしかプレイしてないのを見ると頭がおかしくなりそうになるよ。\n\nちなみに最近友達から聞いたコツなんだけど、シナリオを見つける最高の方法は、素晴らしいシナリオクリエイターを見つけてその人の名前で検索することらしいよ。"
+      },
+      {
+        "id": "19u4asyyi45er",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "There has been a great benchmarkization over the last few years to where now basically benchmarks have just become playlists with score targets. \n\nBut I guess that’s okay. I started playing summer of ‘19 when there were maybe like 2000 scenarios in the sandbox..now there are like what 60k? It’s hard to just browse and play like you used to be able to. \n\nUsed to be when I got sick of benchmark style grinding I would play movement scenarios..now there are movement benchmarks but I still play those for the change up.",
+        "depth": 0,
+        "body_ja": "ここ数年で凄まじい「ベンチマーク化」が進んで、今では基本的にベンチマークが単なるスコア目標付きのプレイリストになってしまったね。\n\nでも、まあそれでいいんじゃないかな。俺が2019年の夏に始めた頃は、サンドボックスに2000個くらいしかシナリオがなかったけど……今や6万個くらいあるでしょ？昔みたいに気軽にブラウズしてプレイするのは難しいよ。\n\n昔はベンチマーク的な周回に飽きたらムーブメント系シナリオをプレイしていたんだけど……今はムーブメントのベンチマークまであるからね。でも気分転換に今でもプレイしてるよ。"
+      },
+      {
+        "id": "19u49jvg66a1t",
+        "parent_id": null,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Playing benchmarks is pointless, just look at what you want to improve in your aim and find/play scenarios that gonna help that aspect of aim.",
+        "depth": 0,
+        "body_ja": "ベンチマークをプレイするのは無意味だよ。自分のエイムのどこを改善したいかを見て、その側面に役立つシナリオを見つけてプレイするだけでいい。"
+      },
+      {
+        "id": "19u482ytruwdh",
+        "parent_id": "19u47fliiimw5",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 2,
+        "body_en": "yes, exact same sensitivity & also same FOV. sometimes i would practice on half of my sensitivity (so 25cm instead of my normal 50cm)",
+        "depth": 3,
+        "body_ja": "うん、完全に同じ感度でFOVも同じにしてるよ。たまに普段の50cmじゃなくて半分の感度（25cm）で練習することはあったけどね。"
+      },
+      {
+        "id": "19u47fliiimw5",
+        "parent_id": "19u45swflr78j",
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Did you copy your ingame settings (sense, fov) to kovaacs for those or did you have different?",
+        "depth": 2,
+        "body_ja": "それらの練習では、ゲーム内の設定（感度、FOV）をKovaaK'sにコピーしてた？それとも別の設定にしてた？"
+      },
+      {
+        "id": "19u465lb2obj9",
+        "parent_id": null,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 8,
+        "body_en": "https://xkcd.com/927/",
+        "depth": 0,
+        "body_ja": "https://xkcd.com/927/"
+      },
+      {
+        "id": "19u45swflr78j",
+        "parent_id": "19u45ni06j0bl",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 2,
+        "body_en": "KovaaKsTaggingGrayImpact - climbed to imm3 with this\n\nKovaaKsAdsingViscousFamas - this gave me crazy good aim last summer when i still played val\n\nfor csgo i was spamming 1wall6targets small only brah. maybe a little bit of “Close Long Strafes” but that scenario is super outdated atp",
+        "depth": 1,
+        "body_ja": "KovaaKsTaggingGrayImpact - これでイモータル3（imm3）まで上がった。\n\nKovaaKsAdsingViscousFamas - 昨年の夏、まだVALORANTをプレイしていた頃にこれでエイムがめちゃくちゃ良くなった。\n\nCS:GOでは1wall6targets smallだけをひたすら回してたよ。あと「Close Long Strafes」も少しやってたけど、そのシナリオは今となっては時代遅れすぎるね。"
+      },
+      {
+        "id": "19u45ni06j0bl",
+        "parent_id": null,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Which playlists gave you great results in Csgo and valorant? I’m new to aim training and trying to improve my aim in red sec and warzone",
+        "depth": 0,
+        "body_ja": "CS:GOやVALORANTで素晴らしい結果が出たのはどのプレイリストですか？エイムトレーニングを始めたばかりで、RedsecやWarzoneでエイムを良くしようとしています。"
+      },
+      {
+        "id": "19u45mb9fks4l",
+        "parent_id": "19u43gmwwxysg",
+        "author": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "For me viscose makes the practise into benchmarks, which means I can practise fairly well without needing to waste time benchmarking",
+        "depth": 4,
+        "body_ja": "俺にとってはViscoseが練習をベンチマーク化してくれているから、ベンチマーク測定のためだけに時間を無駄にすることなく、かなり効率よく練習できてるよ。"
+      },
+      {
+        "id": "19u44ukmry7og",
+        "parent_id": "19u44jpzvckmd",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 3,
+        "body_en": "wow thanks for the response brah. tbh i did think it was “rude” at first but i just brushed it off as a miscommunication from talking thru text\n\ni feel you 100%, i have some scenarios with more than 1000 runs simply because i continue learning from them. they all have 1 thing in common: i was terrible at them when i started\n\nmy favorite benchmarks are usually from single creators, you make a lot of good points. in the future i will just treat them as a playlist, and check on my rank less. thanks brah :D",
+        "depth": 3,
+        "body_ja": "わあ、返信ありがとう。正直最初はちょっと「失礼」かなと思ったけど、テキスト越しのコミュニケーションによる誤解だろうと思って流したよ。\n\n100%共感するよ。俺も1000回以上プレイしてるシナリオがいくつかあるけど、それは単純にそこから学び続けられるからなんだ。それらには1つ共通点があって、始めたばかりの頃は俺がめちゃくちゃ下手だったってこと。\n\nお気に入りのベンチマークは大抵個人のクリエイターが作ったものだし、君の言うことには納得できる点がたくさんあるよ。これからはただのプレイリストとして扱って、ランクはあまり確認しないようにするよ。ありがとう！"
+      },
+      {
+        "id": "19u44jpzvckmd",
+        "parent_id": "19u42ppkjykbn",
+        "author": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "body_en": "Sorry I think I was overly harsh in my initial comment. \n\n  \nI think you're just burnt out from chasing scores that you might feel are meaningless. Maybe you feel that the goalposts are constantly shifting, once you hit a certain rank, its no longer impressive and that you need to chase the next one and so on and so forth. Sometimes it helps to take a step back from the ranks and just play stuff that you enjoy. \n\n  \nI think one of the best things about benchmarks is the fact that it is just a playlist at the end of the day. But not just that, its better than a playlist of random scenarios someone has just thrown together. Its a collection of scenarios that someone has taken the time to try and understand each and every scenario and thought about what certain scores represent. What a certain score means in regards to mastery over that scenario.\n\n\n\nTo me, the best benchmarks are ones made by notable aimers/aim groups like viscose, voltaic, jade palace or even something lesser known like Lemon static, Leica control or anima micro. These benchmarks are essentially just playlists of vetted scenarios that are good and more often than not, great. Really, to me, benchmarks are just a way of finding these scenarios.\n\n  \nI'd suggest playing through these benchmarks with less of a care towards chasing ranks and more to find scenarios that you fuck with and just play the hell outta those. I once spent about a week straight only playing air celestial no ufo easy from the viscose benchmarks because I sucked at it but it felt so rewarding picking up on the small mistakes that I was making and correcting them. I learnt the minutiae of bot movement, the importance of smoothness not only for time on target but for overall reading, the right amount of tension to use for each bot and where to place that tension. The list goes on and these lessons then carried over to a plethora of other scenarios from there.\n\n  \nMy point is, find scenarios that you enjoy playing and try hard at them, learn from your mistakes and work towards executing better technique. Not only will you have a more enjoyable time but you might also see your rank gradually increasing.",
+        "depth": 2,
+        "body_ja": "最初のコメントはちょっときつすぎたね、ごめん。\n\n君は無意味に感じるスコアを追いかけることに燃え尽きているだけだと思う。一定のランクに到達すると、もうそれが凄くないと感じて次のランクを追いかけなきゃいけない、という風にゴールポストが常に動いているように感じているのかもしれないね。時にはランクから一歩引いて、純粋に楽しめるものをプレイするのも助けになるよ。\n\nベンチマークの一番良いところの一つは、結局のところそれが単なるプレイリストであるという事実だと思う。ただ、誰かが適当に寄せ集めたランダムなシナリオのプレイリストよりは優れている。誰かが時間をかけて一つ一つのシナリオを理解しようとし、特定のスコアが何を表しているか、そのシナリオをマスターする上でそのスコアが何を意味するかを考え抜いて作られたシナリオ集なんだから。\n\n俺にとって最高のベンチマークは、Viscose、Voltaic、Jade Palaceのような著名なエイマーやエイムグループが作ったもの、あるいはLemon Static、Leica control、anima microのようなもう少しマイナーなものだね。これらのベンチマークは、本質的には精査された良質（大抵は素晴らしい）なシナリオのプレイリストなんだ。本当に、俺にとってベンチマークはそういったシナリオを見つけるための手段に過ぎない。\n\nランクを追うことはあまり気にせず、自分が気に入ったシナリオを見つけてそれを徹底的にやり込むために、これらのベンチマークを通しでプレイすることをおすすめするよ。俺も以前、Viscoseベンチマークの「air celestial no ufo easy」が下手すぎて、1週間ずっとそれだけをプレイしたことがあるんだ。でも、自分が犯している小さなミスに気づいてそれを修正していくのはすごくやりがいがあったよ。ボットの動きの細部、ターゲットに合わせ続ける時間だけでなく全体的なリーディングにおけるSmoothnessの重要性、各ボットに対する適切な力加減とどこに力を入れるかなどを学んだ。挙げればきりがないけど、そこで得た教訓は他の膨大なシナリオにも活かされたよ。\n\n俺が言いたいのは、プレイしていて楽しいシナリオを見つけて一生懸命取り組み、自分のミスから学んで、より良いテクニックを実行できるように努力するということ。そうすればより楽しい時間を過ごせるだけでなく、気づけばランクも徐々に上がっているかもしれないよ。"
+      },
+      {
+        "id": "19u44d45a5vtt",
+        "parent_id": "19u44aocsdvtt",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "maybe ur right, maybe i need to play every single set on evxl no joke. i play a decent amount but its possible i have tunnel vision",
+        "depth": 1,
+        "body_ja": "君の言う通りかも、冗談抜きでevxlにあるセットを全部プレイする必要があるかもしれない。そこそこプレイしてる方だとは思うけど、視野が狭くなっている可能性はあるな。"
+      },
+      {
+        "id": "19u44aocsdvtt",
+        "parent_id": null,
+        "author": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "You must not be playing enough different benchmarks",
+        "depth": 0,
+        "body_ja": "十分な種類のベンチマークをプレイしていないんじゃないかな。"
+      },
+      {
+        "id": "19u44am6usxgg",
+        "parent_id": "19u442pj34aqr",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "don’t get me started brah like fr i hate them & wish people would branch out. i feel bad talking down on them publicly so often tho. i’ve never made a benchmark, i don’t want to disrespect viscose’s hard work, and i don’t want to make fun of what people choose to play",
+        "depth": 3,
+        "body_ja": "言わせないでくれよ、マジで嫌いなんだ。みんなもっと視野を広げてほしいよ。でも公の場でこんなに頻繁に悪く言うのは気が引けるんだよね。俺自身はベンチマークを作ったことがないから、Viscoseの努力を軽視したくないし、他の人が選んでプレイしているものを馬鹿にしたくもないんだ。"
+      },
+      {
+        "id": "19u442pj34aqr",
+        "parent_id": "19u42ki1zd7j6",
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Any benchmark I play for a while loses its charm. Viscose benches especially since there are so many scenarios to get through. I don't feel like many of the scenarios offer enough unique aspects to justify their place.",
+        "depth": 2,
+        "body_ja": "どのベンチマークもしばらくプレイしていると魅力が薄れてくるよね。特にViscoseのベンチマークはこなすべきシナリオが多すぎる。多くのシナリオが、そこに採用されるだけのユニークな要素を十分に提供しているとは思えないんだよね。"
+      },
+      {
+        "id": "19u43rgx3pun8",
+        "parent_id": "19u43m80we4is",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "nah ur 1000% right. like Ground Plaza Sparky v3 for example, i spent 1-2 days trying to PB on it, and it was extremely draining. 100+ runs and i did not improve at all (in fact i got worse because i started predicting)",
+        "depth": 3,
+        "body_ja": "いや、君の言う通り1000%正しいよ。例えばGround Plaza Sparky v3とか、自己ベスト（PB）を出そうとして1〜2日費やしたけど、めちゃくちゃ疲弊した。100回以上プレイしたのに全く上達しなかった（実際、予測撃ちし始めたせいで下手になった）。"
+      },
+      {
+        "id": "19u43m80we4is",
+        "parent_id": "19u429igk9sv9",
+        "author": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "I get it, I think sometimes it's possible to be forcing PBs at the edge of your skill, and not have much fun when you barely improve or don't meet expectations. Instead, you can relax into it and naturally improve with passage of time",
+        "depth": 2,
+        "body_ja": "わかるよ。自分のスキルの限界ギリギリで無理やり自己ベスト（PB）を狙いにいくと、ほとんど上達しなかったり期待に応えられなかったりした時に全然楽しくなくなることがあるよね。そうする代わりに、リラックスして取り組めば、時間の経過とともに自然と上達していけるよ。"
+      },
+      {
+        "id": "19u43gmwwxysg",
+        "parent_id": "19u435a7t0tia",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "i guess it depends on what needs you want met. benchmarks are a measure of skill in my eyes, they aren’t supposed to be played often. tbh i have so many hours in this game like i can judge things for myself, i think that’s what i mean\n\ns5 is pretty mid as well btw like dont get me started",
+        "depth": 3,
+        "body_ja": "どのニーズを満たしたいかによると思う。俺の目には、ベンチマークはスキルの測定器であって、頻繁にプレイするものではないと映っている。正直、このゲームを何時間もプレイしているから自分で判断できる、そういう意味で言っているんだ。\n\nちなみにS5もかなり微妙だと思うよ、言わせないでくれ。"
+      },
+      {
+        "id": "19u435a7t0tia",
+        "parent_id": "19u42ki1zd7j6",
+        "author": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "I mean I won't shoot someone for having a different opinion. Personally I found the VT benchmark playlists had enough that I struggled to focus on individual scenario improvement. When it came time to do benchmarks I also felt that was a bit hit or miss. At least for me viscose benchmarks cover a wider set of bases and more importantly allows me to have an easier time focusing on individual thresholds. Also I think the thresholds got a lot better balanced by s2. I think s1 had some questionable ones. Although it will probably be hard to judge for all scenarios, the scenarios that are more popular or have a bunch of non viscose players using them will generally give you a higher percentile cause it has more casuals doing it",
+        "depth": 2,
+        "body_ja": "まあ、違う意見を持っているからって誰かを攻撃するつもりはないよ。個人的には、VTのベンチマークプレイリストは個々のシナリオの上達に集中するのが難しいと感じていた。いざベンチマークをやる時も、当たり外れがあるように感じたしね。少なくとも俺にとっては、Viscoseのベンチマークの方がより幅広い基礎をカバーしていて、何より個々の目標値に集中しやすいんだ。それにS2になって目標値のバランスがかなり良くなったと思う。S1にはちょっと疑問符がつくものもあったけどね。全シナリオで判断するのは難しいだろうけど、より人気のあるシナリオやViscose勢以外のプレイヤーがたくさん使っているシナリオは、カジュアル層がやっている分、一般的にパーセンタイルが高めに出る傾向があるよ。"
+      },
+      {
+        "id": "19u431ptz5b34",
+        "parent_id": null,
+        "author": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Is this not the same as any general benchmark like viscose or voltaic? Or do you mean something else by “digestible format”",
+        "depth": 0,
+        "body_ja": "それってViscoseやVoltaicみたいな一般的なベンチマークと変わらないんじゃないの？それとも「理解しやすい形式」っていうのは何か別の意味で言ってる？"
+      },
+      {
+        "id": "19u42ppkjykbn",
+        "parent_id": "19u42k16ekbqb",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 2,
+        "body_en": "ur right, its a weird feeling to put into words tbh idk. i can make my own playlist brah like idk why im forcing myself to play these",
+        "depth": 1,
+        "body_ja": "君の言う通りだ、言葉にするのが難しい変な感覚なんだよね。自分でプレイリストを作れるのに、なんで無理してこれらをプレイしてるんだろう。"
+      },
+      {
+        "id": "19u42ki1zd7j6",
+        "parent_id": "19u424c8qs12d",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "this is an extremely unpopular opinion on this sub but imo the viscose benchmarks suck. quite literally the least fun benchmark i have played this year, VT is better for me personally. i think 39 scenarios & 9 ranks in each tier is bad, the scenario choice is bad, the score thresholds are bad, idk why people play them\n\nif people enjoy them and they are improving in their game of choice, then they should continue playing them!!",
+        "depth": 1,
+        "body_ja": "このサブレディットでは極めて少数派の意見だろうけど、個人的にはViscoseのベンチマークは最悪だと思う。文字通り今年プレイした中で一番楽しくないベンチマークで、個人的にVTの方がずっとマシ。39個のシナリオに各ティア9ランクっていうのはダメだと思うし、シナリオの選択もダメ、スコアのしきい値もダメ、なんでみんながこれをプレイするのかわからない。\n\nもしみんながそれを楽しんでいて、お気に入りのゲームで上達しているなら、そのままプレイし続けるべきだとは思うけどね！！"
+      },
+      {
+        "id": "19u42k16ekbqb",
+        "parent_id": null,
+        "author": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "body_en": "You do realise that a benchmark is just a playlist with score thresholds attached. If you don’t like the fact that there are scores you can aim for, just treat it like a playlist, it’s functionally identical.",
+        "depth": 0,
+        "body_ja": "ベンチマークっていうのは、スコアのしきい値が付いた単なるプレイリストだって気づいてるよね。狙えるスコアがあるのが嫌なら、ただのプレイリストとして扱えばいいんだよ。機能的には全く同じなんだから。"
+      },
+      {
+        "id": "19u429igk9sv9",
+        "parent_id": "19u422ejy0cpt",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "i like pushing PBs, i just want to do it on the scenarios that i enjoy. its hard to explain but ur right, i should just have fun playing stuff that i like",
+        "depth": 1,
+        "body_ja": "自己ベスト（PB）を更新するのは好きなんだけど、自分が楽しめるシナリオでやりたいんだ。説明するのが難しいけど、君の言う通り、自分が好きなものをプレイして楽しむべきだよね。"
+      }
+    ],
+    "title_ja": "KovaaK'sのベンチマーク周回に疲れた…ランク上げより好きなシナリオを楽しむべき？",
+    "hook_ja": "2019年からKovaaK'sをプレイするスレ主が、Voltaicなどのベンチマーク周回による燃え尽き症候群を告白。海外のエイマーたちからは「ランクを追うより、弱点克服や楽しむためのプレイリストとして使うべき」という共感とアドバイスが寄せられました。",
+    "op_post_ja": "2019年からKovaaK'sをプレイしていますが、いつもゲーム内での上達だけを目的としていて、それ以上のものではありませんでした。同じプレイリストを何度も繰り返しプレイするだけで、CS:GOやVALORANTで素晴らしい結果を出せていました。\n\n今年の夏にVoltaic（VT）S5を試すまで、ベンチマークは一度もプレイしたことがありませんでした。普段無視していたカテゴリをプレイするのはとても楽しくて興味深かったです。それ以来ずっとベンチマークを周回していて、そのおかげで今年はかなり上達しました。\n\nでも最近、ベンチマークにめちゃくちゃ飽きてきています。気にも留めていないランクのために周回し、終わったらすぐに新しいベンチマークのセットに移る。そのサイクルが繰り返され、今はランクのためだけにプレイしているので上達をあまり感じられなくなってきました。\n\n同じように感じたことがある人はいますか？少し休んで、自分が楽しめるシナリオだけを突き詰めようと思っていますが、みんながベンチマークについてどう思っているか聞きたいです。個人的には、今のコミュニティはベンチマークに偏りすぎている気がします。",
+    "consensus_points": [
+      "ベンチマークはランクを競うためだけのものではなく、厳選された良質なシナリオのプレイリストとして活用するのが理想的",
+      "スコアや自己ベスト（PB）を無理に追い求めすぎると燃え尽きたり、予測撃ちなどの悪い癖がついたりして逆効果になることがある",
+      "本来の目的は「弱点の特定と克服」および「メインのFPSゲームでの上達」であり、自分が楽しめるシナリオや必要な練習に集中すべき"
+    ],
+    "detailed_analysis_ja": "【1. エイムコミュニティにおける「ベンチマーク至上主義」への違和感】\n近年、KovaaK'sやAimlabsのコミュニティではVoltaic（VT）をはじめとするベンチマークが主流となっています。ランクが色分けされて視覚的に成長がわかるためモチベーションになりやすい反面、本スレッドのスレ主のように「ランクを上げること自体が目的化してしまい、本来のゲームでの上達を見失う」という燃え尽き症候群（バーンアウト）に陥るプレイヤーも少なくありません。\n\n【2. ベンチマークの本来の役割と活用法】\n海外の経験豊富なプレイヤーたちが強調しているのは、「ベンチマークとは結局のところ、スコア目標が付いたプレイリストに過ぎない」という点です。現在KovaaK'sには約6万ものシナリオが存在するため、初心者や中級者が良質なシナリオを自力で見つけ出すのは困難です。ベンチマークは「実績のあるクリエイターが厳選したシナリオ集」として機能するため、まずはそこから自分の苦手な分野や気に入ったシナリオをピックアップし、ランクを気にせず反復練習に使うのが最も効果的な活用法とされています。\n\n【3. Voltaic（VT）とViscoseベンチマークの違い】\nスレッド内ではVoltaicとViscoseのベンチマークの比較も議論されています。Voltaicは総合的で純粋なエイム力をバランス良く測る設計であるのに対し、Viscoseは実際のゲーム内でのパフォーマンス向上を重視しており、状況判断（リーディング）、マイクロフリック（Micros）、広角のシナリオが多く、Staticの割合が少ないという特徴が挙げられています。どちらが優れているかではなく、自分の目的（ゲームでの実践力か、総合的なマウスコントロールか）に合わせて選ぶことが推奨されています。",
+    "devices": [],
+    "x_main_post": "KovaaK'sのベンチマーク周回に疲れた勢へ、海外エイマーたちが本質的なアドバイスを提示。\n\n・ベンチマークは「スコア目標付きの良質なプレイリスト」と割り切る\n・ランクやPBを無理に追うと予測撃ち等の悪癖がつく\n・本来の目的であるゲーム内での上達や弱点克服に集中すべき",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "KovaaK'sのベンチマーク周回に飽きてきたのだ…",
+        "caption": "ベンチマーク周回に疲れた…"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "それ、海外の猛者たちも「ランクを追うだけのプレイは燃え尽きるよ」って言ってるんだよね！",
+        "caption": "海外勢の結論"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "せっかく頑張ってるのに、どうしてダメなのだ？",
+        "caption": "なぜダメなの？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "無理に自己ベストを狙うと、予測撃ちとか悪い癖がついたりして逆効果になるからなんだよね。",
+        "caption": "ポイント①：悪癖がつく"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ベンチマークは「厳選された良質なプレイリスト」として使って、自分の弱点克服に集中するのがおすすめされてるよ！",
+        "caption": "ポイント②：プレイリスト扱い"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "なるほど！ランクのためじゃなくて、ゲームで勝つために練習すればいいのだ！",
+        "caption": "目からウロコ！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ、楽しむことも大事だから、自分が好きなシナリオを突き詰めるのもアリだよ！",
+        "caption": "楽しむことも大切"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19u597gluo19f",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "つまり基本的にはどれも同じようなものだよね。個人的にベンチマークの一番のメリットは、理論上シナリオ間の比較がより正確にできることと、適切な難易度のシナリオをプレイできることだと思う。それに初心者にとっては良いシナリオを見つけるのにもある程度役立つしね。そうでないと良いシナリオの見つけ方がわからない初心者や、シナリオ間で比較したい人向けのメリットが大きいかな。\n\n例えば自分自身、マイナーなシナリオではかなり高いパーセンタイルを出せることがあるけど、ベンチマークに出てくると自分が思っていたよりずっと下手だったりする。同じように超人気シナリオでも、パーセンタイル上は上手くても実際にはそこまで上手くないこともあるしね。\n\n個人的にはベンチマークのランクのためにプレイすることはあまりなくて、普通にシナリオをプレイして、特定の分野で安定して弱かったりランクが低かったりするのに気づいたら、そこを重点的に練習するようにしてるよ。"
+      },
+      {
+        "id": "19u52hbbzlbvk",
+        "parent_id": "19u4g4byo52zp",
+        "depth": 2,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "そうそう、俺も昔はよくそうしてたよ。NFNTやMirinのシナリオを全部プレイしたりしてね。"
+      },
+      {
+        "id": "19u50efbkmn36",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "エイムトレーニングのコミュニティでは、ベンチマークには人をいい気分にさせるキラキラしたカラフルなランクがあるという理由だけで、どういうわけかプレイリストよりベンチマークの方が優れていると信じる残念な風潮があるよね。エイムトレーニングが本来何のためのものなのか、みんな見失ってしまっている気がする：\n\n1. 自分の弱点を特定して修正し、エイム練習をするたびに自分自身を向上させること。\n\n2. 自分がプレイしているFPSゲームで、より優れたエイマーになること。"
+      },
+      {
+        "id": "19u4pf2t5op5x",
+        "parent_id": "19u44am6usxgg",
+        "depth": 4,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Viscose S2のHard/Expert難易度はすごく好きだし、とても楽しいと思うよ。\n\nKovaaK's勢がViscoseを好まない傾向があるのは、VTが目指しているような純粋でバランスの取れたエイムの指標ではないからだと思う。知っての通り、Viscoseのベンチマークはみんながゲームで上達できるように作られているから、リーディングやMicros、広角のシナリオなどが重視されていて、Staticはほとんどないんだよね。"
+      },
+      {
+        "id": "19u4p6htbv2ow",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "しばらくKovaaK'sをやってないけど、最後に記憶してる限りでは、君はまだSilo系のシナリオとかそれに類するものをプレイしてなかったよね。そういうのを楽しめるかもしれないよ、俺のお気に入りのシナリオの一つだし、Microsを鍛えるのにすごく良いんだ。"
+      },
+      {
+        "id": "19u4k5xtbbrdt",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "どうだろうね。俺が話した人はみんな、ベンチマーク（特にVT）はそういう風に周回するためのものじゃないって言ってるよ。まあ俺はViscoseしかやらないからよくわからないけど。VTのベンチマークの意味がいまいち理解できないんだよね。楽しくないなら別のものをプレイすればいいだけだよ。"
+      },
+      {
+        "id": "19u4g4byo52zp",
+        "parent_id": "19u4asyyi45er",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "マジでそれな。俺も2019年に始めたんだけど、みんながベンチマークしかプレイしてないのを見ると頭がおかしくなりそうになるよ。\n\nちなみに最近友達から聞いたコツなんだけど、シナリオを見つける最高の方法は、素晴らしいシナリオクリエイターを見つけてその人の名前で検索することらしいよ。"
+      },
+      {
+        "id": "19u4asyyi45er",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "ここ数年で凄まじい「ベンチマーク化」が進んで、今では基本的にベンチマークが単なるスコア目標付きのプレイリストになってしまったね。\n\nでも、まあそれでいいんじゃないかな。俺が2019年の夏に始めた頃は、サンドボックスに2000個くらいしかシナリオがなかったけど……今や6万個くらいあるでしょ？昔みたいに気軽にブラウズしてプレイするのは難しいよ。\n\n昔はベンチマーク的な周回に飽きたらムーブメント系シナリオをプレイしていたんだけど……今はムーブメントのベンチマークまであるからね。でも気分転換に今でもプレイしてるよ。"
+      },
+      {
+        "id": "19u49jvg66a1t",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ベンチマークをプレイするのは無意味だよ。自分のエイムのどこを改善したいかを見て、その側面に役立つシナリオを見つけてプレイするだけでいい。"
+      },
+      {
+        "id": "19u482ytruwdh",
+        "parent_id": "19u47fliiimw5",
+        "depth": 3,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 2,
+        "text": "うん、完全に同じ感度でFOVも同じにしてるよ。たまに普段の50cmじゃなくて半分の感度（25cm）で練習することはあったけどね。"
+      },
+      {
+        "id": "19u47fliiimw5",
+        "parent_id": "19u45swflr78j",
+        "depth": 2,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "それらの練習では、ゲーム内の設定（感度、FOV）をKovaaK'sにコピーしてた？それとも別の設定にしてた？"
+      },
+      {
+        "id": "19u465lb2obj9",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 8,
+        "text": "https://xkcd.com/927/"
+      },
+      {
+        "id": "19u45swflr78j",
+        "parent_id": "19u45ni06j0bl",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 2,
+        "text": "KovaaKsTaggingGrayImpact - これでイモータル3（imm3）まで上がった。\n\nKovaaKsAdsingViscousFamas - 昨年の夏、まだVALORANTをプレイしていた頃にこれでエイムがめちゃくちゃ良くなった。\n\nCS:GOでは1wall6targets smallだけをひたすら回してたよ。あと「Close Long Strafes」も少しやってたけど、そのシナリオは今となっては時代遅れすぎるね。"
+      },
+      {
+        "id": "19u45ni06j0bl",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "CS:GOやVALORANTで素晴らしい結果が出たのはどのプレイリストですか？エイムトレーニングを始めたばかりで、RedsecやWarzoneでエイムを良くしようとしています。"
+      },
+      {
+        "id": "19u45mb9fks4l",
+        "parent_id": "19u43gmwwxysg",
+        "depth": 4,
+        "speaker": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "俺にとってはViscoseが練習をベンチマーク化してくれているから、ベンチマーク測定のためだけに時間を無駄にすることなく、かなり効率よく練習できてるよ。"
+      },
+      {
+        "id": "19u44ukmry7og",
+        "parent_id": "19u44jpzvckmd",
+        "depth": 3,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 3,
+        "text": "わあ、返信ありがとう。正直最初はちょっと「失礼」かなと思ったけど、テキスト越しのコミュニケーションによる誤解だろうと思って流したよ。\n\n100%共感するよ。俺も1000回以上プレイしてるシナリオがいくつかあるけど、それは単純にそこから学び続けられるからなんだ。それらには1つ共通点があって、始めたばかりの頃は俺がめちゃくちゃ下手だったってこと。\n\nお気に入りのベンチマークは大抵個人のクリエイターが作ったものだし、君の言うことには納得できる点がたくさんあるよ。これからはただのプレイリストとして扱って、ランクはあまり確認しないようにするよ。ありがとう！"
+      },
+      {
+        "id": "19u44jpzvckmd",
+        "parent_id": "19u42ppkjykbn",
+        "depth": 2,
+        "speaker": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "text": "最初のコメントはちょっときつすぎたね、ごめん。\n\n君は無意味に感じるスコアを追いかけることに燃え尽きているだけだと思う。一定のランクに到達すると、もうそれが凄くないと感じて次のランクを追いかけなきゃいけない、という風にゴールポストが常に動いているように感じているのかもしれないね。時にはランクから一歩引いて、純粋に楽しめるものをプレイするのも助けになるよ。\n\nベンチマークの一番良いところの一つは、結局のところそれが単なるプレイリストであるという事実だと思う。ただ、誰かが適当に寄せ集めたランダムなシナリオのプレイリストよりは優れている。誰かが時間をかけて一つ一つのシナリオを理解しようとし、特定のスコアが何を表しているか、そのシナリオをマスターする上でそのスコアが何を意味するかを考え抜いて作られたシナリオ集なんだから。\n\n俺にとって最高のベンチマークは、Viscose、Voltaic、Jade Palaceのような著名なエイマーやエイムグループが作ったもの、あるいはLemon Static、Leica control、anima microのようなもう少しマイナーなものだね。これらのベンチマークは、本質的には精査された良質（大抵は素晴らしい）なシナリオのプレイリストなんだ。本当に、俺にとってベンチマークはそういったシナリオを見つけるための手段に過ぎない。\n\nランクを追うことはあまり気にせず、自分が気に入ったシナリオを見つけてそれを徹底的にやり込むために、これらのベンチマークを通しでプレイすることをおすすめするよ。俺も以前、Viscoseベンチマークの「air celestial no ufo easy」が下手すぎて、1週間ずっとそれだけをプレイしたことがあるんだ。でも、自分が犯している小さなミスに気づいてそれを修正していくのはすごくやりがいがあったよ。ボットの動きの細部、ターゲットに合わせ続ける時間だけでなく全体的なリーディングにおけるSmoothnessの重要性、各ボットに対する適切な力加減とどこに力を入れるかなどを学んだ。挙げればきりがないけど、そこで得た教訓は他の膨大なシナリオにも活かされたよ。\n\n俺が言いたいのは、プレイしていて楽しいシナリオを見つけて一生懸命取り組み、自分のミスから学んで、より良いテクニックを実行できるように努力するということ。そうすればより楽しい時間を過ごせるだけでなく、気づけばランクも徐々に上がっているかもしれないよ。"
+      },
+      {
+        "id": "19u44d45a5vtt",
+        "parent_id": "19u44aocsdvtt",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "君の言う通りかも、冗談抜きでevxlにあるセットを全部プレイする必要があるかもしれない。そこそこプレイしてる方だとは思うけど、視野が狭くなっている可能性はあるな。"
+      },
+      {
+        "id": "19u44aocsdvtt",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "十分な種類のベンチマークをプレイしていないんじゃないかな。"
+      },
+      {
+        "id": "19u44am6usxgg",
+        "parent_id": "19u442pj34aqr",
+        "depth": 3,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "言わせないでくれよ、マジで嫌いなんだ。みんなもっと視野を広げてほしいよ。でも公の場でこんなに頻繁に悪く言うのは気が引けるんだよね。俺自身はベンチマークを作ったことがないから、Viscoseの努力を軽視したくないし、他の人が選んでプレイしているものを馬鹿にしたくもないんだ。"
+      },
+      {
+        "id": "19u442pj34aqr",
+        "parent_id": "19u42ki1zd7j6",
+        "depth": 2,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "どのベンチマークもしばらくプレイしていると魅力が薄れてくるよね。特にViscoseのベンチマークはこなすべきシナリオが多すぎる。多くのシナリオが、そこに採用されるだけのユニークな要素を十分に提供しているとは思えないんだよね。"
+      },
+      {
+        "id": "19u43rgx3pun8",
+        "parent_id": "19u43m80we4is",
+        "depth": 3,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "いや、君の言う通り1000%正しいよ。例えばGround Plaza Sparky v3とか、自己ベスト（PB）を出そうとして1〜2日費やしたけど、めちゃくちゃ疲弊した。100回以上プレイしたのに全く上達しなかった（実際、予測撃ちし始めたせいで下手になった）。"
+      },
+      {
+        "id": "19u43m80we4is",
+        "parent_id": "19u429igk9sv9",
+        "depth": 2,
+        "speaker": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "わかるよ。自分のスキルの限界ギリギリで無理やり自己ベスト（PB）を狙いにいくと、ほとんど上達しなかったり期待に応えられなかったりした時に全然楽しくなくなることがあるよね。そうする代わりに、リラックスして取り組めば、時間の経過とともに自然と上達していけるよ。"
+      },
+      {
+        "id": "19u43gmwwxysg",
+        "parent_id": "19u435a7t0tia",
+        "depth": 3,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "どのニーズを満たしたいかによると思う。俺の目には、ベンチマークはスキルの測定器であって、頻繁にプレイするものではないと映っている。正直、このゲームを何時間もプレイしているから自分で判断できる、そういう意味で言っているんだ。\n\nちなみにS5もかなり微妙だと思うよ、言わせないでくれ。"
+      },
+      {
+        "id": "19u435a7t0tia",
+        "parent_id": "19u42ki1zd7j6",
+        "depth": 2,
+        "speaker": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "まあ、違う意見を持っているからって誰かを攻撃するつもりはないよ。個人的には、VTのベンチマークプレイリストは個々のシナリオの上達に集中するのが難しいと感じていた。いざベンチマークをやる時も、当たり外れがあるように感じたしね。少なくとも俺にとっては、Viscoseのベンチマークの方がより幅広い基礎をカバーしていて、何より個々の目標値に集中しやすいんだ。それにS2になって目標値のバランスがかなり良くなったと思う。S1にはちょっと疑問符がつくものもあったけどね。全シナリオで判断するのは難しいだろうけど、より人気のあるシナリオやViscose勢以外のプレイヤーがたくさん使っているシナリオは、カジュアル層がやっている分、一般的にパーセンタイルが高めに出る傾向があるよ。"
+      },
+      {
+        "id": "19u431ptz5b34",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "それってViscoseやVoltaicみたいな一般的なベンチマークと変わらないんじゃないの？それとも「理解しやすい形式」っていうのは何か別の意味で言ってる？"
+      },
+      {
+        "id": "19u42ppkjykbn",
+        "parent_id": "19u42k16ekbqb",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 2,
+        "text": "君の言う通りだ、言葉にするのが難しい変な感覚なんだよね。自分でプレイリストを作れるのに、なんで無理してこれらをプレイしてるんだろう。"
+      },
+      {
+        "id": "19u42ki1zd7j6",
+        "parent_id": "19u424c8qs12d",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "このサブレディットでは極めて少数派の意見だろうけど、個人的にはViscoseのベンチマークは最悪だと思う。文字通り今年プレイした中で一番楽しくないベンチマークで、個人的にVTの方がずっとマシ。39個のシナリオに各ティア9ランクっていうのはダメだと思うし、シナリオの選択もダメ、スコアのしきい値もダメ、なんでみんながこれをプレイするのかわからない。\n\nもしみんながそれを楽しんでいて、お気に入りのゲームで上達しているなら、そのままプレイし続けるべきだとは思うけどね！！"
+      },
+      {
+        "id": "19u42k16ekbqb",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 4,
+        "text": "ベンチマークっていうのは、スコアのしきい値が付いた単なるプレイリストだって気づいてるよね。狙えるスコアがあるのが嫌なら、ただのプレイリストとして扱えばいいんだよ。機能的には全く同じなんだから。"
+      },
+      {
+        "id": "19u429igk9sv9",
+        "parent_id": "19u422ejy0cpt",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "自己ベスト（PB）を更新するのは好きなんだけど、自分が楽しめるシナリオでやりたいんだ。説明するのが難しいけど、君の言う通り、自分が好きなものをプレイして楽しむべきだよね。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1ykmpqq.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=KovaaK%27s%E3%81%AE%E3%83%99%E3%83%B3%E3%83%81%E3%83%9E%E3%83%BC%E3%82%AF%E5%91%A8%E5%9B%9E%E3%81%AB%E7%96%B2%E3%82%8C%E3%81%9F%E5%8B%A2%E3%81%B8%E3%80%81%E6%B5%B7%E5%A4%96%E3%82%A8%E3%82%A4%E3%83%9E%E3%83%BC%E3%81%9F%E3%81%A1%E3%81%8C%E6%9C%AC%E8%B3%AA%E7%9A%84%E3%81%AA%E3%82%A2%E3%83%89%E3%83%90%E3%82%A4%E3%82%B9%E3%82%92%E6%8F%90%E7%A4%BA%E3%80%82%0A%0A%E3%83%BB%E3%83%99%E3%83%B3%E3%83%81%E3%83%9E%E3%83%BC%E3%82%AF%E3%81%AF%E3%80%8C%E3%82%B9%E3%82%B3%E3%82%A2%E7%9B%AE%E6%A8%99%E4%BB%98%E3%81%8D%E3%81%AE%E8%89%AF%E8%B3%AA%E3%81%AA%E3%83%97%E3%83%AC%E3%82%A4%E3%83%AA%E3%82%B9%E3%83%88%E3%80%8D%E3%81%A8%E5%89%B2%E3%82%8A%E5%88%87%E3%82%8B%0A%E3%83%BB%E3%83%A9%E3%83%B3%E3%82%AF%E3%82%84PB%E3%82%92%E7%84%A1%E7%90%86%E3%81%AB%E8%BF%BD%E3%81%86%E3%81%A8%E4%BA%88%E6%B8%AC%E6%92%83%E3%81%A1%E7%AD%89%E3%81%AE%E6%82%AA%E7%99%96%E3%81%8C%E3%81%A4%E3%81%8F%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1ykmpqq.html",
+    "created_at": "2026-12-16T04:01:15.227216+00:00"
+  },
+  {
+    "id": "1yl6kdf",
+    "subreddit": "MouseReview",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Transitioning from light mice to heavier mice",
+    "selftext_en": "I have always been a raging light supremacist and am currently running my third g wolves lycan and who could have guessed this model would die too. G wolves support and quality control is piss poor at best and it really annoys me because of how perfect the product is for the first two months you own it.\n\nAnyways, I'm thinking about stepping away from g wolves because I want some security in my mouse and was looking at endgamegear and vaxee. Im apprehensive towards going the OP18K route because i love having a wireless mouse, and at the same time im really iffy about any other mice because of the huge weight increase.\n\nIs there much of a shock going from ultra lightweight full-sized mice to heavier alternatives? If so, what should I look for?",
+    "image_urls": [],
+    "score": 1,
+    "num_comments": 11,
+    "permalink": "https://www.reddit.com/r/MouseReview/comments/1yl6kdf/transitioning_from_light_mice_to_heavier_mice/",
+    "comments": [
+      "[+0] So get the OP1w V2?",
+      "[+3] CDRAKO KO-ONE",
+      "[+1] Youll feel it but youll also get used to it its not so heavy where you feel like your holding a rock. But you dont have to give up lightweight cause of 1 brand i love my sora V2 and V3, and i had great experiences with pulsar. But my EGG xm2 is fantastic quality. Also op1 comes wireless now",
+      "[+2] If you play a ton, you'll notice more wrist pain from heavy mice. It's the reason I eventually moved away from them and I was right, the light mice drastically reduce RSI problems.",
+      "[+-1] Most pros use mice around the 60g range btw. Lighter doesn’t actually mean better aim",
+      "[+2] It’s all down to personal preference honestly",
+      "[+2] They also use qcks, use logitech, use 400 dpi,  turn off nvidia reflex, don’t use oleds, wear shit headsets on stage, among other objectivly good things btw\n\nThey’ll get there in 20 years tho",
+      "[+0] They have literally had mice made for them and they can choose anything they like yet they choose 60 grams.\n\nThat’s not my fault, that’s just a fact",
+      "[+0] That's not true",
+      "[+1] More pros use the super light than any other mouse. What are you talking about?",
+      "[+1] I was referring to the second part of your statement."
+    ],
+    "comment_tree": [
+      {
+        "id": "19u556bgurybn",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "body_en": "So get the OP1w V2?",
+        "depth": 0,
+        "body_ja": "じゃあOP1w V2を買えばいいんじゃない？"
+      },
+      {
+        "id": "19u55hyz2mooz",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "CDRAKO KO-ONE",
+        "depth": 0,
+        "body_ja": "CDRAKO KO-ONE"
+      },
+      {
+        "id": "19u55tiwngo00",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Youll feel it but youll also get used to it its not so heavy where you feel like your holding a rock. But you dont have to give up lightweight cause of 1 brand i love my sora V2 and V3, and i had great experiences with pulsar. But my EGG xm2 is fantastic quality. Also op1 comes wireless now",
+        "depth": 0,
+        "body_ja": "重さは感じるだろうけど、すぐに慣れるよ。石を持っているみたいに感じるほど重いわけじゃないからね。でも、1つのブランドのせいで軽量マウスを諦める必要はないと思う。俺はSora V2とV3がすごく気に入ってるし、Pulsarでも良い経験をしてる。ただ、手持ちのENDGAME GEAR XM2は品質が素晴らしいよ。それにOP1にも今はワイヤレス版が出てるしね。"
+      },
+      {
+        "id": "19u55ygbs2vls",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "Pulsar X2 CrazyLight Mini",
+        "is_op": false,
+        "score": 2,
+        "body_en": "If you play a ton, you'll notice more wrist pain from heavy mice. It's the reason I eventually moved away from them and I was right, the light mice drastically reduce RSI problems.",
+        "depth": 0,
+        "body_ja": "めちゃくちゃ長時間プレイするなら、重いマウスの方が手首の痛みが出やすいよ。俺が最終的に重いマウスから離れた理由がそれで、実際その判断は正しかった。軽いマウスはRSI（反復性過労障害・腱鞘炎）の問題を劇的に減らしてくれる。"
+      },
+      {
+        "id": "19u57yy054tqc",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": -1,
+        "body_en": "Most pros use mice around the 60g range btw. Lighter doesn’t actually mean better aim",
+        "depth": 0,
+        "body_ja": "ちなみにプロの大半は60g前後のマウスを使ってるよ。軽いからといって実際にエイムが良くなるわけじゃない。"
+      },
+      {
+        "id": "19u5eiwko3xj5",
+        "parent_id": "19u57yy054tqc",
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "It’s all down to personal preference honestly",
+        "depth": 1,
+        "body_ja": "正直なところ、全部個人の好みに尽きるよ。"
+      },
+      {
+        "id": "19u5fscf0i1l0",
+        "parent_id": "19u57yy054tqc",
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "They also use qcks, use logitech, use 400 dpi,  turn off nvidia reflex, don’t use oleds, wear shit headsets on stage, among other objectivly good things btw\n\nThey’ll get there in 20 years tho",
+        "depth": 1,
+        "body_ja": "ちなみにそのプロたちはQcKを使って、Logicoolを使って、400DPIを使って、NVIDIA Reflexをオフにして、OLEDモニターを使わず、ステージではクソみたいなヘッドセットを着けてるんだよね。他にも客観的に良い選択肢があるのにさ。\n\nまあ20年くらい経てば彼らもそこに追いつくでしょ。"
+      },
+      {
+        "id": "19u5hofrvhitc",
+        "parent_id": "19u5fscf0i1l0",
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "body_en": "They have literally had mice made for them and they can choose anything they like yet they choose 60 grams.\n\nThat’s not my fault, that’s just a fact",
+        "depth": 2,
+        "body_ja": "文字通り自分専用のマウスを作ってもらえて、好きなものを何でも選べる立場なのに、それでも彼らは60gを選んでるんだ。\n\nそれは俺のせいじゃない、ただの事実だよ。"
+      },
+      {
+        "id": "19u67cfhcktxg",
+        "parent_id": "19u57yy054tqc",
+        "author": "海外ユーザー8",
+        "flair": "Fenrir Asym + Sphex V3 + Cer feet",
+        "is_op": false,
+        "score": 0,
+        "body_en": "That's not true",
+        "depth": 1,
+        "body_ja": "それは事実じゃない。"
+      },
+      {
+        "id": "19u6h1b4ik7ep",
+        "parent_id": "19u67cfhcktxg",
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "More pros use the super light than any other mouse. What are you talking about?",
+        "depth": 2,
+        "body_ja": "他のどのマウスよりもSUPERLIGHTを使ってるプロが多いんだぞ。何を言ってるんだ？"
+      },
+      {
+        "id": "19u6hrncdpi10",
+        "parent_id": "19u6h1b4ik7ep",
+        "author": "海外ユーザー8",
+        "flair": "Fenrir Asym + Sphex V3 + Cer feet",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I was referring to the second part of your statement.",
+        "depth": 3,
+        "body_ja": "君のコメントの後半部分（軽いからといってエイムが良くなるわけではない、という点）について言ったんだよ。"
+      }
+    ],
+    "title_ja": "超軽量マウスから重いマウスへの移行はアリ？海外勢のリアルな意見とおすすめ機種",
+    "hook_ja": "G-Wolves製品の品質問題から、ENDGAME GEARやVAXEEなどの少し重めなマウスへの移行を検討するスレ主。海外勢からは『慣れるから問題ない』『軽さ＝エイム力ではない』という意見や、手首への負担・他の軽量ワイヤレス候補の提案が集まっています。",
+    "op_post_ja": "私はずっと熱狂的な軽量マウス至上主義者で、現在3台目のG-Wolves Lycanを使っていますが、案の定この個体も壊れてしまいました。G-Wolvesのサポートと品質管理は控えめに言っても最悪で、購入後最初の2ヶ月間は完璧な製品なだけに本当にイライラさせられます。\n\nとにかく、マウスに安心感を求めているのでG-Wolvesから離れようと考えており、ENDGAME GEARやVAXEEを検討しています。無線マウスが好きなのでOP1 8K（有線）のルートに行くのは気が進まず、かといって他のマウスは重量が大幅に増えるので本当に迷っています。\n\n超軽量なフルサイズマウスから重めの選択肢に移行すると、かなりの違和感（ショック）があるでしょうか？もしそうなら、何に注目して選ぶべきでしょうか？",
+    "consensus_points": [
+      "重さの違いは最初に感じるものの、石を持っているほど重いわけではなく使っていればすぐに慣れる",
+      "1つのブランドの品質問題だけで超軽量マウスを諦める必要はなく、ENDGAME GEAR OP1wやNinjutso Sora V2/V3、Pulsarなど品質の良い軽量ワイヤレスも存在する",
+      "長時間のプレイでは重いマウスの方が手首の痛みや腱鞘炎（RSI）のリスクが高まるため注意が必要"
+    ],
+    "detailed_analysis_ja": "【1. 超軽量から標準重量（60g前後）への移行】\n超軽量マウス（30g〜40g台）からENDGAME GEARやVAXEEなどの60g前後のマウスに移行する場合、最初は明確な重量差を感じます。しかし、スレッド内でも指摘されている通り「石を持っているような極端な重さ」ではないため、数日〜数週間で慣れるケースが大半です。また、重量が増すことでストッピングが安定するという側面もあります。\n\n【2. プロのトレンドと『軽さ＝エイム力』論争】\nコメント欄では「多くのプロが60g前後（Logicool G PRO X SUPERLIGHTなど）を使っており、軽ければエイムが良くなるわけではない」という意見に対し、「プロはQcKや400DPIなど保守的な選択をするだけ」「軽さは個人の好みだ」と議論が白熱しました。実際には、プロシーンではスポンサー契約や安定性・実績を重視して60g前後の定番機が選ばれやすい一方、エイムコミュニティや一般プレイヤーの間では軽量化のメリットを支持する声も根強くあります。\n\n【3. 手首への負担（RSI）と代替となる高品質な軽量マウス】\n長時間プレイする場合、重いマウスは手首への負担が増え、腱鞘炎（RSI）の原因になりやすいという実体験も寄せられています。もしG-Wolvesの品質管理（QC）に疲れただけであれば、無理に重いマウスへ移行せずとも、ENDGAME GEAR OP1w（ワイヤレス版）やNinjutso Sora V2 / V3、Pulsar製品など、ビルドクオリティが高く評価されている軽量ワイヤレスマウスを選ぶのが最も現実的な解決策と言えます。",
+    "devices": [
+      {
+        "name": "G-Wolves Lycan",
+        "category": "mouse",
+        "sentiment": "negative",
+        "comment_ja": "購入後最初の2ヶ月は完璧な使い心地だが、3台連続で故障するなど品質管理とサポート面で非常に厳しい評価を受けている。"
+      },
+      {
+        "name": "ENDGAME GEAR OP1 8K",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "品質面での安心感から候補に挙がるものの、有線モデルであるためワイヤレス派からは敬遠されがち。"
+      },
+      {
+        "name": "ENDGAME GEAR OP1w V2",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "OP1シリーズのワイヤレス版として、無線かつ高品質な選択肢を求めるユーザーにおすすめされている。"
+      },
+      {
+        "name": "Ninjutso Sora V2",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "軽量ワイヤレスマウスの有力な選択肢として高く評価されている。"
+      },
+      {
+        "name": "Ninjutso Sora V3",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "Sora V2と並び、軽量性と品質を両立したお気に入りマウスとして挙げられている。"
+      },
+      {
+        "name": "ENDGAME GEAR XM2",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "ビルドクオリティが素晴らしいと高く評価されている。"
+      },
+      {
+        "name": "Logicool G PRO X SUPERLIGHT",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "プロシーンで最も多く使われている60g前後の定番マウスとして言及されている。"
+      },
+      {
+        "name": "SteelSeries QcK",
+        "category": "mousepad",
+        "sentiment": "neutral",
+        "comment_ja": "プロが保守的に使い続けている定番マウスパッドの例として挙げられている。"
+      }
+    ],
+    "x_main_post": "超軽量マウスから60g前後の重いマウスへ移行するとどうなる？海外勢のリアルな結論はこちら。\n\n・最初は重さを感じるが石ほどではなくすぐ慣れる\n・長時間プレイなら重い方が手首痛（RSI）が出やすい\n・品質狙いならOP1wやSora V2/V3という選択肢もアリ",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "超軽量マウスから重いマウスに変えたら違和感あるのだ？",
+        "caption": "重いマウスへの移行はアリ？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "最初は重さを感じるけど、すぐ慣れるから大丈夫だよ！",
+        "caption": "海外勢：すぐ慣れるよ！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "そうなのだ？でも軽ければ軽いほどエイムが良くなるんじゃないのだ？",
+        "caption": "軽い方がエイム良い？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "プロは60g前後を多く使ってるし、結局は好みの問題なんだよね。",
+        "caption": "プロは60g前後が主流"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ品質重視なら、OP1wやSora V2みたいな軽量無線もおすすめされてるよ！",
+        "caption": "高品質な軽量無線もアリ"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "なるほどなのだ！無理に重くしなくても良い機種があるのだな！",
+        "caption": "選択肢はいろいろ！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ、長時間遊ぶなら重いマウスは手首を痛めやすいから気をつけてね！",
+        "caption": "手首の痛みには注意"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19u556bgurybn",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "text": "じゃあOP1w V2を買えばいいんじゃない？"
+      },
+      {
+        "id": "19u55hyz2mooz",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "CDRAKO KO-ONE"
+      },
+      {
+        "id": "19u55tiwngo00",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "重さは感じるだろうけど、すぐに慣れるよ。石を持っているみたいに感じるほど重いわけじゃないからね。でも、1つのブランドのせいで軽量マウスを諦める必要はないと思う。俺はSora V2とV3がすごく気に入ってるし、Pulsarでも良い経験をしてる。ただ、手持ちのENDGAME GEAR XM2は品質が素晴らしいよ。それにOP1にも今はワイヤレス版が出てるしね。"
+      },
+      {
+        "id": "19u55ygbs2vls",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "Pulsar X2 CrazyLight Mini",
+        "is_op": false,
+        "score": 2,
+        "text": "めちゃくちゃ長時間プレイするなら、重いマウスの方が手首の痛みが出やすいよ。俺が最終的に重いマウスから離れた理由がそれで、実際その判断は正しかった。軽いマウスはRSI（反復性過労障害・腱鞘炎）の問題を劇的に減らしてくれる。"
+      },
+      {
+        "id": "19u57yy054tqc",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": -1,
+        "text": "ちなみにプロの大半は60g前後のマウスを使ってるよ。軽いからといって実際にエイムが良くなるわけじゃない。"
+      },
+      {
+        "id": "19u5eiwko3xj5",
+        "parent_id": "19u57yy054tqc",
+        "depth": 1,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "正直なところ、全部個人の好みに尽きるよ。"
+      },
+      {
+        "id": "19u5fscf0i1l0",
+        "parent_id": "19u57yy054tqc",
+        "depth": 1,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "ちなみにそのプロたちはQcKを使って、Logicoolを使って、400DPIを使って、NVIDIA Reflexをオフにして、OLEDモニターを使わず、ステージではクソみたいなヘッドセットを着けてるんだよね。他にも客観的に良い選択肢があるのにさ。\n\nまあ20年くらい経てば彼らもそこに追いつくでしょ。"
+      },
+      {
+        "id": "19u5hofrvhitc",
+        "parent_id": "19u5fscf0i1l0",
+        "depth": 2,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "text": "文字通り自分専用のマウスを作ってもらえて、好きなものを何でも選べる立場なのに、それでも彼らは60gを選んでるんだ。\n\nそれは俺のせいじゃない、ただの事実だよ。"
+      },
+      {
+        "id": "19u67cfhcktxg",
+        "parent_id": "19u57yy054tqc",
+        "depth": 1,
+        "speaker": "海外ユーザー8",
+        "flair": "Fenrir Asym + Sphex V3 + Cer feet",
+        "is_op": false,
+        "score": 0,
+        "text": "それは事実じゃない。"
+      },
+      {
+        "id": "19u6h1b4ik7ep",
+        "parent_id": "19u67cfhcktxg",
+        "depth": 2,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "他のどのマウスよりもSUPERLIGHTを使ってるプロが多いんだぞ。何を言ってるんだ？"
+      },
+      {
+        "id": "19u6hrncdpi10",
+        "parent_id": "19u6h1b4ik7ep",
+        "depth": 3,
+        "speaker": "海外ユーザー8",
+        "flair": "Fenrir Asym + Sphex V3 + Cer feet",
+        "is_op": false,
+        "score": 1,
+        "text": "君のコメントの後半部分（軽いからといってエイムが良くなるわけではない、という点）について言ったんだよ。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1yl6kdf.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E8%B6%85%E8%BB%BD%E9%87%8F%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%8B%E3%82%8960g%E5%89%8D%E5%BE%8C%E3%81%AE%E9%87%8D%E3%81%84%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%B8%E7%A7%BB%E8%A1%8C%E3%81%99%E3%82%8B%E3%81%A8%E3%81%A9%E3%81%86%E3%81%AA%E3%82%8B%EF%BC%9F%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%AE%E3%83%AA%E3%82%A2%E3%83%AB%E3%81%AA%E7%B5%90%E8%AB%96%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%E3%80%82%0A%0A%E3%83%BB%E6%9C%80%E5%88%9D%E3%81%AF%E9%87%8D%E3%81%95%E3%82%92%E6%84%9F%E3%81%98%E3%82%8B%E3%81%8C%E7%9F%B3%E3%81%BB%E3%81%A9%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E3%81%99%E3%81%90%E6%85%A3%E3%82%8C%E3%82%8B%0A%E3%83%BB%E9%95%B7%E6%99%82%E9%96%93%E3%83%97%E3%83%AC%E3%82%A4%E3%81%AA%E3%82%89%E9%87%8D%E3%81%84%E6%96%B9%E3%81%8C%E6%89%8B%E9%A6%96%E7%97%9B%EF%BC%88RSI%EF%BC%89%E3%81%8C%E5%87%BA%E3%82%84%E3%81%99%E3%81%84%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yl6kdf.html",
+    "created_at": "2026-12-16T04:01:26.441252+00:00"
+  },
+  {
+    "id": "1yl68s3",
+    "subreddit": "MouseReview",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Want to try switching from Ergo (looking for recommendations)",
+    "selftext_en": "Hi r/mousereview\n\nBeen gaming for over 20 years, exclusively PC and 95% Counter Strike. I’ve always used ergo/ergo inspired mice (Deathadder (so many variants), EC2A, Logitech G403, etc) my current mouse is DAV4 which, I truly have no complaints about.\n\nHand measures : 17.8 cm by 8.3cm.  \nGrip style : palm/relaxed claw hybrid. \n\nI’ve never really used a symmetrical mouse (ambi?) but I’m curious to try one out and see if perhaps there are benefits to my gaming? I’m also curious if my years of only ergo has cornered me into a grip style that may not be the best for me, who knows, this is a fun exercise. \n\nAll that said, I’ve done some independent research and have a few in mind (Vaxee XEV2, Zowie S2-DW, Logitech Superlight v2, ZA-12, etc.) but wanted to get your recommendations \n\n**TLDR**: want to try a symmetrical/Ambi mouse after years of ergo, want some recommendations",
+    "image_urls": [],
+    "score": 1,
+    "num_comments": 12,
+    "permalink": "https://www.reddit.com/r/MouseReview/comments/1yl68s3/want_to_try_switching_from_ergo_looking_for/",
+    "comments": [
+      "[+1] So I played MW4 about an hour with the XE V2 tonight. I put 4 Jade dots on it, and honestly, it feels fantastic! Of my unreasonable amount of mice, it immediately jumps near the top for me.  \nBut that’s the thing: for me. My hand is 20x9. I love how wide the XE feels. I don’t suspect that’s gonna be the same for you.  \nThe NP-01 is slimmer up front, and the NP-01s even more so. I suspect you may be on the right path going down that road, especially coming from a long line of ergos.",
+      "[+1] Appreciate the insights! I’ve heard a lot about the OP1 haven’t tried it though. Will take a look as you’re the second person to have mentioned something",
+      "[+1] I went close to 15 years using ergo mice starting with the original intellimouse explorer, but I started transitioning to symmetrical mice with the g900.\n\nThe transition wasn't as bad as it might seem because most symmetrical mice are now designed with ergonomic considerations.  How I use my x2h mini isn't that different to how I used my old logitech g5,\n\nMy hands are a little larger than yours at 18 x 8.5 cm which seems to be considered medium.\n\nThe game changer for me was the viper mini.  I used it for a few years before switching to a cobra for a year.  Now I use an OP1 8k v2 for gaming and a pulsar x2h v3 mini for everything else.\n\nWhat made the viper mini a gamechanger for me is that I have a hybrid claw/finger/palm grip that is highly dynamic and its contours allowed for a variety of comfortable positions with multiple leverage points.\n\nA good intermediate mouse for me was the vxe r1 se+.  It's a legitimately good mouse that stands on its own, but it's so affordable that it's a good mouse to have as a baseline to better inform a decision on a more expensive mouse.",
+      "[+1] Ya I did, but based on your comment it made me think of some reading I did, particularly how the NP-01 is “ergonomic” but much less severe in shape. \n\nHow do you like the XE-v2 so far? \n\nWhile gaming this evening I opted to record myself to see how my hand/grip looked. It was an interesting exercise, I found I read adjusted/re-griped the mouse a lot, and even had my index finger lifted off mouse 1 also. I wonder if that means I’m on the right track…",
+      "[+2] Makes sense, appreciate the feedback!",
+      "[+1] OH! ATK Arc 01, their NP-01 Ergo (I believe?) clone releases in two more days. Will be way cheaper than any Vaxee will ever be. Worth a thought.",
+      "[+1] Haha! Well I have the U2 V2 Ultimate, my XE V2 just arrived this evening, and I was strongly considering the NP-01 Ergo or NP-01s Ergo until I ordered EGG’s new EL1, which is a pretty similar looking shape. All good choices, but you did say you want to get away from ergos?",
+      "[+1] Im more so going along the lines of ergos are generally large mice. So large ergo to large ambi, while trying to keep the dimensions close so it still feels somewhat familiar.",
+      "[+1] Interesting you say that, one of my considerations was the NP01-Ergo which I believe serves as that middle ground as well?",
+      "[+1] Appreciate the insights! Is it because they’re generally forging shapes ? I appreciate zowie for not have big bloated software but, running DAV4 I guess that doesn’t really have much impact on current set up",
+      "[+1] I would think you’d find comfort in ambi/symm mice that still have slightly concave or tapered sides. I think the XE V2 is a good choice. Perhaps ATK’s U2 V2 Mini?",
+      "[+1] I feel your best options are viper V3/V4 or ZA12"
+    ],
+    "comment_tree": [
+      {
+        "id": "19u5cfu8iw9sy",
+        "parent_id": "19u595allkdr9",
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "So I played MW4 about an hour with the XE V2 tonight. I put 4 Jade dots on it, and honestly, it feels fantastic! Of my unreasonable amount of mice, it immediately jumps near the top for me.  \nBut that’s the thing: for me. My hand is 20x9. I love how wide the XE feels. I don’t suspect that’s gonna be the same for you.  \nThe NP-01 is slimmer up front, and the NP-01s even more so. I suspect you may be on the right path going down that road, especially coming from a long line of ergos.",
+        "depth": 4,
+        "body_ja": "今夜、XE-S Wireless（XE V2）で1時間ほどMW4をプレイしてみた。X-raypad Jade Skatesを4つ貼ってみたら、本当に素晴らしい感触だった！これまでかなりの数のマウスを使ってきたけど、すぐにトップクラスの評価になったよ。\nでもそれは、あくまで「自分にとって」の話。僕の手は20x9cmだし、XEの横幅の広さが気に入ってるんだ。君の手に合うかどうかは分からないね。\nNP-01は前方が細いし、NP-01sはさらに細い。エルゴを長年使ってきたなら、その路線で行くのは良い選択かもしれないね。"
+      },
+      {
+        "id": "19u59n68xnxr6",
+        "parent_id": "19u59cdd1r2qs",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Appreciate the insights! I’ve heard a lot about the OP1 haven’t tried it though. Will take a look as you’re the second person to have mentioned something",
+        "depth": 1,
+        "body_ja": "意見をありがとう！Endgame Gear OP1についてはよく聞くけど、まだ試したことはないんだ。二人目の人が勧めてくれているから、チェックしてみるよ。"
+      },
+      {
+        "id": "19u59cdd1r2qs",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I went close to 15 years using ergo mice starting with the original intellimouse explorer, but I started transitioning to symmetrical mice with the g900.\n\nThe transition wasn't as bad as it might seem because most symmetrical mice are now designed with ergonomic considerations.  How I use my x2h mini isn't that different to how I used my old logitech g5,\n\nMy hands are a little larger than yours at 18 x 8.5 cm which seems to be considered medium.\n\nThe game changer for me was the viper mini.  I used it for a few years before switching to a cobra for a year.  Now I use an OP1 8k v2 for gaming and a pulsar x2h v3 mini for everything else.\n\nWhat made the viper mini a gamechanger for me is that I have a hybrid claw/finger/palm grip that is highly dynamic and its contours allowed for a variety of comfortable positions with multiple leverage points.\n\nA good intermediate mouse for me was the vxe r1 se+.  It's a legitimately good mouse that stands on its own, but it's so affordable that it's a good mouse to have as a baseline to better inform a decision on a more expensive mouse.",
+        "depth": 0,
+        "body_ja": "かつてIntelliMouse Explorerから始まって15年近くエルゴを使ってきたけど、Logicool G900を機に左右対称マウスへ移行したよ。\n最近の左右対称マウスは人間工学を考慮して設計されているから、移行は思ったほど辛くないはず。僕がPulsar X2H Miniを使う感覚は、昔使っていたLogicool G5とそこまで変わらないんだ。\n僕の手は18 x 8.5cmで、君よりも少し大きい中型サイズだと思う。\n転機になったのはRazer Viper Miniだった。数年使ってからCobraに乗り換えて、今はゲーム用にEndgame Gear OP1 8k v2、それ以外でPulsar X2H v3 Miniを使ってる。\nViper Miniが良かったのは、僕の「かぶせ・つかみ・指先」ハイブリッドグリップが非常に動的で、マウスの形状のおかげで複数の支点を持って快適に操作できたからだね。\n中継ぎとして良いのはVXE R1 SE+かな。それ自体が優秀なマウスだし、価格も手頃だから、高価なマウスを買う前のベースラインとして判断基準にするのに最適だよ。"
+      },
+      {
+        "id": "19u595allkdr9",
+        "parent_id": "19u56rb1rs2p1",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Ya I did, but based on your comment it made me think of some reading I did, particularly how the NP-01 is “ergonomic” but much less severe in shape. \n\nHow do you like the XE-v2 so far? \n\nWhile gaming this evening I opted to record myself to see how my hand/grip looked. It was an interesting exercise, I found I read adjusted/re-griped the mouse a lot, and even had my index finger lifted off mouse 1 also. I wonder if that means I’m on the right track…",
+        "depth": 3,
+        "body_ja": "そうなんだよね。君のコメントを見て読んだ記事のことを思い出したよ。特にNP-01は「エルゴ寄り」だけど、形状の主張が控えめなんだよね。\nXE-S Wirelessはどう？\n今晩プレイした時に自分の持ち方を録画してみたんだけど、面白いことにマウスを持ち直す回数が多くて、人差し指がマウス1ボタンから離れることもあった。もしかして、自分は正しい方向に向かっているのかな…？"
+      },
+      {
+        "id": "19u58ybwm6co4",
+        "parent_id": "19u558gcp9bj4",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 2,
+        "body_en": "Makes sense, appreciate the feedback!",
+        "depth": 3,
+        "body_ja": "なるほど、アドバイス感謝します！"
+      },
+      {
+        "id": "19u56y7x9txgl",
+        "parent_id": "19u552xjpoper",
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "OH! ATK Arc 01, their NP-01 Ergo (I believe?) clone releases in two more days. Will be way cheaper than any Vaxee will ever be. Worth a thought.",
+        "depth": 2,
+        "body_ja": "ああ！ATK Arc 01っていう、NP-01のエルゴクローン（たしかそうだったはず）があと2日で発売されるよ。VAXEEよりもずっと安いだろうから、検討する価値はあるね。"
+      },
+      {
+        "id": "19u56rb1rs2p1",
+        "parent_id": "19u552xjpoper",
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Haha! Well I have the U2 V2 Ultimate, my XE V2 just arrived this evening, and I was strongly considering the NP-01 Ergo or NP-01s Ergo until I ordered EGG’s new EL1, which is a pretty similar looking shape. All good choices, but you did say you want to get away from ergos?",
+        "depth": 2,
+        "body_ja": "ハハ！僕はATK U2 V2 Ultimateを持ってるし、XE-S Wirelessも今夜届いたところだよ。NP-01やNP-01sのエルゴモデルを買おうか迷ってたけど、Endgame Gearの新しいEL1を注文したんだ。あれもかなり似た形状だからね。どれも良い選択肢だけど、エルゴからは離れたいんじゃなかったっけ？"
+      },
+      {
+        "id": "19u558gcp9bj4",
+        "parent_id": "19u54zqj094mc",
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Im more so going along the lines of ergos are generally large mice. So large ergo to large ambi, while trying to keep the dimensions close so it still feels somewhat familiar.",
+        "depth": 2,
+        "body_ja": "言いたいのは、エルゴは一般的に大きいマウスが多いっていうこと。だから、大きなエルゴから大きな左右対称へ移行して、寸法を近づければ親しみやすさを維持できるんじゃないかなと思ってね。"
+      },
+      {
+        "id": "19u552xjpoper",
+        "parent_id": "19u54x8xtus9s",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Interesting you say that, one of my considerations was the NP01-Ergo which I believe serves as that middle ground as well?",
+        "depth": 1,
+        "body_ja": "そう言うのが興味深いね。検討の一つにNP-01のエルゴモデルがあったんだけど、あれもその中間的な役割を果たしてくれるのかな？"
+      },
+      {
+        "id": "19u54zqj094mc",
+        "parent_id": "19u543z27bu05",
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Appreciate the insights! Is it because they’re generally forging shapes ? I appreciate zowie for not have big bloated software but, running DAV4 I guess that doesn’t really have much impact on current set up",
+        "depth": 1,
+        "body_ja": "洞察をありがとう！ZOWIEは形状が優れているから評価してるよ。ソフトウェアが肥大化してないのも良いよね。まあ、今DeathAdder V3 Proを使っている身としては、あまり設定ソフトの影響はないんだけどさ。"
+      },
+      {
+        "id": "19u54x8xtus9s",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I would think you’d find comfort in ambi/symm mice that still have slightly concave or tapered sides. I think the XE V2 is a good choice. Perhaps ATK’s U2 V2 Mini?",
+        "depth": 0,
+        "body_ja": "サイドが少し凹んでいたり、先細りしている左右対称マウスなら馴染めると思うよ。XE-S Wirelessは良い選択だと思う。あとはATKのU2 V2 Miniはどうかな？"
+      },
+      {
+        "id": "19u543z27bu05",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I feel your best options are viper V3/V4 or ZA12",
+        "depth": 0,
+        "body_ja": "最良の選択肢はRazer Viper V3 ProかZOWIE ZA12だと思うよ。"
+      }
+    ],
+    "title_ja": "長年愛用したエルゴ形状から左右対称マウスへ乗り換えるべきか？おすすめの選択肢とは",
+    "hook_ja": "20年以上エルゴノミクス形状のマウスを使い続けてきたユーザーが、左右対称マウスへの移行を検討。推奨されるモデルや移行時の考え方を解説します。",
+    "op_post_ja": "r/mousereviewの皆さん、こんにちは。PCゲーム歴は20年以上で、95%はCounter-Strikeをプレイしてきました。これまでずっとDeathadder（多くのバリエーション）、EC2A、Logicool G403といったエルゴノミクス形状のマウスを愛用してきて、現在はDeathAdder V3 Proを使っていますが、これには全く不満がありません。\n\n手のサイズは17.8cm × 8.3cmです。持ち方は、かぶせ持ちとつかみ持ちのハイブリッドです。\n\nこれまで左右対称マウスを使ったことがないのですが、もし乗り換えたらゲームに何かメリットがあるのか試してみたいと思っています。また、長年エルゴ形状しか使ってこなかったことで、自分にとって最適ではない持ち方が固定されてしまっているのではないかという疑問もあり、面白い試みとして挑戦してみたいのです。\n\n自分なりにリサーチして、VAXEE XE-S Wireless（XE V2）、ZOWIE S2-DW、Logicool G PRO X SUPERLIGHT 2、ZOWIE ZA12などを候補に挙げていますが、皆さんのアドバイスも聞かせてください。\n\n要約：長年エルゴ形状を使ってきたが、左右対称マウスを試したい。おすすめを教えてほしい。",
+    "consensus_points": [
+      "エルゴから左右対称への移行には、サイドが少し凹んでいる形状や、エルゴに近い感触のモデルが馴染みやすい",
+      "VAXEE XE-S Wirelessなどの形状は移行の第一歩として優秀な選択肢である",
+      "初めての左右対称マウスには、コスパの良いモデル（VXE R1 SE+など）を基準として試し、自分に合うか確認するのが賢い"
+    ],
+    "detailed_analysis_ja": "1. エルゴから左右対称への移行戦略\n長年エルゴノミクス形状（DeathAdderなど）を愛用してきたユーザーが左右対称に移行する場合、急激な形状変化は違和感を生みやすい。そのため、コメント欄では「NP-01」のようにエルゴの要素を一部取り入れた左右対称マウスや、手のひらにフィットする形状が推奨されている。いきなり極端な形状に走るのではなく、既存の持ち方の延長線上で使える「かぶせ持ち・つかみ持ち」に適したモデルを選ぶのが定石である。\n\n2. 持ち方の動的変化\nスレ主が自身のプレイ動画を確認した際、頻繁に持ち直していたという事実は、現在のマウス形状とグリップスタイルが完全に噛み合っていない可能性を示唆している。左右対称マウスは指の配置の自由度が高く、Dynamicなエイミングにおいて、手首の可動域を確保しやすい傾向がある。特にCounter-Strikeなどのタックシューターでは、微調整が効くモデルが好まれる。\n\n3. デバイス選択の考え方\n高価格なフラッグシップモデルをいきなり買うのではなく、まずはVXE R1 SE+のようなコストパフォーマンスに優れたモデルで左右対称の形状に慣れ、自分の手のサイズに合うかを確認してから、より高価な選択肢へステップアップするという意見が理にかなっている。また、マウスソール（X-raypad Jade Skatesなど）による滑りの調整も、操作感を改善するための重要なファクターである。",
+    "devices": [
+      {
+        "name": "VAXEE XE-S Wireless",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "左右対称マウスへの移行における第一歩として非常に高く評価されており、形状と操作性が優れている。"
+      },
+      {
+        "name": "Endgame Gear OP1 8k v2",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "FPSゲーム用として高い性能を持ち、多くのユーザーから推奨されている。"
+      },
+      {
+        "name": "Pulsar X2H v3 Mini",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "エルゴ形状から移行しても違和感が少なく、動的な持ち方に適した優れた形状として評価されている。"
+      },
+      {
+        "name": "VXE R1 SE+",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "価格が手頃で、高価なマウスを購入する前の試用やベースラインとして最適なモデル。"
+      },
+      {
+        "name": "X-raypad Jade Skates",
+        "category": "skates",
+        "sentiment": "positive",
+        "comment_ja": "マウスの操作感を大きく向上させるソールとして、XE-S Wirelessとの組み合わせで高く評価されている。"
+      },
+      {
+        "name": "Razer Viper V3 Pro",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "左右対称マウスの定番として、強力な選択肢の一つに挙げられている。"
+      },
+      {
+        "name": "ZOWIE ZA12",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "左右対称マウスの有力な候補として推奨されている。"
+      }
+    ],
+    "x_main_post": "長年エルゴマウスを使ってきたゲーマーが左右対称へ移行する際のヒント\n・まずはサイドが緩やかに凹んだモデルから試すのが定石\n・いきなり高級機ではなくコスパモデルで形状の適性を確認する\n・持ち方の見直しにはFPS録画による客観的な分析が有効",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "長年エルゴ形状のマウスしか使ってないのだ。左右対称に変えたらエイムは変わるのだ？",
+        "caption": "エルゴ派の悩み"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "形状が変わると指の可動域が広がって、Dynamicな操作がしやすくなるメリットがあるよ！",
+        "caption": "左右対称の利点"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "でもいきなり形を変えるのは不安なのだ…何から始めるのがいいのだ？",
+        "caption": "移行の第一歩"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "まずはサイドが少し凹んでいるモデルか、エルゴに近い感触の左右対称を選ぶのがコツだよ！",
+        "caption": "形状選びのコツ"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "最初はコスパの良いVXE R1 SE+とかで、自分の持ち方に合うか試すのがおすすめされてるよ！",
+        "caption": "安価な試行"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "なるほど！いきなり高いのを買わずに基準を作るのは賢いやり方なのだ！",
+        "caption": "納得の結論"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ、持ち直す癖がある人は今のマウスとグリップを見直すきっかけにしてみてね！",
+        "caption": "注意点"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19u5cfu8iw9sy",
+        "parent_id": "19u595allkdr9",
+        "depth": 4,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "今夜、XE-S Wireless（XE V2）で1時間ほどMW4をプレイしてみた。X-raypad Jade Skatesを4つ貼ってみたら、本当に素晴らしい感触だった！これまでかなりの数のマウスを使ってきたけど、すぐにトップクラスの評価になったよ。\nでもそれは、あくまで「自分にとって」の話。僕の手は20x9cmだし、XEの横幅の広さが気に入ってるんだ。君の手に合うかどうかは分からないね。\nNP-01は前方が細いし、NP-01sはさらに細い。エルゴを長年使ってきたなら、その路線で行くのは良い選択かもしれないね。"
+      },
+      {
+        "id": "19u59n68xnxr6",
+        "parent_id": "19u59cdd1r2qs",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "意見をありがとう！Endgame Gear OP1についてはよく聞くけど、まだ試したことはないんだ。二人目の人が勧めてくれているから、チェックしてみるよ。"
+      },
+      {
+        "id": "19u59cdd1r2qs",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "かつてIntelliMouse Explorerから始まって15年近くエルゴを使ってきたけど、Logicool G900を機に左右対称マウスへ移行したよ。\n最近の左右対称マウスは人間工学を考慮して設計されているから、移行は思ったほど辛くないはず。僕がPulsar X2H Miniを使う感覚は、昔使っていたLogicool G5とそこまで変わらないんだ。\n僕の手は18 x 8.5cmで、君よりも少し大きい中型サイズだと思う。\n転機になったのはRazer Viper Miniだった。数年使ってからCobraに乗り換えて、今はゲーム用にEndgame Gear OP1 8k v2、それ以外でPulsar X2H v3 Miniを使ってる。\nViper Miniが良かったのは、僕の「かぶせ・つかみ・指先」ハイブリッドグリップが非常に動的で、マウスの形状のおかげで複数の支点を持って快適に操作できたからだね。\n中継ぎとして良いのはVXE R1 SE+かな。それ自体が優秀なマウスだし、価格も手頃だから、高価なマウスを買う前のベースラインとして判断基準にするのに最適だよ。"
+      },
+      {
+        "id": "19u595allkdr9",
+        "parent_id": "19u56rb1rs2p1",
+        "depth": 3,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "そうなんだよね。君のコメントを見て読んだ記事のことを思い出したよ。特にNP-01は「エルゴ寄り」だけど、形状の主張が控えめなんだよね。\nXE-S Wirelessはどう？\n今晩プレイした時に自分の持ち方を録画してみたんだけど、面白いことにマウスを持ち直す回数が多くて、人差し指がマウス1ボタンから離れることもあった。もしかして、自分は正しい方向に向かっているのかな…？"
+      },
+      {
+        "id": "19u58ybwm6co4",
+        "parent_id": "19u558gcp9bj4",
+        "depth": 3,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 2,
+        "text": "なるほど、アドバイス感謝します！"
+      },
+      {
+        "id": "19u56y7x9txgl",
+        "parent_id": "19u552xjpoper",
+        "depth": 2,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ああ！ATK Arc 01っていう、NP-01のエルゴクローン（たしかそうだったはず）があと2日で発売されるよ。VAXEEよりもずっと安いだろうから、検討する価値はあるね。"
+      },
+      {
+        "id": "19u56rb1rs2p1",
+        "parent_id": "19u552xjpoper",
+        "depth": 2,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ハハ！僕はATK U2 V2 Ultimateを持ってるし、XE-S Wirelessも今夜届いたところだよ。NP-01やNP-01sのエルゴモデルを買おうか迷ってたけど、Endgame Gearの新しいEL1を注文したんだ。あれもかなり似た形状だからね。どれも良い選択肢だけど、エルゴからは離れたいんじゃなかったっけ？"
+      },
+      {
+        "id": "19u558gcp9bj4",
+        "parent_id": "19u54zqj094mc",
+        "depth": 2,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "言いたいのは、エルゴは一般的に大きいマウスが多いっていうこと。だから、大きなエルゴから大きな左右対称へ移行して、寸法を近づければ親しみやすさを維持できるんじゃないかなと思ってね。"
+      },
+      {
+        "id": "19u552xjpoper",
+        "parent_id": "19u54x8xtus9s",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "そう言うのが興味深いね。検討の一つにNP-01のエルゴモデルがあったんだけど、あれもその中間的な役割を果たしてくれるのかな？"
+      },
+      {
+        "id": "19u54zqj094mc",
+        "parent_id": "19u543z27bu05",
+        "depth": 1,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "洞察をありがとう！ZOWIEは形状が優れているから評価してるよ。ソフトウェアが肥大化してないのも良いよね。まあ、今DeathAdder V3 Proを使っている身としては、あまり設定ソフトの影響はないんだけどさ。"
+      },
+      {
+        "id": "19u54x8xtus9s",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "サイドが少し凹んでいたり、先細りしている左右対称マウスなら馴染めると思うよ。XE-S Wirelessは良い選択だと思う。あとはATKのU2 V2 Miniはどうかな？"
+      },
+      {
+        "id": "19u543z27bu05",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "最良の選択肢はRazer Viper V3 ProかZOWIE ZA12だと思うよ。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1yl68s3.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E9%95%B7%E5%B9%B4%E3%82%A8%E3%83%AB%E3%82%B4%E3%83%9E%E3%82%A6%E3%82%B9%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%8D%E3%81%9F%E3%82%B2%E3%83%BC%E3%83%9E%E3%83%BC%E3%81%8C%E5%B7%A6%E5%8F%B3%E5%AF%BE%E7%A7%B0%E3%81%B8%E7%A7%BB%E8%A1%8C%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AE%E3%83%92%E3%83%B3%E3%83%88%0A%E3%83%BB%E3%81%BE%E3%81%9A%E3%81%AF%E3%82%B5%E3%82%A4%E3%83%89%E3%81%8C%E7%B7%A9%E3%82%84%E3%81%8B%E3%81%AB%E5%87%B9%E3%82%93%E3%81%A0%E3%83%A2%E3%83%87%E3%83%AB%E3%81%8B%E3%82%89%E8%A9%A6%E3%81%99%E3%81%AE%E3%81%8C%E5%AE%9A%E7%9F%B3%0A%E3%83%BB%E3%81%84%E3%81%8D%E3%81%AA%E3%82%8A%E9%AB%98%E7%B4%9A%E6%A9%9F%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E3%82%B3%E3%82%B9%E3%83%91%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A7%E5%BD%A2%E7%8A%B6%E3%81%AE%E9%81%A9%E6%80%A7%E3%82%92%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B%0A%E3%83%BB%E6%8C%81%E3%81%A1%E6%96%B9%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97%E3%81%AB%E3%81%AFFPS%E9%8C%B2%E7%94%BB%E3%81%AB%E3%82%88%E3%82%8B%E5%AE%A2%E8%A6%B3%E7%9A%84%E3%81%AA%E5%88%86%E6%9E%90%E3%81%8C%E6%9C%89%E5%8A%B9%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yl68s3.html",
+    "created_at": "2026-12-16T04:07:07.979908+00:00"
+  },
+  {
+    "id": "1yl5rsq",
+    "subreddit": "MousepadReview",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Carpio G2.0 Larp",
+    "selftext_en": "I was just wondering why people dont use carpios, they really helped with playing games after a long day of work. I use fingertip grip and it adds a lot of stability that I would not have. I also have bad technique and I think it helps with using your arm more during aim. I do think its a little too heavy and it basically adds like 20 grams but I feel like its worth getting used to. Maybe im just a fat idiot larping but shit man Im just a brutha tryna get some karma so I can buy more on r/MouseMarket.",
+    "image_urls": [
+      "https://i.redd.it/pe4tqx3y1n7i1.png"
+    ],
+    "score": 12,
+    "num_comments": 17,
+    "permalink": "https://www.reddit.com/r/MousepadReview/comments/1yl5rsq/carpio_g20_larp/",
+    "comments": [
+      "[+9] Might give carpal tunnel over time, not really recommended.",
+      "[+7] Fairly certain they jumpstarted my cubital tunnel symptoms. Pretty sure im an outlier, but considering the reason why i got them was for that, theyre collecting dust now. They became the thing they sought to destroy. Theres other factors, but i remember using these and getting tingling and a bit of numbness. Felt relief once i stopped using them. The rest is a long story",
+      "[+2] Yeah that's nerve compression waiting to happen. I wear 2 sleeves on my mouse arm for my fingertip grip. Kibu reversible and Eadali black.\n\nKibu has some hand coverage, but it's not quite compatible with artisan pads, drags a little. Better than direct skin, but worse than the Eadali, which doesn't have palm coverage. Both together lets me move my arm in high humidity conditions and slows down how quickly the mousepad develops slow patches. I.e. 4 hours instead of 2.",
+      "[+1] Ergonomics is so important. These will help if you are positioned correctly. Ive used it for a year and it removed wrist pain but it can conflict with smooth aim due to the additional friction",
+      "[+-2] Didn’t know we had so many doctors on mousepad review giving advices",
+      "[+3] Surely just having a sleeve that covers your wrist is better than having another hard surface under your wrist limiting your ROM",
+      "[+1] Why would we? this is just a glorified last 20mm of a sleeve\n\npersonally I just don't use anything under my wrist, I can support it enough from the mouse and from my elbow that it doesn't drag too much",
+      "[+1] I tried one and the feet literally started coming off after one night",
+      "[+1] Thank you all for the advice really appreciate it I mainly started using it cuz I work a labor intensive job and want to play video games daily. Im probably going to stop using it. Thanks Again",
+      "[+1] I got the carpio g2.0 I can vouch for it. Check my review at overlordtechreviews.com\n\nThat said the reason I don't use it currently is it doesn't work well with glass pads. But on cloth pad e.g. Xraypad ac pro/origin pro it was fine. \n\nI'm a casual gamer and it worked fine for me apex legend and valorant. Can't speak what the pros think about it though.\n\nWithout the carpio using pc for decades, I developed sore palms. After I used the carpio for a month minimum the swelling receded, time to rest and heal. So yeah it does work, it reduces the pressure especially for your mouse hand. My keyboard hand was no where nearly as bad as my mouse hand.\n\nSo I don't think the duo kit is not as  necessary, so at minimum only get 1 for your hand that uses the mouse",
+      "[+2] Tried two different sizes and both were awful. Worst part is they barely glide",
+      "[+1] I use one every day, work great for me, removed a lot of pain I got from aimtraining. I'm VT Jade and think it might even help with tracking tasks, or in general every smooth motion. It makes your setup WAY faster, so beware. \n\nI strongly recommend removing the stock skates and putting dots on it.",
+      "[+2] I'll just leave this here 😬\n\nhttps://i.redd.it/unn4egg51s7i1.jpeg",
+      "[+1] https://i.redd.it/zri3ws991s7i1.jpeg",
+      "[+1] Lmsooooo this looks like a sock you cut holes in",
+      "[+1] I have the one without the strap and it honestly isn’t great for low sens. the feet are also slow compared to my mouse skates which causes a disconnect, and the contours are good for inly a very specific claw or palm grip which pigeon holes you.",
+      "[+0] If the 20g feels a lil too heavy, you can take off the stock skates and add faster dot skates. It'll feel a lil lighter as there's less contact and a smoother glide, so you're fighting it a lil less. Though, it will be a good bit lower to the surface."
+    ],
+    "comment_tree": [
+      {
+        "id": "19u528oyljg74",
+        "parent_id": null,
+        "author": "海外ユーザー1",
+        "flair": "Godzilla 2.0 - Lunar Speed",
+        "is_op": false,
+        "score": 9,
+        "body_en": "Might give carpal tunnel over time, not really recommended.",
+        "depth": 0,
+        "body_ja": "使っているうちに手根管症候群になる可能性があるから、あまりおすすめはできないかな。"
+      },
+      {
+        "id": "19u528vlzb550",
+        "parent_id": null,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 7,
+        "body_en": "Fairly certain they jumpstarted my cubital tunnel symptoms. Pretty sure im an outlier, but considering the reason why i got them was for that, theyre collecting dust now. They became the thing they sought to destroy. Theres other factors, but i remember using these and getting tingling and a bit of numbness. Felt relief once i stopped using them. The rest is a long story",
+        "depth": 0,
+        "body_ja": "これのせいで肘部管症候群の症状が一気に悪化したのはほぼ間違いないです。自分が特殊な例だとは思いますけど、そもそもそれを予防するために買ったのに、今じゃホコリを被ってますよ。破壊しようとした元凶そのものになってしまったわけです。他にも要因はあるでしょうけど、これを使っていてチクチクする感覚や軽いしびれが出たのを覚えています。使うのをやめたら楽になりました。まあ、これ以上は長くなるので割愛しますが。"
+      },
+      {
+        "id": "19u536mq3dxhh",
+        "parent_id": null,
+        "author": "海外ユーザー3",
+        "flair": "Pulsar D4v41(main) I also have most Artisans with all bases.",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Yeah that's nerve compression waiting to happen. I wear 2 sleeves on my mouse arm for my fingertip grip. Kibu reversible and Eadali black.\n\nKibu has some hand coverage, but it's not quite compatible with artisan pads, drags a little. Better than direct skin, but worse than the Eadali, which doesn't have palm coverage. Both together lets me move my arm in high humidity conditions and slows down how quickly the mousepad develops slow patches. I.e. 4 hours instead of 2.",
+        "depth": 0,
+        "body_ja": "ああ、それはいずれ神経圧迫を引き起こすやつだね。自分はつまみ持ちでマウスを操作する腕にアームカバーを2重に着けてるよ。Kibuのリバーシブルと、Eadaliの黒のやつ。\n\nKibuは手のひらまである程度カバーしてくれるんだけど、ARTISANのマウスパッドとは相性があまり良くなくて少し引きずる。直に肌が触れるよりはマシだけど、手のひらカバーがないEadaliよりは劣るね。この2つを組み合わせると高湿度な環境でも腕を動かせるし、マウスパッドに滑りの遅い部分ができるのを遅らせてくれる。例えば2時間で重くなるところが4時間持つようになるんだ。"
+      },
+      {
+        "id": "19u53fdq663lv",
+        "parent_id": null,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Ergonomics is so important. These will help if you are positioned correctly. Ive used it for a year and it removed wrist pain but it can conflict with smooth aim due to the additional friction",
+        "depth": 0,
+        "body_ja": "人間工学（エルゴノミクス）は本当に大事。正しい位置に配置できていれば効果はあるよ。自分は1年間使っていて手首の痛みが消えたけど、摩擦が増えるせいでスムーズなエイムとは干渉することがあるね。"
+      },
+      {
+        "id": "19u53hzywi8xs",
+        "parent_id": null,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": -2,
+        "body_en": "Didn’t know we had so many doctors on mousepad review giving advices",
+        "depth": 0,
+        "body_ja": "マウスパッドレビュー板にこんなにたくさんの医者が常駐してアドバイスをくれるとは知らなかったよ。"
+      },
+      {
+        "id": "19u56w20nujlw",
+        "parent_id": null,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "body_en": "Surely just having a sleeve that covers your wrist is better than having another hard surface under your wrist limiting your ROM",
+        "depth": 0,
+        "body_ja": "手首の下に硬いものを置いて可動域を制限するくらいなら、手首まで覆うアームカバーを使った方が絶対にいいはず。"
+      },
+      {
+        "id": "19u5dvdxtk7up",
+        "parent_id": null,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Why would we? this is just a glorified last 20mm of a sleeve\n\npersonally I just don't use anything under my wrist, I can support it enough from the mouse and from my elbow that it doesn't drag too much",
+        "depth": 0,
+        "body_ja": "なんでわざわざ使う必要がある？ これってアームカバーの先端20mmを大げさに飾り立てたようなものじゃん。\n\n個人的には手首の下には何も置かないな。マウスと肘で十分に支えられているから、手首を強く引きずることもないし。"
+      },
+      {
+        "id": "19u5jf9s72d35",
+        "parent_id": null,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I tried one and the feet literally started coming off after one night",
+        "depth": 0,
+        "body_ja": "1つ試してみたけど、たったの一晩でマジで底面のソールが剥がれ始めたよ。"
+      },
+      {
+        "id": "19u5o7sjdvl50",
+        "parent_id": null,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Thank you all for the advice really appreciate it I mainly started using it cuz I work a labor intensive job and want to play video games daily. Im probably going to stop using it. Thanks Again",
+        "depth": 0,
+        "body_ja": "みなさんアドバイス本当にありがとうございます。すごく感謝しています。肉体労働の仕事をしていて、それでも毎日ゲームをプレイしたかったので主に使い始めたのですが、たぶん使うのをやめると思います。改めて感謝です。"
+      },
+      {
+        "id": "19u5rzk80ld51",
+        "parent_id": null,
+        "author": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I got the carpio g2.0 I can vouch for it. Check my review at overlordtechreviews.com\n\nThat said the reason I don't use it currently is it doesn't work well with glass pads. But on cloth pad e.g. Xraypad ac pro/origin pro it was fine. \n\nI'm a casual gamer and it worked fine for me apex legend and valorant. Can't speak what the pros think about it though.\n\nWithout the carpio using pc for decades, I developed sore palms. After I used the carpio for a month minimum the swelling receded, time to rest and heal. So yeah it does work, it reduces the pressure especially for your mouse hand. My keyboard hand was no where nearly as bad as my mouse hand.\n\nSo I don't think the duo kit is not as  necessary, so at minimum only get 1 for your hand that uses the mouse",
+        "depth": 0,
+        "body_ja": "Carpio G2.0を持ってるけど、自分はおすすめできるよ。overlordtechreviews.comにある自分のレビューを見てみてほしい。\n\nそうは言っても、現在使っていない理由はガラスパッドとの相性が悪いからなんだ。でもX-raypad Aqua Control ProやOrigin Proみたいな布製パッドなら問題なかったよ。\n\n自分はカジュアルゲーマーで、Apex LegendsやVALORANTで快適に使えた。プロがどう思うかまでは分からないけどね。\n\nCarpioを使わずに何十年もPCを使っていたら手のひらが痛むようになっちゃったんだけど、Carpioを最低1ヶ月使ったら腫れが引いて、休ませて回復させる時間ができた。だから実際に効果はあるよ。特にマウスを持つ手の圧力を減らしてくれる。キーボード側の手はマウス側ほど酷くならなかったしね。\n\nだから両手用のデュオキットまでは必要なくて、最低限マウスを持つ手用に1個だけ買えば十分だと思う。"
+      },
+      {
+        "id": "19u5y3xi1y7y8",
+        "parent_id": null,
+        "author": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "Tried two different sizes and both were awful. Worst part is they barely glide",
+        "depth": 0,
+        "body_ja": "2種類のサイズを試してみたけど、どっちも酷かった。一番最悪なのはほとんど滑らないこと。"
+      },
+      {
+        "id": "19u643pt8pv43",
+        "parent_id": null,
+        "author": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I use one every day, work great for me, removed a lot of pain I got from aimtraining. I'm VT Jade and think it might even help with tracking tasks, or in general every smooth motion. It makes your setup WAY faster, so beware. \n\nI strongly recommend removing the stock skates and putting dots on it.",
+        "depth": 0,
+        "body_ja": "毎日使ってるけど、自分にはすごく合ってるよ。エイム練習で生じていた痛みがかなり取れた。自分はVoltaic Jadeだけど、Trackingタスク全般や、スムーズな動かし方全般を助けてくれてるとすら思う。操作環境がめちゃくちゃ速くなるからそこは注意してね。\n\n標準マウスソールを剥がして汎用ドットソールを貼るのを強くおすすめするよ。"
+      },
+      {
+        "id": "19u6arovphk8z",
+        "parent_id": null,
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "body_en": "I'll just leave this here 😬\n\nhttps://i.redd.it/unn4egg51s7i1.jpeg",
+        "depth": 0,
+        "body_ja": "これだけ置いておくね😬\n\nhttps://i.redd.it/unn4egg51s7i1.jpeg"
+      },
+      {
+        "id": "19u6asn1ai7r9",
+        "parent_id": "19u6arovphk8z",
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "https://i.redd.it/zri3ws991s7i1.jpeg",
+        "depth": 1,
+        "body_ja": "https://i.redd.it/zri3ws991s7i1.jpeg"
+      },
+      {
+        "id": "19u6u12ygif9c",
+        "parent_id": "19u6asn1ai7r9",
+        "author": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Lmsooooo this looks like a sock you cut holes in",
+        "depth": 2,
+        "body_ja": "クソワロタｗｗ これ穴開けた靴下にしか見えないんだけど。"
+      },
+      {
+        "id": "19u6ovi81gfy9",
+        "parent_id": null,
+        "author": "海外ユーザー14",
+        "flair": "looking for endgame",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I have the one without the strap and it honestly isn’t great for low sens. the feet are also slow compared to my mouse skates which causes a disconnect, and the contours are good for inly a very specific claw or palm grip which pigeon holes you.",
+        "depth": 0,
+        "body_ja": "ストラップのないバージョンを持ってるけど、ぶっちゃけローセンシには向いてない。マウスソールと比べて底面のソールが遅いから操作にズレが生じるし、形状もごく特定のつかみ持ちやかぶせ持ちにしか合わないから、持ち方をガチガチに制限されちゃうんだよね。"
+      },
+      {
+        "id": "19u6ro3xbs7ur",
+        "parent_id": null,
+        "author": "海外ユーザー15",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "body_en": "If the 20g feels a lil too heavy, you can take off the stock skates and add faster dot skates. It'll feel a lil lighter as there's less contact and a smoother glide, so you're fighting it a lil less. Though, it will be a good bit lower to the surface.",
+        "depth": 0,
+        "body_ja": "もし20gがちょっと重く感じるなら、標準マウスソールを剥がしてもっと速い汎用ドットソールを貼るといいよ。接地面積が減って滑りがスムーズになるから、器具と戦う感覚が減って少し軽く感じるはず。ただ、パッド表面に対して手首の高さはかなり低くなるけどね。"
+      }
+    ],
+    "title_ja": "可動式リストレストCarpio G2.0はFPSでアリか？手の痛み対策とエイムへの影響",
+    "hook_ja": "手首の負担軽減や腕エイムの補助を期待して可動式リストレストを導入するプレイヤーがいますが、実際の効果には大きな賛否があります。神経圧迫のリスクやマウスパッドとの相性、アームカバーによる代替案などリアルな意見が集まりました。",
+    "op_post_ja": "みんながどうしてCarpioを使わないのか気になって投稿しました。肉体労働で疲れた長い一日の後にゲームをするとき、本当に助かっているんですよね。自分はつまみ持ちなのですが、これを使うと普段はない安定感がかなり増します。エイムのフォームも悪いので、エイム中に腕をよりしっかり使うのにも役立っていると感じています。少し重すぎる気はしていて、実質20gほど重くなるようなものですが、慣れる価値はあると思っています。ただ自分がアホな真似をしてるだけかもしれないし、ぶっちゃけr/MouseMarketで買い物するためのカルマが欲しいだけなんですが。",
+    "consensus_points": [
+      "長時間の圧迫により手根管症候群や肘部管症候群などの神経圧迫・しびれを引き起こす健康リスクが懸念されている",
+      "可動域（ROM）の制限や標準マウスソールとの滑りのズレが生じ、特にローセンシやスムーズなエイムを阻害しやすい",
+      "手首の摩擦対策や負担軽減が目的なら、硬い器具よりも手のひらまで覆うアームカバーを使う方がエイムへの悪影響が少ない"
+    ],
+    "detailed_analysis_ja": "デルタハブ社が販売する可動式リストレスト「Carpio G2.0」は、手首（母指球・小指球付近）を乗せたままマウスパッド上を滑らせることができるエルゴノミクス器具です。本スレッドでは、つまみ持ちでの安定感向上や腕エイムの意識づけに有効とするスレ主に対し、FPSゲーマーとしての実用性や健康面から多くの批判的・肯定的な意見が交わされました。\n\n【1. 神経圧迫とエルゴノミクスに関する懸念】\nコメント欄で最も強く指摘されたのは、手首底面を硬い素材で支え続けることによる神経圧迫のリスクです。手首中央には正中神経が通る手根管があり、小指側には尺骨神経が存在します。これらを局所的に圧迫し続けると、手根管症候群や肘部管症候群を誘発・悪化させ、手のしびれや痛みを引き起こす恐れがあります。実際に「導入後に肘部管症候群の症状が出て使用を中止した」という体験談も寄せられており、万人向けの健康器具とは言えない実態が浮き彫りになりました。\n\n【2. エイムパフォーマンスへの影響とソールの滑走速度】\nエイム競技の観点からは、可動域（ROM: Range of Motion）の制限と摩擦抵抗の不均一さが問題視されています。特にローセンシプレイヤーの場合、手首にハードウェアを装着することで繊細な手首の微調整が封じられ、腕の大きな振りとマウス自体の操作感にズレが生じます。また、Carpio底面の標準マウスソールは滑りが重く耐久性が低いため、マウス本体のソール（PTFEや汎用ドットソール）との滑走速度の差が違和感を生みます。一部の上級者（Voltaic Jade達成者など）からは「痛みが消え、Tracking全般のスムーズさに寄与した」「標準マウスソールを剥がして汎用ドットソールに交換すれば劇的に滑りが改善する」という肯定的な声もありますが、ガラス製マウスパッドとの相性の悪さや持ち方の固定化といったデメリットも目立ちます。\n\n【3. アームカバー（スリーブ）という代替選択肢】\n手首とマウスパッドの接触摩擦を減らし、安定した腕エイムを行いたい場合の代替案として、手のひらまでカバーするタイプのアームカバー（スリーブ）が強く推奨されています。布製カバーであれば神経を局所圧迫することなく、高湿度環境での引っかかりを防ぎ、マウスパッドの消耗や汚れも軽減できるため、競技シーンにおいてはハードなリストレストよりも圧倒的に支持されています。",
+    "devices": [
+      {
+        "name": "X-raypad Aqua Control Pro",
+        "category": "mousepad",
+        "sentiment": "positive",
+        "comment_ja": "布製マウスパッドとしてCarpio G2.0と組み合わせても問題なく使用できると評されています。"
+      },
+      {
+        "name": "X-raypad Origin Pro",
+        "category": "mousepad",
+        "sentiment": "positive",
+        "comment_ja": "滑走面との相性に問題がなく、リストレストと併用可能な布製パッドとして挙げられています。"
+      }
+    ],
+    "x_main_post": "可動式リストレストCarpio G2.0はFPSで使えるのか？海外勢のリアルな結論まとめ。\n\n・手首の神経圧迫によりしびれや痛みを誘発するリスク\n・可動域の制限やソールの摩擦差でローセンシのエイムを阻害\n・負担軽減なら手のひらまで覆うアームカバー推奨",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "手首につける可動リストレストってエイムに使えるのだ？",
+        "caption": "可動リストレストは使える？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "海外ではエイムや健康面から否定的な意見が多いんだよね！",
+        "caption": "海外では否定派が優勢！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "手首の負担を減らせて良さそうなのになんでなのだ？",
+        "caption": "なぜ否定的なのか？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "手首を硬い台に乗せ続けると神経を圧迫して痺れる危険があるんだよ。",
+        "caption": "神経圧迫のリスクがある"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "それにソールの滑りが遅くて可動域も狭まるからローセンシと相性最悪なんだよね。",
+        "caption": "滑走のズレと可動域制限"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "摩擦を減らして負担を下げたい時はどうすればいいのだ？",
+        "caption": "対策はどうすれば？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "手のひらまで覆えるタイプのアームカバーを使うのが一番おすすめだよ！",
+        "caption": "アームカバーがおすすめ！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "19u528oyljg74",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "Godzilla 2.0 - Lunar Speed",
+        "is_op": false,
+        "score": 9,
+        "text": "使っているうちに手根管症候群になる可能性があるから、あまりおすすめはできないかな。"
+      },
+      {
+        "id": "19u528vlzb550",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 7,
+        "text": "これのせいで肘部管症候群の症状が一気に悪化したのはほぼ間違いないです。自分が特殊な例だとは思いますけど、そもそもそれを予防するために買ったのに、今じゃホコリを被ってますよ。破壊しようとした元凶そのものになってしまったわけです。他にも要因はあるでしょうけど、これを使っていてチクチクする感覚や軽いしびれが出たのを覚えています。使うのをやめたら楽になりました。まあ、これ以上は長くなるので割愛しますが。"
+      },
+      {
+        "id": "19u536mq3dxhh",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "Pulsar D4v41(main) I also have most Artisans with all bases.",
+        "is_op": false,
+        "score": 2,
+        "text": "ああ、それはいずれ神経圧迫を引き起こすやつだね。自分はつまみ持ちでマウスを操作する腕にアームカバーを2重に着けてるよ。Kibuのリバーシブルと、Eadaliの黒のやつ。\n\nKibuは手のひらまである程度カバーしてくれるんだけど、ARTISANのマウスパッドとは相性があまり良くなくて少し引きずる。直に肌が触れるよりはマシだけど、手のひらカバーがないEadaliよりは劣るね。この2つを組み合わせると高湿度な環境でも腕を動かせるし、マウスパッドに滑りの遅い部分ができるのを遅らせてくれる。例えば2時間で重くなるところが4時間持つようになるんだ。"
+      },
+      {
+        "id": "19u53fdq663lv",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "人間工学（エルゴノミクス）は本当に大事。正しい位置に配置できていれば効果はあるよ。自分は1年間使っていて手首の痛みが消えたけど、摩擦が増えるせいでスムーズなエイムとは干渉することがあるね。"
+      },
+      {
+        "id": "19u53hzywi8xs",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": -2,
+        "text": "マウスパッドレビュー板にこんなにたくさんの医者が常駐してアドバイスをくれるとは知らなかったよ。"
+      },
+      {
+        "id": "19u56w20nujlw",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 3,
+        "text": "手首の下に硬いものを置いて可動域を制限するくらいなら、手首まで覆うアームカバーを使った方が絶対にいいはず。"
+      },
+      {
+        "id": "19u5dvdxtk7up",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "なんでわざわざ使う必要がある？ これってアームカバーの先端20mmを大げさに飾り立てたようなものじゃん。\n\n個人的には手首の下には何も置かないな。マウスと肘で十分に支えられているから、手首を強く引きずることもないし。"
+      },
+      {
+        "id": "19u5jf9s72d35",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "1つ試してみたけど、たったの一晩でマジで底面のソールが剥がれ始めたよ。"
+      },
+      {
+        "id": "19u5o7sjdvl50",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "みなさんアドバイス本当にありがとうございます。すごく感謝しています。肉体労働の仕事をしていて、それでも毎日ゲームをプレイしたかったので主に使い始めたのですが、たぶん使うのをやめると思います。改めて感謝です。"
+      },
+      {
+        "id": "19u5rzk80ld51",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Carpio G2.0を持ってるけど、自分はおすすめできるよ。overlordtechreviews.comにある自分のレビューを見てみてほしい。\n\nそうは言っても、現在使っていない理由はガラスパッドとの相性が悪いからなんだ。でもX-raypad Aqua Control ProやOrigin Proみたいな布製パッドなら問題なかったよ。\n\n自分はカジュアルゲーマーで、Apex LegendsやVALORANTで快適に使えた。プロがどう思うかまでは分からないけどね。\n\nCarpioを使わずに何十年もPCを使っていたら手のひらが痛むようになっちゃったんだけど、Carpioを最低1ヶ月使ったら腫れが引いて、休ませて回復させる時間ができた。だから実際に効果はあるよ。特にマウスを持つ手の圧力を減らしてくれる。キーボード側の手はマウス側ほど酷くならなかったしね。\n\nだから両手用のデュオキットまでは必要なくて、最低限マウスを持つ手用に1個だけ買えば十分だと思う。"
+      },
+      {
+        "id": "19u5y3xi1y7y8",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "2種類のサイズを試してみたけど、どっちも酷かった。一番最悪なのはほとんど滑らないこと。"
+      },
+      {
+        "id": "19u643pt8pv43",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "毎日使ってるけど、自分にはすごく合ってるよ。エイム練習で生じていた痛みがかなり取れた。自分はVoltaic Jadeだけど、Trackingタスク全般や、スムーズな動かし方全般を助けてくれてるとすら思う。操作環境がめちゃくちゃ速くなるからそこは注意してね。\n\n標準マウスソールを剥がして汎用ドットソールを貼るのを強くおすすめするよ。"
+      },
+      {
+        "id": "19u6arovphk8z",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 2,
+        "text": "これだけ置いておくね😬\n\nhttps://i.redd.it/unn4egg51s7i1.jpeg"
+      },
+      {
+        "id": "19u6asn1ai7r9",
+        "parent_id": "19u6arovphk8z",
+        "depth": 1,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "https://i.redd.it/zri3ws991s7i1.jpeg"
+      },
+      {
+        "id": "19u6u12ygif9c",
+        "parent_id": "19u6asn1ai7r9",
+        "depth": 2,
+        "speaker": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "クソワロタｗｗ これ穴開けた靴下にしか見えないんだけど。"
+      },
+      {
+        "id": "19u6ovi81gfy9",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー14",
+        "flair": "looking for endgame",
+        "is_op": false,
+        "score": 1,
+        "text": "ストラップのないバージョンを持ってるけど、ぶっちゃけローセンシには向いてない。マウスソールと比べて底面のソールが遅いから操作にズレが生じるし、形状もごく特定のつかみ持ちやかぶせ持ちにしか合わないから、持ち方をガチガチに制限されちゃうんだよね。"
+      },
+      {
+        "id": "19u6ro3xbs7ur",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー15",
+        "flair": "",
+        "is_op": false,
+        "score": 0,
+        "text": "もし20gがちょっと重く感じるなら、標準マウスソールを剥がしてもっと速い汎用ドットソールを貼るといいよ。接地面積が減って滑りがスムーズになるから、器具と戦う感覚が減って少し軽く感じるはず。ただ、パッド表面に対して手首の高さはかなり低くなるけどね。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.github.io/aimlog/articles/1yl5rsq.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E5%8F%AF%E5%8B%95%E5%BC%8F%E3%83%AA%E3%82%B9%E3%83%88%E3%83%AC%E3%82%B9%E3%83%88Carpio%20G2.0%E3%81%AFFPS%E3%81%A7%E4%BD%BF%E3%81%88%E3%82%8B%E3%81%AE%E3%81%8B%EF%BC%9F%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%AE%E3%83%AA%E3%82%A2%E3%83%AB%E3%81%AA%E7%B5%90%E8%AB%96%E3%81%BE%E3%81%A8%E3%82%81%E3%80%82%0A%0A%E3%83%BB%E6%89%8B%E9%A6%96%E3%81%AE%E7%A5%9E%E7%B5%8C%E5%9C%A7%E8%BF%AB%E3%81%AB%E3%82%88%E3%82%8A%E3%81%97%E3%81%B3%E3%82%8C%E3%82%84%E7%97%9B%E3%81%BF%E3%82%92%E8%AA%98%E7%99%BA%E3%81%99%E3%82%8B%E3%83%AA%E3%82%B9%E3%82%AF%0A%E3%83%BB%E5%8F%AF%E5%8B%95%E5%9F%9F%E3%81%AE%E5%88%B6%E9%99%90%E3%82%84%E3%82%BD%E3%83%BC%E3%83%AB%E3%81%AE%E6%91%A9%E6%93%A6%E5%B7%AE%E3%81%A7%E3%83%AD%E3%83%BC%E3%82%BB%E3%83%B3%E3%82%B7%E3%81%AE%E3%82%A8%E3%82%A4%E3%83%A0%E3%82%92%E9%98%BB%E5%AE%B3%0A%E3%83%BB%E8%B2%A0%E6%8B%85%E8%BB%BD%E6%B8%9B%E3%81%AA%E3%82%89%E6%89%8B%E3%81%AE%E3%81%B2%E3%82%89%E3%81%BE%E3%81%A7%E8%A6%86%E3%81%86%E3%82%A2%E3%83%BC%E3%83%A0%E3%82%AB%E3%83%90%E3%83%BC%E6%8E%A8%E5%A5%A8%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.github.io/aimlog/articles/1yl5rsq.html",
+    "created_at": "2026-12-16T04:10:18.996847+00:00"
   }
 ]
