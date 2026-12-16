@@ -5,10 +5,50 @@
   <id>https://aimswamp.github.io/aimlog/</id>
   <link href="https://aimswamp.github.io/aimlog/" rel="alternate" type="text/html"/>
   <link href="https://aimswamp.github.io/aimlog/feed.xml" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-16T04:10:18Z</updated>
+  <updated>2026-12-16T10:00:13Z</updated>
   <author>
     <name>エイム沼の海外ログ</name>
   </author>
+  <entry>
+    <title>Logicool G PRO X SUPERLIGHT 2でドットソールが底面擦れを起こす原因と対策</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1yl7ryo.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1yl7ryo.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-16T10:00:13Z</updated>
+    <category term="マウスパッド・ソール"/>
+    <summary type="text">ガラスマウスパッド使用時にGPX2でドットソールを使うと、ソール用窪み（溝）の深さのせいで底面が擦れる問題が多発。ユーザーたちが実践している高さ調整テクニックや解決法をまとめて紹介します。</summary>
+  </entry>
+  <entry>
+    <title>静音ゲーミングマウスの打ち心地と操作性に対する海外ユーザーのリアルな評価と意識の変化</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1yl9ex4.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1yl9ex4.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-16T09:54:25Z</updated>
+    <category term="マウス"/>
+    <summary type="text">クリック音の静かな静音マウスに対するユーザーの評価は分かれますが、使用を続けるうちに独自のタクタイル感に魅力を感じるユーザーも少なくありません。音のフィードバックや打鍵感の違いについて海外のリアルな議論をまとめています。</summary>
+  </entry>
+  <entry>
+    <title>Endgame Gear OP1 8K (EL1) レビュー：有線ながら圧倒的性能と優れた形状を誇るゲーミングマウス</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1yl9xne.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1yl9xne.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-16T09:53:11Z</updated>
+    <category term="マウス"/>
+    <summary type="text">Endgame Gearの新作有線マウス「OP1 8K（EL1）」を購入したユーザーによる詳細な感想です。右サイドの出っ張りやケーブルへの懸念を払拭し、持ちやすさとクリック遅延・センサー性能の高さが絶賛されています。</summary>
+  </entry>
+  <entry>
+    <title>VoltaicのGMランクに到達！達成者による成長の軌跡とスコアに関する議論</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1ylachp.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1ylachp.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-16T09:49:43Z</updated>
+    <category term="AIM練習・理論"/>
+    <summary type="text">エイムトレーニングコミュニティVoltaicでGM（グランドマスター）スコアを初めて達成したプレイヤーのスレッド。シーズン変更に伴う難易度調整や練習方法について活発な議論が交わされている。</summary>
+  </entry>
+  <entry>
+    <title>フリック終動のブレと行き過ぎを抑え、最速でターゲットを繋ぐSwitching練習法</title>
+    <id>https://aimswamp.github.io/aimlog/articles/1ylb3ri.html</id>
+    <link href="https://aimswamp.github.io/aimlog/articles/1ylb3ri.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-16T09:46:44Z</updated>
+    <category term="AIM練習・理論"/>
+    <summary type="text">派手なキルクリップを求めてフリック速度を上げると、着弾時の手ブレや行き過ぎ（オーバーフリック）に悩まされがちです。海外のエイム猛者たちは、単発の速度よりもダウンタイムの削減と減速コントロールこそが結果的に最速のテンポを生むと提唱しています。</summary>
+  </entry>
   <entry>
     <title>可動式リストレストCarpio G2.0はFPSでアリか？手の痛み対策とエイムへの影響</title>
     <id>https://aimswamp.github.io/aimlog/articles/1yl5rsq.html</id>
@@ -3893,17 +3933,17 @@
     <title>デバイス別・海外評判まとめ一覧 | エイム沼の海外ログ</title>
     <id>https://aimswamp.github.io/aimlog/devices/</id>
     <link href="https://aimswamp.github.io/aimlog/devices/" rel="alternate" type="text/html"/>
-    <updated>2026-12-16T04:10:18Z</updated>
+    <updated>2026-12-16T10:00:13Z</updated>
     <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで複数回議論されたゲーミングマウス・マウスパッド・ソール全100機種の評判まとめ一覧。</summary>
+    <summary type="text">海外Redditで複数回議論されたゲーミングマウス・マウスパッド・ソール全101機種の評判まとめ一覧。</summary>
   </entry>
   <entry>
     <title>Logicool G PRO X SUPERLIGHT 2 の海外評判・レビューまとめ</title>
     <id>https://aimswamp.github.io/aimlog/devices/logicool-g-pro-x-superlight-2.html</id>
     <link href="https://aimswamp.github.io/aimlog/devices/logicool-g-pro-x-superlight-2.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-14T00:00:00Z</updated>
+    <updated>2026-12-16T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで37件のスレッドに登場した Logicool G PRO X SUPERLIGHT 2 の評価・比較まとめ。</summary>
+    <summary type="text">海外Redditで39件のスレッドに登場した Logicool G PRO X SUPERLIGHT 2 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>Razer Viper V3 Pro の海外評判・レビューまとめ</title>
@@ -3951,7 +3991,7 @@
     <link href="https://aimswamp.github.io/aimlog/devices/endgame-gear-op1-8k.html" rel="alternate" type="text/html"/>
     <updated>2026-12-16T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで19件のスレッドに登場した Endgame Gear OP1 8K の評価・比較まとめ。</summary>
+    <summary type="text">海外Redditで20件のスレッドに登場した Endgame Gear OP1 8K の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>ARTISAN 99式 の海外評判・レビューまとめ</title>
@@ -3973,9 +4013,9 @@
     <title>Wallhack SP-005 の海外評判・レビューまとめ</title>
     <id>https://aimswamp.github.io/aimlog/devices/wallhack-sp-005.html</id>
     <link href="https://aimswamp.github.io/aimlog/devices/wallhack-sp-005.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-12T00:00:00Z</updated>
+    <updated>2026-12-16T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで13件のスレッドに登場した Wallhack SP-005 の評価・比較まとめ。</summary>
+    <summary type="text">海外Redditで14件のスレッドに登場した Wallhack SP-005 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>Razer Viper V4 Pro の海外評判・レビューまとめ</title>
@@ -4408,6 +4448,14 @@
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで4件のスレッドに登場した Razer DeathAdder V4 Pro の評価・比較まとめ。</summary>
+  </entry>
+  <entry>
+    <title>X-raypad Obsidian Pro Skates の海外評判・レビューまとめ</title>
+    <id>https://aimswamp.github.io/aimlog/devices/x-raypad-obsidian-pro-skates.html</id>
+    <link href="https://aimswamp.github.io/aimlog/devices/x-raypad-obsidian-pro-skates.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="デバイスまとめ"/>
+    <summary type="text">海外Redditで3件のスレッドに登場した X-raypad Obsidian Pro Skates の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>VXE MAD R の海外評判・レビューまとめ</title>

@@ -65,6 +65,7 @@ https://aimswamp.github.io/aimlog/devices/logicool-g502-hero.html
 https://aimswamp.github.io/aimlog/devices/zowie-u2.html
 https://aimswamp.github.io/aimlog/devices/razer-strider.html
 https://aimswamp.github.io/aimlog/devices/razer-deathadder-v4-pro.html
+https://aimswamp.github.io/aimlog/devices/x-raypad-obsidian-pro-skates.html
 https://aimswamp.github.io/aimlog/devices/vxe-mad-r.html
 https://aimswamp.github.io/aimlog/devices/teevolution-terra.html
 https://aimswamp.github.io/aimlog/devices/ninjutso-sora-v3.html
@@ -101,6 +102,11 @@ https://aimswamp.github.io/aimlog/devices/zaopin-z1-pro.html
 https://aimswamp.github.io/aimlog/devices/razer-deathadder-essential.html
 https://aimswamp.github.io/aimlog/devices/glorious-model-o.html
 https://aimswamp.github.io/aimlog/devices/endgame-gear-xm2-8k.html
+https://aimswamp.github.io/aimlog/articles/1yl7ryo.html
+https://aimswamp.github.io/aimlog/articles/1yl9ex4.html
+https://aimswamp.github.io/aimlog/articles/1yl9xne.html
+https://aimswamp.github.io/aimlog/articles/1ylachp.html
+https://aimswamp.github.io/aimlog/articles/1ylb3ri.html
 https://aimswamp.github.io/aimlog/articles/1yl5rsq.html
 https://aimswamp.github.io/aimlog/articles/1yl68s3.html
 https://aimswamp.github.io/aimlog/articles/1yl6kdf.html
