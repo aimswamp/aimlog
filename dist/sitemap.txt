@@ -7,8 +7,8 @@ https://aimswamp.github.io/aimlog/devices/artisan-zero.html
 https://aimswamp.github.io/aimlog/devices/wallhack-sp-004.html
 https://aimswamp.github.io/aimlog/devices/logicool-g-pro-x-superlight.html
 https://aimswamp.github.io/aimlog/devices/artisan-zero-soft.html
-https://aimswamp.github.io/aimlog/devices/artisan-type-99.html
 https://aimswamp.github.io/aimlog/devices/endgame-gear-op1-8k.html
+https://aimswamp.github.io/aimlog/devices/artisan-type-99.html
 https://aimswamp.github.io/aimlog/devices/x-raypad-jade-skates.html
 https://aimswamp.github.io/aimlog/devices/wallhack-sp-005.html
 https://aimswamp.github.io/aimlog/devices/razer-viper-v4-pro.html
@@ -27,6 +27,7 @@ https://aimswamp.github.io/aimlog/devices/atk-f1.html
 https://aimswamp.github.io/aimlog/devices/x-raypad-obsidian-skates.html
 https://aimswamp.github.io/aimlog/devices/razer-deathadder-v3.html
 https://aimswamp.github.io/aimlog/devices/hitscan-hyperlight-x.html
+https://aimswamp.github.io/aimlog/devices/endgame-gear-op1-8k-v2.html
 https://aimswamp.github.io/aimlog/devices/lamzu-thorn.html
 https://aimswamp.github.io/aimlog/devices/artisan-hayate-otsu.html
 https://aimswamp.github.io/aimlog/devices/wlmouse-beast-x.html
@@ -36,7 +37,6 @@ https://aimswamp.github.io/aimlog/devices/keychron-m4.html
 https://aimswamp.github.io/aimlog/devices/razer-orochi-v2.html
 https://aimswamp.github.io/aimlog/devices/razer-deathadder-v3-hyperspeed.html
 https://aimswamp.github.io/aimlog/devices/mchose-l7-ultra-plus.html
-https://aimswamp.github.io/aimlog/devices/endgame-gear-op1-8k-v2.html
 https://aimswamp.github.io/aimlog/devices/endgame-gear-op1.html
 https://aimswamp.github.io/aimlog/devices/atk-a9.html
 https://aimswamp.github.io/aimlog/devices/pulsar-superglide-glass-mousepad.html
@@ -67,6 +67,7 @@ https://aimswamp.github.io/aimlog/devices/razer-strider.html
 https://aimswamp.github.io/aimlog/devices/razer-deathadder-v4-pro.html
 https://aimswamp.github.io/aimlog/devices/vxe-mad-r.html
 https://aimswamp.github.io/aimlog/devices/teevolution-terra.html
+https://aimswamp.github.io/aimlog/devices/ninjutso-sora-v3.html
 https://aimswamp.github.io/aimlog/devices/mad-catz-r-a-t-8-plus.html
 https://aimswamp.github.io/aimlog/devices/esportstiger-ice-v2.html
 https://aimswamp.github.io/aimlog/devices/endgame-gear-op18k.html
@@ -100,6 +101,11 @@ https://aimswamp.github.io/aimlog/devices/zaopin-z1-pro.html
 https://aimswamp.github.io/aimlog/devices/razer-deathadder-essential.html
 https://aimswamp.github.io/aimlog/devices/glorious-model-o.html
 https://aimswamp.github.io/aimlog/devices/endgame-gear-xm2-8k.html
+https://aimswamp.github.io/aimlog/articles/1yl5rsq.html
+https://aimswamp.github.io/aimlog/articles/1yl68s3.html
+https://aimswamp.github.io/aimlog/articles/1yl6kdf.html
+https://aimswamp.github.io/aimlog/articles/1ykmpqq.html
+https://aimswamp.github.io/aimlog/articles/1ykzebi.html
 https://aimswamp.github.io/aimlog/articles/1ylbe8x.html
 https://aimswamp.github.io/aimlog/articles/1ylbjio.html
 https://aimswamp.github.io/aimlog/articles/1ykkrmv.html
