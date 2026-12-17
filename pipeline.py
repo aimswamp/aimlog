@@ -1236,7 +1236,7 @@ def build_x_reply_text(
 ) -> str:
     """Xの2ポスト目（リプライ欄）に貼る記事URL＋関連デバイスまとめURLを生成する。"""
     aid = str(article.get("id") or "").strip()
-    base = (site_base_url or "https://aimswamp.github.io/aimlog").strip().rstrip("/")
+    base = (site_base_url or "https://aimswamp.com").strip().rstrip("/")
     art_url = f"{base}/articles/{aid}.html" if aid else str(article.get("article_url") or "").strip()
     if not art_url:
         return ""
@@ -2001,7 +2001,7 @@ def build_site(
     updated_date = dt.datetime.now().strftime("%Y.%m.%d")
 
     cfg = env if env is not None else os.environ
-    site_base_url = (cfg.get("SITE_BASE_URL") or "https://aimswamp.github.io/aimlog").strip().rstrip("/")
+    site_base_url = (cfg.get("SITE_BASE_URL") or "https://aimswamp.com").strip().rstrip("/")
     feed_link_tag = (
         f'\n  <link rel="alternate" type="application/atom+xml" '
         f'title="エイム沼の海外ログ Atom Feed" '
@@ -5524,7 +5524,7 @@ def build_x_poster(
     published.sort(key=lambda a: a.get("created_at", ""), reverse=True)
 
     cfg = env if env is not None else os.environ
-    site_base_url = (cfg.get("SITE_BASE_URL") or "https://aimswamp.github.io/aimlog").strip().rstrip("/")
+    site_base_url = (cfg.get("SITE_BASE_URL") or "https://aimswamp.com").strip().rstrip("/")
     _, device_hub_by_key = aggregate_device_hubs(published, master, env)
 
     now_utc = dt.datetime.now(dt.timezone.utc)
@@ -6955,7 +6955,7 @@ def self_test() -> None:
         build_site(
             sample_articles,
             out_dir=tmp_path,
-            env={"AMAZON_ASSOC_TAG": "test-22", "SITE_BASE_URL": "https://aimswamp.github.io/aimlog"},
+            env={"AMAZON_ASSOC_TAG": "test-22", "SITE_BASE_URL": "https://aimswamp.com"},
         )
         index_content = (tmp_path / "index.html").read_text(encoding="utf-8")
         archive_content = (tmp_path / "archive.html").read_text(encoding="utf-8")
@@ -6976,7 +6976,7 @@ def self_test() -> None:
         assert "BIZ+UDPGothic" not in index_content
         assert "<style>" not in index_content
         assert "data-search=" not in index_content
-        assert 'rel="canonical" href="https://aimswamp.github.io/aimlog/"' in index_content
+        assert 'rel="canonical" href="https://aimswamp.com/"' in index_content
         assert "application/ld+json" in index_content
         assert ":root {" in style_css_content
         assert len(search_idx_data) == 1 and search_idx_data[0]["id"] == "demo1"
@@ -6985,36 +6985,36 @@ def self_test() -> None:
         assert "全スレッド索引" in archive_content
         assert 'href="style.css?v=' in archive_content
         assert 'href="articles/demo1.html"' in archive_content
-        assert 'rel="canonical" href="https://aimswamp.github.io/aimlog/archive.html"' in archive_content
+        assert 'rel="canonical" href="https://aimswamp.com/archive.html"' in archive_content
         assert "デバイス別・海外評判まとめ一覧" in devices_idx_content
         assert "tag=test-22" in article_content
         assert 'href="../archive.html"' in article_content
         assert 'href="../style.css?v=' in article_content
         assert "<style>" not in article_content
         assert "<title>【海外エイム理論】「脱力（テンション管理）」を意識したらトラッキング精度が劇的に上がった話 | エイム沼の海外ログ</title>" in article_content
-        assert 'rel="canonical" href="https://aimswamp.github.io/aimlog/articles/demo1.html"' in article_content
+        assert 'rel="canonical" href="https://aimswamp.com/articles/demo1.html"' in article_content
         assert "DiscussionForumPosting" in article_content
         m_ld = re.search(r'<script type="application/ld\+json">(.*?)</script>', article_content, re.S)
         assert m_ld is not None
         ld_items = json.loads(m_ld.group(1).replace("<\\/", "</"))
         dfp_ld = next(x for x in ld_items if x.get("@type") == "DiscussionForumPosting")
         assert isinstance(dfp_ld.get("text"), str) and len(dfp_ld["text"]) > 10
-        assert dfp_ld.get("author", {}).get("url") == "https://aimswamp.github.io/aimlog/"
+        assert dfp_ld.get("author", {}).get("url") == "https://aimswamp.com/"
         assert dfp_ld.get("datePublished") == "2026-10-20T00:00:00Z"
         assert isinstance(dfp_ld.get("comment"), list) and len(dfp_ld["comment"]) >= 1
         assert dfp_ld["comment"][0].get("@type") == "Comment"
         assert dfp_ld["comment"][0].get("text")
-        assert dfp_ld["comment"][0].get("author", {}).get("url") == "https://aimswamp.github.io/aimlog/articles/demo1.html"
+        assert dfp_ld["comment"][0].get("author", {}).get("url") == "https://aimswamp.com/articles/demo1.html"
         assert dfp_ld["comment"][0].get("datePublished") == "2026-10-20T00:00:00Z"
         if OGP_ASSETS_DIR.exists():
-            assert dfp_ld.get("image") == "https://aimswamp.github.io/aimlog/ogp/ogp-aim.png"
-        assert "<loc>https://aimswamp.github.io/aimlog/archive.html</loc>" in sitemap_content
-        assert "<loc>https://aimswamp.github.io/aimlog/devices/</loc>" in sitemap_content
-        assert "<loc>https://aimswamp.github.io/aimlog/articles/demo1.html</loc>" in sitemap_content
-        assert "https://aimswamp.github.io/aimlog/archive.html" in sitemap_txt_content
-        assert "https://aimswamp.github.io/aimlog/devices/" in sitemap_txt_content
-        assert "Sitemap: https://aimswamp.github.io/aimlog/sitemap.xml" in robots_content
-        assert "Sitemap: https://aimswamp.github.io/aimlog/feed.xml" in robots_content
+            assert dfp_ld.get("image") == "https://aimswamp.com/ogp/ogp-aim.png"
+        assert "<loc>https://aimswamp.com/archive.html</loc>" in sitemap_content
+        assert "<loc>https://aimswamp.com/devices/</loc>" in sitemap_content
+        assert "<loc>https://aimswamp.com/articles/demo1.html</loc>" in sitemap_content
+        assert "https://aimswamp.com/archive.html" in sitemap_txt_content
+        assert "https://aimswamp.com/devices/" in sitemap_txt_content
+        assert "Sitemap: https://aimswamp.com/sitemap.xml" in robots_content
+        assert "Sitemap: https://aimswamp.com/feed.xml" in robots_content
         assert 'type="application/atom+xml"' in index_content
         assert 'type="application/atom+xml"' in archive_content
         assert 'type="application/atom+xml"' in article_content
@@ -7022,49 +7022,49 @@ def self_test() -> None:
         import xml.etree.ElementTree as ET
         feed_root = ET.fromstring(feed_content)
         assert feed_root.tag == "{http://www.w3.org/2005/Atom}feed"
-        assert "https://aimswamp.github.io/aimlog/articles/demo1.html" in feed_content
+        assert "https://aimswamp.com/articles/demo1.html" in feed_content
         poster_out = build_x_poster(
             sample_articles,
             out_path=tmp_path / "x_poster.html",
-            env={"SITE_BASE_URL": "https://aimswamp.github.io/aimlog"},
+            env={"SITE_BASE_URL": "https://aimswamp.com"},
         )
         poster_html = poster_out.read_text(encoding="utf-8")
         assert 'id="poster-data"' in poster_html
         assert '"id": "demo1"' in poster_html
         assert "リプをコピーしてXを開く" in poster_html
         assert 'lines.join("\\n")' in poster_html
-        assert "https://aimswamp.github.io/aimlog/articles/demo1.html" in poster_html
+        assert "https://aimswamp.com/articles/demo1.html" in poster_html
         if OGP_ASSETS_DIR.exists():
             assert (tmp_path / "ogp" / "ogp-site.png").exists()
             assert '<meta name="twitter:card" content="summary_large_image">' in index_content
-            assert 'https://aimswamp.github.io/aimlog/ogp/ogp-site.png' in index_content
-            assert 'https://aimswamp.github.io/aimlog/ogp/ogp-site.png' in archive_content
-            assert 'https://aimswamp.github.io/aimlog/ogp/ogp-aim.png' in article_content
-            assert 'https://aimswamp.github.io/aimlog/ogp/ogp-devices.png' in devices_idx_content
+            assert 'https://aimswamp.com/ogp/ogp-site.png' in index_content
+            assert 'https://aimswamp.com/ogp/ogp-site.png' in archive_content
+            assert 'https://aimswamp.com/ogp/ogp-aim.png' in article_content
+            assert 'https://aimswamp.com/ogp/ogp-devices.png' in devices_idx_content
 
     # 3c. X投稿140字（280ウェイト）自動収めテスト
-    assert _x_weighted_len("abc https://aimswamp.github.io/aimlog/articles/demo1.html") == 4 + 23
+    assert _x_weighted_len("abc https://aimswamp.com/articles/demo1.html") == 4 + 23
     long_x_body = (
         "【海外Redditの議論】テスト用の非常に長いX投稿本文です！\n"
         "・1つ目の重要ポイントはとても分かりやすい結論です\n"
         "・2つ目のポイントでは具体的なマウスやソールの比較が語られています\n"
         "・3つ目のポイントまで全部入れると確実に140文字制限を大きくオーバーしてしまいます"
     )
-    intent_u = build_x_intent_url(long_x_body, "https://aimswamp.github.io/aimlog/articles/demo1.html")
+    intent_u = build_x_intent_url(long_x_body, "https://aimswamp.com/articles/demo1.html")
     assert intent_u.startswith("https://x.com/intent/tweet?text=")
     decoded_q = urllib.parse.unquote(intent_u.split("text=", 1)[1])
     assert _x_weighted_len(decoded_q) <= 280
-    assert "https://aimswamp.github.io/aimlog/articles/demo1.html" in decoded_q
+    assert "https://aimswamp.com/articles/demo1.html" in decoded_q
     short_x_body = "短い結論テストです。"
-    short_intent_u = build_x_intent_url(short_x_body, "https://aimswamp.github.io/aimlog/articles/demo1.html")
+    short_intent_u = build_x_intent_url(short_x_body, "https://aimswamp.com/articles/demo1.html")
     short_decoded = urllib.parse.unquote(short_intent_u.split("text=", 1)[1])
     assert short_x_body in short_decoded and _x_weighted_len(short_decoded) <= 280
-    reply_no_hub = build_x_reply_text(sample_articles[0], "https://aimswamp.github.io/aimlog")
-    assert "https://aimswamp.github.io/aimlog/articles/demo1.html" in reply_no_hub
+    reply_no_hub = build_x_reply_text(sample_articles[0], "https://aimswamp.com")
+    assert "https://aimswamp.com/articles/demo1.html" in reply_no_hub
     assert _x_weighted_len(reply_no_hub) <= 280
     reply_with_hub = build_x_reply_text(
         sample_articles[0],
-        "https://aimswamp.github.io/aimlog",
+        "https://aimswamp.com",
         device_hub_by_key={
             _canonical_device_key("Razer Viper V3 Pro"): {
                 "name": "Razer Viper V3 Pro",
@@ -7073,7 +7073,7 @@ def self_test() -> None:
             }
         },
     )
-    assert "https://aimswamp.github.io/aimlog/devices/razer-viper-v3-pro.html" in reply_with_hub
+    assert "https://aimswamp.com/devices/razer-viper-v3-pro.html" in reply_with_hub
     assert _x_weighted_len(reply_with_hub) <= 280
 
     # 3b. トップページ10件SSR上限 ＆ デバイス別ハブ統合テスト（12件）
@@ -7102,7 +7102,7 @@ def self_test() -> None:
         build_site(
             multi_articles,
             out_dir=tmp2_path,
-            env={"AMAZON_ASSOC_TAG": "test-22", "SITE_BASE_URL": "https://aimswamp.github.io/aimlog"},
+            env={"AMAZON_ASSOC_TAG": "test-22", "SITE_BASE_URL": "https://aimswamp.com"},
         )
         m_index = (tmp2_path / "index.html").read_text(encoding="utf-8")
         m_list_part = m_index.split('id="article-list"')[1].split('id="pagination-bar"')[0]
@@ -7115,11 +7115,11 @@ def self_test() -> None:
         assert "12件" in op1_html
         assert 'href="../style.css?v=' in op1_html
         m_sitemap = (tmp2_path / "sitemap.xml").read_text(encoding="utf-8")
-        assert "<loc>https://aimswamp.github.io/aimlog/devices/endgame-gear-op1-8k.html</loc>" in m_sitemap
-        assert "<loc>https://aimswamp.github.io/aimlog/devices/artisan-zero.html</loc>" in m_sitemap
+        assert "<loc>https://aimswamp.com/devices/endgame-gear-op1-8k.html</loc>" in m_sitemap
+        assert "<loc>https://aimswamp.com/devices/artisan-zero.html</loc>" in m_sitemap
         m_feed = (tmp2_path / "feed.xml").read_text(encoding="utf-8")
-        assert "https://aimswamp.github.io/aimlog/devices/endgame-gear-op1-8k.html" in m_feed
-        assert "https://aimswamp.github.io/aimlog/devices/artisan-zero.html" in m_feed
+        assert "https://aimswamp.com/devices/endgame-gear-op1-8k.html" in m_feed
+        assert "https://aimswamp.com/devices/artisan-zero.html" in m_feed
 
     # 4. 表記統一辞書 (data/glossary.csv) のテスト（URL保護・英語原文保護含む）
     if GLOSSARY_FILE.exists():

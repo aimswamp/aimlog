@@ -2059,11 +2059,11 @@ def build_youtube_metadata(
 
     hook = (article.get("hook_ja") or "").strip()
     points = article.get("consensus_points") or []
-    article_url = (article.get("article_url") or "https://aimswamp.github.io/aimlog/").strip()
+    article_url = (article.get("article_url") or "https://aimswamp.com/").strip()
     subreddit = (article.get("subreddit") or "FPSAimTrainer").strip()
     site_base_url = re.sub(r"/articles/.*$", "", article_url).rstrip("/")
     if not site_base_url:
-        site_base_url = (os.environ.get("SITE_BASE_URL") or "https://aimswamp.github.io/aimlog").strip().rstrip("/")
+        site_base_url = (os.environ.get("SITE_BASE_URL") or "https://aimswamp.com").strip().rstrip("/")
 
     art_num = (cta_info or {}).get("article_num")
     if art_num:
