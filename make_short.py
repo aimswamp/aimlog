@@ -73,6 +73,7 @@ BG_DIR = Path("assets/bg")
 BGM_DIR = Path("assets/bgm")
 SE_DIR = Path("assets/se")
 SHORTS_OUT_DIR = Path("dist/shorts")
+RUN_LOCK_FILE = Path("_tmp_run_shorts.lock")
 
 # YouTube Data API v3 の無料クォータ (10,000 units/day, 1本あたり約1,600 units = 最大6本/日) を考慮した1回あたりの上限
 DEFAULT_MAX_UPLOADS_PER_RUN = 5
@@ -1193,6 +1194,7 @@ def build_short_for_article(
             f"[voice][se][bgm]amix=inputs=3:duration=longest:dropout_transition=0,volume=2.8,alimiter=limit=0.95[aout]"
         )
 
+        tmp_mp4_abs = out_mp4_abs.with_name(f"_tmp_{out_mp4_abs.name}")
         if bg_video_abs:
             bg_dur = get_video_duration(bg_video_abs)
             # 背景動画の開始位置をランダムに決定（動画末尾で切れないよう余白を確保）
@@ -1252,7 +1254,7 @@ def build_short_for_article(
                 "-b:a",
                 "192k",
                 "-shortest",
-                str(out_mp4_abs),
+                str(tmp_mp4_abs),
             ]
         else:
             filter_complex = f"[0:v]subtitles=captions.ass[vout];{audio_filter}"
@@ -1292,11 +1294,19 @@ def build_short_for_article(
                 "-b:a",
                 "192k",
                 "-shortest",
-                str(out_mp4_abs),
+                str(tmp_mp4_abs),
             ]
 
         print("  -> FFmpeg で動画・角丸座布団テロップ・音声・BGM・SEを合成中...")
-        subprocess.run(cmd, cwd=str(tmp_dir), check=True)
+        try:
+            subprocess.run(cmd, cwd=str(tmp_dir), check=True)
+            os.replace(tmp_mp4_abs, out_mp4_abs)
+        except Exception:
+            try:
+                tmp_mp4_abs.unlink(missing_ok=True)
+            except Exception:
+                pass
+            raise
         print(f"[OK] ショート動画を出力しました: {out_mp4}")
 
 
@@ -1826,6 +1836,120 @@ def git_sync_and_push(
         rebuilder(repo_dir)
 
     return 1
+
+
+def acquire_single_instance_lock(lock_path: Path = RUN_LOCK_FILE) -> int | None:
+    """
+    OS カーネルレベルの非ブロッキング排他ファイルロックを取得する。
+    すでに別プロセスがロックを保持している場合は None を返す。
+    プロセスが強制終了しても OS が自動解放するため stale ロックが残らない。
+    """
+    lock_path.parent.mkdir(parents=True, exist_ok=True)
+    fd = os.open(str(lock_path), os.O_CREAT | os.O_RDWR)
+    try:
+        if os.name == "nt":
+            import msvcrt
+
+            os.lseek(fd, 0, os.SEEK_SET)
+            msvcrt.locking(fd, msvcrt.LK_NBLCK, 1)
+        else:
+            import fcntl
+
+            fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError:
+        try:
+            os.close(fd)
+        except OSError:
+            pass
+        return None
+
+    # ロック領域(offset 0の1バイト)を避けて offset 1 以降にPID等を記録する
+    try:
+        meta = f"pid={os.getpid()} started={dt.datetime.now(dt.timezone.utc).isoformat()}\n".encode("utf-8")
+        os.lseek(fd, 1, os.SEEK_SET)
+        os.write(fd, meta)
+    except OSError:
+        pass
+    return fd
+
+
+def release_single_instance_lock(fd: int | None) -> None:
+    """`acquire_single_instance_lock` で取得した排他ロックを安全に解放する。"""
+    if fd is None:
+        return
+    try:
+        if os.name == "nt":
+            import msvcrt
+
+            os.lseek(fd, 0, os.SEEK_SET)
+            msvcrt.locking(fd, msvcrt.LK_UNLCK, 1)
+        else:
+            import fcntl
+
+            fcntl.flock(fd, fcntl.LOCK_UN)
+    except OSError:
+        pass
+    finally:
+        try:
+            os.close(fd)
+        except OSError:
+            pass
+
+
+def run_shorts_batch_locked(
+    extra_args: list[str],
+    cwd: Path | None = None,
+    lock_path: Path | None = None,
+) -> int:
+    """
+    `run_shorts.bat` の全工程（pull -> sync -> shorts生成/投稿 -> push）を
+    単一インスタンスの排他ロック下で順番に実行する。
+    すでに別ウィンドウで実行中の場合は終了コード 2 を返して即座に中断する。
+    """
+    repo_dir = (cwd or Path.cwd()).resolve()
+    effective_lock = lock_path or (repo_dir / RUN_LOCK_FILE)
+    lock_fd = acquire_single_instance_lock(effective_lock)
+    if lock_fd is None:
+        print(
+            "[WARN] 別の run_shorts.bat / make_short.py がすでに実行中です。"
+            "二重実行によるデータ上書きや重複アップロードを防ぐため、この処理を中止します。",
+            file=sys.stderr,
+        )
+        return 2
+
+    child_env = os.environ.copy()
+    child_env["AIMLOG_RUN_LOCK_HELD"] = "1"
+    make_short_py = str(repo_dir / "make_short.py")
+    pipeline_py = str(repo_dir / "pipeline.py")
+
+    try:
+        print("[1/4] Pulling latest articles from GitHub (conflict-safe)...")
+        r1 = subprocess.run([sys.executable, make_short_py, "--git-sync-pull"], cwd=str(repo_dir), env=child_env)
+        if r1.returncode != 0:
+            print("[WARN] Failed to pull latest changes. Continuing with current local data...")
+        print()
+
+        print("[2/4] Syncing published status from Google Sheets...")
+        r2 = subprocess.run([sys.executable, pipeline_py, "--sync-only"], cwd=str(repo_dir), env=child_env)
+        if r2.returncode != 0:
+            print("[WARN] Sheet sync returned non-zero status. Continuing...")
+        print()
+
+        print("[3/4] Generating Shorts and uploading to YouTube...")
+        r3 = subprocess.run([sys.executable, make_short_py, *extra_args], cwd=str(repo_dir), env=child_env)
+        print()
+
+        print("[4/4] Saving history to GitHub (with auto-merge and retry)...")
+        r4 = subprocess.run(
+            [sys.executable, make_short_py, "--git-sync-push", "--mode", "shorts"],
+            cwd=str(repo_dir),
+            env=child_env,
+        )
+        if r4.returncode != 0:
+            return r4.returncode
+        return r3.returncode
+    finally:
+        release_single_instance_lock(lock_fd)
 
 
 def _parse_cli_value(argv: list[str], flag: str, default: str) -> str:
@@ -2670,10 +2794,23 @@ def main() -> None:
         assert m_arts_p[0]["title_ja"] == "リモート最新タイトル"
         assert m_arts_p[0]["youtube_video_id"] == "VID_LOCAL"
         assert set(m_hist_p.keys()) == {"a0", "a1"}
+        # OS排他ロックの取得・解放後再取得テスト
+        with tempfile.TemporaryDirectory() as lock_tmp:
+            t_lock = Path(lock_tmp) / "_tmp_test.lock"
+            fd1 = acquire_single_instance_lock(t_lock)
+            assert fd1 is not None
+            release_single_instance_lock(fd1)
+            fd2 = acquire_single_instance_lock(t_lock)
+            assert fd2 is not None
+            release_single_instance_lock(fd2)
         print("SHORT_SELF_TEST_OK")
         return
 
     load_dotenv()
+
+    if "--run-batch-locked" in sys.argv:
+        extra = [a for a in sys.argv[1:] if a != "--run-batch-locked"]
+        sys.exit(run_shorts_batch_locked(extra))
 
     if "--git-sync-pull" in sys.argv:
         sys.exit(git_sync_pull())
@@ -2697,6 +2834,24 @@ def main() -> None:
         interactive_youtube_setup()
         return
 
+    own_lock_fd: int | None = None
+    if os.environ.get("AIMLOG_RUN_LOCK_HELD") != "1":
+        own_lock_fd = acquire_single_instance_lock()
+        if own_lock_fd is None:
+            print(
+                "[WARN] 別の run_shorts.bat / make_short.py がすでに実行中です。"
+                "多重起動によるデータ競合を防ぐため終了します。",
+                file=sys.stderr,
+            )
+            sys.exit(2)
+
+    try:
+        _run_shorts_main(sys.argv)
+    finally:
+        release_single_instance_lock(own_lock_fd)
+
+
+def _run_shorts_main(argv: list[str]) -> None:
     if not ARTICLES_FILE.exists():
         print("[ERROR] `data/articles.json` が見つかりません。先に `python pipeline.py` を実行してください。", file=sys.stderr)
         sys.exit(1)

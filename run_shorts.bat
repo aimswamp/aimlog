@@ -8,33 +8,25 @@ echo  [AimLog] Shorts Auto Generator and YouTube Uploader
 echo ======================================================================
 echo.
 
-echo [1/4] Pulling latest articles from GitHub (conflict-safe)...
-python make_short.py --git-sync-pull
-if errorlevel 1 (
-    echo [WARN] Failed to pull latest changes. Continuing with current local data...
-)
-echo.
+python make_short.py --run-batch-locked %*
+set EXIT_CODE=%errorlevel%
 
-echo [2/4] Syncing published status from Google Sheets...
-python pipeline.py --sync-only
 echo.
-
-echo [3/4] Generating Shorts and uploading to YouTube...
-python make_short.py %*
-echo.
-
-echo [4/4] Saving history to GitHub (with auto-merge and retry)...
-python make_short.py --git-sync-push --mode shorts
-if errorlevel 1 (
-    echo.
+if "%EXIT_CODE%"=="2" (
     echo ======================================================================
-    echo  [WARN] Git push failed after retries! Check the error message above.
+    echo  [INFO] Already running in another window. Closing duplicate run.
     echo ======================================================================
     pause
-    exit /b 1
+    exit /b 2
+)
+if not "%EXIT_CODE%"=="0" (
+    echo ======================================================================
+    echo  [WARN] Finished with errors (code %EXIT_CODE%). Check messages above.
+    echo ======================================================================
+    pause
+    exit /b %EXIT_CODE%
 )
 
-echo.
 echo ======================================================================
 echo  All tasks finished! Press any key to close this window.
 echo ======================================================================
