@@ -5,10 +5,34 @@
   <id>https://aimswamp.com/</id>
   <link href="https://aimswamp.com/" rel="alternate" type="text/html"/>
   <link href="https://aimswamp.com/feed.xml" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-18T15:54:47Z</updated>
+  <updated>2026-12-19T01:19:11Z</updated>
   <author>
     <name>エイム沼の海外ログ</name>
   </author>
+  <entry>
+    <title>疾風乙ユーザーがFPS向けに選ぶべきコントロール系ガラスマウスパッドの最適解</title>
+    <id>https://aimswamp.com/articles/1yn1cl4.html</id>
+    <link href="https://aimswamp.com/articles/1yn1cl4.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-19T01:19:11Z</updated>
+    <category term="マウスパッド・ソール"/>
+    <summary type="text">ARTISAN 疾風乙やキ83を愛用するプレイヤーが、同等のスピード感を求めてガラスパッドへの移行を相談。海外コミュニティでは比較的落ち着いた滑走面を持つガラスパッドの候補が挙げられています。</summary>
+  </entry>
+  <entry>
+    <title>配送時に外箱が凹んだマウスパッドは無事？海外勢の判断と初期不良保証の注意点</title>
+    <id>https://aimswamp.com/articles/1yn30bw.html</id>
+    <link href="https://aimswamp.com/articles/1yn30bw.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-19T01:15:55Z</updated>
+    <category term="マウスパッド・ソール"/>
+    <summary type="text">配送事故で外箱に凹みや貫通傷がついた場合、マウスパッド本体が無事か不安になるものです。海外コミュニティでは内側の保護や保証期間への対応が議論されています。</summary>
+  </entry>
+  <entry>
+    <title>Switchingシナリオでキル数を伸ばすコツ：精密な初弾フリックとキル確認の重要性</title>
+    <id>https://aimswamp.com/articles/1ym4cg5.html</id>
+    <link href="https://aimswamp.com/articles/1ym4cg5.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-19T01:12:21Z</updated>
+    <category term="AIM練習・理論"/>
+    <summary type="text">高難度Switchingシナリオであと数キルを伸ばすには、無闇に速度を上げるのではなく初弾フリックの精度とキル確認が鍵となります。トップランカーも実践する「急がば回れ」のエイム制御術がコミュニティで議論されました。</summary>
+  </entry>
   <entry>
     <title>マウスパッドに謎のシミができる原因はOLEDモニターの熱？海外Redditでの検証結果</title>
     <id>https://aimswamp.com/articles/1yn374s.html</id>
@@ -4109,7 +4133,7 @@
     <title>デバイス別・海外評判まとめ一覧 | エイム沼の海外ログ</title>
     <id>https://aimswamp.com/devices/</id>
     <link href="https://aimswamp.com/devices/" rel="alternate" type="text/html"/>
-    <updated>2026-12-18T15:54:47Z</updated>
+    <updated>2026-12-19T01:19:11Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで複数回議論されたゲーミングマウス・マウスパッド・ソール全111機種の評判まとめ一覧。</summary>
   </entry>
@@ -4314,6 +4338,14 @@
     <summary type="text">海外Redditで7件のスレッドに登場した ATK F1 の評価・比較まとめ。</summary>
   </entry>
   <entry>
+    <title>ARTISAN 疾風乙 の海外評判・レビューまとめ</title>
+    <id>https://aimswamp.com/devices/artisan-hayate-otsu.html</id>
+    <link href="https://aimswamp.com/devices/artisan-hayate-otsu.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <category term="デバイスまとめ"/>
+    <summary type="text">海外Redditで7件のスレッドに登場した ARTISAN 疾風乙 の評価・比較まとめ。</summary>
+  </entry>
+  <entry>
     <title>X-raypad Obsidian Skates の海外評判・レビューまとめ</title>
     <id>https://aimswamp.com/devices/x-raypad-obsidian-skates.html</id>
     <link href="https://aimswamp.com/devices/x-raypad-obsidian-skates.html" rel="alternate" type="text/html"/>
@@ -4352,14 +4384,6 @@
     <updated>2026-12-05T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで6件のスレッドに登場した Lamzu Thorn の評価・比較まとめ。</summary>
-  </entry>
-  <entry>
-    <title>ARTISAN 疾風乙 の海外評判・レビューまとめ</title>
-    <id>https://aimswamp.com/devices/artisan-hayate-otsu.html</id>
-    <link href="https://aimswamp.com/devices/artisan-hayate-otsu.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで6件のスレッドに登場した ARTISAN 疾風乙 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>WLmouse Beast X の海外評判・レビューまとめ</title>
@@ -4602,12 +4626,28 @@
     <summary type="text">海外Redditで4件のスレッドに登場した Elite5 Noctis の評価・比較まとめ。</summary>
   </entry>
   <entry>
+    <title>E5 Noctis の海外評判・レビューまとめ</title>
+    <id>https://aimswamp.com/devices/e5-noctis.html</id>
+    <link href="https://aimswamp.com/devices/e5-noctis.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <category term="デバイスまとめ"/>
+    <summary type="text">海外Redditで4件のスレッドに登場した E5 Noctis の評価・比較まとめ。</summary>
+  </entry>
+  <entry>
     <title>ATK F1 V3 の海外評判・レビューまとめ</title>
     <id>https://aimswamp.com/devices/atk-f1-v3.html</id>
     <link href="https://aimswamp.com/devices/atk-f1-v3.html" rel="alternate" type="text/html"/>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで4件のスレッドに登場した ATK F1 V3 の評価・比較まとめ。</summary>
+  </entry>
+  <entry>
+    <title>ARTISAN キ83 の海外評判・レビューまとめ</title>
+    <id>https://aimswamp.com/devices/artisan-key-83.html</id>
+    <link href="https://aimswamp.com/devices/artisan-key-83.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <category term="デバイスまとめ"/>
+    <summary type="text">海外Redditで4件のスレッドに登場した ARTISAN キ83 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>ZOWIE U2 の海外評判・レビューまとめ</title>
@@ -4834,14 +4874,6 @@
     <summary type="text">海外Redditで3件のスレッドに登場した G-Wolves HTX Mini Asym の評価・比較まとめ。</summary>
   </entry>
   <entry>
-    <title>E5 Noctis の海外評判・レビューまとめ</title>
-    <id>https://aimswamp.com/devices/e5-noctis.html</id>
-    <link href="https://aimswamp.com/devices/e5-noctis.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで3件のスレッドに登場した E5 Noctis の評価・比較まとめ。</summary>
-  </entry>
-  <entry>
     <title>Darmoshark M9 の海外評判・レビューまとめ</title>
     <id>https://aimswamp.com/devices/darmoshark-m9.html</id>
     <link href="https://aimswamp.com/devices/darmoshark-m9.html" rel="alternate" type="text/html"/>
@@ -4960,14 +4992,6 @@
     <updated>2026-12-08T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで3件のスレッドに登場した ARTISAN キ83 Soft の評価・比較まとめ。</summary>
-  </entry>
-  <entry>
-    <title>ARTISAN キ83 の海外評判・レビューまとめ</title>
-    <id>https://aimswamp.com/devices/artisan-key-83.html</id>
-    <link href="https://aimswamp.com/devices/artisan-key-83.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで3件のスレッドに登場した ARTISAN キ83 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>Zaopin Z1 Pro の海外評判・レビューまとめ</title>
