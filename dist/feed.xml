@@ -5,10 +5,18 @@
   <id>https://aimswamp.com/</id>
   <link href="https://aimswamp.com/" rel="alternate" type="text/html"/>
   <link href="https://aimswamp.com/feed.xml" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-19T14:51:40Z</updated>
+  <updated>2026-12-20T00:46:00Z</updated>
   <author>
     <name>エイム沼の海外ログ</name>
   </author>
+  <entry>
+    <title>ARTISAN直販の米国向け関税トラブルに注意、輸入時の思わぬ追加費用と対応への不満</title>
+    <id>https://aimswamp.com/articles/1ymqg3h.html</id>
+    <link href="https://aimswamp.com/articles/1ymqg3h.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-20T00:46:00Z</updated>
+    <category term="マウスパッド・ソール"/>
+    <summary type="text">ARTISANの直営サイトでマウスパッドを購入した米国ユーザーが、配達時に突然発生した関税や輸入手数料の請求と、メーカー側のサポート対応に不満を表明している。コミュニティからは事前のリサーチ不足や関税の仕組みに対する指摘が相次いでいる。</summary>
+  </entry>
   <entry>
     <title>E5 Noctis着弾レビュー：超強力な底面グリップとガラス並みの硬度を持つ新感覚布製マウスパッド</title>
     <id>https://aimswamp.com/articles/1ymrs0v.html</id>
@@ -4149,7 +4157,7 @@
     <title>デバイス別・海外評判まとめ一覧 | エイム沼の海外ログ</title>
     <id>https://aimswamp.com/devices/</id>
     <link href="https://aimswamp.com/devices/" rel="alternate" type="text/html"/>
-    <updated>2026-12-19T14:51:40Z</updated>
+    <updated>2026-12-20T00:46:00Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで複数回議論されたゲーミングマウス・マウスパッド・ソール全111機種の評判まとめ一覧。</summary>
   </entry>
