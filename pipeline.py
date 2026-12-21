@@ -25,6 +25,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
 from collections import Counter
 from pathlib import Path
 from typing import Any
@@ -362,17 +363,20 @@ def fetch_json(url: str) -> Any:
         "User-Agent": USER_AGENT,
         "Accept": "application/json",
     }
+    first_err_desc = ""
     try:
         req = urllib.request.Request(url, headers=headers)
         with urllib.request.urlopen(req, timeout=20) as resp:
             raw = resp.read().decode("utf-8", errors="replace").strip()
             if raw.startswith("{") or raw.startswith("["):
                 return json.loads(raw)
+            first_err_desc = f"非JSON応答 ({len(raw)}B)"
     except urllib.error.HTTPError as e:
+        first_err_desc = f"HTTP {e.code} {e.reason or ''}".strip()
         if e.code not in (403, 429):
             raise
-    except Exception:
-        pass
+    except Exception as e:
+        first_err_desc = f"{type(e).__name__}: {e}"
 
     # フォールバック: OS標準の curl コマンド経由で取得
     import subprocess
@@ -388,7 +392,8 @@ def fetch_json(url: str) -> Any:
     out = (proc.stdout or "").strip()
     if proc.returncode == 0 and (out.startswith("{") or out.startswith("[")):
         return json.loads(out)
-    raise RuntimeError(f"JSON取得失敗 ({url})")
+    detail = f" [{first_err_desc}]" if first_err_desc else ""
+    raise RuntimeError(f"JSON取得失敗{detail} ({url})")
 
 
 def _extract_comment_tree(raw_data: Any, max_comments: int = 35) -> list[dict[str, Any]]:
@@ -634,6 +639,7 @@ def _fetch_arctic_shift_threads(sub: str, existing_ids: set[str], needed: int) -
     listing: dict[str, Any] = {}
     # 議論が成熟している1〜3日前のスレッドおよび最新スレッドを順に走査
     posts_pool: list[dict[str, Any]] = []
+    as_errors: list[str] = []
     for query_suffix in (
         f"?subreddit={urllib.parse.quote(sub)}&before=1d&limit=15",
         f"?subreddit={urllib.parse.quote(sub)}&before=2d&limit=15",
@@ -646,8 +652,26 @@ def _fetch_arctic_shift_threads(sub: str, existing_ids: set[str], needed: int) -
                 posts_pool.extend(rows)
                 if len(posts_pool) >= 15:
                     break
-        except Exception:
+        except urllib.error.HTTPError as e:
+            err_msg = f"HTTP {e.code}"
+            as_errors.append(err_msg)
+            print(f"[WARN] Arctic Shift APIエラー (r/{sub}, {query_suffix}): {err_msg}", file=sys.stderr)
+            # 530(オリジン停止)など明確なサーバーダウン時は同サブレの無駄な連打を避けて即切り上げる
+            if e.code in (502, 503, 504, 520, 521, 522, 523, 524, 530):
+                break
             time.sleep(1.0)
+        except Exception as e:
+            err_msg = f"{type(e).__name__}: {e}"
+            as_errors.append(err_msg)
+            print(f"[WARN] Arctic Shift APIエラー (r/{sub}, {query_suffix}): {err_msg}", file=sys.stderr)
+            time.sleep(1.0)
+
+    if not posts_pool and as_errors:
+        print(
+            f"[WARN] Arctic Shift から r/{sub} のスレッドを取得できませんでした ({', '.join(as_errors)})",
+            file=sys.stderr,
+        )
+        return results
 
     for post in posts_pool:
         if len(results) >= needed:
@@ -692,11 +716,369 @@ def _fetch_arctic_shift_threads(sub: str, existing_ids: set[str], needed: int) -
     return results
 
 
+# --- 外部フォーラム公式RSSフォールバック（Overclock.net マウス板 / Blur Busters フォーラム） ---
+
+OVERCLOCK_NET_MICE_RSS = "https://www.overclock.net/forums/mice.375/index.rss"
+BLURBUSTERS_FEEDS = (
+    "https://forums.blurbusters.com/feed.php?f=10",         # Input Lag / Display Lag / Network Lag
+    "https://forums.blurbusters.com/feed.php?mode=topics",  # アクティブトピック全般（関連語フィルタ併用）
+)
+_BLURBUSTERS_RELEVANCE_RE = re.compile(
+    r"\b(?:mouse|mice|mousepad|skates?|polling|4000hz|8000hz|4khz|8khz|dpi|sensor|"
+    r"aim(?:ing|bot|lab|labs)?|kovaak|voltaic|sensitivity|input\s*lag|click\s*latency|"
+    r"floaty|desync|valorant|cs2|apex|overwatch|fps|micro\s*adjust|tracking)\b",
+    re.IGNORECASE,
+)
+_MOUSEPAD_TOPIC_RE = re.compile(
+    r"\b(?:mousepad|mouse\s*pad|glass\s*pad|glasspad|skates?|mouse\s*feet|ptfe|"
+    r"artisan|wallhack|skypad|qck|saturn|hayate|hien|raiden|type-99|key-83)\b",
+    re.IGNORECASE,
+)
+_AIM_TOPIC_RE = re.compile(
+    r"\b(?:aim(?:ing|labs?)?|kovaak|voltaic|sensitivity|cm/360|input\s*lag|latency|"
+    r"desync|tracking|flick|straf|crosshair|valorant|cs2|apex|overwatch)\b",
+    re.IGNORECASE,
+)
+
+
+def _fetch_text(url: str, timeout: int = 15) -> str:
+    """公開RSS/AtomフィードおよびフォーラムスレッドHTMLを取得する共通ヘルパー。"""
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": USER_AGENT,
+            "Accept": "application/rss+xml, application/atom+xml, application/xml, text/html;q=0.9, */*;q=0.8",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read().decode("utf-8", errors="replace")
+
+
+def _html_to_clean_forum_text(raw_html: str, strip_quotes: bool = True) -> str:
+    """XenForo / phpBB の投稿HTMLから引用ブロックやフッターを除いた読みやすいプレーンテキストを返す。"""
+    s = str(raw_html or "")
+    if not s:
+        return ""
+    # phpBB Atomフィード末尾の統計フッター（<p>Statistics: Posted by ...</p> 等）を除去
+    s = re.sub(r"<p>\s*Statistics:\s*Posted by.*?</p>", "", s, flags=re.IGNORECASE | re.S)
+    if strip_quotes:
+        no_q = re.sub(r"<blockquote\b[^>]*>.*?</blockquote>", " ", s, flags=re.IGNORECASE | re.S)
+        no_q_check = re.sub(r"<[^>]+>", " ", no_q)
+        if re.sub(r"\s+", "", html.unescape(no_q_check)):
+            s = no_q
+    s = re.sub(r"<script\b[^>]*>.*?</script>", " ", s, flags=re.IGNORECASE | re.S)
+    s = re.sub(r"<style\b[^>]*>.*?</style>", " ", s, flags=re.IGNORECASE | re.S)
+    s = re.sub(r"<br\s*/?>", "\n", s, flags=re.IGNORECASE)
+    s = re.sub(r"</(?:p|div|li|h[1-6]|tr)>", "\n", s, flags=re.IGNORECASE)
+    s = re.sub(r"<[^>]+>", " ", s)
+    s = html.unescape(s)
+    # プレーンテキストに残った phpBB 統計行も念のため除去
+    s = re.sub(r"\n*\s*Statistics:\s*Posted by.*$", "", s, flags=re.IGNORECASE | re.S)
+    lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in s.splitlines()]
+    cleaned = "\n".join(ln for ln in lines if ln)
+    return cleaned.strip()
+
+
+def _classify_forum_subreddit(title: str, body: str, default_sub: str = "MouseReview") -> str:
+    """外部フォーラムスレッドを既存の3カテゴリ（MouseReview / MousepadReview / FPSAimTrainer）へ振り分ける。"""
+    combined = f"{title}\n{body[:600]}"
+    pad_hits = len(_MOUSEPAD_TOPIC_RE.findall(combined))
+    aim_hits = len(_AIM_TOPIC_RE.findall(combined))
+    if pad_hits >= 2 or (pad_hits >= 1 and default_sub == "MouseReview" and "mousepad" in combined.lower()):
+        return "MousepadReview"
+    if default_sub == "FPSAimTrainer" and aim_hits >= 1:
+        return "FPSAimTrainer"
+    return default_sub
+
+
+def _parse_overclock_net_posts(
+    thread_html: str,
+    op_author: str,
+    op_text: str,
+    max_comments: int = 32,
+) -> list[dict[str, Any]]:
+    """Overclock.net (XenForo) スレッドHTMLから返信コメント一覧を抽出し匿名化ツリー化する。"""
+    nodes: list[dict[str, Any]] = []
+    seen_ids: set[str] = set()
+    op_norm = re.sub(r"\s+", "", (op_text or "")[:60]).lower()
+    op_author_low = (op_author or "").strip().lower()
+
+    article_pat = re.compile(
+        r'<article\b([^>]*data-content="post-(\d+)"[^>]*)>(.*?)</article>',
+        re.IGNORECASE | re.S,
+    )
+    for m in article_pat.finditer(thread_html):
+        if len(nodes) >= max_comments:
+            break
+        open_attrs, post_num, block = m.group(1), m.group(2), m.group(3)
+        if post_num in seen_ids:
+            continue
+        m_auth = re.search(r'data-author="([^"]+)"', open_attrs, re.IGNORECASE)
+        author = html.unescape(m_auth.group(1)).strip() if m_auth else f"member_{post_num}"
+
+        m_bb = re.search(
+            r'<div class="bbWrapper">(.*?)</div>\s*<div class="js-selectToQuoteEnd">',
+            block,
+            re.IGNORECASE | re.S,
+        )
+        if not m_bb:
+            m_bb = re.search(r'<div class="bbWrapper">(.*?)</div>', block, re.IGNORECASE | re.S)
+        if not m_bb:
+            continue
+        body_clean = _html_to_clean_forum_text(m_bb.group(1), strip_quotes=True)
+        if not body_clean or len(body_clean) < 8:
+            continue
+
+        # 先頭投稿にスレ主本文(OP)自体が含まれている場合は重複を避けて除外する
+        if not nodes and op_norm and author.lower() == op_author_low:
+            if re.sub(r"\s+", "", body_clean[:60]).lower() == op_norm:
+                continue
+
+        seen_ids.add(post_num)
+        nodes.append({
+            "id": f"ocn_p{post_num}",
+            "parent_id": None,
+            "depth": 0,
+            "author": author,
+            "flair": "",
+            "is_op": bool(op_author_low and author.lower() == op_author_low),
+            "score": 1,
+            "body_en": _truncate_cleanly(body_clean, 4000),
+        })
+
+    return _anonymize_comment_tree(nodes)
+
+
+def _fetch_overclock_net_threads(existing_ids: set[str], needed: int) -> list[dict[str, Any]]:
+    """Overclock.net マウス板の公式RSSから活発なスレッドと返信一覧を取得する。"""
+    results: list[dict[str, Any]] = []
+    if needed <= 0:
+        return results
+    try:
+        rss_xml = _fetch_text(OVERCLOCK_NET_MICE_RSS, timeout=15)
+        root = ET.fromstring(rss_xml)
+    except Exception as e:
+        print(f"[WARN] Overclock.net 公式RSS取得失敗: {type(e).__name__}: {e}", file=sys.stderr)
+        return results
+
+    ns_content = "{http://purl.org/rss/1.0/modules/content/}encoded"
+    ns_dc_creator = "{http://purl.org/dc/elements/1.1/}creator"
+    ns_slash_comments = "{http://purl.org/rss/1.0/modules/slash/}comments"
+
+    for item in root.findall(".//item"):
+        if len(results) >= needed:
+            break
+        link = (item.findtext("link") or "").strip()
+        title = html.unescape((item.findtext("title") or "").strip())
+        m_tid = re.search(r"\.(\d+)/?$", link)
+        if not link or not title or not m_tid:
+            continue
+        post_id = f"ocn_{m_tid.group(1)}"
+        if post_id in existing_ids:
+            continue
+
+        # 返信数が3件未満のスレッドは中身が薄いためスキップ
+        try:
+            slash_cnt = int((item.findtext(ns_slash_comments) or "0").strip())
+        except ValueError:
+            slash_cnt = 0
+        if slash_cnt < 3:
+            continue
+
+        op_author = (item.findtext(ns_dc_creator) or "").strip()
+        raw_encoded = item.findtext(ns_content) or item.findtext("description") or ""
+        op_text = _html_to_clean_forum_text(raw_encoded, strip_quotes=False)
+        if len(op_text) < 30:
+            continue
+
+        existing_ids.add(post_id)
+        try:
+            thread_html = _fetch_text(link, timeout=15)
+        except Exception as e:
+            print(f"[WARN] Overclock.net スレッド取得失敗 ({post_id}): {type(e).__name__}: {e}", file=sys.stderr)
+            continue
+
+        comment_tree = _parse_overclock_net_posts(thread_html, op_author, op_text, max_comments=32)
+        if len(comment_tree) < 3:
+            continue
+
+        sub_cat = _classify_forum_subreddit(title, op_text, default_sub="MouseReview")
+        top_comments = [f"[+{c['score']}] {_truncate_cleanly(c['body_en'], 1200)}" for c in comment_tree]
+        results.append({
+            "id": post_id,
+            "subreddit": sub_cat,
+            "source": "Overclock.net (Mice)",
+            "op_author": "スレ主",
+            "op_flair": "",
+            "title_en": title,
+            "selftext_en": _truncate_cleanly(op_text, 12000),
+            "image_urls": [],
+            "score": max(1, slash_cnt),
+            "num_comments": max(slash_cnt, len(comment_tree)),
+            "permalink": link,
+            "comments": top_comments[:32],
+            "comment_tree": comment_tree,
+        })
+        print(f"[INFO] Overclock.netから良スレ発見: [{sub_cat}] {title[:55]} (実コメント{len(comment_tree)}件)")
+        time.sleep(0.8)
+    return results
+
+
+def _parse_blurbusters_topic_feed(
+    feed_xml: str,
+    max_comments: int = 32,
+) -> tuple[str, str, str, list[dict[str, Any]]]:
+    """
+    Blur Busters (phpBB) のトピック別Atomフィード (`feed.php?t=<id>`) を解析し、
+    (タイトル, OP著者, OP本文, 匿名化済み返信ツリー) を返す。
+    ※phpBB Atomフィードは新しい順で並ぶため、逆順にして最古投稿をOPとして扱う。
+    """
+    ns = {"a": "http://www.w3.org/2005/Atom"}
+    root = ET.fromstring(feed_xml)
+    entries = root.findall("a:entry", ns)
+    if len(entries) < 2:
+        return "", "", "", []
+
+    # 古い順（OP → 返信1 → 返信2 ...）へ並べ替え
+    ordered = list(reversed(entries))
+    op_entry = ordered[0]
+    raw_title = (op_entry.findtext("a:title", default="", namespaces=ns) or "").strip()
+    # "カテゴリ名 • タイトル" 形式から純粋なスレッドタイトルを抽出
+    title = raw_title.split("•", 1)[-1].strip() if "•" in raw_title else raw_title
+    title = re.sub(r"^Re:\s*", "", title, flags=re.IGNORECASE).strip()
+    op_author = (op_entry.findtext("a:author/a:name", default="", namespaces=ns) or "").strip()
+    op_author_low = op_author.lower()
+    op_text = _html_to_clean_forum_text(
+        op_entry.findtext("a:content", default="", namespaces=ns) or "",
+        strip_quotes=False,
+    )
+
+    nodes: list[dict[str, Any]] = []
+    for idx, entry in enumerate(ordered[1:], start=1):
+        if len(nodes) >= max_comments:
+            break
+        author = (entry.findtext("a:author/a:name", default="", namespaces=ns) or f"member_{idx}").strip()
+        body_clean = _html_to_clean_forum_text(
+            entry.findtext("a:content", default="", namespaces=ns) or "",
+            strip_quotes=True,
+        )
+        if not body_clean or len(body_clean) < 8:
+            continue
+        eid_raw = (entry.findtext("a:id", default="", namespaces=ns) or "").strip()
+        m_pid = re.search(r"[?&]p=(\d+)", eid_raw)
+        cid = f"bb_p{m_pid.group(1)}" if m_pid else f"bb_p{idx}"
+        nodes.append({
+            "id": cid,
+            "parent_id": None,
+            "depth": 0,
+            "author": author,
+            "flair": "",
+            "is_op": bool(op_author_low and author.lower() == op_author_low),
+            "score": 1,
+            "body_en": _truncate_cleanly(body_clean, 4000),
+        })
+
+    return title, op_author, op_text, _anonymize_comment_tree(nodes)
+
+
+def _fetch_blurbusters_threads(existing_ids: set[str], needed: int) -> list[dict[str, Any]]:
+    """Blur Busters フォーラム公式Atomフィードからマウス・エイム・入力遅延系の議論スレッドを取得する。"""
+    results: list[dict[str, Any]] = []
+    if needed <= 0:
+        return results
+
+    ns = {"a": "http://www.w3.org/2005/Atom"}
+    candidate_links: list[tuple[str, str]] = []
+    seen_post_urls: set[str] = set()
+
+    for feed_url in BLURBUSTERS_FEEDS:
+        try:
+            xml_text = _fetch_text(feed_url, timeout=15)
+            root = ET.fromstring(xml_text)
+        except Exception as e:
+            print(f"[WARN] Blur Busters 公式フィード取得失敗 ({feed_url}): {type(e).__name__}: {e}", file=sys.stderr)
+            continue
+        for entry in root.findall("a:entry", ns):
+            title_raw = (entry.findtext("a:title", default="", namespaces=ns) or "").strip()
+            content_raw = (entry.findtext("a:content", default="", namespaces=ns) or "")[:800]
+            link_el = entry.find("a:link", ns)
+            href = (link_el.attrib.get("href", "") if link_el is not None else "").strip()
+            if not href or href in seen_post_urls:
+                continue
+            # マウス・エイム・入力遅延・ポーリングレート関連のトピックのみに厳選
+            if not _BLURBUSTERS_RELEVANCE_RE.search(f"{title_raw}\n{content_raw}"):
+                continue
+            seen_post_urls.add(href)
+            candidate_links.append((title_raw, href))
+
+    seen_tids: set[str] = set()
+    for _, href in candidate_links:
+        if len(results) >= needed:
+            break
+        m_tid = re.search(r"[?&]t=(\d+)", href)
+        tid = m_tid.group(1) if m_tid else ""
+        if not tid:
+            # viewtopic.php?p=<id> 形式の場合はトピックID t=<id> を1回だけ解決する
+            try:
+                page_html = _fetch_text(href.split("#", 1)[0], timeout=12)
+                m_t2 = re.search(r'viewtopic\.php\?[^"\']*?\bt=(\d+)', page_html)
+                if m_t2:
+                    tid = m_t2.group(1)
+            except Exception as e:
+                print(f"[WARN] Blur Busters トピックID解決失敗 ({href}): {type(e).__name__}: {e}", file=sys.stderr)
+                continue
+        if not tid or tid in seen_tids:
+            continue
+        seen_tids.add(tid)
+
+        post_id = f"bb_{tid}"
+        if post_id in existing_ids:
+            continue
+        existing_ids.add(post_id)
+
+        topic_feed_url = f"https://forums.blurbusters.com/feed.php?t={tid}"
+        try:
+            topic_xml = _fetch_text(topic_feed_url, timeout=15)
+            title, _, op_text, comment_tree = _parse_blurbusters_topic_feed(topic_xml, max_comments=32)
+        except Exception as e:
+            print(f"[WARN] Blur Busters トピックフィード取得失敗 ({post_id}): {type(e).__name__}: {e}", file=sys.stderr)
+            continue
+
+        if not title or len(op_text) < 30 or len(comment_tree) < 3:
+            continue
+
+        sub_cat = _classify_forum_subreddit(title, op_text, default_sub="FPSAimTrainer")
+        permalink = f"https://forums.blurbusters.com/viewtopic.php?t={tid}"
+        top_comments = [f"[+{c['score']}] {_truncate_cleanly(c['body_en'], 1200)}" for c in comment_tree]
+        results.append({
+            "id": post_id,
+            "subreddit": sub_cat,
+            "source": "Blur Busters Forums",
+            "op_author": "スレ主",
+            "op_flair": "",
+            "title_en": title,
+            "selftext_en": _truncate_cleanly(op_text, 12000),
+            "image_urls": [],
+            "score": len(comment_tree),
+            "num_comments": len(comment_tree),
+            "permalink": permalink,
+            "comments": top_comments[:32],
+            "comment_tree": comment_tree,
+        })
+        print(f"[INFO] Blur Bustersから良スレ発見: [{sub_cat}] {title[:55]} (実コメント{len(comment_tree)}件)")
+        time.sleep(0.8)
+    return results
+
+
 def fetch_reddit_threads(
     existing_ids: set[str],
     max_total: int = MAX_DRAFTS_PER_RUN,
 ) -> list[dict[str, Any]]:
-    """3大サブレディットから未処理の良スレと実コメントツリーを取得する（各サブレからバランスよく収集）。"""
+    """
+    3大サブレディットから未処理の良スレと実コメントツリーを取得する（各サブレからバランスよく収集）。
+    Reddit本家・Arctic Shiftミラーが障害等で不足した場合のみ、
+    Overclock.net（マウス板）および Blur Busters フォーラムの公式RSSへ自動フォールバックする。
+    """
     collected: list[dict[str, Any]] = []
     per_sub_limit = max(2, (max_total + len(SUBREDDITS) - 1) // len(SUBREDDITS))
 
@@ -707,12 +1089,12 @@ def fetch_reddit_threads(
         print(f"[INFO] r/{sub} から話題のスレッドを検索中...")
 
         url = f"https://www.reddit.com/r/{sub}/top.json?t=week&limit=25&raw_json=1"
-        children: list[ Any ] = []
+        children: list[Any] = []
         try:
             listing = fetch_json(url)
             children = listing.get("data", {}).get("children", [])
-        except Exception:
-            pass
+        except Exception as e:
+            print(f"[WARN] Reddit本家JSON取得失敗 (r/{sub}): {e} -> ミラーへフォールバック", file=sys.stderr)
 
         if not children:
             print(f"[INFO] r/{sub} ミラーアーカイブ(Arctic Shift)からスレッドを検索中...")
@@ -756,6 +1138,23 @@ def fetch_reddit_threads(
             })
             sub_count += 1
             time.sleep(1.2)  # Redditへの負荷軽減マナー
+
+    # Reddit / Arctic Shift 側が停止・不足している場合のみ外部フォーラム公式RSSで補完する
+    if len(collected) < max_total:
+        remaining = max_total - len(collected)
+        print(
+            f"[INFO] Reddit/Arctic Shift からの取得が不足 ({len(collected)}/{max_total}件) のため、"
+            f"海外フォーラム公式RSS（Overclock.net / Blur Busters）へフォールバックします..."
+        )
+        bb_quota = min(2, remaining // 2) if remaining >= 2 else 0
+        ocn_quota = remaining - bb_quota
+        collected.extend(_fetch_overclock_net_threads(existing_ids, needed=ocn_quota))
+        if len(collected) < max_total:
+            collected.extend(_fetch_blurbusters_threads(existing_ids, needed=max_total - len(collected)))
+        # Blur Busters側に対象トピックが少なければ残り枠をOverclock.netで補う
+        if len(collected) < max_total:
+            collected.extend(_fetch_overclock_net_threads(existing_ids, needed=max_total - len(collected)))
+
     return collected
 
 
@@ -990,10 +1389,11 @@ def summarize_with_gemini(thread: dict[str, Any]) -> dict[str, Any]:
 
     glossary_section = build_glossary_prompt_section()
     glossary_block = f"{glossary_section}\n\n" if glossary_section else ""
+    source_label = str(thread.get("source") or f"Reddit r/{thread['subreddit']}").strip()
 
     prompt = (
         "あなたはFPSの競技エイム（KovaaK's / Aimlabs / Voltaic）およびゲーミングマウス・マウスパッドに精通した専門翻訳者・キュレーターです。\n"
-        "以下の海外Redditスレッドの本文と【実在コメント一覧】を分析し、正確な全文翻訳と解説を作成してください。\n"
+        f"以下の海外フォーラム（{source_label}）スレッドの本文と【実在コメント一覧】を分析し、正確な全文翻訳と解説を作成してください。\n"
         "【絶対厳守ルール】:\n"
         "1. **嘘・創作・水増しの完全禁止**: スレッドに実在しないコメントや発言を勝手に作ったり、原文にない内容を付け足したりすることは絶対に行わないでください。\n"
         "2. **1対1の忠実な全文翻訳**: `op_post_ja` にはスレ主の本文を省略せず全文翻訳してください。`comment_translations` には、入力された【実在コメント一覧】のすべての `id` に対して1対1で、省略・要約せず自然な日本語の全文翻訳（`body_ja`）を返してください。親コメントへの返信（`reply_to=...`）は文脈を踏まえて自然な口語で訳してください。\n"
@@ -1002,7 +1402,7 @@ def summarize_with_gemini(thread: dict[str, Any]) -> dict[str, Any]:
         f"{glossary_block}"
         "出力は必ず以下のJSON形式（キー名を完全一致）のみを返してください。\n\n"
         f"【出力JSON形式】:\n{json_template}\n\n"
-        f"【サブレディット】: r/{thread['subreddit']}\n"
+        f"【出典フォーラム】: {source_label}\n"
         f"【英語タイトル】: {thread['title_en']}\n"
         f"【スレ主の本文 (OP)】:\n{thread['selftext_en']}\n\n"
         f"【実在コメント一覧 (全{len(target_tree)}件)】:\n" + "\n---\n".join(comments_input_lines)
@@ -6883,11 +7283,38 @@ def self_test() -> None:
     """APIキー無しで全ロジック（フィルタ・アフィリエイトURL生成・ランキング集計・HTML生成）を検証する。"""
     import tempfile
 
-    # 1. スレッドフィルタのテスト
+    # 1. スレッドフィルタおよび外部フォーラムRSSパーサのテスト
     assert not is_meaningful_thread({"stickied": True, "num_comments": 50, "is_self": True})
     assert not is_meaningful_thread({"num_comments": 5, "is_self": True, "selftext": "short"})
     assert not is_meaningful_thread({"num_comments": 20, "is_self": False, "selftext": ""})
     assert is_meaningful_thread({"num_comments": 25, "is_self": True, "selftext": "Detailed aim training discussion..."})
+
+    assert _html_to_clean_forum_text("<blockquote>Quoted text</blockquote><p>Real answer here!<br>Line 2</p><p>Statistics: Posted by alice</p>") == "Real answer here!\nLine 2"
+    assert _classify_forum_subreddit("Best Artisan Zero mousepad skates?", "Looking for PTFE skates", "MouseReview") == "MousepadReview"
+    assert _classify_forum_subreddit("8000Hz polling mouse input lag", "Valorant sensitivity latency", "FPSAimTrainer") == "FPSAimTrainer"
+
+    sample_ocn_html = (
+        '<article data-author="Alice" data-content="post-101"><div class="bbWrapper">Try disabling sleep mode on your mouse!</div><div class="js-selectToQuoteEnd"></div></article>'
+        '<article data-author="OpUser" data-content="post-102"><div class="bbWrapper"><blockquote>Old quote</blockquote>Thanks, that fixed the 4K stutter!</div><div class="js-selectToQuoteEnd"></div></article>'
+    )
+    ocn_nodes = _parse_overclock_net_posts(sample_ocn_html, "OpUser", "My mouse stutters at 4000Hz polling rate")
+    assert len(ocn_nodes) == 2
+    assert ocn_nodes[0]["author"] == "海外ユーザー1" and ocn_nodes[1]["author"] == "スレ主"
+    assert "Old quote" not in ocn_nodes[1]["body_en"]
+
+    sample_bb_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>'
+        '<feed xmlns="http://www.w3.org/2005/Atom">'
+        '<entry><author><name>Helper1</name></author><id>https://forums.blurbusters.com/viewtopic.php?p=202#p202</id>'
+        '<title>Input Lag • Re: Mouse latency test</title><content type="html">Check USB port isolation.&lt;p&gt;Statistics: Posted by Helper1&lt;/p&gt;</content></entry>'
+        '<entry><author><name>Starter</name></author><id>https://forums.blurbusters.com/viewtopic.php?p=201#p201</id>'
+        '<title>Input Lag • Mouse latency test</title><content type="html">Testing 8KHz mouse latency on CS2.</content></entry>'
+        '</feed>'
+    )
+    bb_title, bb_op_auth, bb_op_body, bb_nodes = _parse_blurbusters_topic_feed(sample_bb_xml)
+    assert bb_title == "Mouse latency test" and bb_op_auth == "Starter"
+    assert "8KHz mouse latency" in bb_op_body and len(bb_nodes) == 1
+    assert bb_nodes[0]["author"] == "海外ユーザー1" and "Statistics:" not in bb_nodes[0]["body_en"]
 
     # 2. アフィリエイトURL生成のテスト（Amazon直 / 楽天 / もしも）
     urls_direct = build_affiliate_urls(
