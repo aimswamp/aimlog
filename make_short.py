@@ -259,83 +259,780 @@ def normalize_tsumugi_tone(text: str) -> str:
 
 
 def _char_visual_width(c: str) -> float:
-    """半角英数字は 0.55 文字分、全角文字は 1.0 文字分として視覚上の幅を計算する。"""
-    return 0.55 if c.isascii() else 1.0
+    """
+    `Yu Gothic UI` (Bold) の実描画ピクセル比率（全角漢字 = 1.00 基準）に基づいて
+    1文字あたりの視覚幅を算出する。
+    """
+    if c.isascii():
+        if c == " ":
+            return 0.30
+        if c in "iljtfI1.,:;!'|":
+            return 0.36
+        if c in "mw":
+            return 0.76
+        if c in "MW":
+            return 0.86
+        if "A" <= c <= "Z":
+            return 0.64
+        if "0" <= c <= "9":
+            return 0.56
+        if "a" <= c <= "z":
+            return 0.52
+        return 0.50
+    code = ord(c)
+    # 全角ひらがな・カタカナ・長音符（Yu Gothic UI では漢字の約 0.80〜0.82 倍の幅）
+    if (0x3041 <= code <= 0x3096) or (0x30A1 <= code <= 0x30FA) or c == "ー":
+        return 0.82
+    if c in "、。・，．":
+        return 0.65
+    if c in "「」『』（）【】〈〉《》〔〕":
+        return 0.78
+    if c in "！？…～〜｜：；":
+        return 0.90
+    # 漢字・その他全角記号
+    return 1.00
 
 
 def _visual_len(text: str) -> float:
     return sum(_char_visual_width(c) for c in text)
 
 
-def wrap_japanese_telop(text: str, max_chars: int = 13) -> str:
-    """
-    英単語の途中や単語の真ん中（ゴ/ミ、ソー/ル等）で不自然に改行されるのを防ぎ、
-    視覚上の文字幅（全角1.0 / 半角0.55）を基準に句読点や助詞の直後で綺麗に折り返して
-    ASS 改行コード (`\\N`) を挿入する。末尾に1〜3文字の孤立行（オーファン）が残らないよう均等割りを行う。
-    """
-    clean = text.strip()
-    if _visual_len(clean) <= max_chars + 1.2:
-        return clean
+# ---------------------------------------------------------------------------
+# 日本語テロップ改行エンジン用の文字種・文法・複合語テーブル（標準ライブラリのみ）
+# ---------------------------------------------------------------------------
 
-    lines: list[str] = []
-    remaining = clean
-    while _visual_len(remaining) > max_chars + 1.2:
-        rem_vlen = _visual_len(remaining)
-        # 残り2行で収まる長さなら、末尾が2〜3文字だけ余らないよう中央付近を目標幅にする
-        if rem_vlen <= max_chars * 1.85:
-            target_vlen = max(rem_vlen * 0.52, rem_vlen - max_chars)
+# 行頭禁則文字（これらで行が始まるのを禁止する）
+_TELOP_LEADING_FORBIDDEN = frozenset(
+    "、。！？!?…」』】）)〉》〕］・：:；;｜|～〜ー"
+    "っッぁぃぅぇぉゃゅょゎァィゥェォャュョヮヶ％%,."
+)
+# 行末禁則文字（これらで行が終わるのを禁止する）
+_TELOP_TRAILING_FORBIDDEN = frozenset("「『（(【[〈《〔［")
+_TELOP_OPEN_TO_CLOSE = {
+    "「": "」",
+    "『": "』",
+    "（": "）",
+    "(": ")",
+    "【": "】",
+    "[": "]",
+    "〈": "〉",
+    "《": "》",
+}
+_TELOP_CLOSE_BRACKETS = frozenset(_TELOP_OPEN_TO_CLOSE.values())
+_TELOP_STRONG_PUNCT = frozenset("。！？!?｜|：:")
+_TELOP_REPEAT_PUNCT = frozenset("!?！？…・ー～〜-")
+
+# 閉じ括弧の直後に続く付属語（ここで切ると行頭助詞になるため繋ぐ）
+_POST_BRACKET_PARTICLES = (
+    "っていう", "という", "なんだよね", "なんだよ", "なんだ", "なのだ", "なんて",
+    "だけど", "だから", "だけど", "けれど", "ながら", "くらい", "ぐらい",
+    "ばかり", "みたい", "らしい", "よりも", "からは", "からの", "までは",
+    "までの", "だけは", "だけの", "などは", "などの", "っても", "っては",
+    "から", "まで", "より", "だけ", "ほど", "など", "とか", "かも",
+    "けど", "なら", "たら", "れば", "ても", "でも", "では", "には",
+    "とは", "のは", "のが", "のも", "のに", "ので", "のか", "のだ",
+    "への", "での", "って", "だし", "しか", "だよ", "だね", "だぞ",
+    "だな", "です", "ます", "なく", "ない", "する", "して", "した",
+    "され", "でき", "向け", "付き", "入り", "済み",
+    "は", "が", "を", "に", "で", "と", "も", "の", "へ", "や",
+    "系", "製", "用", "風", "化", "感", "性", "版", "型", "式", "派", "勢", "級",
+)
+
+# 数値の直後に来て1まとまりになる単位・助数詞
+_NUMERIC_UNIT_PREFIXES = (
+    "kHz", "MHz", "GHz", "eDPI", "DPI", "fps", "FPS", "Hz", "ms", "cm", "mm", "kg",
+    "ポンド", "ユーロ", "ヶ月", "か月", "ヵ月", "週間", "時間", "ドル", "ミリ", "センチ",
+    "g", "K", "k", "p", "%", "％", "円", "年", "月", "日", "分", "秒", "回", "個",
+    "本", "枚", "件", "人", "位", "倍", "割", "台", "式", "重", "つ", "番", "代",
+    "系", "化", "風", "歳", "割", "点", "種", "選", "強", "弱", "超",
+)
+
+# 1文字で前語に強く結合する接尾漢字（前語と切り離さない）
+_KANJI_ATTACH_PREV_SUFFIX = frozenset(
+    "系製用感性化的別風型式派層勢級版度率数力量差先元口目物屋味癖"
+)
+# 漢字連続の中で直後に独立語が来やすい限られた接尾漢字（この直後のみ低コストで切れる）
+_KANJI_BREAK_AFTER_SUFFIX = frozenset("系製用勢派層級版")
+# 1文字で後語に強く結合する接頭漢字（後語と切り離さない）
+_PREFIX_KANJI_1 = frozenset("超最超高低新旧非無未大中小全各毎本初再別他同半純元現次前後両単複約数何")
+# ひらがな直後の接尾漢字語（つかみ持ち・乗り換え先・使い方・大量買い 等）
+_COMPOUND_TAIL_KANJI = (
+    "持ち", "方", "込み", "込む", "込ん", "直し", "直す", "換え", "換える",
+    "替え", "替える", "返し", "返す", "向き", "回り", "合い", "抜き",
+    "向け", "付き", "入り", "済み", "過ぎ", "すぎ", "寄り", "越し", "放せ",
+    "先", "買い", "売り", "張り", "貼り", "止め", "滑り", "削れ", "擦れ",
+)
+# ひらがな接頭辞（直後の漢字・カタカナと切らない）
+_HIRA_PREFIXES = ("お", "ご", "ど", "ぶっ", "すっ", "ちょい", "めちゃ")
+
+# ひらがな同士で絶対に途中分断してはならない語・付属語連鎖・補助動詞・頻出語
+_HIRA_UNBREAKABLE_SPANS = (
+    # 長い補助動詞・文末・接続表現を先に配置
+    "なんだよね", "なんだけど", "なんだよ", "なんですか", "なのだ", "なんだ",
+    "ちゃってる", "じゃってる", "ちゃった", "じゃった", "ちゃうんだ", "じゃうんだ",
+    "てしまう", "てしまっ", "でしまう", "でしまっ", "てくれる", "てくれ",
+    "てもらう", "てもらっ", "てあげる", "てみる", "てみて", "てみた",
+    "ておく", "ておけ", "ておこ", "ていく", "ていき", "ていっ",
+    "てくる", "てきて", "てきた", "ている", "ていて", "ていた", "てい",
+    "てある", "てあっ", "てほしい", "てほしく", "ていい", "てダメ", "てない",
+    "でいる", "でいて", "でいた", "でみる", "でみて", "でおく", "でくる",
+    "でいい", "でない", "てるんだ", "てるのだ", "てるよ", "てるね", "てる",
+    "でるんだ", "でるのだ", "でる", "てた", "でた", "ても", "てね", "てよ",
+    "ちゃう", "じゃう", "じゃない", "じゃなく", "じゃダメ", "じゃん",
+    "っていう", "という", "ってば", "ってない", "ってこと", "っての", "って",
+    "そのまま", "このまま", "あのまま", "どのまま",
+    "どれくらい", "どれぐらい", "どういう", "どうして", "どうすれば",
+    "めちゃくちゃ", "ぶっちゃけ", "なるほど", "そもそも", "とにかく",
+    "とりあえず", "おすすめ", "こだわり", "きっかけ", "やっぱり",
+    "しっかり", "ちゃんと", "ぴったり", "ゆっくり", "はっきり", "さっぱり",
+    "たっぷり", "ばっちり", "きっちり", "がっつり", "すっきり", "あっさり",
+    "じっくり", "うっかり", "こっそり", "ぎりぎり", "ほとんど", "あんまり",
+    "いろいろ", "いろんな", "たくさん", "いっぱい", "それぞれ", "お互いに",
+    "あるいは", "もしくは", "それでは", "それでも", "そのため", "ところが",
+    "ところで", "なぜなら", "たとえば", "もちろん", "ちなみに", "いまだに",
+    "すこしずつ", "だんだん", "どんどん", "ぜんぜん", "まったく", "けっこう",
+    "やり込む", "やり込み", "やり直し", "やらなく", "やらな", "やらない",
+    "なくなり", "なくなる", "なくす", "なくし", "なくせ",
+    "なりがち", "なりが",
+    "埋もれ", "もれちゃ", "もれる", "もれて", "もれた",
+    "できる", "できて", "できた", "できな", "でき",
+    "やすい", "やすく", "やすさ", "やす",
+    "にくい", "にくく", "にくさ", "にく",
+    "すぎる", "すぎて", "すぎた", "すぎな", "すぎ",
+    "みたい", "らしい", "ばかり", "くらい", "ぐらい", "けれど", "ながら",
+    "だから", "だけど", "それで", "そして", "ただし", "しかし", "しかも",
+    "さらに", "つまり", "あえて", "いっそ", "むしろ", "かなり", "とても",
+    "すごく", "ちょっと", "もっと", "ずっと", "きっと", "やっと", "そっと",
+    "ぐっと", "あまり", "わずか", "すべて", "みんな", "まとめ", "やはり",
+    "つかみ", "つまみ", "かぶせ", "こちら", "そちら", "あちら", "どちら",
+    "こっち", "そっち", "あっち", "どっち", "あそこ", "こんな", "そんな",
+    "あんな", "どんな", "わたし", "あなた",
+    "からは", "からの", "までは", "までの", "だけは", "だけの", "などは",
+    "などの", "よりも", "っては", "っても", "からこそ", "からには",
+    "のは", "のが", "のも", "のに", "ので", "のか", "のだ", "なの",
+    "では", "でも", "での", "には", "にも", "とは", "とも", "とか", "への",
+    "から", "まで", "より", "だけ", "ほど", "など", "かも", "けど",
+    "なら", "たら", "れば", "つつ", "だし", "しか", "がち", "がる",
+    "する", "して", "した", "しな", "せず", "せよ", "しろ",
+    "いる", "いて", "いた", "いな",
+    "ある", "あっ", "あり",
+    "なる", "なっ", "なり", "なら",
+    "れる", "れて", "れた", "られ", "せる", "せて", "せた", "させ",
+    "ない", "なく", "なかっ", "たい", "たく", "たかっ",
+    "そう", "よう", "はず", "わけ", "ため", "こと", "もの", "まま",
+    "だよ", "だね", "だぞ", "だな", "よね", "かな", "のね", "のよ",
+    "です", "ます", "まし", "ませ", "でし", "だろ",
+    "これ", "それ", "あれ", "どれ", "この", "その", "あの", "どの",
+    "ここ", "そこ", "ただ", "また", "あと", "もう", "まだ", "すぐ",
+    "まず", "よく", "なぜ", "どう", "どこ", "いつ", "だれ", "なに", "なん",
+    "もし", "いま", "ほか",
+    "しやすい", "しやすく", "しにくい", "しにくく", "しすぎ",
+    "をつけて", "をつけ",
+)
+
+# ひらがな文節末（直後にひらがな自立語が来れば切れる）
+_HIRA_CLAUSE_ENDS = (
+    "けれど", "ながら", "からは", "からの", "までは", "までの", "だけは", "だけの",
+    "から", "けど", "ので", "のに", "なら", "たら", "れば", "ても", "でも",
+    "つつ", "だし", "だと", "には", "では", "とは", "のは", "のが", "のも",
+    "まで", "より", "だけ", "ほど", "など", "とか", "って",
+)
+_HIRA_SINGLE_PARTICLES = frozenset("はがをにでもへや")
+
+# ひらがなで始まる明確な自立語（接続詞・副詞・指示語・疑問詞・頻出形容詞/動詞）
+_HIRA_CONTENT_STARTS = (
+    "どれくらい", "どれぐらい", "どういう", "どうして", "どうすれば",
+    "めちゃくちゃ", "ぶっちゃけ", "なるほど", "そもそも", "とにかく",
+    "とりあえず", "おすすめ", "こだわり", "きっかけ", "やっぱり",
+    "しっかり", "ちゃんと", "ぴったり", "ゆっくり", "はっきり", "さっぱり",
+    "たっぷり", "ばっちり", "きっちり", "がっつり", "すっきり", "あっさり",
+    "じっくり", "うっかり", "こっそり", "ぎりぎり", "ほとんど", "あんまり",
+    "いろいろ", "いろんな", "たくさん", "いっぱい", "それぞれ", "お互い",
+    "あるいは", "もしくは", "それでは", "それでも", "そのため", "ところが",
+    "ところで", "なぜなら", "たとえば", "もちろん", "ちなみに", "いまだに",
+    "すこしずつ", "だんだん", "どんどん", "ぜんぜん", "まったく", "けっこう",
+    "そのまま", "このまま", "あのまま",
+    "だから", "だけど", "それで", "そして", "ただし", "しかし", "しかも",
+    "さらに", "つまり", "あえて", "いっそ", "むしろ", "かなり", "とても",
+    "すごく", "ちょっと", "もっと", "ずっと", "きっと", "やっと", "そっと",
+    "ぐっと", "あまり", "わずか", "すべて", "みんな", "まとめ", "やはり",
+    "つかみ", "つまみ", "かぶせ", "こちら", "そちら", "あちら", "どちら",
+    "こっち", "そっち", "あっち", "どっち", "あそこ", "こんな", "そんな",
+    "あんな", "どんな", "これ", "それ", "あれ", "どれ", "この", "その",
+    "あの", "どの", "ここ", "そこ", "ただ", "でも", "また", "あと",
+    "もう", "まだ", "すぐ", "まず", "よく", "より", "なぜ", "どう",
+    "どこ", "いつ", "だれ", "なに", "なん", "もし", "いま", "ほか",
+    "ある", "ない", "いる", "いい", "よい", "すごい", "はやい", "おそい",
+    "やすい", "たかい", "おおきい", "ちいさい", "つよい", "よわい",
+    "かるい", "おもい", "ながい", "みじかい", "ひろい", "せまい",
+    "かたい", "やわらかい", "あつい", "うすい", "まるい", "ひくい",
+    "おおい", "すくない", "ちがう", "おなじ", "できる", "わかる",
+    "かわる", "つかう", "えらぶ", "さがす", "みつか", "みつけ",
+    "ためす", "かえる", "あげる", "さげる", "ふえる", "へる",
+    "する", "して", "した", "しな", "なる", "なっ", "なり",
+    "やる", "みる", "いく", "くる", "もつ", "とる",
+    "だす", "いれる", "でる", "はいる", "あう", "つく", "とまる",
+    "すべる", "うごく", "あたる", "はずす", "ねらう", "おす", "ひく",
+    "にぎる", "はなす", "きく", "いう", "おもう", "かんじる",
+    "なれる", "つかれる", "いたむ", "こわれる", "きえる", "のこる",
+    "つづく", "はじまる", "おわる", "のびる", "おちる", "あがる", "さがる",
+    "やり込", "やら",
+)
+
+# 9文字以上の長い複合カタカナ語の安全な語境界（1行に収まらないときのみ使用）
+_KNOWN_KATAKANA_COMPOUNDS: tuple[tuple[str, str], ...] = (
+    ("ガラス", "マウスパッド"),
+    ("コントロール", "マウスパッド"),
+    ("スピード", "マウスパッド"),
+    ("バランス", "マウスパッド"),
+    ("ゲーミング", "マウスパッド"),
+    ("ワイヤレス", "マウス"),
+    ("ゲーミング", "マウス"),
+    ("センサー", "ローテーション"),
+    ("ワイド", "トラッキング"),
+    ("ターゲット", "スイッチング"),
+    ("ストレイフ", "トラッキング"),
+    ("リアクティブ", "トラッキング"),
+    ("コントロール", "トラッキング"),
+    ("スタティック", "クリッキング"),
+    ("ダイナミック", "クリッキング"),
+    ("トラッキング", "エイム"),
+    ("マイクロ", "フリック"),
+    ("アンダー", "フリック"),
+    ("スコア", "アタック"),
+    ("スコア", "ガチャ"),
+    ("フィンガー", "チップ"),
+    ("サード", "パーティ"),
+    ("プレイ", "スタイル"),
+    ("エイム", "トレーナー"),
+)
+
+# 英語製品名で直前のブランド/モデル名と強く結びつく短いサフィックス・型番トークン
+_ENGLISH_MODEL_SUFFIXES = frozenset({
+    "pro", "max", "mini", "air", "plus", "ultra", "lite", "super", "zero",
+    "ace", "dex", "se", "se+", "v2", "v3", "v4", "8k", "4k", "2k", "1k",
+    "soft", "mid", "xsoft", "firm", "type", "s", "x", "xl", "l", "m",
+    "2", "3", "4", "2.0", "3.0", "35k", "dots", "pad", "glass", "gear",
+    "studio", "gaming", "edition", "series", "master", "complete",
+    "m6", "m9", "a7", "g9", "e1", "x3", "hyperspeed",
+})
+# 英語フレーズ内の区切り語（vs, and, or 等は自然な切れ目）
+_ENGLISH_CONJUNCTIONS = frozenset({"vs", "vs.", "and", "or", "&", "×"})
+
+# 英語ブランド名＋日本語モデル名（間のスペースで切らない）
+_BRAND_BEFORE_JA_MODEL = frozenset({
+    "artisan", "zowie", "vaxee", "pulsar", "razer", "logicool", "logitech",
+    "lamzu", "wallhack", "wlmouse", "x-raypad", "endgame", "atk",
+})
+
+
+def _classify_telop_chars(text: str) -> list[str]:
+    """
+    テキスト各文字を文字種クラスに分類する。
+    長音符 `ー` は直前の文字種（カタカナ or ひらがな）を引き継ぐ。
+    """
+    classes: list[str] = []
+    for ch in text:
+        if ch.isspace():
+            classes.append("SPACE")
+        elif ch.isascii():
+            if ch.isalnum():
+                classes.append("ASCII")
+            elif ch in _TELOP_OPEN_TO_CLOSE:
+                classes.append("OPEN_BR")
+            elif ch in _TELOP_CLOSE_BRACKETS:
+                classes.append("CLOSE_BR")
+            elif ch in "!?|:":
+                classes.append("STRONG_PUNCT")
+            elif ch in ",":
+                classes.append("WEAK_PUNCT")
+            else:
+                classes.append("ASCII_SYM")
+        elif ch in _TELOP_OPEN_TO_CLOSE:
+            classes.append("OPEN_BR")
+        elif ch in _TELOP_CLOSE_BRACKETS:
+            classes.append("CLOSE_BR")
+        elif ch in _TELOP_STRONG_PUNCT:
+            classes.append("STRONG_PUNCT")
+        elif ch in "、，・":
+            classes.append("WEAK_PUNCT")
+        elif ch == "ー":
+            if classes and classes[-1] in ("KATA", "HIRA"):
+                classes.append(classes[-1])
+            else:
+                classes.append("KATA")
         else:
-            target_vlen = float(max_chars)
+            code = ord(ch)
+            if 0x3041 <= code <= 0x3096:
+                classes.append("HIRA")
+            elif 0x30A1 <= code <= 0x30FA:
+                classes.append("KATA")
+            elif (0x4E00 <= code <= 0x9FFF) or ch in "々〆":
+                classes.append("KANJI")
+            else:
+                classes.append("OTHER")
+    return classes
 
-        acc = 0.0
-        target_idx = len(remaining)
-        for idx, ch in enumerate(remaining):
-            acc += _char_visual_width(ch)
-            if acc >= target_vlen:
-                target_idx = max(1, idx + 1)
+
+def _compute_telop_break_costs(text: str, hard_max: float) -> list[float]:
+    """
+    テキスト `text` の各境界インデックス `i` (1 <= i < len(text)) について、
+    そこで改行する場合の不自然さコスト（低いほど自然な切れ目）を算出する。
+    """
+    n = len(text)
+    costs = [900.0] * (n + 1)
+    costs[0] = 0.0
+    costs[n] = 0.0
+    if n <= 1:
+        return costs
+
+    classes = _classify_telop_chars(text)
+
+    # 1. 事前スキャン: ひらがな不可分スパン（複合助詞・補助動詞・慣用句等）の内部位置をマーク
+    protected_hira_cuts: set[int] = set()
+    for span in _HIRA_UNBREAKABLE_SPANS:
+        start = 0
+        slen = len(span)
+        while True:
+            pos = text.find(span, start)
+            if pos == -1:
                 break
+            for k in range(pos + 1, pos + slen):
+                protected_hira_cuts.add(k)
+            start = pos + 1
 
-        best_cut = -1
-        search_start = max(4, target_idx - 4)
-        search_end = min(len(remaining) - 3, target_idx + 3)
-        # 改行後の残り文字列が 3.5 文字幅未満の孤立行にならないよう探索上限を制限
-        while search_end > search_start and _visual_len(remaining[search_end:]) < 3.8:
-            search_end -= 1
-
-        # 1. 句読点・感嘆符・疑問符・閉じ括弧・空白を最優先
-        for i in range(search_end, search_start - 1, -1):
-            if remaining[i - 1] in "、。！？!?』】）) ":
-                best_cut = i
-                break
-
-        # 2. 助詞の直後（ただし英数字の途中やカタカナ語の途中は絶対に切らない）
-        if best_cut == -1:
-            for i in range(search_end, search_start - 1, -1):
-                prev_c = remaining[i - 1]
-                next_c = remaining[i]
-                if prev_c.isascii() and next_c.isascii():
-                    continue
-                if prev_c in "はがをにでとものてばやへ" and next_c not in "、。！？っッーなだ":
-                    best_cut = i
+    # 2. 事前スキャン: 括弧ペアの内部位置にペナルティを集計（1行に収まる短い括弧は割らない）
+    bracket_inner_penalty = [0.0] * (n + 1)
+    open_stack: list[tuple[str, int]] = []
+    for idx, ch in enumerate(text):
+        if ch in _TELOP_OPEN_TO_CLOSE:
+            open_stack.append((_TELOP_OPEN_TO_CLOSE[ch], idx))
+        elif ch in _TELOP_CLOSE_BRACKETS and open_stack:
+            for s_idx in range(len(open_stack) - 1, -1, -1):
+                if open_stack[s_idx][0] == ch:
+                    _, open_pos = open_stack.pop(s_idx)
+                    span_w = _visual_len(text[open_pos : idx + 1])
+                    if span_w <= hard_max * 0.78:
+                        pen = 420.0
+                    elif span_w <= hard_max * 0.94:
+                        pen = 220.0
+                    else:
+                        pen = 25.0
+                    for k in range(open_pos + 1, idx + 1):
+                        bracket_inner_penalty[k] += pen
                     break
 
-        # 3. 英数字の途中や小書き文字・長音符の直前を避けて target_idx で切る
-        if best_cut == -1:
-            best_cut = min(target_idx, search_end)
-            while (
-                best_cut < len(remaining) - 2
-                and remaining[best_cut - 1].isascii()
-                and remaining[best_cut].isascii()
+    # 3. 事前スキャン: 数値（アラビア数字・漢数字）+ 単位/助数詞 および `ヶ/ヵ` 連続を保護
+    protected_unit_cuts: set[int] = set()
+    for m in re.finditer(r"(?:\d+(?:\.\d+)?(?:[〜～\-]\d+(?:\.\d+)?)?)", text):
+        end_pos = m.end()
+        for k in range(m.start() + 1, end_pos):
+            protected_unit_cuts.add(k)
+        tail = text[end_pos:]
+        for unit in _NUMERIC_UNIT_PREFIXES:
+            if tail.startswith(unit):
+                for k in range(end_pos, min(n, end_pos + len(unit))):
+                    protected_unit_cuts.add(k)
+                break
+    # 漢数字・疑問数詞 + 単位（数ヶ月・数週間・何時間・毎日・一発 等）および ヶ/ヵ + 月/所
+    for m in re.finditer(r"[数一二三四五六七八九十何毎]+(?:ヶ月|か月|ヵ月|週間|時間|日間|年間|分|秒|回|個|本|枚|件|人|倍|日|年|発|度)", text):
+        for k in range(m.start() + 1, m.end()):
+            protected_unit_cuts.add(k)
+    for m in re.finditer(r"[ヶヵ][月所個]", text):
+        for k in range(m.start() + 1, m.end()):
+            protected_unit_cuts.add(k)
+
+    # 4. 事前スキャン: 既知の長複合カタカナ語境界をマーク
+    kata_compound_cuts: set[int] = set()
+    for left_k, right_k in _KNOWN_KATAKANA_COMPOUNDS:
+        comb = left_k + right_k
+        start = 0
+        while True:
+            pos = text.find(comb, start)
+            if pos == -1:
+                break
+            kata_compound_cuts.add(pos + len(left_k))
+            start = pos + 1
+
+    # 5. 事前スキャン: 単語内部のASCII連続（KovaaK's, SP-004, K/D, SE+, cm/360 等）を保護
+    protected_ascii_cuts: set[int] = set()
+    for m in re.finditer(r"[A-Za-z0-9]+(?:['’\-\._+][A-Za-z0-9]+)*\+?", text):
+        for k in range(m.start() + 1, m.end()):
+            protected_ascii_cuts.add(k)
+    for m in re.finditer(r"[A-Za-z0-9]{1,4}/[A-Za-z0-9]{1,4}", text):
+        for k in range(m.start() + 1, m.end()):
+            protected_ascii_cuts.add(k)
+
+    # 6. 各境界 i のベースコストを計算
+    for i in range(1, n):
+        lc = text[i - 1]
+        rc = text[i]
+        lcls = classes[i - 1]
+        rcls = classes[i]
+
+        # --- 最優先: 絶対禁則・単語途中保護 ---
+        if rc in _TELOP_LEADING_FORBIDDEN:
+            costs[i] = 30000.0
+            continue
+        if lc in _TELOP_TRAILING_FORBIDDEN:
+            costs[i] = 30000.0
+            continue
+        if lc in _TELOP_REPEAT_PUNCT and rc in _TELOP_REPEAT_PUNCT:
+            costs[i] = 30000.0
+            continue
+        if i in protected_ascii_cuts or i in protected_unit_cuts:
+            costs[i] = 24000.0
+            continue
+
+        base = 900.0
+
+        # --- 空白（半角/全角スペース）の直後 ---
+        if lcls == "SPACE":
+            left_sub = text[:i].rstrip()
+            right_sub = text[i:].lstrip()
+            if not left_sub or not right_sub:
+                costs[i] = 30000.0
+                continue
+            prev_ch = left_sub[-1]
+            next_ch = right_sub[0]
+            m_prev = re.search(r"[A-Za-z0-9\-\.\+&×]+$", left_sub)
+            m_next = re.match(r"[A-Za-z0-9\-\.\+&×]+", right_sub)
+            prev_tok = (m_prev.group(0) if m_prev else "").lower()
+            next_tok = (m_next.group(0) if m_next else "").lower()
+
+            if prev_tok in _ENGLISH_CONJUNCTIONS:
+                # `... vs | ATK ...` や `A & | B` は自然なフレーズ境界
+                base = 24.0
+            elif next_tok in _ENGLISH_CONJUNCTIONS:
+                base = 42.0
+            elif prev_ch.isascii() and prev_ch.isalnum() and next_ch.isascii() and next_ch.isalnum():
+                # 英語製品名・型番の内部スペース
+                # 末尾の短い数字/型番/サフィックス直前（SUPERLIGHT | 2, Saturn | Pro, OP1 | 8k）は強く保護
+                if next_tok in _ENGLISH_MODEL_SUFFIXES or (len(next_tok) <= 2 and any(c.isdigit() for c in next_tok)):
+                    base = 560.0
+                elif len(prev_tok) <= 2 or prev_tok in _BRAND_BEFORE_JA_MODEL:
+                    base = 260.0
+                else:
+                    base = 200.0
+            elif prev_ch.isascii() and prev_ch.isalnum():
+                # `ARTISAN 飛燕` のような「英語ブランド名 + 日本語モデル名」は繋ぐ
+                if prev_tok in _BRAND_BEFORE_JA_MODEL:
+                    base = 280.0
+                else:
+                    base = 16.0
+            else:
+                base = 10.0
+            costs[i] = base + bracket_inner_penalty[i]
+            continue
+
+        if rcls == "SPACE":
+            costs[i] = 15000.0
+            continue
+
+        # --- 句読点・文末記号・区切り記号の直後 ---
+        if lcls == "STRONG_PUNCT":
+            if rc in _TELOP_CLOSE_BRACKETS:
+                base = 30000.0
+            elif any(text[i:].startswith(p) for p in ("って", "と", "なんて", "なの")):
+                base = 800.0
+            elif lc in "。！？!?":
+                # 文の完全な切れ目は最優先ボーナス
+                base = -16.0
+            else:
+                base = -4.0
+        elif lcls == "WEAK_PUNCT":
+            base = 0.0 if lc in "、，" else 24.0
+        elif lc == "…":
+            base = 0.0
+        elif lc == "/":
+            base = 22.0
+
+        # --- 閉じ括弧の直後 ---
+        elif lcls == "CLOSE_BR":
+            if any(text[i:].startswith(p) for p in _POST_BRACKET_PARTICLES):
+                base = 1500.0
+            else:
+                base = 4.0
+
+        # --- 開き括弧の直前 ---
+        elif rcls == "OPEN_BR":
+            if lcls == "HIRA":
+                base = 6.0
+            elif rc in "（(":
+                base = 65.0
+            else:
+                base = 18.0
+
+        # --- ひらがな → 自立語（漢字・カタカナ・英数字）: 日本語の最良文節境界 ---
+        elif lcls == "HIRA" and rcls in ("KANJI", "KATA", "ASCII"):
+            left_hira_match = re.search(r"[\u3041-\u3096]+$", text[:i])
+            left_hira = left_hira_match.group(0) if left_hira_match else ""
+            is_hira_prefix = (
+                left_hira in _HIRA_PREFIXES
+                and (i - len(left_hira) == 0 or classes[i - len(left_hira) - 1] not in ("KANJI", "KATA", "ASCII"))
+            )
+            is_compound_tail = rcls == "KANJI" and any(text[i:].startswith(t) for t in _COMPOUND_TAIL_KANJI)
+            # `気になる` のような「助詞 + 気 + になる」は自立語なので接尾漢字扱いしない
+            is_1char_suffix = (
+                rcls == "KANJI"
+                and rc in _KANJI_ATTACH_PREV_SUFFIX
+                and rc != "気"
+                and (i + 1 == n or classes[i + 1] != "KANJI")
+            )
+            if is_hira_prefix or is_compound_tail or is_1char_suffix:
+                base = 620.0
+            elif any(text[:i].endswith(ce) for ce in _HIRA_CLAUSE_ENDS):
+                base = 8.0
+            elif lc in _HIRA_SINGLE_PARTICLES:
+                base = 12.0
+            elif any(text[:i].endswith(dem) for dem in ("この", "その", "あの", "どの", "こんな", "そんな", "あんな", "どんな")):
+                base = 42.0
+            elif lc in "とて":
+                base = 18.0
+            elif lc == "の":
+                # 連体助詞 `の` は格助詞（はがをにで）より優先度を下げ、修飾対象と離れにくくする
+                base = 30.0
+            elif lc in "いな":
+                # 形容詞・形容動詞の連体形（良い/悪い/遅い/シンプルな + 名詞）はなるべく名詞と繋ぐ
+                base = 34.0
+            else:
+                base = 24.0
+
+        # --- ひらがな → ひらがな（語途中分断を徹底排除し、明確な文節境界のみ許可） ---
+        elif lcls == "HIRA" and rcls == "HIRA":
+            if i in protected_hira_cuts:
+                base = 950.0
+            else:
+                tail = text[i:]
+                head = text[:i]
+                starts_content = any(tail.startswith(cw) for cw in _HIRA_CONTENT_STARTS)
+                ends_clause = any(head.endswith(ce) for ce in _HIRA_CLAUSE_ENDS)
+                ends_particle_after_stem = (
+                    lc in _HIRA_SINGLE_PARTICLES
+                    and i >= 2
+                    and classes[i - 2] in ("KANJI", "KATA", "ASCII", "CLOSE_BR")
+                )
+                if ends_clause and starts_content:
+                    base = 14.0
+                elif lc == "ば" and starts_content:
+                    # 仮定形（選べば・使えば・挟めば 等）の直後に自立語が続く場合
+                    base = 14.0
+                elif ends_particle_after_stem and starts_content:
+                    base = 18.0
+                elif lc in "のとて" and i >= 2 and classes[i - 2] in ("KANJI", "KATA", "ASCII", "CLOSE_BR") and starts_content:
+                    base = 24.0
+                elif ends_clause and rc not in "はがをにでとものへやねよなだっしかてばうんら":
+                    base = 28.0
+                elif lc in _HIRA_SINGLE_PARTICLES and starts_content:
+                    base = 24.0
+                else:
+                    base = 950.0
+
+        # --- 自立語（漢字・カタカナ・英数字） → ひらがな（送り仮名・助詞は原則切らない） ---
+        elif lcls in ("KANJI", "KATA", "ASCII") and rcls == "HIRA":
+            tail = text[i:]
+            standalone_hira = (
+                "おすすめ", "まとめ", "やっぱり", "やはり", "しかも", "しかし",
+                "ただし", "さらに", "つまり", "ちなみに", "そもそも", "とにかく",
+                "どれくらい", "どういう", "どうして", "なぜ", "どこ", "いつ",
+                "これ", "それ", "あれ", "どれ", "この", "その", "あの", "どの",
+                "ここ", "そこ", "もっと", "とても", "かなり", "すごく", "ちょっと",
+                "しっかり", "ちゃんと", "あえて", "いっそ", "みんな",
+            )
+            if any(tail.startswith(w) for w in standalone_hira) and not (i in protected_hira_cuts):
+                base = 52.0
+            else:
+                base = 1400.0
+
+        # --- カタカナ → カタカナ（原則切らない。長複合カタカナ語の既知境界のみ許可） ---
+        elif lcls == "KATA" and rcls == "KATA":
+            if i in kata_compound_cuts:
+                base = 140.0
+            else:
+                base = 1000.0
+
+        # --- 漢字 → 漢字（熟語を保護。限られた接尾漢字直後かつ後続が接尾漢字でない場合のみ許可） ---
+        elif lcls == "KANJI" and rcls == "KANJI":
+            if (
+                lc in _KANJI_BREAK_AFTER_SUFFIX
+                and rc not in _KANJI_ATTACH_PREV_SUFFIX
+                and i >= 2
+                and classes[i - 2] in ("KANJI", "KATA", "ASCII")
             ):
-                best_cut += 1
-            while best_cut < len(remaining) - 2 and remaining[best_cut] in "、。！？!?っッー）)】』」":
-                best_cut += 1
+                base = 64.0
+            else:
+                base = 880.0
 
-        lines.append(remaining[:best_cut].strip())
-        remaining = remaining[best_cut:].strip()
+        # --- 異種自立語同士（漢字 ↔ カタカナ ↔ 英数字: 複合名詞なので文節境界より高コスト） ---
+        elif lcls == "KANJI" and rcls in ("KATA", "ASCII"):
+            if lc == "対" and i >= 2 and classes[i - 2] in ("ASCII", "KATA"):
+                # `35K対Logicool` のような製品比較の「対」直後は自然な区切り
+                base = 18.0
+            elif lc in _KANJI_BREAK_AFTER_SUFFIX:
+                base = 34.0
+            elif lc in _PREFIX_KANJI_1 and (i == 1 or classes[i - 2] != "KANJI"):
+                base = 260.0
+            else:
+                base = 96.0
+        elif lcls == "KATA" and rcls in ("KANJI", "ASCII"):
+            if rcls == "KANJI" and rc in _KANJI_ATTACH_PREV_SUFFIX and (i + 1 == n or classes[i + 1] != "KANJI"):
+                base = 320.0
+            else:
+                base = 105.0
+        elif lcls == "ASCII" and rcls in ("KANJI", "KATA"):
+            if rcls == "KANJI" and rc in _KANJI_ATTACH_PREV_SUFFIX and (i + 1 == n or classes[i + 1] != "KANJI"):
+                base = 320.0
+            else:
+                base = 96.0
+        else:
+            base = 80.0
 
-    if remaining:
-        lines.append(remaining)
+        costs[i] = base + bracket_inner_penalty[i]
+
+    return costs
+
+
+def _is_sentence_end_at(text: str, idx: int) -> bool:
+    """位置 `idx` の直前が文末記号（。！？!?）で完結しているかを判定する。"""
+    if idx <= 0 or idx > len(text):
+        return False
+    prev = text[:idx].rstrip()
+    return bool(prev) and prev[-1] in "。！？!?｜|：:"
+
+
+def wrap_japanese_telop(text: str, max_chars: int = 13) -> str:
+    """
+    日本語テロップ向けに自然な文節・語境界で折り返し、ASS改行コード (`\\N`) を挿入する。
+    - `Yu Gothic UI` の実描画比率に基づく視覚幅（全角漢字=1.00 / かな=0.82 / 半角英数=0.52〜0.64）を使用
+    - 文節認識（ひらがな→自立語、複合助詞・補助動詞保護、カタカナ語・漢字熟語保護、
+      英語製品名・型番保護、括弧ペア非分断、行頭/行末禁則処理）で境界コストを算出
+    - 動的計画法（DP）で文章全体の行数・行幅バランス・切れ目の自然さを同時最適化する
+    """
+    clean = re.sub(r"\s+", " ", text.strip())
+    if not clean:
+        return ""
+
+    # 実測ベースの視覚幅に対する 1行許容幅・ソフト上限・ハード上限
+    single_line_max = max_chars * 1.08
+    soft_max = max_chars * 1.04
+    hard_max = max_chars * 1.18
+
+    # 累積幅配列（O(1) で任意区間の視覚幅を取得する）
+    n = len(clean)
+    prefix_w = [0.0] * (n + 1)
+    for idx, ch in enumerate(clean):
+        prefix_w[idx + 1] = prefix_w[idx] + _char_visual_width(ch)
+
+    total_w = prefix_w[n]
+    if total_w <= single_line_max:
+        return clean
+
+    break_costs = _compute_telop_break_costs(clean, hard_max)
+
+    def _seg_width(a: int, b: int) -> float:
+        # 行頭・行末の空白はトリムされるため、その分の幅を除いた実表示幅を返す
+        while a < b and clean[a] == " ":
+            a += 1
+        while b > a and clean[b - 1] == " ":
+            b -= 1
+        return prefix_w[b] - prefix_w[a]
+
+    def _solve_for_k(k_lines: int, cur_hard_max: float) -> tuple[float, list[int]] | None:
+        ideal_w = total_w / float(k_lines)
+        inf = 1e18
+        dp = [[inf] * (n + 1) for _ in range(k_lines + 1)]
+        prev_pos = [[-1] * (n + 1) for _ in range(k_lines + 1)]
+        dp[0][0] = 0.0
+
+        for ln in range(1, k_lines + 1):
+            is_last_line = ln == k_lines
+            start_candidates = [0] if ln == 1 else [p for p in range(1, n) if dp[ln - 1][p] < inf]
+            if not start_candidates:
+                return None
+
+            for p in start_candidates:
+                base_cost = dp[ln - 1][p]
+                end_range = (n,) if is_last_line else range(p + 1, n)
+                for q in end_range:
+                    w = _seg_width(p, q)
+                    if w <= 0.0:
+                        continue
+                    if w > cur_hard_max:
+                        if not is_last_line:
+                            break
+                        continue
+
+                    seg_cost = 0.0
+                    # 1) 切れ目コスト（最終行末は0）
+                    if not is_last_line:
+                        seg_cost += break_costs[q]
+                    # 2) ソフト上限超過ペナルティ
+                    if w > soft_max:
+                        over = w - soft_max
+                        seg_cost += over * over * 20.0 + over * 6.0
+                    # 3) 均等バランスペナルティ（文節の自然さを優先しつつ偏りを抑制）
+                    diff = w - ideal_w
+                    seg_cost += diff * diff * 1.7
+                    # 4) 短い孤立行（オーファン）および非文末の極短行ペナルティ
+                    if w < 4.2:
+                        short = 4.2 - w
+                        seg_cost += short * short * 30.0 + 38.0
+                    if w < 3.0:
+                        seg_cost += 160.0
+                    if not is_last_line and w < ideal_w * 0.56 and not _is_sentence_end_at(clean, q):
+                        seg_cost += 36.0
+                    # 5) 3行以上の中間行だけ極端に短い逆三角形を防ぐ
+                    if 1 < ln < k_lines and w < min(5.5, ideal_w * 0.65):
+                        seg_cost += 45.0
+
+                    cand = base_cost + seg_cost
+                    if cand < dp[ln][q]:
+                        dp[ln][q] = cand
+                        prev_pos[ln][q] = p
+
+        if dp[k_lines][n] >= inf:
+            return None
+
+        cuts: list[int] = []
+        cur = n
+        for ln in range(k_lines, 0, -1):
+            cuts.append(cur)
+            cur = prev_pos[ln][cur]
+        cuts.append(0)
+        cuts.reverse()
+        return dp[k_lines][n], cuts
+
+    min_k = max(2, math.ceil(total_w / hard_max))
+    max_k = min(n, min_k + 2)
+    best_total = 1e18
+    best_cuts: list[int] | None = None
+
+    # 行数が1行増えるごとのペナルティ（自然な境界で割るためなら1行増を許容、無駄な増行は抑制）
+    extra_line_penalty = 58.0
+    for k in range(min_k, max_k + 1):
+        res = _solve_for_k(k, hard_max)
+        if res is None:
+            continue
+        cost, cuts = res
+        total_score = cost + (k - min_k) * extra_line_penalty
+        if total_score < best_total:
+            best_total = total_score
+            best_cuts = cuts
+
+    # 極端に長い不可分トークン等で解けなかった場合のみハード上限を少し緩めて再探索
+    if best_cuts is None:
+        relaxed = hard_max * 1.25
+        for k in range(min_k, max_k + 2):
+            res = _solve_for_k(k, relaxed)
+            if res is not None:
+                best_cuts = res[1]
+                break
+
+    if not best_cuts:
+        return clean
+
+    lines = [clean[best_cuts[j] : best_cuts[j + 1]].strip() for j in range(len(best_cuts) - 1)]
+    lines = [ln for ln in lines if ln]
     return r"\N".join(lines)
 
 
@@ -1095,16 +1792,21 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             f"{{\\an5\\pos(540,{sub_center_y}){fs_override}}}{wrapped_spoken}"
         )
 
-        # 登場デバイスバッジがある行は上部サブ枠にポップアップ表示
+        # 登場デバイスバッジがある行は上部サブ枠にポップアップ表示（長文デバイス名は980px座布団内に収まるようフォント自動調整）
         dev_text = item.get("matched_device")
         if dev_text:
+            dev_w = _visual_len(dev_text)
+            dev_fs_override = ""
+            if dev_w > 28.0:
+                adj_dev_fs = max(26, int(40 * 28.0 / dev_w))
+                dev_fs_override = f"\\fs{adj_dev_fs}"
             events.append(
                 f"Dialogue: 0,{st},{et},BoxShape,,0,0,0,,"
                 f"{{\\fad(150,150)\\an7\\pos({dev_box_x},{dev_box_y})\\p1\\1c&H1C140E&\\1a&H24&\\3c&H78E8FF&\\3a&H28&\\bord3}}{dev_rect}{{\\p0}}"
             )
             events.append(
                 f"Dialogue: 1,{st},{et},DevicePill,,0,0,0,,"
-                f"{{\\fad(150,150)\\an5\\pos(540,{dev_center_y})}}{dev_text}"
+                f"{{\\fad(150,150)\\an5\\pos(540,{dev_center_y}){dev_fs_override}}}{dev_text}"
             )
 
     return header + "\n".join(events) + "\n"
@@ -2731,6 +3433,47 @@ def main() -> None:
             4.65,
         )
         assert "TopCtaBig" in ass_test and "『エイム沼の海外ログ』" in ass_test
+        # 日本語テロップ改行エンジン（文節認識・禁則処理・英語製品名保護・括弧保護・幅上限）の回帰テスト
+        wrap_checks = [
+            ("疾風乙ユーザーがFPS向けに選ぶべきコントロール系ガラスマウスパッドの最適解", 15, ["ガラ\\Nス", "マウスパッ\\Nド"]),
+            ("疾風乙から移行できるガラスパッドってないのだ？", 13, ["移行で\\Nきる", "パッドっ\\Nて"]),
+            ("海外勢の結論は「アンダーフリック」と「力みをなくすこと」だよ！", 13, ["アンダーフ\\Nリック", "力みをな\\Nくす"]),
+            ("予算50ドルでLogicool G9風のマウスを探す海外勢、最終的に選んだのはPulsar Mini", 15, ["選んだの\\Nは", "Pulsar\\NMini"]),
+            ("100gから28gの超軽量マウスに変えたらVALORANTがボロボロに…これって普通？", 15, ["\\N…"]),
+            ("それは『ドッジ（被弾回避）』の練習が足りてないのかもだよ！", 13, ["』\\Nの", "足りてないの\\Nかも"]),
+            ("ただ、慣れるまで数週間から数ヶ月かかる人もいるから、焦らず続けるのがコツだよ！", 13, ["数ヶ\\N月"]),
+            ("Abyss Gamingは送料15ドル前後で割引コードも使えるんだよね。", 13, ["15ドル前\\N後"]),
+            ("無理にスピードを出そうとしてスコアガチャになっちゃってるんだよね！", 13, ["スコ\\Nアガチャ"]),
+            ("零が遅いと感じるならLGG Saturn Proもおすすめされてるよ！", 13, ["Saturn\\NPro"]),
+            ("結論から言うと、今の時期だとちょっと微妙かもだよ！", 13, ["今の\\N時期"]),
+            ("どうしてPulsar Miniになったのだ？", 13, ["Pulsar\\NMini", "どうして\\NPulsar"]),
+            ("10年愛用のハードパッドからの乗り換え先、ガラス製かARTISAN 飛燕か？", 15, ["乗り換え\\N先"]),
+            ("ATKやMCHOSEなどの格安中華マウスはなぜ超高性能で安いのか？背景と注意点まとめ", 15, ["格安中\\N華"]),
+            ("Razer Basilisk V3 Pro 35K対Logicool G502 X LIGHTSPEEDの比較検討", 15, ["Logicool\\NG502"]),
+        ]
+        for raw_txt, max_c, forbidden_pats in wrap_checks:
+            wrapped = wrap_japanese_telop(raw_txt, max_chars=max_c)
+            # 空白以外の文字が1文字も失われないこと
+            assert re.sub(r"\s+", "", raw_txt) == re.sub(r"\s+", "", wrapped.replace(r"\N", "")), wrapped
+            for fpat in forbidden_pats:
+                assert fpat not in wrapped, f"forbidden break {fpat!r} in {wrapped!r}"
+            for seg in wrapped.split(r"\N"):
+                assert seg and seg[0] not in _TELOP_LEADING_FORBIDDEN, f"leading forbidden in {wrapped!r}"
+                assert seg[-1] not in _TELOP_TRAILING_FORBIDDEN, f"trailing forbidden in {wrapped!r}"
+                assert _visual_len(seg) <= max_c * 1.20, f"line too wide ({_visual_len(seg):.1f}): {seg!r}"
+        # 長文デバイスバッジが980px座布団に収まるよう自動フォント縮小されることを確認
+        ass_long_dev = build_ass_subtitles(
+            {"title_ja": "テスト", "devices": []},
+            [{
+                "speaker": "zundamon",
+                "text": "1行目",
+                "start": 0.0,
+                "end": 2.0,
+                "matched_device": "■ 登場デバイス：The Mousepad Company AutoCAD Shortcuts Pad 【高評価】",
+            }],
+            2.15,
+        )
+        assert re.search(r"DevicePill,,0,0,0,,\{\\fad\(150,150\)\\an5\\pos\(540,\d+\)\\fs(?:2[6-9]|3[0-9])\}", ass_long_dev), ass_long_dev
         # デバイス系 3 : エイム理論系 2 の黄金比ピックアップテスト
         mock_cands = [
             {"id": "g1", "subreddit": "MouseReview"},
