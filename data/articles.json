@@ -180353,5 +180353,1806 @@
     "article_url": "https://aimswamp.com/articles/1ymqg3h.html",
     "x_intent_url": "https://x.com/intent/tweet?text=ARTISAN%E3%81%AE%E7%B1%B3%E5%9B%BD%E5%90%91%E3%81%91%E7%9B%B4%E8%B2%A9%E3%81%A7%E7%99%BA%E7%94%9F%E3%81%97%E3%81%9F%E9%96%A2%E7%A8%8E%E8%AB%8B%E6%B1%82%E3%82%92%E5%B7%A1%E3%82%8A%E6%B5%B7%E5%A4%96%E3%81%A7%E8%AD%B0%E8%AB%96%0A%E3%83%BB%E6%B5%B7%E5%A4%96%E3%81%8B%E3%82%89%E3%81%AE%E5%80%8B%E4%BA%BA%E8%BC%B8%E5%85%A5%E3%81%A7%E3%81%AFDDP%E3%81%A7%E3%81%AA%E3%81%84%E9%99%90%E3%82%8A%E9%96%A2%E7%A8%8E%E3%82%84%E6%89%8B%E6%95%B0%E6%96%99%E3%81%AE%E7%99%BA%E7%94%9F%E3%81%AF%E5%9F%BA%E6%9C%AC%0A%E3%83%BB%E5%89%8D%E5%9B%9E%E3%81%AE%E8%BC%B8%E5%85%A5%E6%99%82%E3%81%AB%E9%81%8B%E8%89%AF%E3%81%8F%E8%AA%B2%E7%A8%8E%E3%81%95%E3%82%8C%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E3%82%B1%E3%83%BC%E3%82%B9%E3%82%82%E5%AD%98%E5%9C%A8%0A%E3%83%BB%E8%BF%BD%E5%8A%A0%E8%B2%BB%E7%94%A8%E3%82%92%E9%81%BF%E3%81%91%E3%81%9F%E3%81%84%E5%A0%B4%E5%90%88%E3%81%AF%E5%9B%BD%E5%86%85%E5%B0%8F%E5%A3%B2%E5%BA%97%E3%81%A7%E3%81%AE%E8%B3%BC%E5%85%A5%E3%81%8C%E7%A2%BA%E5%AE%9F%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/1ymqg3h.html",
     "created_at": "2026-12-20T00:46:00.861352+00:00"
+  },
+  {
+    "id": "ocn_1820883",
+    "subreddit": "MouseReview",
+    "source": "Overclock.net (Mice)",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Best tools/software to diagnose high polling rate telemetry?",
+    "selftext_en": "I am trying to fully optimize a brand new MCHOSE L7 Pro Plus mouse running at 4000Hz on a high-end Intel Core i9 rig. I want to keep the mouse locked in its native Extreme Mode to achieve the absolute lowest processing latency possible.\nI ran baseline diagnostics using MouseTester v1.4. Here is what the telemetry is showing:\nIn Performance Mode, the Interval vs. Time plot is perfect—a laser-straight flat line locked right at 0.25ms.\nThe second I toggle to Extreme Mode, the data...\nBest tools/software to diagnose high polling rate telemetry?",
+    "image_urls": [],
+    "score": 8,
+    "num_comments": 8,
+    "permalink": "https://www.overclock.net/threads/best-tools-software-to-diagnose-high-polling-rate-telemetry.1820883/",
+    "comments": [
+      "[+1] Like price is no object best tools?",
+      "[+1] I would suggest hitting the \"Never Sleep\" button, just because it is there. Have you tried different 'lift off distance' values? 'Brand new' may be closer to 2mm?",
+      "[+1] Are you sure the mouse firmware isn't buggy in the first place? Jumping into kernel debugging won't save you if it is.",
+      "[+1] Sounds to me like the mouse's Extreme Mode doesn't work (as well as you'd want it to). Get a better performing mouse.",
+      "[+1] Holy bajeezus yeah change mouse. The thing can't walk straight even with crutches (motionsync)\nThe problem is not in your pc but in the mouse.\nThat's just your average chinese garbo wifi, nothing special. Use it wired or change mouse.",
+      "[+1] What I use when testing high polling rate mice:\nMouseTester (the community fork): the interval and X/Y-vs-time plots show right away whether the rate is stable or whether you're getting dropped and doubled reports.\nRazer's or the vendor's own polling tool, if there is one: useful as a sanity check, but MouseTester shows more.\nLatencyMon, run alongside: at 4K/8K, DPC latency spikes from drivers show up as jitter in the mouse graphs, so it helps to rule out the system first.\nA few things that matter more than the tool: plug straight into a rear motherboard port (no hub, no front panel), test with the game closed and then with the game running, and watch CPU usage on one core. At 8K, a weaker CPU becomes the bottleneck long before the mouse does.",
+      "[+1] One thing to watch if anyone compares modes with a browser-based tester: browsers batch mouse movement to the display refresh. A page that just counts mousemove events per second tops out near your monitor's refresh rate, whatever the mouse is set to. The extra samples are still there, but you only see them through PointerEvent.getCoalescedEvents() (Chrome and Firefox) or the pointerrawupdate event in Chrome. So a web tester reporting 1000 or 4000 Hz only means something if it reads those.\nFor Extreme Mode on vs off I'd trust MouseTester over any web page, since it reads raw input. Do the runs back to back on the same surface and DPI, otherwise the noise is bigger than the difference.",
+      "[+1] Since Performance Mode already holds a flat 0.25 ms line at 4000 Hz on the exact same USB port, your Windows USB stack and DPC path are already proving they can sustain 4 kHz cleanly. That usually points to the mouse MCU or 2.4 GHz dongle firmware scheduling in Extreme Mode rather than Windows choking the stream.\nIf you want to prove whether the jitter is already present on the wire before Windows Raw Input sees it, try capturing the receiver's USB traffic with Wireshark + USBPcap and checking the URB completion intervals in both modes. You can also trace it with WPR/WPA (ETW with DPC/ISR + USB profiles) if you want to rule out host-side scheduling completely. If the 0.1-0.8 ms banding is already there in the raw USB capture, no Windows thread priority tweak is going to flatten it, and it'll be down to firmware."
+    ],
+    "comment_tree": [
+      {
+        "id": "ocn_p29638461",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Like price is no object best tools?",
+        "body_ja": "予算に糸目をつけない場合における最高のツールって意味？"
+      },
+      {
+        "id": "ocn_p29638497",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I would suggest hitting the \"Never Sleep\" button, just because it is there. Have you tried different 'lift off distance' values? 'Brand new' may be closer to 2mm?",
+        "body_ja": "とりあえず項目があるなら「スリープなし（Never Sleep）」を有効にしてみるのをおすすめするよ。リフトオフディスタンス（LOD）の設定値は変えてみた？ 「新品」だと2mm寄りの設定になってたりしないかな？"
+      },
+      {
+        "id": "ocn_p29638925",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Are you sure the mouse firmware isn't buggy in the first place? Jumping into kernel debugging won't save you if it is.",
+        "body_ja": "そもそもマウスのファームウェア自体にバグがある可能性は考えた？ もしファームウェアが原因なら、カーネルデバッグに足を踏み入れたところで解決しないよ。"
+      },
+      {
+        "id": "ocn_p29639205",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Sounds to me like the mouse's Extreme Mode doesn't work (as well as you'd want it to). Get a better performing mouse.",
+        "body_ja": "話を聞く限り、そのマウスのExtreme Modeが（君が期待するほど）ちゃんと機能していないように思えるね。もっと性能のしっかりしたマウスに買い替えたほうがいい。"
+      },
+      {
+        "id": "ocn_p29644675",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Holy bajeezus yeah change mouse. The thing can't walk straight even with crutches (motionsync)\nThe problem is not in your pc but in the mouse.\nThat's just your average chinese garbo wifi, nothing special. Use it wired or change mouse.",
+        "body_ja": "うわぁ、マジでマウスを替えたほうがいいよ。そいつはMotionSyncっていう松葉杖を使ってさえまともに歩けてないレベルだ。問題は君のPCじゃなくてマウス側にある。典型的な低品質中華ワイヤレスの挙動そのものだし、珍しくもない。有線で使うか、別のマウスに買い替えるべき。"
+      },
+      {
+        "id": "ocn_p29658357",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "What I use when testing high polling rate mice:\nMouseTester (the community fork): the interval and X/Y-vs-time plots show right away whether the rate is stable or whether you're getting dropped and doubled reports.\nRazer's or the vendor's own polling tool, if there is one: useful as a sanity check, but MouseTester shows more.\nLatencyMon, run alongside: at 4K/8K, DPC latency spikes from drivers show up as jitter in the mouse graphs, so it helps to rule out the system first.\nA few things that matter more than the tool: plug straight into a rear motherboard port (no hub, no front panel), test with the game closed and then with the game running, and watch CPU usage on one core. At 8K, a weaker CPU becomes the bottleneck long before the mouse does.",
+        "body_ja": "高ポーリングレートのマウスをテストする時に僕が使っているツールを挙げておくね。\n・MouseTester（コミュニティフォーク版）: 間隔（Interval）とXY変位グラフを見れば、レートが安定しているか、レポートの抜けや重複が起きているかがすぐにわかる。\n・Razerなどの各ベンダー純正のポーリングレートツール（用意されていれば）: 簡易チェックには便利だけど、MouseTesterのほうがより詳細な情報が得られる。\n・LatencyMon（並行して実行）: 4K/8Kではドライバ起因のDPCレイテンシのスパイクがマウスグラフのジッターとして現れるから、まずPC環境側に問題がないか切り分けるのに役立つ。\nあと、ツール以上に大事なポイントがいくつかある。マザーボード背面のポートに直接挿すこと（ハブやフロントパネルはNG）。ゲームを起動していない状態と起動した状態の両方でテストすること。そしてシングルコアのCPU使用率を監視すること。8K環境では、マウス側よりも先に非力なCPUのほうがボトルネックになるからね。"
+      },
+      {
+        "id": "ocn_p29658719",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "One thing to watch if anyone compares modes with a browser-based tester: browsers batch mouse movement to the display refresh. A page that just counts mousemove events per second tops out near your monitor's refresh rate, whatever the mouse is set to. The extra samples are still there, but you only see them through PointerEvent.getCoalescedEvents() (Chrome and Firefox) or the pointerrawupdate event in Chrome. So a web tester reporting 1000 or 4000 Hz only means something if it reads those.\nFor Extreme Mode on vs off I'd trust MouseTester over any web page, since it reads raw input. Do the runs back to back on the same surface and DPI, otherwise the noise is bigger than the difference.",
+        "body_ja": "もし誰かがブラウザベースのテスターで各モードを比較しようとするなら、1つ気をつけておくべき点がある。ブラウザはマウスの動きを表示のリフレッシュレートに合わせてまとめて処理（バッチ処理）してしまうんだ。単に1秒あたりのmousemoveイベントをカウントするだけのページだと、マウス側の設定がどうであれモニターのリフレッシュレート付近で頭打ちになる。余剰のサンプル自体は存在しているけど、ChromeやFirefoxのPointerEvent.getCoalescedEvents()やChromeのpointerrawupdateイベント経由でないと取得できない。だからWebテスターが1000Hzや4000Hzと表示していても、それらのAPIを読み取っていなければ何の意味もないよ。Extreme Modeのオン/オフの検証なら、Raw Inputを直接読み取るMouseTesterのほうがWebページより遥かに信頼できる。比較テストをするときは同じマウスパッド表面と同じDPIで連続して実行しないと、測定誤差のほうが差分より大きくなっちゃうから注意してね。"
+      },
+      {
+        "id": "ocn_p29661493",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Since Performance Mode already holds a flat 0.25 ms line at 4000 Hz on the exact same USB port, your Windows USB stack and DPC path are already proving they can sustain 4 kHz cleanly. That usually points to the mouse MCU or 2.4 GHz dongle firmware scheduling in Extreme Mode rather than Windows choking the stream.\nIf you want to prove whether the jitter is already present on the wire before Windows Raw Input sees it, try capturing the receiver's USB traffic with Wireshark + USBPcap and checking the URB completion intervals in both modes. You can also trace it with WPR/WPA (ETW with DPC/ISR + USB profiles) if you want to rule out host-side scheduling completely. If the 0.1-0.8 ms banding is already there in the raw USB capture, no Windows thread priority tweak is going to flatten it, and it'll be down to firmware.",
+        "body_ja": "まったく同じUSBポートを使って、Performance Modeのほうでは4000Hzで綺麗に0.25msのフラットな直線を維持できているわけだから、君のWindowsのUSBスタックやDPC経路はすでに4kHzをクリーンに処理できる能力を証明しているよ。この結果からすると、Windowsがデータストリームを詰まらせているのではなく、Extreme Mode時におけるマウス内MCUまたは2.4GHzドングルのファームウェア側のスケジューリングに原因があると考えるのが妥当だね。\nもしWindowsのRaw Inputに届く前、ケーブル/無線の段階ですでにジッターが発生しているかを証明したいなら、Wireshark + USBPcapを使ってレシーバーのUSBトラフィックをキャプチャし、両モードでのURB（USB Request Block）完了間隔を調べてみるといい。ホストPC側のスケジューリング要因を完全に除外したいなら、WPR/WPA（DPC/ISRおよびUSBプロファイル付きのETW）でトレースを取るのも手だ。もし生パケットのUSBキャプチャ時点ですでに0.1〜0.8msの縞状の乱れが出ているなら、Windows側のスレッド優先度をどう調整しようが平滑化することは不可能で、完全にファームウェア側の問題ということになるよ。"
+      }
+    ],
+    "title_ja": "4000Hzマウスのテレメトリ診断ツールと低遅延モード不安定化の分析",
+    "hook_ja": "高ポーリングレート環境で特定モードのみトラッキングが乱れる原因を徹底検証。OS側の問題かファームウェア起因かを特定する診断ツールと測定手順が議論されています。",
+    "op_post_ja": "ハイエンドのIntel Core i9環境で、新品のMCHOSE L7 Pro Plusマウスを4000Hzで完全に最適化しようと試みています。限界まで処理遅延を削るため、マウス本来の「Extreme Mode」を維持した状態で運用したいと考えています。\nMouseTester v1.4を使用して基準となる診断を行いました。テレメトリの結果は次のとおりです。\nPerformance Modeでは「Interval vs. Time」のプロットは完璧で、正確に0.25msの位置でレーザーのように真っ直ぐな直線を描いています。\nしかし、Extreme Modeに切り替えた瞬間、データが乱れ始めます……\n高ポーリングレートのテレメトリを診断するのに最適なツールやソフトウェアは何でしょうか？",
+    "consensus_points": [
+      "同一ポートで通常モード（Performance Mode）が0.25msを維持できている場合、WindowsのUSBスタックやDPC遅延ではなくマウス側MCU/ファームウェアのスケジューリング不備が疑われる",
+      "診断にはMouseTester（コミュニティフォーク版）やLatencyMonが有効であり、さらにパケット単位で切り分けるならWireshark + USBPcapによるUSBキャプチャが最適",
+      "ブラウザベースのポーリングレート測定サイトはディスプレイの垂直同期に依存してイベントをまとめるため、正確な検証には適さない"
+    ],
+    "detailed_analysis_ja": "【1. 4000Hz動作とマウスMCUのスケジューリング問題】\nスレ主が直面している「通常パフォーマンスモードでは0.25ms（4000Hz）のフラットな直線を維持できるが、超低遅延を謳うExtreme Modeにするとプロットが激しく乱れる」という現象は、近年の高ポーリングレート対応ワイヤレスマウスで散見されるファームウェア/MCU起因の不具合です。同一のUSBポートおよび同一のPC環境で片方のモードが安定している時点で、マザーボードのUSBホストコントローラやWindows側のDPC（Deferred Procedure Call）遅延がボトルネックになっている可能性は極めて低く、マウス内MCUの無線パケット送信間隔やドングル側の受信スケジューリングに破綻が生じていると結論づけられています。\n\n【2. 正確な診断手法：MouseTesterからWiresharkまで】\n高ポーリングレートの動作検証には段階的なツール選定が不可欠です。\n・MouseTester（コミュニティフォーク版）：Raw Inputを直接読み取り、Interval vs TimeやXY変位グラフを出力することで、レポートのドロップや重複（パケット詰まり）を一目で可視化できます。\n・LatencyMon：オーディオドライバやネットワークドライバによるDPCレイテンシのスパイクを監視し、PC側のOSスタックに遅延要因がないかを排除するために併用されます。\n・Wireshark + USBPcap：WindowsのRaw Input APIに渡る前のUSBパケット（URB完了間隔）を直接キャプチャする手法です。もしUSBパケットの段階ですでに0.1〜0.8ms幅のジッター（帯状のブレ）が発生している場合、Windows側のプロセス優先度調整等では改善不可能であり、製品ファームウェア側の仕様・バグであることが確定します。\n\n【3. Web測定サイトの技術的制約】\nブラウザベースの簡易測定ツールは、ブラウザ内部でマウス移動イベント（mousemove）を表示リフレッシュレート（垂直同期）に合わせて間引いて処理（Coalescing）する仕様が存在します。`PointerEvent.getCoalescedEvents()`やChromeの`pointerrawupdate`イベントを明示的に取得・解析していない安易な測定サイトでは、4000Hzや8000Hzの正確なマイクロ秒単位の挙動を追跡できないため、競技エイム環境の検証にはMouseTester等のネイティブ測定ソフトが必須となります。",
+    "devices": [
+      {
+        "name": "MCHOSE L7 Pro Plus",
+        "category": "mouse",
+        "sentiment": "negative",
+        "comment_ja": "4000Hz対応を謳うワイヤレスマウスだが、特定の超低遅延モード（Extreme Mode）において送信間隔が0.1〜0.8msに激しく乱れる現象が指摘されている。"
+      }
+    ],
+    "x_main_post": "4000Hzマウスの通信が乱れる原因はPCではなくファームウェアの可能性大\n\n・通常モードで0.25ms維持ならPC側は正常\n・極端な低遅延モードでMCUの処理が破綻\n・検証はブラウザではなくMouseTester必須",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "マウスの4000Hzがなんかカクつく気がするのだ！",
+        "caption": "4000Hzがカクつく？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "それ、低遅延モードのファームウェアのバグかもだよ！",
+        "caption": "ファームのバグかも！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "PCのスペック不足じゃないのだ？",
+        "caption": "PCのせいじゃない？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "通常モードで0.25msが綺麗に出てればPCは完璧なんだよね！",
+        "caption": "通常モードが正常なら"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "MouseTesterでジッターを正確に測定するのがおすすめだよ！",
+        "caption": "MouseTester推奨"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "ブラウザの測定サイトじゃダメなのだ？",
+        "caption": "WEB測定じゃダメ？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ブラウザは画面のHzで数値を間引いちゃうから注意してね！",
+        "caption": "ブラウザは間引きあり"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "ocn_p29638461",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "予算に糸目をつけない場合における最高のツールって意味？"
+      },
+      {
+        "id": "ocn_p29638497",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "とりあえず項目があるなら「スリープなし（Never Sleep）」を有効にしてみるのをおすすめするよ。リフトオフディスタンス（LOD）の設定値は変えてみた？ 「新品」だと2mm寄りの設定になってたりしないかな？"
+      },
+      {
+        "id": "ocn_p29638925",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "そもそもマウスのファームウェア自体にバグがある可能性は考えた？ もしファームウェアが原因なら、カーネルデバッグに足を踏み入れたところで解決しないよ。"
+      },
+      {
+        "id": "ocn_p29639205",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "話を聞く限り、そのマウスのExtreme Modeが（君が期待するほど）ちゃんと機能していないように思えるね。もっと性能のしっかりしたマウスに買い替えたほうがいい。"
+      },
+      {
+        "id": "ocn_p29644675",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "うわぁ、マジでマウスを替えたほうがいいよ。そいつはMotionSyncっていう松葉杖を使ってさえまともに歩けてないレベルだ。問題は君のPCじゃなくてマウス側にある。典型的な低品質中華ワイヤレスの挙動そのものだし、珍しくもない。有線で使うか、別のマウスに買い替えるべき。"
+      },
+      {
+        "id": "ocn_p29658357",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "高ポーリングレートのマウスをテストする時に僕が使っているツールを挙げておくね。\n・MouseTester（コミュニティフォーク版）: 間隔（Interval）とXY変位グラフを見れば、レートが安定しているか、レポートの抜けや重複が起きているかがすぐにわかる。\n・Razerなどの各ベンダー純正のポーリングレートツール（用意されていれば）: 簡易チェックには便利だけど、MouseTesterのほうがより詳細な情報が得られる。\n・LatencyMon（並行して実行）: 4K/8Kではドライバ起因のDPCレイテンシのスパイクがマウスグラフのジッターとして現れるから、まずPC環境側に問題がないか切り分けるのに役立つ。\nあと、ツール以上に大事なポイントがいくつかある。マザーボード背面のポートに直接挿すこと（ハブやフロントパネルはNG）。ゲームを起動していない状態と起動した状態の両方でテストすること。そしてシングルコアのCPU使用率を監視すること。8K環境では、マウス側よりも先に非力なCPUのほうがボトルネックになるからね。"
+      },
+      {
+        "id": "ocn_p29658719",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "もし誰かがブラウザベースのテスターで各モードを比較しようとするなら、1つ気をつけておくべき点がある。ブラウザはマウスの動きを表示のリフレッシュレートに合わせてまとめて処理（バッチ処理）してしまうんだ。単に1秒あたりのmousemoveイベントをカウントするだけのページだと、マウス側の設定がどうであれモニターのリフレッシュレート付近で頭打ちになる。余剰のサンプル自体は存在しているけど、ChromeやFirefoxのPointerEvent.getCoalescedEvents()やChromeのpointerrawupdateイベント経由でないと取得できない。だからWebテスターが1000Hzや4000Hzと表示していても、それらのAPIを読み取っていなければ何の意味もないよ。Extreme Modeのオン/オフの検証なら、Raw Inputを直接読み取るMouseTesterのほうがWebページより遥かに信頼できる。比較テストをするときは同じマウスパッド表面と同じDPIで連続して実行しないと、測定誤差のほうが差分より大きくなっちゃうから注意してね。"
+      },
+      {
+        "id": "ocn_p29661493",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "まったく同じUSBポートを使って、Performance Modeのほうでは4000Hzで綺麗に0.25msのフラットな直線を維持できているわけだから、君のWindowsのUSBスタックやDPC経路はすでに4kHzをクリーンに処理できる能力を証明しているよ。この結果からすると、Windowsがデータストリームを詰まらせているのではなく、Extreme Mode時におけるマウス内MCUまたは2.4GHzドングルのファームウェア側のスケジューリングに原因があると考えるのが妥当だね。\nもしWindowsのRaw Inputに届く前、ケーブル/無線の段階ですでにジッターが発生しているかを証明したいなら、Wireshark + USBPcapを使ってレシーバーのUSBトラフィックをキャプチャし、両モードでのURB（USB Request Block）完了間隔を調べてみるといい。ホストPC側のスケジューリング要因を完全に除外したいなら、WPR/WPA（DPC/ISRおよびUSBプロファイル付きのETW）でトレースを取るのも手だ。もし生パケットのUSBキャプチャ時点ですでに0.1〜0.8msの縞状の乱れが出ているなら、Windows側のスレッド優先度をどう調整しようが平滑化することは不可能で、完全にファームウェア側の問題ということになるよ。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/ocn_1820883.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=4000Hz%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AE%E9%80%9A%E4%BF%A1%E3%81%8C%E4%B9%B1%E3%82%8C%E3%82%8B%E5%8E%9F%E5%9B%A0%E3%81%AFPC%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E5%A4%A7%0A%0A%E3%83%BB%E9%80%9A%E5%B8%B8%E3%83%A2%E3%83%BC%E3%83%89%E3%81%A70.25ms%E7%B6%AD%E6%8C%81%E3%81%AA%E3%82%89PC%E5%81%B4%E3%81%AF%E6%AD%A3%E5%B8%B8%0A%E3%83%BB%E6%A5%B5%E7%AB%AF%E3%81%AA%E4%BD%8E%E9%81%85%E5%BB%B6%E3%83%A2%E3%83%BC%E3%83%89%E3%81%A7MCU%E3%81%AE%E5%87%A6%E7%90%86%E3%81%8C%E7%A0%B4%E7%B6%BB%0A%E3%83%BB%E6%A4%9C%E8%A8%BC%E3%81%AF%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8FMouseTester%E5%BF%85%E9%A0%88%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1820883.html",
+    "created_at": "2026-12-22T03:14:52.323597+00:00"
+  },
+  {
+    "id": "ocn_1818926",
+    "subreddit": "MouseReview",
+    "source": "Overclock.net (Mice)",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "[Tool] Free Browser-Based Mouse Polling Rate Tester – Shows Hz, Stability & Low-5% Stats",
+    "selftext_en": "Hey all,\nBuilt a browser-based mouse polling rate tester and wanted to share it with this community since you guys actually care about this stuff:\nMouse Polling Rate Test | Free Online Polling Rate Tester & Checker\nWhat it measures:\nLive polling rate in Hz (effective USB rate after OS + browser processing)\nAverage, peak, and low 5% — stability matters more than a single high reading\nStandard deviation / jitter...\n[Tool] Free Browser-Based Mouse Polling Rate Tester – Shows Hz, Stability & Low-5% Stats",
+    "image_urls": [],
+    "score": 6,
+    "num_comments": 6,
+    "permalink": "https://www.overclock.net/threads/tool-free-browser-based-mouse-polling-rate-tester-%E2%80%93-shows-hz-stability-low-5-stats.1818926/",
+    "comments": [
+      "[+1] Nice tool! I just wonder how accurate the measurements are. Here are the results from\na) Modded Razer Viper v2 Pro with Hyperpolling dongle @2000hz:\nb) Finalmouse ULX with dongle at @1000hz :\nBrowser was Edge. According to your tool quite a lot of jitter.",
+      "[+1] Thanks a lot for taking the time to test both the Viper v2 Pro and the ULX! Those are top-tier mice, and your results perfectly highlight one of the biggest challenges with browser-based testers.\nTo answer your question about accuracy: the \"jitter\" you are seeing is almost certainly browser/OS-level jitter, not your hardware acting up. > Browsers like Edge (Chromium) process mouse inputs through the JavaScript event loop. When a mouse is blasting 1000 or 2000 reports per second (every 1ms or 0.5ms), the browser struggles to process them perfectly evenly. Instead, Windows and the browser engine tend to \"coalesce\" (batch) these events or slightly delay them depending on CPU/main thread load.\nSo, the standard deviation and jitter you see on the site reflect the entire pipeline (Mouse -> OS -> Browser Engine -> JS), rather than the raw USB input. Low-level tools like MouseTester will always show cleaner graphs because they read raw input data directly.",
+      "[+1] My mouse was showing 300-400 average, 1000 max, in his browser tester, whereas with MouseTester_v1.5.3, it was showing ~1000hz average, and going above and below.\nmouserate.exe shows ~700 average. MouseRate.jar shows 1000hz average. MouseMovementRecorder_1.7 shows 400-1400.",
+      "[+1] Thanks for taking the time to do such a detailed cross-comparison! This is exactly the kind of deep dive I was hoping for from this community.\nThe results you got actually highlight a crucial difference between how browsers and low-level software handle mouse inputs. The fact that my browser tester caught the 1000Hz Max shows that the browser is indeed receiving the 1ms reports from your mouse.\nHowever, the reason the average dropped to 300-400Hz in the browser (while MouseTester held ~1000Hz) usually comes down to movement speed and the JS event loop.\nPrograms like MouseTester_v1.5.3 hook directly into Windows Raw Input. They are incredibly sensitive and will register high Hz even with smaller or less consistent movements. Browsers, on the other hand, require very fast, continuous, and large circular movements to saturate a 1000Hz polling rate. If you slow down even slightly or do simple back-and-forth swipes, the browser's JavaScript engine instantly drops the number of events it records, which heavily drags down the calculated average.",
+      "[+1] That mouse polling rate tester sounds pretty useful. I like that it works directly in the browser without needing to install extra software."
+    ],
+    "comment_tree": [
+      {
+        "id": "ocn_p29563195",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Nice tool! I just wonder how accurate the measurements are. Here are the results from\na) Modded Razer Viper v2 Pro with Hyperpolling dongle @2000hz:\nb) Finalmouse ULX with dongle at @1000hz :\nBrowser was Edge. According to your tool quite a lot of jitter.",
+        "body_ja": "ナイスなツールだね！ただ、測定精度がどれくらい高いのかが気になるところ。手元の環境で試した結果を載せておくよ。\na) 改造済みRazer Viper V2 Pro（HyperPolling Wireless Dongle使用、2000Hz設定）\nb) Finalmouse ULX（付属ドングル使用、1000Hz設定）\nブラウザはEdgeを使用した。君のツールで見ると、かなりのジッター（数値のバラつき）が出ているね。"
+      },
+      {
+        "id": "ocn_p29565394",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Thanks a lot for taking the time to test both the Viper v2 Pro and the ULX! Those are top-tier mice, and your results perfectly highlight one of the biggest challenges with browser-based testers.\nTo answer your question about accuracy: the \"jitter\" you are seeing is almost certainly browser/OS-level jitter, not your hardware acting up. > Browsers like Edge (Chromium) process mouse inputs through the JavaScript event loop. When a mouse is blasting 1000 or 2000 reports per second (every 1ms or 0.5ms), the browser struggles to process them perfectly evenly. Instead, Windows and the browser engine tend to \"coalesce\" (batch) these events or slightly delay them depending on CPU/main thread load.\nSo, the standard deviation and jitter you see on the site reflect the entire pipeline (Mouse -> OS -> Browser Engine -> JS), rather than the raw USB input. Low-level tools like MouseTester will always show cleaner graphs because they read raw input data directly.",
+        "body_ja": "Viper V2 ProとULXの両方で時間をかけてテストしてくれて本当にありがとう！どちらも最高峰のマウスだし、君の結果はブラウザ型テスターが直面する最大の課題をまさに浮き彫りにしてくれているよ。\n精度に関する疑問に答えると、そこで見えている「ジッター」はマウスのハードウェア側の不具合ではなく、ほぼ間違いなくブラウザやOSレベルで生じているジッターなんだ。EdgeのようなChromium系ブラウザは、マウス入力をJavaScriptのイベントループを通して処理している。マウスが毎秒1000回や2000回（1msや0.5msごと）のレポートを猛烈に送り込んできた場合、ブラウザ側がそれらを完全に等間隔で処理しきれなくなるんだ。その結果、Windowsやブラウザのエンジンがそれらのイベントをまとめて一括処理（バッチ処理）したり、CPUやメインスレッドの負荷状況に応じてわずかに遅延させたりしてしまう。\nつまり、このサイト上に表示されている標準偏差やジッターは、純粋なUSB入力そのものではなく、パイプライン全体（マウス → OS → ブラウザエンジン → JS）を反映したものなんだ。MouseTesterのような低レイヤーの専用ツールはRaw Inputデータを直接読み取っているから、いつでも遥かにクリーンなグラフを描画できるというわけさ。"
+      },
+      {
+        "id": "ocn_p29563285",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "My mouse was showing 300-400 average, 1000 max, in his browser tester, whereas with MouseTester_v1.5.3, it was showing ~1000hz average, and going above and below.\nmouserate.exe shows ~700 average. MouseRate.jar shows 1000hz average. MouseMovementRecorder_1.7 shows 400-1400.",
+        "body_ja": "俺のマウスだと、このブラウザテスターでは平均300〜400Hz、最大1000Hzという表示だった。だけどMouseTester_v1.5.3を使うと、平均は約1000Hzを示してそこから上下に振れる程度だったよ。\nちなみにmouserate.exeだと平均約700Hz、MouseRate.jarだと平均1000Hz、MouseMovementRecorder_1.7だと400〜1400Hzという結果になった。"
+      },
+      {
+        "id": "ocn_p29565398",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Thanks for taking the time to do such a detailed cross-comparison! This is exactly the kind of deep dive I was hoping for from this community.\nThe results you got actually highlight a crucial difference between how browsers and low-level software handle mouse inputs. The fact that my browser tester caught the 1000Hz Max shows that the browser is indeed receiving the 1ms reports from your mouse.\nHowever, the reason the average dropped to 300-400Hz in the browser (while MouseTester held ~1000Hz) usually comes down to movement speed and the JS event loop.\nPrograms like MouseTester_v1.5.3 hook directly into Windows Raw Input. They are incredibly sensitive and will register high Hz even with smaller or less consistent movements. Browsers, on the other hand, require very fast, continuous, and large circular movements to saturate a 1000Hz polling rate. If you slow down even slightly or do simple back-and-forth swipes, the browser's JavaScript engine instantly drops the number of events it records, which heavily drags down the calculated average.\nYou're absolutely right that for pure, raw hardware-level tracking, MouseTester is still the gold standard. My tool is aimed more at being a quick \"sanity check\" (e.g., verifying if a mouse is accidentally capped at 125Hz or hitting its max advertised speed).\nOut of curiosity, when you ran it on my site, were you doing fast continuous circles, or more standard back-and-forth movements?",
+        "body_ja": "ここまで詳細なクロス比較をしてくれて本当に感謝するよ！まさにこのコミュニティから求めていたような深い検証内容だね。\n君が得た結果は、ブラウザと低レイヤーのソフトウェアがマウス入力をどう処理しているかの決定的な違いを綺麗に表している。俺のブラウザテスターでも最大値1000Hzを検出できているということは、ブラウザ自体がマウスからの1ms間隔のレポートを正しく受け取ってはいる証拠なんだ。\nそれなのに、ブラウザ上で平均値が300〜400Hzまで落ち込んでしまった理由（MouseTesterが約1000Hzを維持できているのに対して）は、主にマウスを動かす速度とJSイベントループの仕様に起因している。\nMouseTester_v1.5.3のようなプログラムは、WindowsのRaw Inputに直接フックしている。これらは非常に感度が高く、小さく動かしたり一定の速度で動かしていなかったりしても高いHzを検知できる。一方でブラウザの場合、1000Hzのポーリングレートを完全に飽和させるには、マウスを非常に高速かつ途切れることなく大きく円を描くように動かす必要があるんだ。少しでも動かす速度を落としたり、単純な左右の往復操作をしたりすると、ブラウザのJavaScriptエンジンが記録するイベント数が瞬時に減少し、計算される平均値が大きく引き下げられてしまう。\n純粋かつハードウェアレベルの挙動を追跡するなら、君の言う通りMouseTesterが今でもゴールドスタンダードなのは間違いないよ。俺が作ったツールは、どちらかというと「マウスが誤って125Hzに制限されていないか」や「公称の最大速度まで出ているか」をサッと確認するための簡易チェックを目的としているんだ。\nちなみに気になったんだけど、俺のサイトで試した時は高速で連続的な円運動をしていた？それとも一般的な左右の往復運動だったかな？"
+      },
+      {
+        "id": "ocn_p29658493",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "That mouse polling rate tester sounds pretty useful. I like that it works directly in the browser without needing to install extra software.",
+        "body_ja": "そのマウスのポーリングレート測定ツール、かなり便利そうだね。追加でソフトウェアをインストールする必要がなくて、ブラウザ上で直接動くところが気に入ったよ。"
+      }
+    ],
+    "title_ja": "ブラウザ型ポーリングレート測定ツールの精度と限界【MouseTesterとの差】",
+    "hook_ja": "ブラウザ上でHzやジッターを計測できるチェッカーが公開され、高ポーリングレート時の挙動について議論が交わされました。専用ソフトであるMouseTesterとの数値の乖離や、ブラウザ・OSによる入力バッチ処理の影響が明らかになっています。",
+    "op_post_ja": "みなさん、こんにちは。\nブラウザ上で動作するマウスのポーリングレート測定ツールを作ったので、この手の話題に本気で関心を持っているこのコミュニティで共有したいと思いました。\nマウス・ポーリングレート・テスト｜無料オンライン・ポーリングレート・チェッカー\n\nこのツールで測定できる項目：\n・リアルタイムのポーリングレート（Hz表示。OSとブラウザによる処理を経た実効USBレート）\n・平均値、最大値、下位5%（Low 5%）の数値 — 単発の最大値よりも安定性のほうが重要です\n・標準偏差／ジッター…\n[ツール] 無料ブラウザベース・マウス・ポーリングレート・テスター – Hz・安定性・下位5%統計の表示",
+    "consensus_points": [
+      "ブラウザ型テスターはJavaScriptのイベントループやOSのバッチ処理の影響を受けるため、ジッターが大きく出やすい。",
+      "真のハードウェア性能やクリーンな入力ログを計測するなら、WindowsのRaw Inputを直接フックするMouseTesterなどの専用ソフトが現在もゴールドスタンダードである。",
+      "ブラウザチェッカーは、マウスが125Hz制限になっていないかや公称値まで出ているかをインストール不要で手軽に確認する「簡易チェッカー（動作確認）」として有用である。"
+    ],
+    "detailed_analysis_ja": "【1. ブラウザベース測定とネイティブツールの構造的な違い】\nゲーミングマウスのポーリングレート測定において長年デファクトスタンダードとして使われているのが「MouseTester」などのネイティブ実行ツールです。これらはWindowsのRaw Input APIに直接フックし、カーネルレベルに近い段階でマウスから送信されるパケットの間隔（インターバル時間）を高精度に取得します。対してブラウザベースの測定ツールは、USBコントローラ→OS→ブラウザエンジン（Blink等）→JavaScriptのイベントループという多段階のパイプラインを経由します。このため、仮にハードウェア側が正確に1000Hz（1ms間隔）や2000Hz（0.5ms間隔）でパケットを送信していても、ブラウザの描画やメインスレッドの負荷によってイベントがまとめ処理（coalescing）されたり遅延したりし、結果としてグラフ上に大きな「ジッター」や極端な振れ幅として記録されてしまいます。\n\n【2. 飽和速度と平均値の低下問題】\nフォーラム内での検証において、MouseTesterでは平均1000Hzを維持できている環境でも、ブラウザツールでは平均300〜400Hz程度まで落ち込む挙動が報告されました。マウスのセンサーは動かした距離・速度に応じてパケットを生成するため、1000Hzを常に飽和（サチュレート）させるには一定以上の速さでマウスを動かし続ける必要があります。Raw Inputを監視する専用ツールはわずかな移動でもポーリングレートを精密に拾いますが、ブラウザのJSエンジンは高速で大きな円運動などを継続しないとイベントの間引きが発生しやすく、平均値が低く算出される傾向があります。\n\n【3. 高ポーリングレート時代の簡易チェックの立ち位置】\n近年のマウスは2000Hz〜8000Hzといったハイポーリングレート対応が一般化していますが、Windows側の設定ミスや特定ゲームの相性、あるいはファームウェアの不具合で125Hzや500Hzに固定されてしまうトラブルも珍しくありません。ブラウザベースのツールは、厳密なジッター解析やセンサーの微小なブレを暴く用途には不向きであるものの、「追加ソフトウェアをインストールしたくない」「出先や職場のPCで手軽に定格値が出ているか確認したい」という用途のファーストステップとしては利便性が認められています。",
+    "devices": [
+      {
+        "name": "Razer Viper V2 Pro",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "トップクラスの性能を持つマウスとして言及され、HyperPolling Wireless Dongleを用いた2000Hz環境のテストに使用された。"
+      },
+      {
+        "name": "Finalmouse UltralightX",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "付属のワイヤレスドングルを用いた1000Hz動作の検証に使用され、トップティアのデバイスとして扱われている。"
+      }
+    ],
+    "x_main_post": "ブラウザ型マウスHzチェッカーの限界と専用ツールの差が判明\n\n・ブラウザ経由はJSとOSのバッチ処理でジッターが増大\n・厳密なハード性能測定はMouseTesterが鉄板\n・手軽に125Hz制限や最大Hzを確認する簡易用途には最適",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "ブラウザでマウスのHzを測ったらジッターだらけなのだ！",
+        "caption": "ブラウザ測定で大ブレ？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "それはマウスのせいじゃなくてブラウザの処理仕様なんだよね！",
+        "caption": "マウスのせいじゃない！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "えっ、ハードの不具合じゃないのだ？",
+        "caption": "不具合じゃない？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ブラウザは入力をまとめて処理するから遅延やブレが出やすいんだよ。",
+        "caption": "入力を一括処理しちゃう"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "正確なテストならRaw Inputを直で見るMouseTester一択だね！",
+        "caption": "正確な測定は専用ソフト"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "なるほど！ブラウザ測定は簡易チェック向きなのだ。",
+        "caption": "用途ごとの使い分け！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "125Hzに固定されてないかサクッと調べる分には超便利だよ！",
+        "caption": "設定ミス確認に最適"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "ocn_p29563195",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ナイスなツールだね！ただ、測定精度がどれくらい高いのかが気になるところ。手元の環境で試した結果を載せておくよ。\na) 改造済みRazer Viper V2 Pro（HyperPolling Wireless Dongle使用、2000Hz設定）\nb) Finalmouse ULX（付属ドングル使用、1000Hz設定）\nブラウザはEdgeを使用した。君のツールで見ると、かなりのジッター（数値のバラつき）が出ているね。"
+      },
+      {
+        "id": "ocn_p29565394",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "Viper V2 ProとULXの両方で時間をかけてテストしてくれて本当にありがとう！どちらも最高峰のマウスだし、君の結果はブラウザ型テスターが直面する最大の課題をまさに浮き彫りにしてくれているよ。\n精度に関する疑問に答えると、そこで見えている「ジッター」はマウスのハードウェア側の不具合ではなく、ほぼ間違いなくブラウザやOSレベルで生じているジッターなんだ。EdgeのようなChromium系ブラウザは、マウス入力をJavaScriptのイベントループを通して処理している。マウスが毎秒1000回や2000回（1msや0.5msごと）のレポートを猛烈に送り込んできた場合、ブラウザ側がそれらを完全に等間隔で処理しきれなくなるんだ。その結果、Windowsやブラウザのエンジンがそれらのイベントをまとめて一括処理（バッチ処理）したり、CPUやメインスレッドの負荷状況に応じてわずかに遅延させたりしてしまう。\nつまり、このサイト上に表示されている標準偏差やジッターは、純粋なUSB入力そのものではなく、パイプライン全体（マウス → OS → ブラウザエンジン → JS）を反映したものなんだ。MouseTesterのような低レイヤーの専用ツールはRaw Inputデータを直接読み取っているから、いつでも遥かにクリーンなグラフを描画できるというわけさ。"
+      },
+      {
+        "id": "ocn_p29563285",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "俺のマウスだと、このブラウザテスターでは平均300〜400Hz、最大1000Hzという表示だった。だけどMouseTester_v1.5.3を使うと、平均は約1000Hzを示してそこから上下に振れる程度だったよ。\nちなみにmouserate.exeだと平均約700Hz、MouseRate.jarだと平均1000Hz、MouseMovementRecorder_1.7だと400〜1400Hzという結果になった。"
+      },
+      {
+        "id": "ocn_p29565398",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "ここまで詳細なクロス比較をしてくれて本当に感謝するよ！まさにこのコミュニティから求めていたような深い検証内容だね。\n君が得た結果は、ブラウザと低レイヤーのソフトウェアがマウス入力をどう処理しているかの決定的な違いを綺麗に表している。俺のブラウザテスターでも最大値1000Hzを検出できているということは、ブラウザ自体がマウスからの1ms間隔のレポートを正しく受け取ってはいる証拠なんだ。\nそれなのに、ブラウザ上で平均値が300〜400Hzまで落ち込んでしまった理由（MouseTesterが約1000Hzを維持できているのに対して）は、主にマウスを動かす速度とJSイベントループの仕様に起因している。\nMouseTester_v1.5.3のようなプログラムは、WindowsのRaw Inputに直接フックしている。これらは非常に感度が高く、小さく動かしたり一定の速度で動かしていなかったりしても高いHzを検知できる。一方でブラウザの場合、1000Hzのポーリングレートを完全に飽和させるには、マウスを非常に高速かつ途切れることなく大きく円を描くように動かす必要があるんだ。少しでも動かす速度を落としたり、単純な左右の往復操作をしたりすると、ブラウザのJavaScriptエンジンが記録するイベント数が瞬時に減少し、計算される平均値が大きく引き下げられてしまう。\n純粋かつハードウェアレベルの挙動を追跡するなら、君の言う通りMouseTesterが今でもゴールドスタンダードなのは間違いないよ。俺が作ったツールは、どちらかというと「マウスが誤って125Hzに制限されていないか」や「公称の最大速度まで出ているか」をサッと確認するための簡易チェックを目的としているんだ。\nちなみに気になったんだけど、俺のサイトで試した時は高速で連続的な円運動をしていた？それとも一般的な左右の往復運動だったかな？"
+      },
+      {
+        "id": "ocn_p29658493",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "そのマウスのポーリングレート測定ツール、かなり便利そうだね。追加でソフトウェアをインストールする必要がなくて、ブラウザ上で直接動くところが気に入ったよ。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/ocn_1818926.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E5%9E%8B%E3%83%9E%E3%82%A6%E3%82%B9Hz%E3%83%81%E3%82%A7%E3%83%83%E3%82%AB%E3%83%BC%E3%81%AE%E9%99%90%E7%95%8C%E3%81%A8%E5%B0%82%E7%94%A8%E3%83%84%E3%83%BC%E3%83%AB%E3%81%AE%E5%B7%AE%E3%81%8C%E5%88%A4%E6%98%8E%0A%0A%E3%83%BB%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E7%B5%8C%E7%94%B1%E3%81%AFJS%E3%81%A8OS%E3%81%AE%E3%83%90%E3%83%83%E3%83%81%E5%87%A6%E7%90%86%E3%81%A7%E3%82%B8%E3%83%83%E3%82%BF%E3%83%BC%E3%81%8C%E5%A2%97%E5%A4%A7%0A%E3%83%BB%E5%8E%B3%E5%AF%86%E3%81%AA%E3%83%8F%E3%83%BC%E3%83%89%E6%80%A7%E8%83%BD%E6%B8%AC%E5%AE%9A%E3%81%AFMouseTester%E3%81%8C%E9%89%84%E6%9D%BF%0A%E3%83%BB%E6%89%8B%E8%BB%BD%E3%81%AB125Hz%E5%88%B6%E9%99%90%E3%82%84%E6%9C%80%E5%A4%A7Hz%E3%82%92%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B%E7%B0%A1%E6%98%93%E7%94%A8%E9%80%94%E3%81%AB%E3%81%AF%E6%9C%80%E9%81%A9%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1818926.html",
+    "created_at": "2026-12-22T03:15:56.886085+00:00"
+  },
+  {
+    "id": "ocn_1800758",
+    "subreddit": "MouseReview",
+    "source": "Overclock.net (Mice)",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Floaty mouse on Desktop and Games",
+    "selftext_en": "Hello guys,\nMy name is Baikio and recently i've been experiencing crazy floaty mouse, it feel like i'm moving my mouse on ice.\nI honestly give up at this point, i'm in holiday and i can't play.\nI went from hitting 25 to 35 kills a game on Valorant to being at the bottom of the leaderboard of every single match.\nI'm willing to pay at this point i don't care, i talks to multiples peoples with the same problem but no one found a permanent fix.\nRight now i'm on Windows 10 21H2.\nHere is a link...\nFloaty mouse on Desktop and Games",
+    "image_urls": [],
+    "score": 68,
+    "num_comments": 68,
+    "permalink": "https://www.overclock.net/threads/floaty-mouse-on-desktop-and-games.1800758/",
+    "comments": [
+      "[+1] Do you have any wires/cords that are directly both behind and in front of the cpu / ram portion of the motherboard? If so can you move them out the way so that area is clear of any wires or cords?",
+      "[+1] From the back of the board? Is that actually a thing?",
+      "[+1] Whats the screen refresh rate set to?",
+      "[+1] Try Windows 11 and use latest insider release preview. Fixed my wierd mouse jumping issues with logitech 502.",
+      "[+1] I have nothing infront or behind my cpu or ram .\ni have the alienware aw2518hf ( 240hz Monitor )\nI'm going to try tomorrow to install W11 .\nAlso i've got 3 keyboard identified in device manager in the keyboard section and my keyboard is also identified twice in mouse and other pointing devices.\nMy keyboard is a Steelseries Apex pro",
+      "[+1] I'd do a wipe and get a fresh Windows install going, but I do that every 1 or 2 years anyway.",
+      "[+1] I think in the last 7 - 8 days i reinstall windows 10 at least 5 times lol",
+      "[+1] did you resolve your issues?",
+      "[+1] Not really lol",
+      "[+1] check ethernet driver also install good audio driver",
+      "[+1] I tried with and without audio driver and ethernet driver it's basically the same for me",
+      "[+1] Maybe try the latest Windows 10 22H2 update?\nTry that to see if anything changes here. The only single individual that could help you here is r0ach, but unfortunately, he disappeared from this forum site.",
+      "[+1] Recently i feel like it was fix, but than windows force me to do the update and it ****ed me up, i tried to delete the update but my aim was back to being bad again.\nNew PSU New RAM new GPU i'm at 400 dpi my mouse is moving like she is at 1000 dpi my aim is unprecise af but no one have a solution.",
+      "[+1] I’ve got the model o wired, the g pro x superlight and the deathadder v3, i might have found a fix but i think its placebo.\nbasically in device manager i change the driver and switch from razer deathadder v3 to something like mouse input device.\nI then went to aimlab and manage to beat my record in gridshot (96k) i will do more test tonight and lets you know if its fixed",
+      "[+1] Razer does forcefully install some drivers through windows automatic update and co-installers if you don't limit them. Doing the options below can prevent other drivers from installing properly, such as Sound Blaster X-Fi Xtreme Audio/Audigy Rx (relies on co-installers regardless of windows update settings)\nHow to block Windows Plug-and-Play auto-installing insecure apps\nA trick has been discovered that prevents your device from being taken over by vulnerable Windows applications when devices are plugged into your computer.\nwww.bleepingcomputer.com\nHKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Device Installer Registry key. Under that key, add a DWORD-32 value named DisableCoInstallers and set it to 1 , as shown below.\n&\n[HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\DriverSearching]\n\"SearchOrderConfig\"=dword:00000000",
+      "[+1] I've did that and it's still in place and they're still coming through. Nothing blocks them.\nIt stops application driver installs. Device Manager still pulls it somewhere online once you connect to the Internet.",
+      "[+1] I think the problem is, they are already in your driverstore/cache so these changes need to be in place before you connect your pc to the internet/windows updates. Maybe there's a way around it but I usually set it up after reformat before connecting to the network.",
+      "[+1] I've nuked the drivers from that as well when disconnected and it's still pulling it from somewhere. I simply cannot get rid of them once the Ethernet is reconnected. Once connected online it pulls it down again so it's not local.\nI've been through every guide around that's available to stop it. Nothing is stopping from pulling it once you're connected online again.\nI got to the point I gave up.",
+      "[+1] I'm still wondering is the floaty mouse feeling from the windows or is it from something in the computer ?\nBecause i've basically change everything in my computer except the cpu ( ryzen 5 5600 ) and one of my disk and the problem is still here",
+      "[+1] I have the same problem. I too changed every piece of hardware and still there, even my monitor and PSU - still there. The only thing I haven't tried is moving house because some people saying it could be electricity related.",
+      "[+1] It's so annoying how I see many posts from many years, yet no solution. This is so mysterious and frustrating. Do any of you have an AMD GPU with this problem? I feel like this is an Nvidia only problem.",
+      "[+1] its due to nvidia bug.\nBefore this you need to install geforce experience with experimetal settings on.\n. Go to nvdia overlay => alt + Z then you can alt + tab to windows and going back to your game.\nBut the problem is the same for windows game bar : go to overlay with windows +G then alt + tab.\nDo it every time your in game. Turn on all overlay for your apps then alt + tab.\nyou can go to nvidia .exe and turn admin mode.\nbont buy nvidia.",
+      "[+1] I don't understand what you. How and why do i turn on \"admin mode\"?",
+      "[+1] because your issue comes from your GPU .",
+      "[+1] ...and the proof of this comes from?",
+      "[+1] if temperature are OKAY on CPU and GPU . And if you have disabled all apps, services that can mess up your windows, The main component which can cause this issue is known , Its the GPU .!!!\nBecause we all know that you tried different mouse and the problem still remains.There is no 36 possibilities...",
+      "[+1] I never said I had an issue but so many people say this and that is the solution which turns out it never is.\nI simply wanted rid of Microsoft pulling the drivers somewhere onto my system. Not Microsoft deciding what is best for my system.",
+      "[+1] Still not fixed till this day",
+      "[+1] Bonjour.. t'as trouvé une solution ou pas ? Je galère depuis 3 ans avec ça je joue plus les jeux FPs moi",
+      "[+1] press F11 key two times or Press Windows key + D then click on icon games to go back\nif you are playing valorant , after each alt + tab or back windows, GO to videos settings / nvidia reflex and put it : off, then on+ boost, repeat it multiple times.\nIn windows 11 , disable GPU hardware acceleration scheduling",
+      "[+1] if you are playing valorant, when start menu is loading spin your mouse randomly and quckly before accssing to start menu. It will make your mouse more responsive. Some bugs keep persisting in windows after closing the game...windows 11 is a pure crap",
+      "[+1] Ma souris est toujours trop rapide Benoit j'arrive toujours pas a fixé le problème, toi ça va tout marche bien ?"
+    ],
+    "comment_tree": [
+      {
+        "id": "ocn_p29031510",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Do you have any wires/cords that are directly both behind and in front of the cpu / ram portion of the motherboard? If so can you move them out the way so that area is clear of any wires or cords?",
+        "body_ja": "CPUやメモリ付近の前後を横切っている配線はないかな？もしあるなら、そのエリアに何もない状態にしてみてくれないか。"
+      },
+      {
+        "id": "ocn_p29053230",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "From the back of the board? Is that actually a thing?",
+        "body_ja": "ボードの裏側から？本当にそんなことが関係あるのか？"
+      },
+      {
+        "id": "ocn_p29031531",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Whats the screen refresh rate set to?",
+        "body_ja": "モニターのリフレッシュレートはいくつに設定してる？"
+      },
+      {
+        "id": "ocn_p29031537",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Try Windows 11 and use latest insider release preview. Fixed my wierd mouse jumping issues with logitech 502.",
+        "body_ja": "Windows 11の最新Insiderプレビュー版を試してみて。Logicool G502で起きていた奇妙なマウスの飛び跳ね問題はそれで直ったよ。"
+      },
+      {
+        "id": "ocn_p29031560",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "I have nothing infront or behind my cpu or ram .\ni have the alienware aw2518hf ( 240hz Monitor )\nI'm going to try tomorrow to install W11 .\nAlso i've got 3 keyboard identified in device manager in the keyboard section and my keyboard is also identified twice in mouse and other pointing devices.\nMy keyboard is a Steelseries Apex pro",
+        "body_ja": "CPUやメモリの周りに配線はないよ。モニターはAlienware AW2518HF（240Hz）を使ってる。明日Windows 11を試してみる。あと、デバイスマネージャーのキーボード項目に3つ、マウス項目にもキーボードが2つ認識されてるんだ。キーボードはSteelSeries Apex Proを使ってる。"
+      },
+      {
+        "id": "ocn_p29031615",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I'd do a wipe and get a fresh Windows install going, but I do that every 1 or 2 years anyway.",
+        "body_ja": "自分ならOSを初期化してWindowsをクリーンインストールし直すかな。どのみち1〜2年おきにはやってることだし。"
+      },
+      {
+        "id": "ocn_p29031643",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "I think in the last 7 - 8 days i reinstall windows 10 at least 5 times lol",
+        "body_ja": "ここ7〜8日で少なくとも5回はWindows 10を再インストールしたよ（笑）"
+      },
+      {
+        "id": "ocn_p29051989",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "did you resolve your issues?",
+        "body_ja": "問題は解決したのかい？"
+      },
+      {
+        "id": "ocn_p29052085",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Not really lol",
+        "body_ja": "あんまり解決してないね（笑）"
+      },
+      {
+        "id": "ocn_p29052493",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "check ethernet driver also install good audio driver",
+        "body_ja": "イーサネットドライバを確認して、ちゃんとしたオーディオドライバも入れ直すといい。"
+      },
+      {
+        "id": "ocn_p29052643",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "I tried with and without audio driver and ethernet driver it's basically the same for me",
+        "body_ja": "オーディオドライバとイーサネットドライバの有無を試してみたけど、基本的には変わらなかったよ。"
+      },
+      {
+        "id": "ocn_p29052566",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Maybe try the latest Windows 10 22H2 update?\nTry that to see if anything changes here. The only single individual that could help you here is r0ach, but unfortunately, he disappeared from this forum site.",
+        "body_ja": "最新のWindows 10 22H2アップデートを試してみたらどう？この件で助けてくれる可能性があるのはr0achという人物一人だけだったんだけど、残念ながら彼はこのフォーラムから消えてしまったんだ。"
+      },
+      {
+        "id": "ocn_p29052642",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Recently i feel like it was fix, but than windows force me to do the update and it ****ed me up, i tried to delete the update but my aim was back to being bad again.\nNew PSU New RAM new GPU i'm at 400 dpi my mouse is moving like she is at 1000 dpi my aim is unprecise af but no one have a solution.",
+        "body_ja": "最近直ったかなと思ったんだけど、Windowsが強制的にアップデートをかけてきてダメになった。アップデートを削除してみたけど、エイムが悪い状態に戻ったよ。電源・メモリ・GPUを新調したけど、400 DPIの設定なのに1000 DPIぐらいで動いてる感覚だし、エイムが全く正確じゃない。誰も解決策を持っていないんだ。"
+      },
+      {
+        "id": "ocn_p29053908",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "I’ve got the model o wired, the g pro x superlight and the deathadder v3, i might have found a fix but i think its placebo.\nbasically in device manager i change the driver and switch from razer deathadder v3 to something like mouse input device.\nI then went to aimlab and manage to beat my record in gridshot (96k) i will do more test tonight and lets you know if its fixed",
+        "body_ja": "Model O、G PRO X SUPERLIGHT、DeathAdder V3を持ってる。解決策を見つけたかもしれないけど、プラシーボ効果かも。デバイスマネージャーでRazer DeathAdder V3のドライバを「マウス入力デバイス」に変えてみたんだ。その後AimlabsのGridshotで記録（96k）を更新できた。今夜もっとテストして、直ったかまた報告するよ。"
+      },
+      {
+        "id": "ocn_p29054314",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Razer does forcefully install some drivers through windows automatic update and co-installers if you don't limit them. Doing the options below can prevent other drivers from installing properly, such as Sound Blaster X-Fi Xtreme Audio/Audigy Rx (relies on co-installers regardless of windows update settings)\nHow to block Windows Plug-and-Play auto-installing insecure apps\nA trick has been discovered that prevents your device from being taken over by vulnerable Windows applications when devices are plugged into your computer.\nwww.bleepingcomputer.com\nHKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Device Installer Registry key. Under that key, add a DWORD-32 value named DisableCoInstallers and set it to 1 , as shown below.\n&\n[HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\DriverSearching]\n\"SearchOrderConfig\"=dword:00000000",
+        "body_ja": "Razer製品は制限しないとWindowsの自動アップデートでドライバを強制インストールするよ。Sound Blasterのようなドライバも同様だ。以下のレジストリ設定でプラグアンドプレイの自動インストールをブロックできる。"
+      },
+      {
+        "id": "ocn_p29054336",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I've did that and it's still in place and they're still coming through. Nothing blocks them.\nIt stops application driver installs. Device Manager still pulls it somewhere online once you connect to the Internet.",
+        "body_ja": "それを実行済みだけど、依然としてドライバは入ってくる。何もブロックできていないよ。アプリのドライバインストールは止まるけど、デバイスマネージャーはインターネットに繋ぐとどこからかドライバを引っ張ってくるんだ。"
+      },
+      {
+        "id": "ocn_p29054405",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I think the problem is, they are already in your driverstore/cache so these changes need to be in place before you connect your pc to the internet/windows updates. Maybe there's a way around it but I usually set it up after reformat before connecting to the network.",
+        "body_ja": "問題は、既にドライバストアやキャッシュにそれらが存在していることだと思う。だから、ネットワークに繋ぐ前にこの設定をしておかないといけないんだ。"
+      },
+      {
+        "id": "ocn_p29054926",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I've nuked the drivers from that as well when disconnected and it's still pulling it from somewhere. I simply cannot get rid of them once the Ethernet is reconnected. Once connected online it pulls it down again so it's not local.\nI've been through every guide around that's available to stop it. Nothing is stopping from pulling it once you're connected online again.\nI got to the point I gave up.",
+        "body_ja": "切断した状態でドライバを根こそぎ消したけど、それでもどこからか引っ張ってくる。ネットワークに再接続すると強制的にダウンロードされるんだ。もう諦めたよ。"
+      },
+      {
+        "id": "ocn_p29055317",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "I'm still wondering is the floaty mouse feeling from the windows or is it from something in the computer ?\nBecause i've basically change everything in my computer except the cpu ( ryzen 5 5600 ) and one of my disk and the problem is still here",
+        "body_ja": "この浮いたような感覚はWindows由来なのか、それともPC内の何かなのかずっと悩んでる。CPU（Ryzen 5 5600）とディスク1台以外は全部交換したのに問題が残ってるんだ。"
+      },
+      {
+        "id": "ocn_p29073388",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I have the same problem. I too changed every piece of hardware and still there, even my monitor and PSU - still there. The only thing I haven't tried is moving house because some people saying it could be electricity related.",
+        "body_ja": "自分も同じ問題を抱えてる。モニターや電源を含めて全パーツ交換したけど直らない。唯一試していないのは引っ越しかな。電力に関連していると言う人もいるからね。"
+      },
+      {
+        "id": "ocn_p29081134",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "It's so annoying how I see many posts from many years, yet no solution. This is so mysterious and frustrating. Do any of you have an AMD GPU with this problem? I feel like this is an Nvidia only problem.",
+        "body_ja": "何年も前から似た投稿があるのに解決策がないのが本当にイライラする。謎だし悔しい。この問題でAMDのGPUを使ってる人はいる？NVIDIA特有の問題な気がするんだけど。"
+      },
+      {
+        "id": "ocn_p29083315",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "its due to nvidia bug.\nBefore this you need to install geforce experience with experimetal settings on.\n. Go to nvdia overlay => alt + Z then you can alt + tab to windows and going back to your game.\nBut the problem is the same for windows game bar : go to overlay with windows +G then alt + tab.\nDo it every time your in game. Turn on all overlay for your apps then alt + tab.\nyou can go to nvidia .exe and turn admin mode.\nbont buy nvidia.",
+        "body_ja": "NVIDIAのバグだよ。GeForce Experienceを実験的な機能設定でインストールする必要がある。NVIDIAオーバーレイを開いてAlt+Tabで戻る動作をゲーム中に繰り返すんだ。あとはNVIDIAの実行ファイルに管理者権限を付与して。NVIDIAは買わない方がいい。"
+      },
+      {
+        "id": "ocn_p29083332",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I don't understand what you. How and why do i turn on \"admin mode\"?",
+        "body_ja": "よく分からないんだけど、なんで「管理者権限」をオンにする必要があるの？"
+      },
+      {
+        "id": "ocn_p29083335",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "because your issue comes from your GPU .",
+        "body_ja": "問題の原因がGPUにあるからだよ。"
+      },
+      {
+        "id": "ocn_p29083664",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "...and the proof of this comes from?",
+        "body_ja": "……で、その証明はどこにあるんだ？"
+      },
+      {
+        "id": "ocn_p29083666",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "if temperature are OKAY on CPU and GPU . And if you have disabled all apps, services that can mess up your windows, The main component which can cause this issue is known , Its the GPU .!!!\nBecause we all know that you tried different mouse and the problem still remains.There is no 36 possibilities...",
+        "body_ja": "CPUとGPUの温度が正常で、Windowsの挙動を邪魔する全アプリ・サービスを無効にしてもダメなら、原因はGPUだと相場が決まってる！みんなマウスを変えても直らないことを確認済みなんだから、可能性は絞られてるんだよ。"
+      },
+      {
+        "id": "ocn_p29083669",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I never said I had an issue but so many people say this and that is the solution which turns out it never is.\nI simply wanted rid of Microsoft pulling the drivers somewhere onto my system. Not Microsoft deciding what is best for my system.",
+        "body_ja": "自分に問題があるなんて言っていない。ただ、解決策だと言われていることが実際は役に立たないことが多いんだ。マイクロソフトが勝手に決めたドライバではなく、自分で自分のシステムを管理したいだけなんだよ。"
+      },
+      {
+        "id": "ocn_p29085146",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Still not fixed till this day",
+        "body_ja": "今日までまだ直っていないよ。"
+      },
+      {
+        "id": "ocn_p29332507",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Bonjour.. t'as trouvé une solution ou pas ? Je galère depuis 3 ans avec ça je joue plus les jeux FPs moi",
+        "body_ja": "Bonjour…解決策は見つかった？これでもう3年悩んでいて、FPSゲームをするのをやめちゃったよ。"
+      },
+      {
+        "id": "ocn_p29085147",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "press F11 key two times or Press Windows key + D then click on icon games to go back\nif you are playing valorant , after each alt + tab or back windows, GO to videos settings / nvidia reflex and put it : off, then on+ boost, repeat it multiple times.\nIn windows 11 , disable GPU hardware acceleration scheduling",
+        "body_ja": "F11キーを2回押すか、Windows+Dでゲームアイコンをクリックして戻って。VALORANTなら、Alt+Tabのたびにビデオ設定のNVIDIA Reflexをオフ→オン+ブーストと切り替えてみて。あとWindows 11ではGPUハードウェアスケジューリングを無効にして。"
+      }
+    ],
+    "title_ja": "マウス操作が浮いているような違和感（Floaty mouse）の原因と対策に関する議論",
+    "hook_ja": "FPSプレイヤーを悩ませる「マウスが氷の上を滑るような感覚」の問題。ハードウェア交換やWindowsの再インストールでも解決しない不可解な現象に、コミュニティが様々な推測を出し合う。",
+    "op_post_ja": "皆さん、こんにちは。Baikioです。最近、マウス操作が異常に浮いているような感覚（floaty mouse）に悩まされています。まるで氷の上でマウスを動かしているようです。正直なところ、もう諦めかけています。休暇中なのにゲームもできません。VALORANTでは1試合で25〜35キル取れていたのが、今ではどの試合でもリーダーボードの最下位です。解決できるなら金を払ってもいいくらいです。同じ問題を抱える人たちと話しましたが、誰一人として恒久的な解決策を見つけていません。現在はWindows 10 21H2を使っています。以下が詳細です…（リンク略）",
+    "consensus_points": [
+      "Windowsの自動ドライバインストールや更新プログラムがマウスの動作感に悪影響を及ぼしている可能性がある。",
+      "GPU（特にNVIDIA製）のオーバーレイ機能やハードウェアアクセラレーションが、入力遅延や「浮き」の原因になり得る。",
+      "ハードウェアを全交換しても直らないケースが多く、特定のソフトウェア設定や電力供給、あるいは環境要因に起因する可能性がある。"
+    ],
+    "detailed_analysis_ja": "1. 浮き（Floaty mouse）現象の正体\nFPSプレイヤーの間で「マウスが浮いている」「氷の上を滑るよう」と表現されるこの現象は、主にマウスの入力遅延や加速（Mouse Acceleration）の予期せぬ発生を指します。本スレッドでは、PCパーツをすべて交換しても改善しないユーザーが散見され、単純な故障ではなく、OSのドライバ管理やGPUの処理に関連する複雑な問題として議論されています。\n\n2. ソフトウェア・ドライバの影響\nWindows Updateが勝手に適用するドライバが本来の製品専用ドライバと競合し、マウスの挙動を不安定にするという意見が有力です。解決策として、グループポリシーによる自動インストール制限や、Windows 11への移行、クリーンインストール後のオフライン環境でのセットアップが提案されています。\n\n3. GPUと入力の干渉\n特にNVIDIA環境において、オーバーレイ機能（GeForce Experienceなど）やGPUハードウェアスケジューリングが、マウス入力に悪影響を与えている可能性が指摘されています。対処法として、NVIDIA Reflex設定の切り替えや、オーバーレイの再起動、管理者権限の付与などが「気休め」または「一時的な改善策」として挙げられています。\n\n4. 電気的・環境的要因\nパーツを交換しても改善しない場合、建物内の電源品質（電力供給の安定性）が関与している可能性も議論されています。これは科学的根拠を巡って議論が分かれる分野ですが、PCパーツに起因しない問題として考慮されることが多い項目です。",
+    "devices": [
+      {
+        "name": "SteelSeries Apex Pro",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "キーボードがデバイスマネージャー上で複数認識されるなど、ドライバの挙動に関連して言及された。"
+      },
+      {
+        "name": "Glorious Model O",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "ハードウェアを交換しても「浮き」の問題が解消されない例として挙げられた。"
+      },
+      {
+        "name": "Logicool G PRO X SUPERLIGHT",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "マウスを変えても解決しない状況の例として言及された。"
+      },
+      {
+        "name": "Razer DeathAdder V3",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "デバイスマネージャーで汎用ドライバに変更した際に、一時的な改善が見られたかもしれないという報告がある。"
+      }
+    ],
+    "x_main_post": "FPSでマウス操作が氷の上を滑るように浮く現象、その正体と対策とは？\nパーツ全交換しても直らない謎の症状に海外勢が迫る結論。\n・原因はWindowsによるドライバの強制書き換えの可能性\n・NVIDIA系GPUのオーバーレイ機能やアクセラレーションが影響\n・解決策はドライバ管理の徹底とGPU設定の最適化",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "マウス操作が氷の上を滑るみたいに浮く感覚が消えないのだ！",
+        "caption": "マウスの浮き問題"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "それは海外でも「Floaty mouse」って呼ばれてる厄介な現象なんだよね！",
+        "caption": "原因不明の不具合"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "PCパーツを全部変えても直らないって言ってる人がいるけど、何が原因なのな？",
+        "caption": "パーツ交換しても？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "Windowsが勝手にドライバを更新したり、GPUのオーバーレイ機能が干渉してたりするのが怪しいんだよね！",
+        "caption": "原因はドライバ？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "NVIDIAの設定をいじったり、デバイス管理をオフラインでするのがおすすめされてるよ！",
+        "caption": "対策方法"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "設定一つで直る可能性があるなんて、目からウロコなのだ！",
+        "caption": "解決の糸口"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ、確定的な解決策がまだ見つかっていないケースも多いから注意してね！",
+        "caption": "根深い問題"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "ocn_p29031510",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "CPUやメモリ付近の前後を横切っている配線はないかな？もしあるなら、そのエリアに何もない状態にしてみてくれないか。"
+      },
+      {
+        "id": "ocn_p29053230",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ボードの裏側から？本当にそんなことが関係あるのか？"
+      },
+      {
+        "id": "ocn_p29031531",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "モニターのリフレッシュレートはいくつに設定してる？"
+      },
+      {
+        "id": "ocn_p29031537",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Windows 11の最新Insiderプレビュー版を試してみて。Logicool G502で起きていた奇妙なマウスの飛び跳ね問題はそれで直ったよ。"
+      },
+      {
+        "id": "ocn_p29031560",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "CPUやメモリの周りに配線はないよ。モニターはAlienware AW2518HF（240Hz）を使ってる。明日Windows 11を試してみる。あと、デバイスマネージャーのキーボード項目に3つ、マウス項目にもキーボードが2つ認識されてるんだ。キーボードはSteelSeries Apex Proを使ってる。"
+      },
+      {
+        "id": "ocn_p29031615",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "自分ならOSを初期化してWindowsをクリーンインストールし直すかな。どのみち1〜2年おきにはやってることだし。"
+      },
+      {
+        "id": "ocn_p29031643",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "ここ7〜8日で少なくとも5回はWindows 10を再インストールしたよ（笑）"
+      },
+      {
+        "id": "ocn_p29051989",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "問題は解決したのかい？"
+      },
+      {
+        "id": "ocn_p29052085",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "あんまり解決してないね（笑）"
+      },
+      {
+        "id": "ocn_p29052493",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "イーサネットドライバを確認して、ちゃんとしたオーディオドライバも入れ直すといい。"
+      },
+      {
+        "id": "ocn_p29052643",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "オーディオドライバとイーサネットドライバの有無を試してみたけど、基本的には変わらなかったよ。"
+      },
+      {
+        "id": "ocn_p29052566",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "最新のWindows 10 22H2アップデートを試してみたらどう？この件で助けてくれる可能性があるのはr0achという人物一人だけだったんだけど、残念ながら彼はこのフォーラムから消えてしまったんだ。"
+      },
+      {
+        "id": "ocn_p29052642",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "最近直ったかなと思ったんだけど、Windowsが強制的にアップデートをかけてきてダメになった。アップデートを削除してみたけど、エイムが悪い状態に戻ったよ。電源・メモリ・GPUを新調したけど、400 DPIの設定なのに1000 DPIぐらいで動いてる感覚だし、エイムが全く正確じゃない。誰も解決策を持っていないんだ。"
+      },
+      {
+        "id": "ocn_p29053908",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "Model O、G PRO X SUPERLIGHT、DeathAdder V3を持ってる。解決策を見つけたかもしれないけど、プラシーボ効果かも。デバイスマネージャーでRazer DeathAdder V3のドライバを「マウス入力デバイス」に変えてみたんだ。その後AimlabsのGridshotで記録（96k）を更新できた。今夜もっとテストして、直ったかまた報告するよ。"
+      },
+      {
+        "id": "ocn_p29054314",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Razer製品は制限しないとWindowsの自動アップデートでドライバを強制インストールするよ。Sound Blasterのようなドライバも同様だ。以下のレジストリ設定でプラグアンドプレイの自動インストールをブロックできる。"
+      },
+      {
+        "id": "ocn_p29054336",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "それを実行済みだけど、依然としてドライバは入ってくる。何もブロックできていないよ。アプリのドライバインストールは止まるけど、デバイスマネージャーはインターネットに繋ぐとどこからかドライバを引っ張ってくるんだ。"
+      },
+      {
+        "id": "ocn_p29054405",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "問題は、既にドライバストアやキャッシュにそれらが存在していることだと思う。だから、ネットワークに繋ぐ前にこの設定をしておかないといけないんだ。"
+      },
+      {
+        "id": "ocn_p29054926",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "切断した状態でドライバを根こそぎ消したけど、それでもどこからか引っ張ってくる。ネットワークに再接続すると強制的にダウンロードされるんだ。もう諦めたよ。"
+      },
+      {
+        "id": "ocn_p29055317",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "この浮いたような感覚はWindows由来なのか、それともPC内の何かなのかずっと悩んでる。CPU（Ryzen 5 5600）とディスク1台以外は全部交換したのに問題が残ってるんだ。"
+      },
+      {
+        "id": "ocn_p29073388",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "自分も同じ問題を抱えてる。モニターや電源を含めて全パーツ交換したけど直らない。唯一試していないのは引っ越しかな。電力に関連していると言う人もいるからね。"
+      },
+      {
+        "id": "ocn_p29081134",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "何年も前から似た投稿があるのに解決策がないのが本当にイライラする。謎だし悔しい。この問題でAMDのGPUを使ってる人はいる？NVIDIA特有の問題な気がするんだけど。"
+      },
+      {
+        "id": "ocn_p29083315",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "NVIDIAのバグだよ。GeForce Experienceを実験的な機能設定でインストールする必要がある。NVIDIAオーバーレイを開いてAlt+Tabで戻る動作をゲーム中に繰り返すんだ。あとはNVIDIAの実行ファイルに管理者権限を付与して。NVIDIAは買わない方がいい。"
+      },
+      {
+        "id": "ocn_p29083332",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "よく分からないんだけど、なんで「管理者権限」をオンにする必要があるの？"
+      },
+      {
+        "id": "ocn_p29083335",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "問題の原因がGPUにあるからだよ。"
+      },
+      {
+        "id": "ocn_p29083664",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "……で、その証明はどこにあるんだ？"
+      },
+      {
+        "id": "ocn_p29083666",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "CPUとGPUの温度が正常で、Windowsの挙動を邪魔する全アプリ・サービスを無効にしてもダメなら、原因はGPUだと相場が決まってる！みんなマウスを変えても直らないことを確認済みなんだから、可能性は絞られてるんだよ。"
+      },
+      {
+        "id": "ocn_p29083669",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "自分に問題があるなんて言っていない。ただ、解決策だと言われていることが実際は役に立たないことが多いんだ。マイクロソフトが勝手に決めたドライバではなく、自分で自分のシステムを管理したいだけなんだよ。"
+      },
+      {
+        "id": "ocn_p29085146",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "今日までまだ直っていないよ。"
+      },
+      {
+        "id": "ocn_p29332507",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Bonjour…解決策は見つかった？これでもう3年悩んでいて、FPSゲームをするのをやめちゃったよ。"
+      },
+      {
+        "id": "ocn_p29085147",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "F11キーを2回押すか、Windows+Dでゲームアイコンをクリックして戻って。VALORANTなら、Alt+Tabのたびにビデオ設定のNVIDIA Reflexをオフ→オン+ブーストと切り替えてみて。あとWindows 11ではGPUハードウェアスケジューリングを無効にして。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/ocn_1800758.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=FPS%E3%81%A7%E3%83%9E%E3%82%A6%E3%82%B9%E6%93%8D%E4%BD%9C%E3%81%8C%E6%B0%B7%E3%81%AE%E4%B8%8A%E3%82%92%E6%BB%91%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E6%B5%AE%E3%81%8F%E7%8F%BE%E8%B1%A1%E3%80%81%E3%81%9D%E3%81%AE%E6%AD%A3%E4%BD%93%E3%81%A8%E5%AF%BE%E7%AD%96%E3%81%A8%E3%81%AF%EF%BC%9F%0A%E3%83%91%E3%83%BC%E3%83%84%E5%85%A8%E4%BA%A4%E6%8F%9B%E3%81%97%E3%81%A6%E3%82%82%E7%9B%B4%E3%82%89%E3%81%AA%E3%81%84%E8%AC%8E%E3%81%AE%E7%97%87%E7%8A%B6%E3%81%AB%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%8C%E8%BF%AB%E3%82%8B%E7%B5%90%E8%AB%96%E3%80%82%0A%E3%83%BB%E5%8E%9F%E5%9B%A0%E3%81%AFWindows%E3%81%AB%E3%82%88%E3%82%8B%E3%83%89%E3%83%A9%E3%82%A4%E3%83%90%E3%81%AE%E5%BC%B7%E5%88%B6%E6%9B%B8%E3%81%8D%E6%8F%9B%E3%81%88%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%0A%E3%83%BBNVIDIA%E7%B3%BBGPU%E3%81%AE%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%83%AC%E3%82%A4%E6%A9%9F%E8%83%BD%E3%82%84%E3%82%A2%E3%82%AF%E3%82%BB%E3%83%A9%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%8C%E5%BD%B1%E9%9F%BF%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1800758.html",
+    "created_at": "2026-12-22T03:18:43.665473+00:00"
+  },
+  {
+    "id": "bb_15801",
+    "subreddit": "FPSAimTrainer",
+    "source": "Blur Busters Forums",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "where is my input lag coming from ?",
+    "selftext_en": "Your average double-conversion UPS that uses lead-acid batteries and a cheap, high-frequency inverter will not fix the problem. The solution is to use ultra-low-impedance LiFePO4 batteries, such as Vatrer 200Ah 12V or 24V batteries, combined with a Sungold low-frequency pure sine wave inverter. Lead-acid batteries have higher internal resistance, which limits their ability to deliver high instantaneous current when a PC suddenly demands more power. High-frequency inverters also generate high-frequency switching noise. Unlike these inverters, low-frequency pure sine wave inverters use massive transformers and are designed to deliver high surge currents with stable AC output.\nThe UPS lasts a little longer than a new unit; it's been tested by many guys who can afford this gadget (the UPS), but in reality, it will come back online after a while—not immediately, but there won't be a delay.\nI know how online/double conversion UPS units work. I've checked their manuals, and they mostly use lead acid batteries, which aren't ideal for delivering instant power under heavy PC loads. They also aren't isolated from the grid.\nThe OUPES LiFePO4 UPS is a better option, but it still uses a high frequency inverter, and its EMI noise is unknown. Bluetti Apex 200 is another option, but it's expensive and produces around 650mV of EMI noise.\nThe best solution is a 12V or 24V 200Ah Vatrer or LiTime LiFePO4 battery paired with a 2kW low frequency pure sine wave inverter from Sungold or AMPINVT. These inverters have built in battery chargers, but you should disconnect your PC, monitor, router and modem from the inverter while charging the battery from the grid.\nThis setup should provide much better electrical isolation and reduce many power quality related problems.\nNah, ecoflow delta 3 classic doesn't fix it and neither does a radial wired outlet instead of ring, I've tried online ups also. There is no fix apparently in my case\nOf course, the EcoFlow Delta 3 will not fix the problem because its AC output quality is much worse than even the electricity in third-world countries. Its AC output has over 2,000 mV of differential-mode EMI noise, whereas it should ideally be below 200 mV. I'm pretty sure it will have similar noise levels as well. Check the video at 8:37: https://youtu.be/SQu3tns6KpI?si=ajxHKOEdToTnRgxW\nI know many people have managed to reduce this noise using Stetzer filters and similar devices, but those are not proper EMI filters. They are misleading solutions. A PC, monitor, router, and modem should ideally be powered by electricity with less than 200 mV of differential-mode EMI noise. This guy's house has less than 10 mV of EMI noise, which is an almost god-level clean power supply, and he isn't even using a filter: https://youtu.be/z7_RaTd2QdU?si=kAn2yIwGH3KsoQAh\nThe only portable power station I've seen with relatively low EMI noise is the Bluetti Apex 200. Check the video at 9:20: https://youtu.be/Hp9outyRAhY?si=EjrLzSrDxZ796-bU . It still produces around 650 mV of noise, which is quite high, but significantly less than the EcoFlow Delta 3. Ultimately, the best solution is to build our own DIY power station using an ultra-low-impedance LiFePO4 battery and a low-frequency pure sine wave inverter.",
+    "image_urls": [],
+    "score": 14,
+    "num_comments": 14,
+    "permalink": "https://forums.blurbusters.com/viewtopic.php?t=15801",
+    "comments": [
+      "[+1] The UPS lasts a little longer than a new unit; it's been tested by many guys who can afford this gadget (the UPS), but in reality, it will come back online after a while—not immediately, but there won't be a delay.\nI know how online/double conversion UPS units work. I've checked their manuals, and they mostly use lead acid batteries, which aren't ideal for delivering instant power under heavy PC loads. They also aren't isolated from the grid.\nThe OUPES LiFePO4 UPS is a better option, but it still uses a high frequency inverter, and its EMI noise is unknown. Bluetti Apex 200 is another option, but it's expensive and produces around 650mV of EMI noise.\nThe best solution is a 12V or 24V 200Ah Vatrer or LiTime LiFePO4 battery paired with a 2kW low frequency pure sine wave inverter from Sungold or AMPINVT. These inverters have built in battery chargers, but you should disconnect your PC, monitor, router and modem from the inverter while charging the battery from the grid.\nThis setup should provide much better electrical isolation and reduce many power quality related problems.\nI'll ask on behalf of everyone: Who will be putting this together, and how much will it cost?",
+      "[+1] Yeah but isn't a double conversion ups meant to fix differential mode noise? It doesn't help so not sure if that noise is the right type",
+      "[+1] Also wouldn't those cheap tacima mains conditioners fix differential noise?",
+      "[+1] I know how online/double conversion UPS units work. I've checked their manuals, and they mostly use lead acid batteries, which aren't ideal for delivering instant power under heavy PC loads. They also aren't isolated from the grid.\nThe OUPES LiFePO4 UPS is a better option, but it still uses a high frequency inverter, and its EMI noise is unknown. Bluetti Apex 200 is another option, but it's expensive and produces around 650mV of EMI noise.\nThe best solution is a 12V or 24V 200Ah Vatrer or LiTime LiFePO4 battery paired with a 2kW low frequency pure sine wave inverter from Sungold or AMPINVT. These inverters have built in battery chargers, but you should disconnect your PC, monitor, router and modem from the inverter while charging the battery from the grid.\nThis setup should provide much better electrical isolation and reduce many power quality related problems.\nNah, ecoflow delta 3 classic doesn't fix it and neither does a radial wired outlet instead of ring, I've tried online ups also. There is no fix apparently in my case",
+      "[+1] I know how online/double conversion UPS units work. I've checked their manuals, and they mostly use lead acid batteries, which aren't ideal for delivering instant power under heavy PC loads. They also aren't isolated from the grid.\nThe OUPES LiFePO4 UPS is a better option, but it still uses a high frequency inverter, and its EMI noise is unknown. Bluetti Apex 200 is another option, but it's expensive and produces around 650mV of EMI noise.\nThe best solution is a 12V or 24V 200Ah Vatrer or LiTime LiFePO4 battery paired with a 2kW low frequency pure sine wave inverter from Sungold or AMPINVT. These inverters have built in battery chargers, but you should disconnect your PC, monitor, router and modem from the inverter while charging the battery from the grid.\nThis setup should provide much better electrical isolation and reduce many power quality related problems.\nI'll ask on behalf of everyone: Who will be putting this together, and how much will it cost?",
+      "[+1] Nah, ecoflow delta 3 classic doesn't fix it and neither does a radial wired outlet instead of ring, I've tried online ups also. There is no fix apparently in my case\nOf course, the EcoFlow Delta 3 will not fix the problem because its AC output quality is much worse than even the electricity in third-world countries. Its AC output has over 2,000 mV of differential-mode EMI noise, whereas it should ideally be below 200 mV. I'm pretty sure it will have similar noise levels as well. Check the video at 8:37: https://youtu.be/SQu3tns6KpI?si=ajxHKOEdToTnRgxW\nI know many people have managed to reduce this noise using Stetzer filters and similar devices, but those are not proper EMI filters. They are misleading solutions. A PC, monitor, router, and modem should ideally be powered by electricity with less than 200 mV of differential-mode EMI noise. This guy's house has less than 10 mV of EMI noise, which is an almost god-level clean power supply, and he isn't even using a filter: https://youtu.be/z7_RaTd2QdU?si=kAn2yIwGH3KsoQAh",
+      "[+1] I'll ask on behalf of everyone: Who will be putting this together, and how much will it cost?\nIt's pretty easy to build your own power station, but choosing the right components is extremely important. You need a LiFePO4 battery capable of delivering massive amounts of power instantly with minimal voltage drop and low internal resistance. As far as I know, LiTime and Vatrer make good-quality, low-impedance LiFePO4 batteries. Personally, I would go with a 24V 200Ah LiFePO4 battery.\nYou also need a low-frequency pure sine wave inverter rated for at least 2kW. I specifically recommend low-frequency inverters because they use massive transformers to generate AC power and can potentially produce lower EMI and RFI noise than high-frequency inverters.\nHere's a guide to building your own power station. The person in this video uses a high-frequency pure sine wave inverter, which is perfectly fine for his application, but for our specific purpose, I would recommend a low-frequency pure sine wave inverter instead.",
+      "[+1] It's pretty easy to build your own power station, but choosing the right components is extremely important. You need a LiFePO4 battery capable of delivering massive amounts of power instantly with minimal voltage drop and low internal resistance. As far as I know, LiTime and Vatrer make good-quality, low-impedance LiFePO4 batteries. Personally, I would go with a 24V 200Ah LiFePO4 battery.\nYou also need a low-frequency pure sine wave inverter rated for at least 2kW. I specifically recommend low-frequency inverters because they use massive transformers to generate AC power and can potentially produce lower EMI and RFI noise than high-frequency inverters.\nHere's a guide to building your own power station. The person in this video uses a high-frequency pure sine wave inverter, which is perfectly fine for his application, but for our specific purpose, I would recommend a low-frequency pure sine wave inverter instead.",
+      "[+1] 3k $ What guarantees are there? How exactly will this help all of us? Or is it just another load of bullshit?\nHow can this load of bullshit fix the problems faced by people who genuinely have electrical issues? First, we need to understand what kind of electrical problems they might have. There are many possibilities: the grid might have high impedance, your house wiring might use thin cables, your house might have ground loops, or you might have extremely high conducted EMI, differential-mode EMI, common-mode EMI, surges, or a neutral-to-ground voltage higher than 0.5V. Fixing these problems one by one requires different devices, and they can cost quite a lot of money.\nSo why does using an ultra-low-impedance LiFePO4 battery and a low-frequency pure sine wave inverter fix so many different types of electrical problems? The reason is that a low-impedance LiFePO4 battery can deliver power to your PC without significant voltage drop under sudden load changes. This helps address high-impedance power supply issues. A low-frequency inverter can provide pure sine wave AC power without excessive EMI noise, depending on its design.",
+      "[+1] How can this load of bullshit fix the problems faced by people who genuinely have electrical issues? First, we need to understand what kind of electrical problems they might have. There are many possibilities: the grid might have high impedance, your house wiring might use thin cables, your house might have ground loops, or you might have extremely high conducted EMI, differential-mode EMI, common-mode EMI, surges, or a neutral-to-ground voltage higher than 0.5V. Fixing these problems one by one requires different devices, and they can cost quite a lot of money.\nSo why does using an ultra-low-impedance LiFePO4 battery and a low-frequency pure sine wave inverter fix so many different types of electrical problems? The reason is that a low-impedance LiFePO4 battery can deliver power to your PC without significant voltage drop under sudden load changes. This helps address high-impedance power supply issues. A low-frequency inverter can provide pure sine wave AC power without excessive EMI noise, depending on its design. This setup can also avoid grid-related ground loops when properly isolated and grounded.",
+      "[+1] I've watched his latest cs2 video, doesn't look quite right and he says in the comments he's only fixed it like '75%', which is a feeling we're all familiar with.",
+      "[+1] The battery alone costs 12,000 rubles—okay, not $3,000, but a little less; let’s say 100,000 rubles. Where’s the proof that I’ll get the very improvements we’re chasing—the ones we sit around waiting for every day, hoping for the “Mech,” “Phantom,” and “Ultra”? Show me the proof. You’re writing so confidently, so you must have some of this stuff—or maybe the whole set—and you can record a video to say and show that the problem is solved?! Do that, and I’ll buy all this nonsense tomorrow and be thrilled—and I’ll even write to everyone about it!\nSend us a video where all this actually works; I don’t want to waste my money on nothing!\nYou're acting like you're my boss, and I'm trying to work for you as an employee. What the fuck am I supposed to gain by proving anything to you? You can check out my YouTube channel, Maiza Ayzal, and watch my Apex Legends gameplay videos. I don't play Counter-Strike; I mostly play Apex Legends. You can try fixing the problem yourself by testing different things. Everything costs money, and you're not going to fix this problem without spending any money.",
+      "[+1] You're acting like you're my boss, and I'm trying to work for you as an employee. What the fuck am I supposed to gain by proving anything to you? You can check out my YouTube channel, Maiza Ayzal, and watch my Apex Legends gameplay videos. I don't play Counter-Strike; I mostly play Apex Legends. You can try fixing the problem yourself by testing different things. Everything costs money, and you're not going to fix this problem without spending any money.\nWell, you’re totally entitled to think that, but for regular users it’s really expensive, and there’s no guarantee it’ll help—there’s no proof, right?! No handles, no goodies (1+1). To be honest, I don’t see anything on your YouTube channel that’s particularly impressive—no great shooting or aiming—so sorry, but I don’t believe you!\nThat's okay. My skills aren't top-level; I'm just a casual player. I don't spend 10 hours a day grinding aim trainers or playing Counter-Strike. I simply don't have time for that. My videos are all about showing how smoothly everything works, including hit registration, consistent mouse input, and the absence of floaty mouse movement.",
+      "[+1] In my experience, if you've really mastered the system and what you've put together actually works, even an inexperienced player can easily beat the 42-second mark."
+    ],
+    "comment_tree": [
+      {
+        "id": "bb_p129520",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "The UPS lasts a little longer than a new unit; it's been tested by many guys who can afford this gadget (the UPS), but in reality, it will come back online after a while—not immediately, but there won't be a delay.\nI know how online/double conversion UPS units work. I've checked their manuals, and they mostly use lead acid batteries, which aren't ideal for delivering instant power under heavy PC loads. They also aren't isolated from the grid.\nThe OUPES LiFePO4 UPS is a better option, but it still uses a high frequency inverter, and its EMI noise is unknown. Bluetti Apex 200 is another option, but it's expensive and produces around 650mV of EMI noise.\nThe best solution is a 12V or 24V 200Ah Vatrer or LiTime LiFePO4 battery paired with a 2kW low frequency pure sine wave inverter from Sungold or AMPINVT. These inverters have built in battery chargers, but you should disconnect your PC, monitor, router and modem from the inverter while charging the battery from the grid.\nThis setup should provide much better electrical isolation and reduce many power quality related problems.\nI'll ask on behalf of everyone: Who will be putting this together, and how much will it cost?\nIt's pretty easy to build your own power station, but choosing the right components is extremely important. You need a LiFePO4 battery capable of delivering massive amounts of power instantly with minimal voltage drop and low internal resistance. As far as I know, LiTime and Vatrer make good-quality, low-impedance LiFePO4 batteries. Personally, I would go with a 24V 200Ah LiFePO4 battery.\nYou also need a low-frequency pure sine wave inverter rated for at least 2kW. I specifically recommend low-frequency inverters because they use massive transformers to generate AC power and can potentially produce lower EMI and RFI noise than high-frequency inverters.\nHere's a guide to building your own power station. The person in this video uses a high-frequency pure sine wave inverter, which is perfectly fine for his application, but for our specific purpose, I would recommend a low-frequency pure sine wave inverter instead.\nThe high-frequency pure sine wave inverter used in his video doesn't have a built-in battery charger, whereas low-frequency pure sine wave inverters usually come with a built-in battery charger. This means you can charge your LiFePO4 battery directly from your dirty AC wall power. You can also charge the battery using solar panels, but that will cost extra money and require additional installation work.\nThe total cost of building this system depends on the capacity and quality of the LiFePO4 battery you choose.\nFor example, Vatrer and LiTime offer 12V 100Ah LiFePO4 batteries for around $260. However, a 12V 100Ah battery might not provide enough runtime if your PC consistently draws more than 500W.\nVatrer's 12V 300Ah self-heating battery costs around $630, while its 24V 200Ah model costs around $900, which is quite expensive.\nMy recommendation is to start with a 12V 100Ah battery and choose a compatible low-frequency pure sine wave inverter that supports the same battery voltage.\nFor example, if you purchase a 12V LiFePO4 battery, you need a 12V DC to 110V/120V AC or 220V/230V AC inverter, depending on your requirements.\nMost PC power supplies support universal AC input from 100V to 240V at 50/60Hz. Therefore, if you find a good-quality 12V to 110V or 120V low-frequency pure sine wave inverter, you can use it even if your country's standard AC supply is 220V or 240V. Just make sure the inverter's output specifications are compatible with your equipment.\nDIY power station guide:\nhttps://youtu.be/lMUyF4NfP2s?si=jtj35ciEMsQskvCv\nHere's a decent low-frequency pure sine wave inverter from Sungoldpower:\nhttps://sungoldpower.com/collections/lo ... 3210988681\nIt's quite expensive, but this Ampinvt model is much more reasonably priced:\nhttps://us.ampinvt.com/products/ampinvt ... VFeQv0F7_w",
+        "body_ja": "その手のUPSは新品よりは多少持ちこたえます。この手のガジェット（UPS）に投資できる多くの人たちによってテストされてきましたが、実際にはしばらくすると復旧します——即座ではないにせよ、遅延なく戻ります。\n私はオンライン／常時インバーター給電方式のUPSがどのように動作するかを理解しています。マニュアルを確認しましたが、それらの大半は鉛蓄電池を採用しており、PCの高負荷時に瞬間的な電力を供給するには理想的ではありません。また、電力系統から完全に隔離されているわけでもありません。\nOUPESのLiFePO4採用UPSはまだマシな選択肢ですが、依然として高周波インバーターを使用しており、そのEMIノイズレベルは未知数です。Bluetti Apex 200も別の選択肢ですが、高価な上に約650mVのEMIノイズを発生させます。\n最善の解決策は、VatrerまたはLiTimeの12Vあるいは24V 200Ah LiFePO4バッテリーに、SungoldやAMPINVTの2kW低周波純正弦波インバーターを組み合わせることです。これらのインバーターには充電器が内蔵されていますが、商用電源からバッテリーを充電している間は、PC、モニター、ルーター、モデムをインバーターから物理的に切り離す必要があります。\nこの構成により、はるかに優れた電気的アイソレーションが実現し、電力品質に起因する多くの問題が軽減されるはずです。\n「みんなを代表して聞くけど、これを誰が組み立てて、いくらかかるんだ？」という疑問について。\n自分専用の電源ステーションを組むのはかなり簡単ですが、適切なコンポーネント選びが極めて重要です。電圧降下を最小限に抑え、低内部抵抗で瞬間的に膨大な電力を供給できるLiFePO4バッテリーが必要です。私の知る限り、LiTimeとVatrerは高品質で低インピーダンスのLiFePO4バッテリーを製造しています。個人的には24V 200AhのLiFePO4バッテリーを選びます。\nまた、定格2kW以上の低周波純正弦波インバーターも必要です。私が低周波インバーターを特に推奨する理由は、巨大なトランスを用いてAC電力を生成するため、高周波インバーターに比べてEMIやRFIノイズを低く抑えられる可能性があるからです。\n自作電源ステーションのガイドがこちらです。この動画の人物は高周波純正弦波インバーターを使用しており、彼の用途には全く問題ありませんが、私たちの特定の目的においては低周波純正弦波インバーターを推奨します。\n動画内で使われている高周波純正弦波インバーターにはバッテリー充電器が内蔵されていませんが、低周波純正弦波インバーターには通常、充電器が組み込まれています。つまり、汚れた家庭用AC壁コンセントから直接LiFePO4バッテリーを充電できます。ソーラーパネルを使って充電することも可能ですが、余計なお金と設置工事の手間がかかります。\nこのシステムを構築する総コストは、選択するLiFePO4バッテリーの容量と品質によって変わります。\n例えば、VatrerやLiTimeは12V 100AhのLiFePO4バッテリーを約260ドルで提供しています。ただし、PCが常時500W以上を消費する場合、12V 100Ahのバッテリーでは十分な稼働時間を確保できない可能性があります。\nVatrerの12V 300Ah自己発熱機能付きバッテリーは約630ドル、24V 200Ahモデルは約900ドルと、かなり高額になります。\n私のおすすめは、まず12V 100Ahのバッテリーから始めて、同じバッテリー電圧に対応する互換性のある低周波純正弦波インバーターを選ぶことです。\n例えば12VのLiFePO4バッテリーを購入した場合、お使いの環境に応じて12V DCから110V/120V AC、または220V/230V ACへ変換するインバーターが必要です。\n大半のPC用電源ユニットは、100V〜240V（50/60Hz）のユニバーサルAC入力に対応しています。そのため、高品質な12Vから110Vまたは120Vへの低周波純正弦波インバーターが見つかれば、お住まいの地域の標準AC電源が220Vや240Vであっても使用可能です。インバーターの出力仕様がお使いの機材と互換性があるかだけ確認してください。\n自作電源ステーションのガイド：\nhttps://youtu.be/lMUyF4NfP2s?si=jtj35ciEMsQskvCv\nこちらはSungoldpowerのしっかりした低周波純正弦波インバーターです：\nhttps://sungoldpower.com/collections/lo ... 3210988681\nかなり高価ですが、こちらのAmpinvtのモデルならずっと手頃な価格です：\nhttps://us.ampinvt.com/products/ampinvt ... VFeQv0F7_w"
+      },
+      {
+        "id": "bb_p129523",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Yeah but isn't a double conversion ups meant to fix differential mode noise? It doesn't help so not sure if that noise is the right type",
+        "body_ja": "そうだけど、常時インバーター給電方式のUPSってディファレンシャルモードノイズを解消するためのものじゃないの？ それを使っても改善しないなら、そのノイズの種類自体が違ってるんじゃないか？"
+      },
+      {
+        "id": "bb_p129524",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Also wouldn't those cheap tacima mains conditioners fix differential noise?",
+        "body_ja": "あと、あの安物のTacima製電源コンディショナーとかじゃディファレンシャルノイズは直らないの？"
+      },
+      {
+        "id": "bb_p129527",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I know how online/double conversion UPS units work. I've checked their manuals, and they mostly use lead acid batteries, which aren't ideal for delivering instant power under heavy PC loads. They also aren't isolated from the grid.\nThe OUPES LiFePO4 UPS is a better option, but it still uses a high frequency inverter, and its EMI noise is unknown. Bluetti Apex 200 is another option, but it's expensive and produces around 650mV of EMI noise.\nThe best solution is a 12V or 24V 200Ah Vatrer or LiTime LiFePO4 battery paired with a 2kW low frequency pure sine wave inverter from Sungold or AMPINVT. These inverters have built in battery chargers, but you should disconnect your PC, monitor, router and modem from the inverter while charging the battery from the grid.\nThis setup should provide much better electrical isolation and reduce many power quality related problems.\nNah, ecoflow delta 3 classic doesn't fix it and neither does a radial wired outlet instead of ring, I've tried online ups also. There is no fix apparently in my case\nOf course, the EcoFlow Delta 3 will not fix the problem because its AC output quality is much worse than even the electricity in third-world countries. Its AC output has over 2,000 mV of differential-mode EMI noise, whereas it should ideally be below 200 mV. I'm pretty sure it will have similar noise levels as well. Check the video at 8:37: https://youtu.be/SQu3tns6KpI?si=ajxHKOEdToTnRgxW\nI know many people have managed to reduce this noise using Stetzer filters and similar devices, but those are not proper EMI filters. They are misleading solutions. A PC, monitor, router, and modem should ideally be powered by electricity with less than 200 mV of differential-mode EMI noise. This guy's house has less than 10 mV of EMI noise, which is an almost god-level clean power supply, and he isn't even using a filter: https://youtu.be/z7_RaTd2QdU?si=kAn2yIwGH3KsoQAh\nThe only portable power station I've seen with relatively low EMI noise is the Bluetti Apex 200. Check the video at 9:20: https://youtu.be/Hp9outyRAhY?si=EjrLzSrDxZ796-bU . It still produces around 650 mV of noise, which is quite high, but significantly less than the EcoFlow Delta 3. Ultimately, the best solution is to build our own DIY power station using an ultra-low-impedance LiFePO4 battery and a low-frequency pure sine wave inverter.\nAli\nIf we ask the electricity company to install a \"power quality analyzer\" to monitor the electricity supply to my home, would they be able to identify the problem? I understand that they typically install this device for a one-week monitoring period.???",
+        "body_ja": "電力会社に頼んで自宅への電力供給を監視する「電力品質アナライザー」を設置してもらえば、問題を特定できるだろうか？ 通常1週間の監視期間でこの機器を設置してくれるらしいんだけど？？？"
+      },
+      {
+        "id": "bb_p129528",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I know how online/double conversion UPS units work. I've checked their manuals, and they mostly use lead acid batteries, which aren't ideal for delivering instant power under heavy PC loads. They also aren't isolated from the grid.\nThe OUPES LiFePO4 UPS is a better option, but it still uses a high frequency inverter, and its EMI noise is unknown. Bluetti Apex 200 is another option, but it's expensive and produces around 650mV of EMI noise.\nThe best solution is a 12V or 24V 200Ah Vatrer or LiTime LiFePO4 battery paired with a 2kW low frequency pure sine wave inverter from Sungold or AMPINVT. These inverters have built in battery chargers, but you should disconnect your PC, monitor, router and modem from the inverter while charging the battery from the grid.\nThis setup should provide much better electrical isolation and reduce many power quality related problems.\nI'll ask on behalf of everyone: Who will be putting this together, and how much will it cost?\nIt's pretty easy to build your own power station, but choosing the right components is extremely important. You need a LiFePO4 battery capable of delivering massive amounts of power instantly with minimal voltage drop and low internal resistance. As far as I know, LiTime and Vatrer make good-quality, low-impedance LiFePO4 batteries. Personally, I would go with a 24V 200Ah LiFePO4 battery.\nYou also need a low-frequency pure sine wave inverter rated for at least 2kW. I specifically recommend low-frequency inverters because they use massive transformers to generate AC power and can potentially produce lower EMI and RFI noise than high-frequency inverters.\nHere's a guide to building your own power station. The person in this video uses a high-frequency pure sine wave inverter, which is perfectly fine for his application, but for our specific purpose, I would recommend a low-frequency pure sine wave inverter instead.\nThe high-frequency pure sine wave inverter used in his video doesn't have a built-in battery charger, whereas low-frequency pure sine wave inverters usually come with a built-in battery charger. This means you can charge your LiFePO4 battery directly from your dirty AC wall power. You can also charge the battery using solar panels, but that will cost extra money and require additional installation work.\nThe total cost of building this system depends on the capacity and quality of the LiFePO4 battery you choose.\nFor example, Vatrer and LiTime offer 12V 100Ah LiFePO4 batteries for around $260. However, a 12V 100Ah battery might not provide enough runtime if your PC consistently draws more than 500W.\nVatrer's 12V 300Ah self-heating battery costs around $630, while its 24V 200Ah model costs around $900, which is quite expensive.\nMy recommendation is to start with a 12V 100Ah battery and choose a compatible low-frequency pure sine wave inverter that supports the same battery voltage.\nFor example, if you purchase a 12V LiFePO4 battery, you need a 12V DC to 110V/120V AC or 220V/230V AC inverter, depending on your requirements.\nMost PC power supplies support universal AC input from 100V to 240V at 50/60Hz. Therefore, if you find a good-quality 12V to 110V or 120V low-frequency pure sine wave inverter, you can use it even if your country's standard AC supply is 220V or 240V. Just make sure the inverter's output specifications are compatible with your equipment.\nDIY power station guide:\nhttps://youtu.be/lMUyF4NfP2s?si=jtj35ciEMsQskvCv\nHere's a decent low-frequency pure sine wave inverter from Sungoldpower:\nhttps://sungoldpower.com/collections/lo ... 3210988681\nIt's quite expensive, but this Ampinvt model is much more reasonably priced:\nhttps://us.ampinvt.com/products/ampinvt ... VFeQv0F7_w\nWhen charging your DC battery from the grid using these inverters, make sure to disconnect your PC, monitor, router and modem from the inverter's AC output.",
+        "body_ja": "これらのインバーターを使って家庭用電源からDCバッテリーを充電する際は、PC、モニター、ルーター、モデムをインバーターのAC出力から必ず取り外してください。"
+      },
+      {
+        "id": "bb_p129529",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Nah, ecoflow delta 3 classic doesn't fix it and neither does a radial wired outlet instead of ring, I've tried online ups also. There is no fix apparently in my case\nOf course, the EcoFlow Delta 3 will not fix the problem because its AC output quality is much worse than even the electricity in third-world countries. Its AC output has over 2,000 mV of differential-mode EMI noise, whereas it should ideally be below 200 mV. I'm pretty sure it will have similar noise levels as well. Check the video at 8:37: https://youtu.be/SQu3tns6KpI?si=ajxHKOEdToTnRgxW\nI know many people have managed to reduce this noise using Stetzer filters and similar devices, but those are not proper EMI filters. They are misleading solutions. A PC, monitor, router, and modem should ideally be powered by electricity with less than 200 mV of differential-mode EMI noise. This guy's house has less than 10 mV of EMI noise, which is an almost god-level clean power supply, and he isn't even using a filter: https://youtu.be/z7_RaTd2QdU?si=kAn2yIwGH3KsoQAh\nThe only portable power station I've seen with relatively low EMI noise is the Bluetti Apex 200. Check the video at 9:20: https://youtu.be/Hp9outyRAhY?si=EjrLzSrDxZ796-bU . It still produces around 650 mV of noise, which is quite high, but significantly less than the EcoFlow Delta 3. Ultimately, the best solution is to build our own DIY power station using an ultra-low-impedance LiFePO4 battery and a low-frequency pure sine wave inverter.\nAli\nIf we ask the electricity company to install a \"power quality analyzer\" to monitor the electricity supply to my home, would they be able to identify the problem? I understand that they typically install this device for a one-week monitoring period.???\nI mean, yeah, you can do that as well, but they need to analyze everything, including grid impedance and your home's AC mains impedance, because thin wires have higher resistance. Even if the grid has low impedance, your house wiring can still have higher impedance. For power-hungry PCs, the electrical wiring from the panel to your PC must be 12 AWG or thicker. They also need to analyze conducted common-mode EMI, differential-mode EMI, ground EMI, and ground loops. The list goes on and on. That's why using an ultra-low-impedance LiFePO4 battery and a low-frequency pure sine wave inverter setup is the ultimate fix for electrical problems because it fixes high impedance, high RFI noise, EMI noise, ground loops, etc. If anyone gets no improvement after using this setup, their PC and monitor might already be damaged from being exposed to dirty electricity for a long time. Make sure you have electrical-related problems and not hardware- or software-related issues.",
+        "body_ja": "電力品質アナライザーの設置について、まあ確かにそれも可能ですが、電力会社は系統インピーダンスだけでなく自宅のAC幹線インピーダンスも含めてすべてを解析する必要があります。細い電線は電気抵抗が高くなるからです。たとえ電力網自体のインピーダンスが低くても、宅内配線のインピーダンスが高いままということもあり得ます。消費電力の大きいPCの場合、配電盤からPCまでの電気配線は12 AWG以上の太さでなければなりません。さらに、伝導コモンモードEMI、ディファレンシャルモードEMI、グラウンドEMI、グラウンドループも分析する必要があります。チェックすべき項目は山ほどあります。だからこそ、超低インピーダンスのLiFePO4バッテリーと低周波純正弦波インバーターの組み合わせが電気的問題に対する究極の解決策になるのです。高インピーダンス、高いRFIノイズ、EMIノイズ、グラウンドループなどを一掃できるからです。もしこの構成を使っても全く改善が見られない場合、粗悪な電気に長期間さらされたことでPCやモニターがすでに破損しているか、そもそも電気的な問題ではなくハードウェアやソフトウェア側の問題である可能性があります。"
+      },
+      {
+        "id": "bb_p129531",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "I'll ask on behalf of everyone: Who will be putting this together, and how much will it cost?\nIt's pretty easy to build your own power station, but choosing the right components is extremely important. You need a LiFePO4 battery capable of delivering massive amounts of power instantly with minimal voltage drop and low internal resistance. As far as I know, LiTime and Vatrer make good-quality, low-impedance LiFePO4 batteries. Personally, I would go with a 24V 200Ah LiFePO4 battery.\nYou also need a low-frequency pure sine wave inverter rated for at least 2kW. I specifically recommend low-frequency inverters because they use massive transformers to generate AC power and can potentially produce lower EMI and RFI noise than high-frequency inverters.\nHere's a guide to building your own power station. The person in this video uses a high-frequency pure sine wave inverter, which is perfectly fine for his application, but for our specific purpose, I would recommend a low-frequency pure sine wave inverter instead.\nThe high-frequency pure sine wave inverter used in his video doesn't have a built-in battery charger, whereas low-frequency pure sine wave inverters usually come with a built-in battery charger. This means you can charge your LiFePO4 battery directly from your dirty AC wall power. You can also charge the battery using solar panels, but that will cost extra money and require additional installation work.\nThe total cost of building this system depends on the capacity and quality of the LiFePO4 battery you choose.\nFor example, Vatrer and LiTime offer 12V 100Ah LiFePO4 batteries for around $260. However, a 12V 100Ah battery might not provide enough runtime if your PC consistently draws more than 500W.\nVatrer's 12V 300Ah self-heating battery costs around $630, while its 24V 200Ah model costs around $900, which is quite expensive.\nMy recommendation is to start with a 12V 100Ah battery and choose a compatible low-frequency pure sine wave inverter that supports the same battery voltage.\nFor example, if you purchase a 12V LiFePO4 battery, you need a 12V DC to 110V/120V AC or 220V/230V AC inverter, depending on your requirements.\nMost PC power supplies support universal AC input from 100V to 240V at 50/60Hz. Therefore, if you find a good-quality 12V to 110V or 120V low-frequency pure sine wave inverter, you can use it even if your country's standard AC supply is 220V or 240V. Just make sure the inverter's output specifications are compatible with your equipment.\nDIY power station guide:\nhttps://youtu.be/lMUyF4NfP2s?si=jtj35ciEMsQskvCv\nHere's a decent low-frequency pure sine wave inverter from Sungoldpower:\nhttps://sungoldpower.com/collections/lo ... 3210988681\nIt's quite expensive, but this Ampinvt model is much more reasonably priced:\nhttps://us.ampinvt.com/products/ampinvt ... VFeQv0F7_w\nWhen charging your DC battery from the grid using these inverters, make sure to disconnect your PC, monitor, router and modem from the inverter's AC output.\nThis could be a major solution for electrical input lag. However, if you still experience floaty mouse input, your motherboard's USB ports might be the problem. For example, my MSI Z790I Edge WiFi motherboard only has USB 3.2 ports on the rear I/O. All of them gave me floaty mouse input, and there isn't a single USB 2.0 port on the back.\nAfter checking the motherboard manual, I discovered that it has only one internal USB 2.0 header. I connected my mouse to it using a 9-pin USB 2.0 header-to-USB-A adapter. The difference was immediately noticeable: the mouse input felt much sharper and more responsive. Initially, I thought it might be placebo, but MouseTester v1.5 showed a 58% improvement in polling-rate stability. I'm using ai to correct my grammar because my english isn't good\n3k $ What guarantees are there? How exactly will this help all of us? Or is it just another load of bullshit?",
+        "body_ja": "これは電気的な入力遅延に対する大きな解決策になり得ます。しかし、それでもマウス操作にふわふわした浮遊感があるなら、マザーボードのUSBポートに問題があるかもしれません。例えば、私のMSI Z790I Edge WiFiマザーボードは背面のI/OにUSB 3.2ポートしかありません。それらすべてでマウス入力に浮遊感が生じ、背面にはUSB 2.0ポートが1つもありませんでした。\nマザーボードのマニュアルを確認したところ、内部USB 2.0ピンヘッダーが1基だけあるのを見つけました。9ピンのUSB 2.0ヘッダーからUSB-Aへの変換アダプタを使ってマウスをそこに接続したところ、その違いは即座に体感できました。マウスの入力がはるかにシャープでキビキビと反応するようになったのです。最初はプラシーボ効果かと思いましたが、MouseTester v1.5で計測したところ、ポーリングレートの安定性が58%も向上していました。（英語があまり得意ではないので文法修正にAIを使っています）"
+      },
+      {
+        "id": "bb_p129532",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "It's pretty easy to build your own power station, but choosing the right components is extremely important. You need a LiFePO4 battery capable of delivering massive amounts of power instantly with minimal voltage drop and low internal resistance. As far as I know, LiTime and Vatrer make good-quality, low-impedance LiFePO4 batteries. Personally, I would go with a 24V 200Ah LiFePO4 battery.\nYou also need a low-frequency pure sine wave inverter rated for at least 2kW. I specifically recommend low-frequency inverters because they use massive transformers to generate AC power and can potentially produce lower EMI and RFI noise than high-frequency inverters.\nHere's a guide to building your own power station. The person in this video uses a high-frequency pure sine wave inverter, which is perfectly fine for his application, but for our specific purpose, I would recommend a low-frequency pure sine wave inverter instead.\nThe high-frequency pure sine wave inverter used in his video doesn't have a built-in battery charger, whereas low-frequency pure sine wave inverters usually come with a built-in battery charger. This means you can charge your LiFePO4 battery directly from your dirty AC wall power. You can also charge the battery using solar panels, but that will cost extra money and require additional installation work.\nThe total cost of building this system depends on the capacity and quality of the LiFePO4 battery you choose.\nFor example, Vatrer and LiTime offer 12V 100Ah LiFePO4 batteries for around $260. However, a 12V 100Ah battery might not provide enough runtime if your PC consistently draws more than 500W.\nVatrer's 12V 300Ah self-heating battery costs around $630, while its 24V 200Ah model costs around $900, which is quite expensive.\nMy recommendation is to start with a 12V 100Ah battery and choose a compatible low-frequency pure sine wave inverter that supports the same battery voltage.\nFor example, if you purchase a 12V LiFePO4 battery, you need a 12V DC to 110V/120V AC or 220V/230V AC inverter, depending on your requirements.\nMost PC power supplies support universal AC input from 100V to 240V at 50/60Hz. Therefore, if you find a good-quality 12V to 110V or 120V low-frequency pure sine wave inverter, you can use it even if your country's standard AC supply is 220V or 240V. Just make sure the inverter's output specifications are compatible with your equipment.\nDIY power station guide:\nhttps://youtu.be/lMUyF4NfP2s?si=jtj35ciEMsQskvCv\nHere's a decent low-frequency pure sine wave inverter from Sungoldpower:\nhttps://sungoldpower.com/collections/lo ... 3210988681\nIt's quite expensive, but this Ampinvt model is much more reasonably priced:\nhttps://us.ampinvt.com/products/ampinvt ... VFeQv0F7_w\nWhen charging your DC battery from the grid using these inverters, make sure to disconnect your PC, monitor, router and modem from the inverter's AC output.\nThis could be a major solution for electrical input lag. However, if you still experience floaty mouse input, your motherboard's USB ports might be the problem. For example, my MSI Z790I Edge WiFi motherboard only has USB 3.2 ports on the rear I/O. All of them gave me floaty mouse input, and there isn't a single USB 2.0 port on the back.\nAfter checking the motherboard manual, I discovered that it has only one internal USB 2.0 header. I connected my mouse to it using a 9-pin USB 2.0 header-to-USB-A adapter. The difference was immediately noticeable: the mouse input felt much sharper and more responsive. Initially, I thought it might be placebo, but MouseTester v1.5 showed a 58% improvement in polling-rate stability. I'm using ai to correct my grammar because my english isn't good\n3k $ What guarantees are there? How exactly will this help all of us? Or is it just another load of bullshit?",
+        "body_ja": "3,000ドルもかけて何の保証があるんだ？ これがどうやって私たち全員の助けになるって言うんだ？ それとも単なる出鱈目のたわ言か？"
+      },
+      {
+        "id": "bb_p129533",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "3k $ What guarantees are there? How exactly will this help all of us? Or is it just another load of bullshit?\nHow can this load of bullshit fix the problems faced by people who genuinely have electrical issues? First, we need to understand what kind of electrical problems they might have. There are many possibilities: the grid might have high impedance, your house wiring might use thin cables, your house might have ground loops, or you might have extremely high conducted EMI, differential-mode EMI, common-mode EMI, surges, or a neutral-to-ground voltage higher than 0.5V. Fixing these problems one by one requires different devices, and they can cost quite a lot of money.\nSo why does using an ultra-low-impedance LiFePO4 battery and a low-frequency pure sine wave inverter fix so many different types of electrical problems? The reason is that a low-impedance LiFePO4 battery can deliver power to your PC without significant voltage drop under sudden load changes. This helps address high-impedance power supply issues. A low-frequency inverter can provide pure sine wave AC power without excessive EMI noise, depending on its design. This setup can also avoid grid-related ground loops when properly isolated and grounded. If you still don't notice any improvement, your hardware might already have been damaged by prolonged exposure to poor-quality electricity, or you might not have electrical-related problems in the first place.\nYou don't need to spend $3,000. A Vatrer 12V 100Ah LiFePO4 battery costs around $260, and you can use this Ampinvt 1,200W-rated low-frequency pure sine wave inverter, which costs around $250. It has a 30A MPPT solar charger and an AC charger, so you can charge the battery directly using solar panels or your household electricity. This setup should be sufficient if your PC, monitor, router, and modem consume less than 1,000W combined.\nhttps://us.ampinvt.com/products/1200w-1 ... r-40a-mppt\nIf you want an even cheaper option, they also have the same inverter without a built-in solar charger. So, the entire off-grid setup costs less than $500. There's no need to spend $3,000.\nThe battery alone costs 12,000 rubles—okay, not $3,000, but a little less; let’s say 100,000 rubles. Where’s the proof that I’ll get the very improvements we’re chasing—the ones we sit around waiting for every day, hoping for the “Mech,” “Phantom,” and “Ultra”? Show me the proof. You’re writing so confidently, so you must have some of this stuff—or maybe the whole set—and you can record a video to say and show that the problem is solved?! Do that, and I’ll buy all this nonsense tomorrow and be thrilled—and I’ll even write to everyone about it!\nSend us a video where all this actually works; I don’t want to waste my money on nothing!\nYou're acting like you're my boss, and I'm trying to work for you as an employee. What the fuck am I supposed to gain by proving anything to you? You can check out my YouTube channel, Maiza Ayzal, and watch my Apex Legends gameplay videos. I don't play Counter-Strike; I mostly play Apex Legends. You can try fixing the problem yourself by testing different things. Everything costs money, and you're not going to fix this problem without spending any money.",
+        "body_ja": "「3,000ドルもかけて何の保証がある？ 出鱈目じゃないか？」という点について。\nこれが本当に電気的な問題を抱えている人たちをどう救うのか説明しましょう。まず、どのような電気トラブルが起きているのかを把握する必要があります。原因は多岐にわたります。系統側のインピーダンスが高い、宅内配線が細すぎる、宅内にグラウンドループが存在する、あるいは伝導EMI、ディファレンシャルモードEMI、コモンモードEMI、サージが極めて高い、ニュートラル〜グラウンド間電圧が0.5Vを超えているなどです。これらを1つずつ個別に対策していくには別々の専用機器が必要で、かなりの費用がかかってしまいます。\nでは、なぜ超低インピーダンスのLiFePO4バッテリーと低周波純正弦波インバーターを使うことで、これほど多岐にわたる電気的問題を解決できるのか？ その理由は、低インピーダンスのLiFePO4バッテリーなら、急激な負荷変動時でも著しい電圧降下を起こさずにPCへ電力を供給できるからです。これにより電源供給側の高インピーダンス問題が解消されます。また低周波インバーターは、その回路設計次第で過度なEMIノイズを出さずに純正弦波のAC電力を提供できます。さらにこの構成なら、適切に絶縁・接地することで電力網由来のグラウンドループも回避できます。もしそれでも改善を体感できない場合、粗悪な電源環境に長く晒されたせいでハードウェアが故障しているか、そもそも電気以外の問題である可能性が高いです。\nそれに、3,000ドルもかける必要はありません。Vatrerの12V 100Ah LiFePO4バッテリーは約260ドルですし、約250ドルのAmpinvt製1,200W定格の低周波純正弦波インバーターが使えます。これには30AのMPPTソーラー充電器とAC充電器が付いているので、ソーラーパネルや家庭の電気からバッテリーを直接充電できます。PC、モニター、ルーター、モデムの合計消費電力が1,000W未満なら、このセットで十分です。\nhttps://us.ampinvt.com/products/1200w-1 ... r-40a-mppt\nもっと安く済ませたいなら、ソーラー充電器なしの同型インバーターもあります。つまり、完全オフグリッドの環境全体でも500ドル未満で組めるのです。3,000ドルもかける必要は全くありません。"
+      },
+      {
+        "id": "bb_p129535",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "How can this load of bullshit fix the problems faced by people who genuinely have electrical issues? First, we need to understand what kind of electrical problems they might have. There are many possibilities: the grid might have high impedance, your house wiring might use thin cables, your house might have ground loops, or you might have extremely high conducted EMI, differential-mode EMI, common-mode EMI, surges, or a neutral-to-ground voltage higher than 0.5V. Fixing these problems one by one requires different devices, and they can cost quite a lot of money.\nSo why does using an ultra-low-impedance LiFePO4 battery and a low-frequency pure sine wave inverter fix so many different types of electrical problems? The reason is that a low-impedance LiFePO4 battery can deliver power to your PC without significant voltage drop under sudden load changes. This helps address high-impedance power supply issues. A low-frequency inverter can provide pure sine wave AC power without excessive EMI noise, depending on its design. This setup can also avoid grid-related ground loops when properly isolated and grounded. If you still don't notice any improvement, your hardware might already have been damaged by prolonged exposure to poor-quality electricity, or you might not have electrical-related problems in the first place.\nYou don't need to spend $3,000. A Vatrer 12V 100Ah LiFePO4 battery costs around $260, and you can use this Ampinvt 1,200W-rated low-frequency pure sine wave inverter, which costs around $250. It has a 30A MPPT solar charger and an AC charger, so you can charge the battery directly using solar panels or your household electricity. This setup should be sufficient if your PC, monitor, router, and modem consume less than 1,000W combined.\nhttps://us.ampinvt.com/products/1200w-1 ... r-40a-mppt\nIf you want an even cheaper option, they also have the same inverter without a built-in solar charger. So, the entire off-grid setup costs less than $500. There's no need to spend $3,000.\nThe battery alone costs 12,000 rubles—okay, not $3,000, but a little less; let’s say 100,000 rubles. Where’s the proof that I’ll get the very improvements we’re chasing—the ones we sit around waiting for every day, hoping for the “Mech,” “Phantom,” and “Ultra”? Show me the proof. You’re writing so confidently, so you must have some of this stuff—or maybe the whole set—and you can record a video to say and show that the problem is solved?! Do that, and I’ll buy all this nonsense tomorrow and be thrilled—and I’ll even write to everyone about it!\nSend us a video where all this actually works; I don’t want to waste my money on nothing!\nYou're acting like you're my boss, and I'm trying to work for you as an employee. What the fuck am I supposed to gain by proving anything to you? You can check out my YouTube channel, Maiza Ayzal, and watch my Apex Legends gameplay videos. I don't play Counter-Strike; I mostly play Apex Legends. You can try fixing the problem yourself by testing different things. Everything costs money, and you're not going to fix this problem without spending any money.\nWell, you’re totally entitled to think that, but for regular users it’s really expensive, and there’s no guarantee it’ll help—there’s no proof, right?! No handles, no goodies (1+1). To be honest, I don’t see anything on your YouTube channel that’s particularly impressive—no great shooting or aiming—so sorry, but I don’t believe you!",
+        "body_ja": "バッテリーだけで12,000ルーブル——まあ3,000ドルじゃないにしても、100,000ルーブル近くはする。私たちが毎日追い求めて待ち望んでいる改善が得られるという証拠はどこにあるんだ？ 証拠を見せてくれ。そんなに自信満々に書くなら、その機材を一部なり一式なり持っていて、問題が解決したと言える検証動画を撮って公開できるはずだろ？！ それをやってくれたら、明日にもその一連のガラクタを全部買って大喜びして、みんなにも報告してやるよ！\n実際に機能している動画を送ってくれ。無駄金を使いたくないんだ！"
+      },
+      {
+        "id": "bb_p129537",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I've watched his latest cs2 video, doesn't look quite right and he says in the comments he's only fixed it like '75%', which is a feeling we're all familiar with.",
+        "body_ja": "彼の最新のCS2動画を見たけど、あまりちゃんとしてるようには見えないな。コメント欄でも「75%くらいしか直ってない」と言っていて、これは僕ら全員が嫌というほどよく知っているあの感覚だよ。"
+      },
+      {
+        "id": "bb_p129539",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "The battery alone costs 12,000 rubles—okay, not $3,000, but a little less; let’s say 100,000 rubles. Where’s the proof that I’ll get the very improvements we’re chasing—the ones we sit around waiting for every day, hoping for the “Mech,” “Phantom,” and “Ultra”? Show me the proof. You’re writing so confidently, so you must have some of this stuff—or maybe the whole set—and you can record a video to say and show that the problem is solved?! Do that, and I’ll buy all this nonsense tomorrow and be thrilled—and I’ll even write to everyone about it!\nSend us a video where all this actually works; I don’t want to waste my money on nothing!\nYou're acting like you're my boss, and I'm trying to work for you as an employee. What the fuck am I supposed to gain by proving anything to you? You can check out my YouTube channel, Maiza Ayzal, and watch my Apex Legends gameplay videos. I don't play Counter-Strike; I mostly play Apex Legends. You can try fixing the problem yourself by testing different things. Everything costs money, and you're not going to fix this problem without spending any money.\nWell, you’re totally entitled to think that, but for regular users it’s really expensive, and there’s no guarantee it’ll help—there’s no proof, right?! No handles, no goodies (1+1). To be honest, I don’t see anything on your YouTube channel that’s particularly impressive—no great shooting or aiming—so sorry, but I don’t believe you!\nThat's okay. My skills aren't top-level; I'm just a casual player. I don't spend 10 hours a day grinding aim trainers or playing Counter-Strike. I simply don't have time for that. My videos are all about showing how smoothly everything works, including hit registration, consistent mouse input, and the absence of floaty mouse movement.",
+        "body_ja": "君はまるで自分の上司か何かで、私が雇われ従業員であるかのように振る舞っていますね。君に何かを証明して私に何の得があるんですか？ 私のYouTubeチャンネル（Maiza Ayzal）でApex Legendsのプレイ動画を見てもらえばいいです。私はCounter-Strikeはプレイせず、主にApex Legendsをやっています。色々な機器を試して自分で問題を解決してみてください。何をするにもお金はかかりますし、一銭も使わずにこの問題を解決することなんてできません。\n「普通のユーザーには高すぎるし保証もない。動画を見てもエイムが凄くないから信じない」という意見について。\nそれで構いませんよ。私の腕前はトップレベルではなく、ただのカジュアルプレイヤーです。エイムトレーナーに何時間も籠もったりCounter-Strikeをやり込んだりする時間はありません。私の動画は、ヒット登録の正確さや安定したマウス入力、操作時のふわふわした浮遊感のなさなど、すべてがいかにスムーズに動いているかを見せるためのものです。"
+      },
+      {
+        "id": "bb_p129540",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "You're acting like you're my boss, and I'm trying to work for you as an employee. What the fuck am I supposed to gain by proving anything to you? You can check out my YouTube channel, Maiza Ayzal, and watch my Apex Legends gameplay videos. I don't play Counter-Strike; I mostly play Apex Legends. You can try fixing the problem yourself by testing different things. Everything costs money, and you're not going to fix this problem without spending any money.\nWell, you’re totally entitled to think that, but for regular users it’s really expensive, and there’s no guarantee it’ll help—there’s no proof, right?! No handles, no goodies (1+1). To be honest, I don’t see anything on your YouTube channel that’s particularly impressive—no great shooting or aiming—so sorry, but I don’t believe you!\nThat's okay. My skills aren't top-level; I'm just a casual player. I don't spend 10 hours a day grinding aim trainers or playing Counter-Strike. I simply don't have time for that. My videos are all about showing how smoothly everything works, including hit registration, consistent mouse input, and the absence of floaty mouse movement.\nI'm not arguing—that's normal—but we need some tests. We could go to the AIM bots map, kill 100 bots in a set time, and see what the efficiency, accuracy, and speed are—taking everything into account. Here's an example: here in the CIS, some people finish in 32 seconds, some—like me—in 42, and others are a total mess, taking a whole minute.",
+        "body_ja": "別にケンカを売りたいわけじゃないんだ。腕前の話は普通のことだしね。でも何かしらテストが必要だ。例えばCSのAim Botzマップに行って、制限時間内に100体のボットを倒して、効率や命中率、スピードがどうなるか全て考慮して測定するとかね。例を挙げると、ここCIS地域では32秒で終わらせる人もいれば、僕みたいに42秒の人もいるし、調子が崩れて丸々1分かかる人だっている。"
+      },
+      {
+        "id": "bb_p129541",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "In my experience, if you've really mastered the system and what you've put together actually works, even an inexperienced player can easily beat the 42-second mark.",
+        "body_ja": "私の経験上、もしシステムを本当に極めていて組んだ環境がちゃんと機能しているなら、不慣れなプレイヤーであっても42秒の壁くらいは軽々と超えられるはずなんだ。"
+      }
+    ],
+    "title_ja": "電源ノイズと入力遅延：自作LiFePO4バッテリー給電とUSB端子の影響",
+    "hook_ja": "マウスの浮遊感や入力遅延は商用電源のEMIノイズや配線インピーダンスが原因なのか？自作オフグリッド電源とUSBポートの見直しによる対策を巡り議論が白熱しています。",
+    "op_post_ja": "鉛蓄電池と安価な高周波インバーターを使った一般的な常時インバーター給電（ダブルコンバージョン）方式のUPSでは、この問題は解決しません。解決策となるのは、Vatrerの200Ah 12Vまたは24Vバッテリーのような超低インピーダンスのリン酸鉄リチウム（LiFePO4）バッテリーと、Sungoldの低周波純正弦波インバーターを組み合わせることです。鉛蓄電池は内部抵抗が高く、PCが急激に電力を要求した際の瞬間的な大電流供給能力が制限されます。また、高周波インバーターは高周波Switchingノイズを発生させます。これらとは異なり、低周波純正弦波インバーターは巨大なトランスを使用しており、安定したAC出力で高いサージ電流を供給できるように設計されています。\nその手のUPSは新品よりは多少持ちこたえます。この手のガジェット（UPS）に投資できる多くの人たちによってテストされてきましたが、実際にはしばらくすると復旧します——即座ではないにせよ、遅延なく戻ります。\n私はオンライン／常時インバーター給電方式のUPSがどのように動作するかを理解しています。マニュアルを確認しましたが、それらの大半は鉛蓄電池を採用しており、PCの高負荷時に瞬間的な電力を供給するには理想的ではありません。また、電力系統（送配電網）から完全に隔離されているわけでもありません。\nOUPESのLiFePO4採用UPSはまだマシな選択肢ですが、依然として高周波インバーターを使用しており、そのEMIノイズレベルは未知数です。Bluetti Apex 200も別の選択肢ですが、高価な上に約650mVのEMIノイズを発生させます。\n最善の解決策は、VatrerまたはLiTimeの12Vあるいは24V 200Ah LiFePO4バッテリーに、SungoldやAMPINVTの2kW低周波純正弦波インバーターを組み合わせることです。これらのインバーターには充電器が内蔵されていますが、商用電源からバッテリーを充電している間は、PC、モニター、ルーター、モデムをインバーターから物理的に切り離す必要があります。\nこの構成により、はるかに優れた電気的アイソレーション（絶縁）が実現し、電力品質に起因する多くの問題が軽減されるはずです。\n「いや、EcoFlow DELTA 3 Classicでも直らなかったし、リング回路からラジアル配線のコンセントに変えても、オンラインUPSを試してもダメだった。どうやら私の環境では打つ手がないようだ」という意見について。\n当然です。EcoFlow DELTA 3では問題は解決しません。なぜならそのAC出力品質は途上国の電気よりもはるかに劣るからです。AC出力には2,000mVを超えるディファレンシャルモードEMIノイズが含まれており、本来なら200mV未満であるべきです。他の製品も同程度のノイズレベルだと確信しています。この動画の8分37秒を確認してください：https://youtu.be/SQu3tns6KpI?si=ajxHKOEdToTnRgxW\nStetzerフィルターなどの装置を使ってこのノイズを減らした人が多くいることは知っていますが、それらは適切なEMIフィルターではありません。誤解を招くような対策です。PC、モニター、ルーター、モデムは、理想的にはディファレンシャルモードEMIノイズが200mV未満の電力で駆動されるべきです。この動画の投稿者の家はEMIノイズが10mV未満という、フィルターなしでもほぼ神レベルのクリーンな電源環境です：https://youtu.be/z7_RaTd2QdU?si=kAn2yIwGH3KsoQAh\n私がこれまでに見たポータブル電源の中で比較的EMIノイズが低かったのはBluetti Apex 200だけです。動画の9分20秒を確認してください：https://youtu.be/Hp9outyRAhY?si=EjrLzSrDxZ796-bU 。それでも約650mVのノイズを発生させておりかなり高いですが、EcoFlow DELTA 3よりは大幅にマシです。究極的には、超低インピーダンスのLiFePO4バッテリーと低周波純正弦波インバーターを使って、自分専用のDIY電源システムを組むことが最善の解決策になります。",
+    "consensus_points": [
+      "一般的な市販のポータブル電源や高周波インバーター式UPSはSwitchingノイズ（EMI）が大きく、電源品質改善の決め手になりにくい",
+      "大型トランスを積んだ低周波純正弦波インバーターと低内部抵抗なLiFePO4バッテリーの組み合わせが電気的ノイズ遮断の理論上最善策として提示された",
+      "電源設備への過度な投資を行う前に、マザーボードのUSBポート（USB 3.2 vs 内部USB 2.0ヘッダー）によるポーリングレートの安定性やハードウェア側の要因を疑うべきである"
+    ],
+    "detailed_analysis_ja": "本スレッドでは、PCゲームにおける原因不明の入力遅延（いわゆる「電気的遅延」「floaty mouse／浮遊感のあるマウス挙動」）の発生源として、家庭内電源の品質およびマザーボードのUSBバス設計が徹底的に議論されています。\n\n【1. 電源品質と「電気的入力遅延」仮説】\n海外フォーラム（Blur Busters等）の一部コミュニティでは、家庭用AC電源に乗る電磁干渉（EMI/RFIノイズ）、接地ループ（グラウンドループ）、電圧変動、配線インピーダンスの高さがPCパーツの内部レギュレーターに悪影響を及ぼし、フレームタイムの微小な乱れや入力遅延を引き起こすという仮説が長年検証されています。スレ主は、一般的な常時インバーター給電方式UPS（鉛蓄電池使用）や市販ポータブル電源（EcoFlow等）は高周波Switchingノイズが酷く（ディファレンシャルモードEMIが2,000mV超など）、瞬間的な大電流供給にも弱いため根本解決にならないと主張しています。そこで推奨されているのが、内部抵抗が極めて低いリン酸鉄リチウム（LiFePO4）バッテリーと、大型トランスを用いた「低周波純正弦波インバーター」による完全オフグリッド給電環境のDIY構築です。\n\n【2. 費用対効果と検証性（コミュニティの懐疑的な視点）】\nこのDIY電源アプローチに対しては、実効性とコスト面から強い疑問符が投げかけられています。バッテリーやインバーターを揃えると500ドル〜1,000ドル以上の出費になる一方、明確な科学的データやエイム測定結果（CS2のAim Botzマップでのタイム短縮等）による裏付けが乏しく、「オカルトではないか」「75%改善したという曖昧な主観にすぎない」という批判が寄せられています。特に、電力会社にパワー品質アナライザーを借りて測定するレベルの診断を行っても、宅内配線ゲージ（12 AWG等）や共通接地など変数が多すぎる点が指摘されています。\n\n【3. USBポートの種類とポーリングレートの安定性】\nスレ主自身が電源以外の要因として挙げているのが、マザーボード背面のUSBポート仕様です。最新マザーボード（例: MSI Z790I Edge WiFi）の背面I/OパネルはUSB 3.2/3.1等の高速ポートのみで構成されている場合が多く、これが原因でマウスの挙動に浮遊感が生じることがあります。スレ主がマザーボード上の「内部USB 2.0ピンヘッダー」から変換アダプタ経由でマウスを接続したところ、MouseTesterにおいてポーリングレートの安定性が大幅に改善したと報告されています。高額な電源工事やバッテリー導入に踏み切る前に、まずはUSBポートの接続先見直しや干渉排除を試すのが現実的なアプローチと言えます。",
+    "devices": [],
+    "x_main_post": "マウスの浮遊感や入力遅延は電源ノイズが原因？海外掲示板の検証結果\n\n・ポタ電や高周波UPSは高周波EMIで逆効果になりやすい\n・低周波純正弦波インバーターとLiFePO4電池のDIY給電が議論\n・USB3.2から内部USB2.0ヘッダー変更で安定性大幅改善の報告も",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "マウスがふわふわしてエイムが合わないのだ！",
+        "caption": "マウスの入力遅延？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "もしかしたら家庭の電気ノイズが原因かもなんだよね！",
+        "caption": "電源ノイズが原因？"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "市販のUPSやポタ電じゃダメなのだ？",
+        "caption": "市販のUPSじゃダメ？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "高周波インバーターのノイズが酷くて逆効果になるらしいよ！",
+        "caption": "高周波ノイズに注意"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "低周波の純正弦波インバーターと電池で自作するのが最強だよ！",
+        "caption": "低周波インバーター"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "でも電源を自作するのはハードルが高すぎるのだ！",
+        "caption": "自作は大変そう…"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "まずはUSB3.2を避けてUSB2.0端子に挿すのが手軽だよ！",
+        "caption": "まずはUSB2.0を試そう"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "bb_p129520",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "その手のUPSは新品よりは多少持ちこたえます。この手のガジェット（UPS）に投資できる多くの人たちによってテストされてきましたが、実際にはしばらくすると復旧します——即座ではないにせよ、遅延なく戻ります。\n私はオンライン／常時インバーター給電方式のUPSがどのように動作するかを理解しています。マニュアルを確認しましたが、それらの大半は鉛蓄電池を採用しており、PCの高負荷時に瞬間的な電力を供給するには理想的ではありません。また、電力系統から完全に隔離されているわけでもありません。\nOUPESのLiFePO4採用UPSはまだマシな選択肢ですが、依然として高周波インバーターを使用しており、そのEMIノイズレベルは未知数です。Bluetti Apex 200も別の選択肢ですが、高価な上に約650mVのEMIノイズを発生させます。\n最善の解決策は、VatrerまたはLiTimeの12Vあるいは24V 200Ah LiFePO4バッテリーに、SungoldやAMPINVTの2kW低周波純正弦波インバーターを組み合わせることです。これらのインバーターには充電器が内蔵されていますが、商用電源からバッテリーを充電している間は、PC、モニター、ルーター、モデムをインバーターから物理的に切り離す必要があります。\nこの構成により、はるかに優れた電気的アイソレーションが実現し、電力品質に起因する多くの問題が軽減されるはずです。\n「みんなを代表して聞くけど、これを誰が組み立てて、いくらかかるんだ？」という疑問について。\n自分専用の電源ステーションを組むのはかなり簡単ですが、適切なコンポーネント選びが極めて重要です。電圧降下を最小限に抑え、低内部抵抗で瞬間的に膨大な電力を供給できるLiFePO4バッテリーが必要です。私の知る限り、LiTimeとVatrerは高品質で低インピーダンスのLiFePO4バッテリーを製造しています。個人的には24V 200AhのLiFePO4バッテリーを選びます。\nまた、定格2kW以上の低周波純正弦波インバーターも必要です。私が低周波インバーターを特に推奨する理由は、巨大なトランスを用いてAC電力を生成するため、高周波インバーターに比べてEMIやRFIノイズを低く抑えられる可能性があるからです。\n自作電源ステーションのガイドがこちらです。この動画の人物は高周波純正弦波インバーターを使用しており、彼の用途には全く問題ありませんが、私たちの特定の目的においては低周波純正弦波インバーターを推奨します。\n動画内で使われている高周波純正弦波インバーターにはバッテリー充電器が内蔵されていませんが、低周波純正弦波インバーターには通常、充電器が組み込まれています。つまり、汚れた家庭用AC壁コンセントから直接LiFePO4バッテリーを充電できます。ソーラーパネルを使って充電することも可能ですが、余計なお金と設置工事の手間がかかります。\nこのシステムを構築する総コストは、選択するLiFePO4バッテリーの容量と品質によって変わります。\n例えば、VatrerやLiTimeは12V 100AhのLiFePO4バッテリーを約260ドルで提供しています。ただし、PCが常時500W以上を消費する場合、12V 100Ahのバッテリーでは十分な稼働時間を確保できない可能性があります。\nVatrerの12V 300Ah自己発熱機能付きバッテリーは約630ドル、24V 200Ahモデルは約900ドルと、かなり高額になります。\n私のおすすめは、まず12V 100Ahのバッテリーから始めて、同じバッテリー電圧に対応する互換性のある低周波純正弦波インバーターを選ぶことです。\n例えば12VのLiFePO4バッテリーを購入した場合、お使いの環境に応じて12V DCから110V/120V AC、または220V/230V ACへ変換するインバーターが必要です。\n大半のPC用電源ユニットは、100V〜240V（50/60Hz）のユニバーサルAC入力に対応しています。そのため、高品質な12Vから110Vまたは120Vへの低周波純正弦波インバーターが見つかれば、お住まいの地域の標準AC電源が220Vや240Vであっても使用可能です。インバーターの出力仕様がお使いの機材と互換性があるかだけ確認してください。\n自作電源ステーションのガイド：\nhttps://youtu.be/lMUyF4NfP2s?si=jtj35ciEMsQskvCv\nこちらはSungoldpowerのしっかりした低周波純正弦波インバーターです：\nhttps://sungoldpower.com/collections/lo ... 3210988681\nかなり高価ですが、こちらのAmpinvtのモデルならずっと手頃な価格です：\nhttps://us.ampinvt.com/products/ampinvt ... VFeQv0F7_w"
+      },
+      {
+        "id": "bb_p129523",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "そうだけど、常時インバーター給電方式のUPSってディファレンシャルモードノイズを解消するためのものじゃないの？ それを使っても改善しないなら、そのノイズの種類自体が違ってるんじゃないか？"
+      },
+      {
+        "id": "bb_p129524",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "あと、あの安物のTacima製電源コンディショナーとかじゃディファレンシャルノイズは直らないの？"
+      },
+      {
+        "id": "bb_p129527",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "電力会社に頼んで自宅への電力供給を監視する「電力品質アナライザー」を設置してもらえば、問題を特定できるだろうか？ 通常1週間の監視期間でこの機器を設置してくれるらしいんだけど？？？"
+      },
+      {
+        "id": "bb_p129528",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "これらのインバーターを使って家庭用電源からDCバッテリーを充電する際は、PC、モニター、ルーター、モデムをインバーターのAC出力から必ず取り外してください。"
+      },
+      {
+        "id": "bb_p129529",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "電力品質アナライザーの設置について、まあ確かにそれも可能ですが、電力会社は系統インピーダンスだけでなく自宅のAC幹線インピーダンスも含めてすべてを解析する必要があります。細い電線は電気抵抗が高くなるからです。たとえ電力網自体のインピーダンスが低くても、宅内配線のインピーダンスが高いままということもあり得ます。消費電力の大きいPCの場合、配電盤からPCまでの電気配線は12 AWG以上の太さでなければなりません。さらに、伝導コモンモードEMI、ディファレンシャルモードEMI、グラウンドEMI、グラウンドループも分析する必要があります。チェックすべき項目は山ほどあります。だからこそ、超低インピーダンスのLiFePO4バッテリーと低周波純正弦波インバーターの組み合わせが電気的問題に対する究極の解決策になるのです。高インピーダンス、高いRFIノイズ、EMIノイズ、グラウンドループなどを一掃できるからです。もしこの構成を使っても全く改善が見られない場合、粗悪な電気に長期間さらされたことでPCやモニターがすでに破損しているか、そもそも電気的な問題ではなくハードウェアやソフトウェア側の問題である可能性があります。"
+      },
+      {
+        "id": "bb_p129531",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "これは電気的な入力遅延に対する大きな解決策になり得ます。しかし、それでもマウス操作にふわふわした浮遊感があるなら、マザーボードのUSBポートに問題があるかもしれません。例えば、私のMSI Z790I Edge WiFiマザーボードは背面のI/OにUSB 3.2ポートしかありません。それらすべてでマウス入力に浮遊感が生じ、背面にはUSB 2.0ポートが1つもありませんでした。\nマザーボードのマニュアルを確認したところ、内部USB 2.0ピンヘッダーが1基だけあるのを見つけました。9ピンのUSB 2.0ヘッダーからUSB-Aへの変換アダプタを使ってマウスをそこに接続したところ、その違いは即座に体感できました。マウスの入力がはるかにシャープでキビキビと反応するようになったのです。最初はプラシーボ効果かと思いましたが、MouseTester v1.5で計測したところ、ポーリングレートの安定性が58%も向上していました。（英語があまり得意ではないので文法修正にAIを使っています）"
+      },
+      {
+        "id": "bb_p129532",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "3,000ドルもかけて何の保証があるんだ？ これがどうやって私たち全員の助けになるって言うんだ？ それとも単なる出鱈目のたわ言か？"
+      },
+      {
+        "id": "bb_p129533",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "「3,000ドルもかけて何の保証がある？ 出鱈目じゃないか？」という点について。\nこれが本当に電気的な問題を抱えている人たちをどう救うのか説明しましょう。まず、どのような電気トラブルが起きているのかを把握する必要があります。原因は多岐にわたります。系統側のインピーダンスが高い、宅内配線が細すぎる、宅内にグラウンドループが存在する、あるいは伝導EMI、ディファレンシャルモードEMI、コモンモードEMI、サージが極めて高い、ニュートラル〜グラウンド間電圧が0.5Vを超えているなどです。これらを1つずつ個別に対策していくには別々の専用機器が必要で、かなりの費用がかかってしまいます。\nでは、なぜ超低インピーダンスのLiFePO4バッテリーと低周波純正弦波インバーターを使うことで、これほど多岐にわたる電気的問題を解決できるのか？ その理由は、低インピーダンスのLiFePO4バッテリーなら、急激な負荷変動時でも著しい電圧降下を起こさずにPCへ電力を供給できるからです。これにより電源供給側の高インピーダンス問題が解消されます。また低周波インバーターは、その回路設計次第で過度なEMIノイズを出さずに純正弦波のAC電力を提供できます。さらにこの構成なら、適切に絶縁・接地することで電力網由来のグラウンドループも回避できます。もしそれでも改善を体感できない場合、粗悪な電源環境に長く晒されたせいでハードウェアが故障しているか、そもそも電気以外の問題である可能性が高いです。\nそれに、3,000ドルもかける必要はありません。Vatrerの12V 100Ah LiFePO4バッテリーは約260ドルですし、約250ドルのAmpinvt製1,200W定格の低周波純正弦波インバーターが使えます。これには30AのMPPTソーラー充電器とAC充電器が付いているので、ソーラーパネルや家庭の電気からバッテリーを直接充電できます。PC、モニター、ルーター、モデムの合計消費電力が1,000W未満なら、このセットで十分です。\nhttps://us.ampinvt.com/products/1200w-1 ... r-40a-mppt\nもっと安く済ませたいなら、ソーラー充電器なしの同型インバーターもあります。つまり、完全オフグリッドの環境全体でも500ドル未満で組めるのです。3,000ドルもかける必要は全くありません。"
+      },
+      {
+        "id": "bb_p129535",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "バッテリーだけで12,000ルーブル——まあ3,000ドルじゃないにしても、100,000ルーブル近くはする。私たちが毎日追い求めて待ち望んでいる改善が得られるという証拠はどこにあるんだ？ 証拠を見せてくれ。そんなに自信満々に書くなら、その機材を一部なり一式なり持っていて、問題が解決したと言える検証動画を撮って公開できるはずだろ？！ それをやってくれたら、明日にもその一連のガラクタを全部買って大喜びして、みんなにも報告してやるよ！\n実際に機能している動画を送ってくれ。無駄金を使いたくないんだ！"
+      },
+      {
+        "id": "bb_p129537",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "彼の最新のCS2動画を見たけど、あまりちゃんとしてるようには見えないな。コメント欄でも「75%くらいしか直ってない」と言っていて、これは僕ら全員が嫌というほどよく知っているあの感覚だよ。"
+      },
+      {
+        "id": "bb_p129539",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "君はまるで自分の上司か何かで、私が雇われ従業員であるかのように振る舞っていますね。君に何かを証明して私に何の得があるんですか？ 私のYouTubeチャンネル（Maiza Ayzal）でApex Legendsのプレイ動画を見てもらえばいいです。私はCounter-Strikeはプレイせず、主にApex Legendsをやっています。色々な機器を試して自分で問題を解決してみてください。何をするにもお金はかかりますし、一銭も使わずにこの問題を解決することなんてできません。\n「普通のユーザーには高すぎるし保証もない。動画を見てもエイムが凄くないから信じない」という意見について。\nそれで構いませんよ。私の腕前はトップレベルではなく、ただのカジュアルプレイヤーです。エイムトレーナーに何時間も籠もったりCounter-Strikeをやり込んだりする時間はありません。私の動画は、ヒット登録の正確さや安定したマウス入力、操作時のふわふわした浮遊感のなさなど、すべてがいかにスムーズに動いているかを見せるためのものです。"
+      },
+      {
+        "id": "bb_p129540",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "別にケンカを売りたいわけじゃないんだ。腕前の話は普通のことだしね。でも何かしらテストが必要だ。例えばCSのAim Botzマップに行って、制限時間内に100体のボットを倒して、効率や命中率、スピードがどうなるか全て考慮して測定するとかね。例を挙げると、ここCIS地域では32秒で終わらせる人もいれば、僕みたいに42秒の人もいるし、調子が崩れて丸々1分かかる人だっている。"
+      },
+      {
+        "id": "bb_p129541",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "私の経験上、もしシステムを本当に極めていて組んだ環境がちゃんと機能しているなら、不慣れなプレイヤーであっても42秒の壁くらいは軽々と超えられるはずなんだ。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/bb_15801.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AE%E6%B5%AE%E9%81%8A%E6%84%9F%E3%82%84%E5%85%A5%E5%8A%9B%E9%81%85%E5%BB%B6%E3%81%AF%E9%9B%BB%E6%BA%90%E3%83%8E%E3%82%A4%E3%82%BA%E3%81%8C%E5%8E%9F%E5%9B%A0%EF%BC%9F%E6%B5%B7%E5%A4%96%E6%8E%B2%E7%A4%BA%E6%9D%BF%E3%81%AE%E6%A4%9C%E8%A8%BC%E7%B5%90%E6%9E%9C%0A%0A%E3%83%BB%E3%83%9D%E3%82%BF%E9%9B%BB%E3%82%84%E9%AB%98%E5%91%A8%E6%B3%A2UPS%E3%81%AF%E9%AB%98%E5%91%A8%E6%B3%A2EMI%E3%81%A7%E9%80%86%E5%8A%B9%E6%9E%9C%E3%81%AB%E3%81%AA%E3%82%8A%E3%82%84%E3%81%99%E3%81%84%0A%E3%83%BB%E4%BD%8E%E5%91%A8%E6%B3%A2%E7%B4%94%E6%AD%A3%E5%BC%A6%E6%B3%A2%E3%82%A4%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%A8LiFePO4%E9%9B%BB%E6%B1%A0%E3%81%AEDIY%E7%B5%A6%E9%9B%BB%E3%81%8C%E8%AD%B0%E8%AB%96%0A%E3%83%BBUSB3.2%E3%81%8B%E3%82%89%E5%86%85%E9%83%A8USB2.0%E3%83%98%E3%83%83%E3%83%80%E3%83%BC%E5%A4%89%E6%9B%B4%E3%81%A7%E5%AE%89%E5%AE%9A%E6%80%A7%E5%A4%A7%E5%B9%85%E6%94%B9%E5%96%84%E3%81%AE%E5%A0%B1%E5%91%8A%E3%82%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_15801.html",
+    "created_at": "2026-12-22T03:20:23.232013+00:00"
+  },
+  {
+    "id": "bb_15942",
+    "subreddit": "FPSAimTrainer",
+    "source": "Blur Busters Forums",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Progressive input lag / heavy mouse / desync",
+    "selftext_en": "Hello,\nHere is what I’ve already tested over the last several years without fixing it: EMI/RFI filters, CyberPower line-interactive UPS, online UPS, shielded toroidal isolation transformer + DC blocker, iFi Audio AC iPurifier, Isotek EVO3 IsoPlug, Audiolab DC Block (for monitor), Mix 31 and Mix 43 ferrite clamps installed on cables, multimeter tests, house grounding checks, tested with no ground at all (both PC+monitor together and separately to rule out ground loops), replacing the ISP's fiber-optic router with another one, turning off Wi-Fi throughout the house, different Intel and AMD platforms with Gigabyte and ASUS motherboards, different RAM kits, different GPUs and brands, Corsair HX1500i Shift PSU, different power cables, multiple DisplayPort cables including the AOC optical/fiber DP cable, HDMI cable, better LAN cable, completely without LAN (Wi‑Fi only), separate PCIe USB card, various BIOS tweaks and lots of features disabled in BIOS, XMP on and XMP off (different frequencies and standard JEDEC), clean Windows reinstalls across different versions of Windows 10 and Windows 11, software and temperature checks (both with and without optimizations), completely different peripherals (wired and wireless), 3 monitors with different refresh rates and response times (different brands), two completely different PC builds (some products were returned to the seller, a small portion borrowed, others I couldn't return—I'm mentioning all of this so you don't waste time and money trying the same things for this specific issue)... and pretty much every other logical suggestion posted on this subforum.\nI live in an apartment building (tested in different spots) with partial TN-C-S wiring in some rooms. It doesn't matter what time of day or night it is, the progressive input lag, desync, and heavy mouse have survived all of this without a fix—the longer the PC stays on, the worse it gets, even on the desktop and in normal apps, especially in CS2 (that’s the reason I can't go above 2400 elo on faceit)... The input lag only takes longer to kick in after swapping cables, changing BIOS settings, flipping the power strip plug in the wall outlet, or tweaking components—sometimes it comes back quickly, while other times it leaves me alone for a few hours. You all know the rest of the usual symptoms.\nLooking for real-world feedback from anyone who has actually tested a 2048 Wh LiFePO4 pure sine wave power station completely unplugged from the wall (e.g., Anker SOLIX C2000 Gen 2 or EcoFlow DELTA 3 Max) for progressive input lag / heavy mouse / desync.\nA true off-grid battery test is my last bullet. If even this doesn’t work, I'm giving up on it completely—it’s clearly airborne EMI/RFI or magnetic interference.",
+    "image_urls": [],
+    "score": 5,
+    "num_comments": 5,
+    "permalink": "https://forums.blurbusters.com/viewtopic.php?t=15942",
+    "comments": [
+      "[+1] Yeah I've tried the ecoflow delta 3 classic, it doesn't fix it either. It's for sure airborne somehow, perhaps from our wall outlets idk",
+      "[+1] Thanks for sharing!\nDid you run it completely unplugged from the wall and without LAN on PC (Wi-Fi only)?",
+      "[+1] Yeah unplugged after charging and tried WiFi, the blurry monitor issue and desync still comes back",
+      "[+1] I have a 2000wh lifepo4 battery and a pure sine wave inverter, I feel like it might be slightly better but not 100% fixed. I use WiFi and my pc and monitor is disconnected from the wall",
+      "[+1] Tried going full off grid with a 250 Ah 12V Lead acid battery, Skipped AC-DC conversion with a DC-DC 600 watt PSU and a 12V monitor + router all connected to the battery without any AC to DC conversion. No improvements, its either my PC is 100% died or some air virus. IDK i gave up 2 months ago."
+    ],
+    "comment_tree": [
+      {
+        "id": "bb_p129516",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Yeah I've tried the ecoflow delta 3 classic, it doesn't fix it either. It's for sure airborne somehow, perhaps from our wall outlets idk",
+        "body_ja": "ああ、EcoFlow DELTA 3 Classicで試したことあるけど、それでも直らなかったよ。どう考えても空間を伝わる電磁波ノイズのせいだ。もしかしたら壁のコンセントから出てるのかもしれないけど、わからないな。"
+      },
+      {
+        "id": "bb_p129517",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Thanks for sharing!\nDid you run it completely unplugged from the wall and without LAN on PC (Wi-Fi only)?",
+        "body_ja": "共有してくれてありがとう！\n壁のコンセントからは完全に抜いて、PCの有線LANも外して（Wi-Fiのみで）動かしていましたか？"
+      },
+      {
+        "id": "bb_p129522",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Yeah unplugged after charging and tried WiFi, the blurry monitor issue and desync still comes back",
+        "body_ja": "うん、充電後にコンセントから抜いて、Wi-Fiで試したよ。それでもモニターのボヤけ問題やdesyncはやっぱりぶり返してくるんだ。"
+      },
+      {
+        "id": "bb_p129530",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I have a 2000wh lifepo4 battery and a pure sine wave inverter, I feel like it might be slightly better but not 100% fixed. I use WiFi and my pc and monitor is disconnected from the wall",
+        "body_ja": "2000Whのリン酸鉄リチウム（LiFePO4）バッテリーと純正弦波インバーターを使ってる。多少はマシになった気がするけど、100%解決とはいかないね。Wi-Fi接続にして、PCとモニターは壁のコンセントから完全に切り離してるよ。"
+      },
+      {
+        "id": "bb_p129536",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Tried going full off grid with a 250 Ah 12V Lead acid battery, Skipped AC-DC conversion with a DC-DC 600 watt PSU and a 12V monitor + router all connected to the battery without any AC to DC conversion. No improvements, its either my PC is 100% died or some air virus. IDK i gave up 2 months ago.",
+        "body_ja": "250Ahの12V鉛蓄電池を使って完全なオフグリッド化を試したよ。AC-DC変換をパスするためにDC-DCの600W電源ユニットを使って、12V駆動のモニターとルーターも全部AC-DC変換なしでバッテリーに直接繋いだんだ。でも全く改善しなかった。PCが完全に壊れてるか、何かしらの空間的なウイルス（電磁波）だよ。もう分からなくなって2ヶ月前に諦めた。"
+      }
+    ],
+    "title_ja": "時間経過で悪化するマウスの重みと入力遅延はポータブル電源でも直らない？",
+    "hook_ja": "PCを起動し続けると入力遅延やマウスの操作感が重くなる現象に悩むユーザーが、ポータブル電源によるオフグリッド給電を試案。同様の検証を行った海外ユーザーたちから驚きの結果が寄せられています。",
+    "op_post_ja": "こんにちは。\nここ数年間、この問題を解決するために試行錯誤したものの、直らなかった内容をまとめます：EMI/RFIフィルター、CyberPower製ラインインタラクティブUPS、常時インバータ式UPS、シールド付きトロイダル絶縁トランス＋DCブロッカー、iFi Audio AC iPurifier、Isotek EVO3 IsoPlug、Audiolab DC Block（モニター用）、ケーブルに取り付けたMix 31およびMix 43フェライトコア、マルチメーターでの測定、自宅の接地（アース）確認、グラウンドループを排除するための完全アース無し環境（PC＋モニター同時および個別）、プロバイダの光回線ルーター交換、家中すべてのWi-Fiの無効化、IntelおよびAMDの複数プラットフォーム（GigabyteやASUSのマザーボード）、複数の異なるRAMキット、複数メーカーのグラフィックボード、Corsair HX1500i Shift電源、各種電源ケーブル、AOCの光ファイバーDisplayPortケーブルを含む複数のDPケーブル、HDMIケーブル、高級LANケーブル、完全LANレス（Wi-Fiのみ）、独立したPCIe USBカード、各種BIOS設定の調整や大量の機能無効化、XMPのオン/オフ（周波数変更や標準JEDEC準拠）、Windows 10やWindows 11の複数バージョンにわたるクリーンインストール、ソフトウェアおよび温度のチェック（OS最適化あり・なしの両方）、まったく異なる周辺機器（有線および無線）、リフレッシュレートや応答速度が異なる別メーカーの3台のモニター、完全に異なる2台のPC構成（一部は返品し、一部は借り物、返品できなかったものもあります。同じトラブルで無駄な時間とお金を使わないようすべて明記しておきます）……そして、このフォーラムに投稿されている他のほぼすべての論理的な提案をやり尽くしました。\n\n私は一部の部屋にTN-C-S配線が使われている集合住宅（アパート）に住んでおり、建物の別フロア・別部屋でも検証しました。昼夜を問わず、時間が経つにつれて悪化する入力遅延（プログレッシブ・インプットラグ）、同期ズレ（desync）、そしてマウスの操作感が異常に重くなる現象は直っていません。PCを起動している時間が長ければ長いほど悪化し、デスクトップ画面や通常アプリ、特にCS2では顕著です（これが原因でFACEITのレートが2400 elo以上に行けません）。ケーブルを交換したり、BIOSを変更したり、コンセントの電源タップの極性を逆に挿し直したり、パーツをいじった直後だけは遅延が発生するまでの時間が一時的に伸びますが、すぐにぶり返すこともあれば、数時間だけ落ち着くこともあります。他の症状についてはフォーラムの皆さんならご存じの通りです。\n\nそこで、時間経過に伴う入力遅延、マウスの重み、desyncに対して、コンセントから完全に抜いた状態の2048Wh LiFePO4（リン酸鉄リチウム）正弦波ポータブル電源（例：Anker SOLIX C2000 Gen 2やEcoFlow DELTA 3 Maxなど）を実際に検証したことがある方からの実践的なフィードバックを求めています。\n\n家庭用電源から完全に切り離した完全オフグリッドのバッテリー検証が私の最後の砦です。もしこれでも直らなければ完全に諦めます。空間を飛び交う空中浮遊のEMI/RFI、あるいは磁気干渉が原因なのは明白ですから。",
+    "consensus_points": [
+      "大容量ポータブル電源や鉛蓄電池を用いて家庭用コンセントからPC・モニターを完全に隔離（オフグリッド化）しても、時間経過による入力遅延やマウスの重みは改善しない。",
+      "有線LANを抜いてWi-Fi接続に切り替えたり、AC-DC変換を介さない完全DC駆動を試みても同様の不具合が再発する。",
+      "コンセント由来の電源ノイズやグラウンドループではなく、空間ノイズ（電磁波/高周波干渉）や環境要因、あるいは知覚・システム側の根本的な不具合を疑い諦めるユーザーが多い。"
+    ],
+    "detailed_analysis_ja": "【1. フォーラムで議論される「プログレッシブ・インプットラグ」とマウスの重み】\n海外フォーラムBlur Bustersにおいて長年議論されている「プログレッシブ・インプットラグ（時間経過で悪化する入力遅延）」および「Heavy Mouse（マウスカーソルが氷の上や泥の中を動いているように重く感じる現象）」は、競技FPSプレイヤーの間で極めて深刻な問題として扱われています。特にCS2のようなシビアな精密射撃が求められるタイトルでは、起動直後は軽快に動作するものの、数十分から数時間プレイし続けることでカーソル追従性が悪化し、同期ズレ（desync）やマイクロスタッターが発生すると主張されています。\n\n【2. 徹底的なノイズ対策と電源環境の隔離】\nスレ主はアイソレーショントランス、フェライトコア、各種UPS、光学DisplayPortケーブル、クリーンインストール、パーツ交換など、考えられるハードウェア・ソフトウェアの対策をすべて実施しています。その最終手段として提案されたのが、住宅の電気配線（TN-C-S配線などによるダーティパワーやグラウンドループ）から物理的に完全に遮断する「ポータブル電源（LiFePO4バッテリー）による完全オフグリッド駆動」です。\n\n【3. バッテリー給電の検証結果とコミュニティの結論】\nスレッド内に寄せられた実体験では、EcoFlow製のポータブル電源や2000Whクラスのリン酸鉄リチウムバッテリー、さらにはAC-DC変換ロスやノイズすら排除したDC直接駆動環境を構築したユーザー全員が「問題は解決しなかった」と報告しています。有線LAN経由のノイズ混入を防ぐためWi-Fi運用にしても症状は再発しており、仮に電源由来のノイズが存在したとしても、壁コンセントの給電を断つだけでは防げない空中電磁界（Airborne EMI/RFI）や、知覚的・心理的な要因、あるいはゲームエンジンやOS固有の蓄積レイテンシ問題である可能性が示唆されています。",
+    "devices": [],
+    "x_main_post": "時間経過でマウスが重くなる現象に大容量バッテリーのオフグリッド駆動を検証\n\n・ポタ電や蓄電池で完全隔離しても遅延は直らず\n・LANケーブルを抜いてWi-Fi運用でも再発\n・電源ノイズ対策をやり尽くした海外勢も諦め気味",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "PCをつけてるとだんだんマウスが重くなるのだ！",
+        "caption": "マウスが重くなる問題"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "それ海外でもプログレッシブ遅延って言われてるんだよね",
+        "caption": "海外でも深刻な話題"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "コンセントから抜いてポタ電で動かせば直るのだ？",
+        "caption": "ポタ電なら直る？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "それがバッテリー駆動を試した猛者たちも全滅だったんだよ",
+        "caption": "バッテリーでも直らず"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "DC直接給電やWi-Fi運用で完全隔離しても再発したらしいよ！",
+        "caption": "完全隔離でも再発"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "家庭用電源のノイズが原因じゃなかったのだ！？",
+        "caption": "電源が原因じゃない？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "空間の電磁波かOS側の問題か、泥沼にハマる人が多いんだよね",
+        "caption": "原因究明は困難"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "bb_p129516",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ああ、EcoFlow DELTA 3 Classicで試したことあるけど、それでも直らなかったよ。どう考えても空間を伝わる電磁波ノイズのせいだ。もしかしたら壁のコンセントから出てるのかもしれないけど、わからないな。"
+      },
+      {
+        "id": "bb_p129517",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "共有してくれてありがとう！\n壁のコンセントからは完全に抜いて、PCの有線LANも外して（Wi-Fiのみで）動かしていましたか？"
+      },
+      {
+        "id": "bb_p129522",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "うん、充電後にコンセントから抜いて、Wi-Fiで試したよ。それでもモニターのボヤけ問題やdesyncはやっぱりぶり返してくるんだ。"
+      },
+      {
+        "id": "bb_p129530",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "2000Whのリン酸鉄リチウム（LiFePO4）バッテリーと純正弦波インバーターを使ってる。多少はマシになった気がするけど、100%解決とはいかないね。Wi-Fi接続にして、PCとモニターは壁のコンセントから完全に切り離してるよ。"
+      },
+      {
+        "id": "bb_p129536",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "250Ahの12V鉛蓄電池を使って完全なオフグリッド化を試したよ。AC-DC変換をパスするためにDC-DCの600W電源ユニットを使って、12V駆動のモニターとルーターも全部AC-DC変換なしでバッテリーに直接繋いだんだ。でも全く改善しなかった。PCが完全に壊れてるか、何かしらの空間的なウイルス（電磁波）だよ。もう分からなくなって2ヶ月前に諦めた。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/bb_15942.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E6%99%82%E9%96%93%E7%B5%8C%E9%81%8E%E3%81%A7%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%8C%E9%87%8D%E3%81%8F%E3%81%AA%E3%82%8B%E7%8F%BE%E8%B1%A1%E3%81%AB%E5%A4%A7%E5%AE%B9%E9%87%8F%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC%E3%81%AE%E3%82%AA%E3%83%95%E3%82%B0%E3%83%AA%E3%83%83%E3%83%89%E9%A7%86%E5%8B%95%E3%82%92%E6%A4%9C%E8%A8%BC%0A%0A%E3%83%BB%E3%83%9D%E3%82%BF%E9%9B%BB%E3%82%84%E8%93%84%E9%9B%BB%E6%B1%A0%E3%81%A7%E5%AE%8C%E5%85%A8%E9%9A%94%E9%9B%A2%E3%81%97%E3%81%A6%E3%82%82%E9%81%85%E5%BB%B6%E3%81%AF%E7%9B%B4%E3%82%89%E3%81%9A%0A%E3%83%BBLAN%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%82%92%E6%8A%9C%E3%81%84%E3%81%A6Wi-Fi%E9%81%8B%E7%94%A8%E3%81%A7%E3%82%82%E5%86%8D%E7%99%BA%0A%E3%83%BB%E9%9B%BB%E6%BA%90%E3%83%8E%E3%82%A4%E3%82%BA%E5%AF%BE%E7%AD%96%E3%82%92%E3%82%84%E3%82%8A%E5%B0%BD%E3%81%8F%E3%81%97%E3%81%9F%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%82%82%E8%AB%A6%E3%82%81%E6%B0%97%E5%91%B3%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_15942.html",
+    "created_at": "2026-12-22T03:21:22.235379+00:00"
   }
 ]
