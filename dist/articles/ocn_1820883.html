@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>4000Hzマウスのテレメトリ診断ツールと低遅延モード不安定化の分析 | エイム沼の海外ログ</title>
+  <meta name="description" content="高ポーリングレート環境で特定モードのみトラッキングが乱れる原因を徹底検証。OS側の問題かファームウェア起因かを特定する診断ツールと測定手順が議論されています。 同一ポートで通常モード（Performance Mode）が0.25msを維持できている場合、WindowsのUSBスタックやDPC遅延ではなくマウ…">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GVJ6WP67D7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GVJ6WP67D7');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
+      var itemName = a.dataset.itemName || '';
+      if (!itemName) {
+        var card = a.closest('.gear-row, .rank-row, .device-summary-box, .device-index-row');
+        var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hero-name, .device-index-name') : null;
+        itemName = nameEl ? nameEl.textContent.trim() : '';
+      }
+      gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
+    });
+  </script>
+  <link rel="canonical" href="https://aimswamp.com/articles/ocn_1820883.html">
+  <link rel="alternate" type="application/atom+xml" title="エイム沼の海外ログ Atom Feed" href="https://aimswamp.com/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="4000Hzマウスのテレメトリ診断ツールと低遅延モード不安定化の分析 | エイム沼の海外ログ">
+  <meta property="og:description" content="高ポーリングレート環境で特定モードのみトラッキングが乱れる原因を徹底検証。OS側の問題かファームウェア起因かを特定する診断ツールと測定手順が議論されています。 同一ポートで通常モード（Performance Mode）が0.25msを維持できている場合、WindowsのUSBスタックやDPC遅延ではなくマウ…">
+  <meta property="og:url" content="https://aimswamp.com/articles/ocn_1820883.html">
+  <meta property="og:image" content="https://aimswamp.com/ogp/ogp-mouse.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.com/ogp/ogp-mouse.png">
+  <meta name="twitter:site" content="@aimswamp">
+  <meta name="twitter:title" content="4000Hzマウスのテレメトリ診断ツールと低遅延モード不安定化の分析 | エイム沼の海外ログ">
+  <meta name="twitter:description" content="高ポーリングレート環境で特定モードのみトラッキングが乱れる原因を徹底検証。OS側の問題かファームウェア起因かを特定する診断ツールと測定手順が議論されています。 同一ポートで通常モード（Performance Mode）が0.25msを維持できている場合、WindowsのUSBスタックやDPC遅延ではなくマウ…">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "4000Hzマウスのテレメトリ診断ツールと低遅延モード不安定化の分析", "text": "ハイエンドのIntel Core i9環境で、新品のMCHOSE L7 Pro Plusマウスを4000Hzで完全に最適化しようと試みています。限界まで処理遅延を削るため、マウス本来の「Extreme Mode」を維持した状態で運用したいと考えています。\nMouseTester v1.4を使用して基準となる診断を行いました。テレメトリの結果は次のとおりです。\nPerformance Modeでは「Interval vs. Time」のプロットは完璧で、正確に0.25msの位置でレーザーのように真っ直ぐな直線を描いています。\nしかし、Extreme Modeに切り替えた瞬間、データが乱れ始めます……\n高ポーリングレートのテレメトリを診断するのに最適なツールやソフトウェアは何でしょうか？", "description": "高ポーリングレート環境で特定モードのみトラッキングが乱れる原因を徹底検証。OS側の問題かファームウェア起因かを特定する診断ツールと測定手順が議論されています。 同一ポートで通常モード（Performance Mode）が0.25msを維持できている場合、WindowsのUSBスタックやDPC遅延ではなくマウ…", "inLanguage": "ja", "url": "https://aimswamp.com/articles/ocn_1820883.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.com/articles/ocn_1820883.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "datePublished": "2026-12-22T03:14:52.323597+00:00", "dateModified": "2026-12-22T03:14:52.323597+00:00", "commentCount": 8, "articleSection": "マウス", "image": "https://aimswamp.com/ogp/ogp-mouse.png", "comment": [{"@type": "Comment", "text": "予算に糸目をつけない場合における最高のツールって意味？", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/ocn_1820883.html"}, "datePublished": "2026-12-22T03:14:52.323597+00:00"}, {"@type": "Comment", "text": "とりあえず項目があるなら「スリープなし（Never Sleep）」を有効にしてみるのをおすすめするよ。リフトオフディスタンス（LOD）の設定値は変えてみた？ 「新品」だと2mm寄りの設定になってたりしないかな？", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/ocn_1820883.html"}, "datePublished": "2026-12-22T03:14:52.323597+00:00"}, {"@type": "Comment", "text": "そもそもマウスのファームウェア自体にバグがある可能性は考えた？ もしファームウェアが原因なら、カーネルデバッグに足を踏み入れたところで解決しないよ。", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/ocn_1820883.html"}, "datePublished": "2026-12-22T03:14:52.323597+00:00"}, {"@type": "Comment", "text": "話を聞く限り、そのマウスのExtreme Modeが（君が期待するほど）ちゃんと機能していないように思えるね。もっと性能のしっかりしたマウスに買い替えたほうがいい。", "author": {"@type": "Person", "name": "海外ユーザー4", "url": "https://aimswamp.com/articles/ocn_1820883.html"}, "datePublished": "2026-12-22T03:14:52.323597+00:00"}, {"@type": "Comment", "text": "うわぁ、マジでマウスを替えたほうがいいよ。そいつはMotionSyncっていう松葉杖を使ってさえまともに歩けてないレベルだ。問題は君のPCじゃなくてマウス側にある。典型的な低品質中華ワイヤレスの挙動そのものだし、珍しくもない。有線で使うか、別のマウスに買い替えるべき。", "author": {"@type": "Person", "name": "海外ユーザー5", "url": "https://aimswamp.com/articles/ocn_1820883.html"}, "datePublished": "2026-12-22T03:14:52.323597+00:00"}, {"@type": "Comment", "text": "高ポーリングレートのマウスをテストする時に僕が使っているツールを挙げておくね。\n・MouseTester（コミュニティフォーク版）: 間隔（Interval）とXY変位グラフを見れば、レートが安定しているか、レポートの抜けや重複が起きているかがすぐにわかる。\n・Razerなどの各ベンダー純正のポーリングレートツール（用意されていれば）: 簡易チェックには便利だけど、MouseTesterのほうがより詳細な情報が得られる。\n・LatencyMon（並行して実行）: 4K/8Kではドライバ起因のDPCレイテンシのスパイクがマウスグラフのジッターとして現れるから、まずPC環境側に問題がないか切り分けるのに役立つ。\nあと、ツール以上に大事なポイントがいくつかある。マザーボード背面のポートに直接挿すこと（ハブやフロントパネルはNG）。ゲームを起動していない状態と起動した状態の両方でテストすること。そしてシングルコアのCPU使用率を監視すること。8K環境では、マウス側よりも先に非力なCPUのほうがボトルネックになるからね。", "author": {"@type": "Person", "name": "海外ユーザー6", "url": "https://aimswamp.com/articles/ocn_1820883.html"}, "datePublished": "2026-12-22T03:14:52.323597+00:00"}, {"@type": "Comment", "text": "もし誰かがブラウザベースのテスターで各モードを比較しようとするなら、1つ気をつけておくべき点がある。ブラウザはマウスの動きを表示のリフレッシュレートに合わせてまとめて処理（バッチ処理）してしまうんだ。単に1秒あたりのmousemoveイベントをカウントするだけのページだと、マウス側の設定がどうであれモニターのリフレッシュレート付近で頭打ちになる。余剰のサンプル自体は存在しているけど、ChromeやFirefoxのPointerEvent.getCoalescedEvents()やChromeのpointerrawupdateイベント経由でないと取得できない。だからWebテスターが1000Hzや4000Hzと表示していても、それらのAPIを読み取っていなければ何の意味もないよ。Extreme Modeのオン/オフの検証なら、Raw Inputを直接読み取るMouseTesterのほうがWebページより遥かに信頼できる。比較テストをするときは同じマウスパッド表面と同じDPIで連続して実行しないと、測定誤差のほうが差分より大きくなっちゃうから注意してね。", "author": {"@type": "Person", "name": "海外ユーザー7", "url": "https://aimswamp.com/articles/ocn_1820883.html"}, "datePublished": "2026-12-22T03:14:52.323597+00:00"}, {"@type": "Comment", "text": "まったく同じUSBポートを使って、Performance Modeのほうでは4000Hzで綺麗に0.25msのフラットな直線を維持できているわけだから、君のWindowsのUSBスタックやDPC経路はすでに4kHzをクリーンに処理できる能力を証明しているよ。この結果からすると、Windowsがデータストリームを詰まらせているのではなく、Extreme Mode時におけるマウス内MCUまたは2.4GHzドングルのファームウェア側のスケジューリングに原因があると考えるのが妥当だね。\nもしWindowsのRaw Inputに届く前、ケーブル/無線の段階ですでにジッターが発生しているかを証明したいなら、Wireshark + USBPcapを使ってレシーバーのUSBトラフィックをキャプチャし、両モードでのURB（USB Request Block）完了間隔を調べてみるといい。ホストPC側のスケジューリング要因を完全に除外したいなら、WPR/WPA（DPC/ISRおよびUSBプロファイル付きのETW）でトレースを取るのも手だ。もし生パケットのUSBキャプチャ時点ですでに0.1〜0.8msの縞状の", "author": {"@type": "Person", "name": "海外ユーザー8", "url": "https://aimswamp.com/articles/ocn_1820883.html"}, "datePublished": "2026-12-22T03:14:52.323597+00:00"}], "keywords": "MCHOSE L7 Pro Plus", "isBasedOn": "https://www.overclock.net/threads/best-tools-software-to-diagnose-high-polling-rate-telemetry.1820883/"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.com/"}, {"@type": "ListItem", "position": 2, "name": "マウス", "item": "https://aimswamp.com/index.html?sub=MouseReview"}, {"@type": "ListItem", "position": 3, "name": "4000Hzマウスのテレメトリ診断ツールと低遅延モード不安定化の分析", "item": "https://aimswamp.com/articles/ocn_1820883.html"}]}]</script>
+  <link rel="stylesheet" href="../style.css?v=a3cdbdc8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=optional" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">スレッド一覧</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a>
+            <span class="meta-sep">/</span>
+            <span>コメント 8件</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">4000Hzマウスのテレメトリ診断ツールと低遅延モード不安定化の分析</h1>
+          <p class="thread-source-line">
+            元スレッド: <a href="https://www.overclock.net/threads/best-tools-software-to-diagnose-high-polling-rate-telemetry.1820883/" target="_blank" rel="noopener">Best tools/software to diagnose high polling rate telemetry?</a>
+          </p>
+        </header>
+
+        <section class="consensus-sheet">
+          <p class="consensus-hook">高ポーリングレート環境で特定モードのみトラッキングが乱れる原因を徹底検証。OS側の問題かファームウェア起因かを特定する診断ツールと測定手順が議論されています。</p>
+          <div class="consensus-head">スレッドの要点</div>
+          <ul class="consensus-list"><li>同一ポートで通常モード（Performance Mode）が0.25msを維持できている場合、WindowsのUSBスタックやDPC遅延ではなくマウス側MCU/ファームウェアのスケジューリング不備が疑われる</li><li>診断にはMouseTester（コミュニティフォーク版）やLatencyMonが有効であり、さらにパケット単位で切り分けるならWireshark + USBPcapによるUSBキャプチャが最適</li><li>ブラウザベースのポーリングレート測定サイトはディスプレイの垂直同期に依存してイベントをまとめるため、正確な検証には適さない</li></ul>
+        </section>
+        <section class="gear-section gear-section-mobile-top">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neg">注意点あり</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=MCHOSE%20L7%20Pro%20Plus">MCHOSE L7 Pro Plus</a></h3>
+              <p class="gear-desc">4000Hz対応を謳うワイヤレスマウスだが、特定の超低遅延モード（Extreme Mode）において送信間隔が0.1〜0.8msに激しく乱れる現象が指摘されている。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="MCHOSE L7 Pro Plus" href="https://www.amazon.co.jp/s?k=MCHOSE+L7+Pro+Plus&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="MCHOSE L7 Pro Plus" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FMCHOSE%2520L7%2520Pro%2520Plus%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="thread-log-section">
+          <div class="section-header">
+            <h2 class="section-title">コメント（8件）</h2>
+          </div>
+          <div class="rc-op-post" id="op-post"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span></div><div class="rc-body">ハイエンドのIntel Core i9環境で、新品のMCHOSE L7 Pro Plusマウスを4000Hzで完全に最適化しようと試みています。限界まで処理遅延を削るため、マウス本来の「Extreme Mode」を維持した状態で運用したいと考えています。<br>MouseTester v1.4を使用して基準となる診断を行いました。テレメトリの結果は次のとおりです。<br>Performance Modeでは「Interval vs. Time」のプロットは完璧で、正確に0.25msの位置でレーザーのように真っ直ぐな直線を描いています。<br>しかし、Extreme Modeに切り替えた瞬間、データが乱れ始めます……<br>高ポーリングレートのテレメトリを診断するのに最適なツールやソフトウェアは何でしょうか？</div></div>
+<div class="rc-tree">
+<div class="rc-node" id="c-ocn_p29638461"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">予算に糸目をつけない場合における最高のツールって意味？</div></div></div>
+<div class="rc-node" id="c-ocn_p29638497"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">とりあえず項目があるなら「スリープなし（Never Sleep）」を有効にしてみるのをおすすめするよ。リフトオフディスタンス（LOD）の設定値は変えてみた？ 「新品」だと2mm寄りの設定になってたりしないかな？</div></div></div>
+<div class="rc-node" id="c-ocn_p29638925"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">そもそもマウスのファームウェア自体にバグがある可能性は考えた？ もしファームウェアが原因なら、カーネルデバッグに足を踏み入れたところで解決しないよ。</div></div></div>
+<div class="rc-node" id="c-ocn_p29639205"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー4</span><span class="rc-score">+1 pts</span></div><div class="rc-body">話を聞く限り、そのマウスのExtreme Modeが（君が期待するほど）ちゃんと機能していないように思えるね。もっと性能のしっかりしたマウスに買い替えたほうがいい。</div></div></div>
+<div class="rc-node" id="c-ocn_p29644675"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー5</span><span class="rc-score">+1 pts</span></div><div class="rc-body">うわぁ、マジでマウスを替えたほうがいいよ。そいつはMotionSyncっていう松葉杖を使ってさえまともに歩けてないレベルだ。問題は君のPCじゃなくてマウス側にある。典型的な低品質中華ワイヤレスの挙動そのものだし、珍しくもない。有線で使うか、別のマウスに買い替えるべき。</div></div></div>
+<div class="rc-node" id="c-ocn_p29658357"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー6</span><span class="rc-score">+1 pts</span></div><div class="rc-body">高ポーリングレートのマウスをテストする時に僕が使っているツールを挙げておくね。<br>・MouseTester（コミュニティフォーク版）: 間隔（Interval）とXY変位グラフを見れば、レートが安定しているか、レポートの抜けや重複が起きているかがすぐにわかる。<br>・Razerなどの各ベンダー純正のポーリングレートツール（用意されていれば）: 簡易チェックには便利だけど、MouseTesterのほうがより詳細な情報が得られる。<br>・LatencyMon（並行して実行）: 4K/8Kではドライバ起因のDPCレイテンシのスパイクがマウスグラフのジッターとして現れるから、まずPC環境側に問題がないか切り分けるのに役立つ。<br>あと、ツール以上に大事なポイントがいくつかある。マザーボード背面のポートに直接挿すこと（ハブやフロントパネルはNG）。ゲームを起動していない状態と起動した状態の両方でテストすること。そしてシングルコアのCPU使用率を監視すること。8K環境では、マウス側よりも先に非力なCPUのほうがボトルネックになるからね。</div></div></div>
+<div class="rc-node" id="c-ocn_p29658719"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー7</span><span class="rc-score">+1 pts</span></div><div class="rc-body">もし誰かがブラウザベースのテスターで各モードを比較しようとするなら、1つ気をつけておくべき点がある。ブラウザはマウスの動きを表示のリフレッシュレートに合わせてまとめて処理（バッチ処理）してしまうんだ。単に1秒あたりのmousemoveイベントをカウントするだけのページだと、マウス側の設定がどうであれモニターのリフレッシュレート付近で頭打ちになる。余剰のサンプル自体は存在しているけど、ChromeやFirefoxのPointerEvent.getCoalescedEvents()やChromeのpointerrawupdateイベント経由でないと取得できない。だからWebテスターが1000Hzや4000Hzと表示していても、それらのAPIを読み取っていなければ何の意味もないよ。Extreme Modeのオン/オフの検証なら、Raw Inputを直接読み取るMouseTesterのほうがWebページより遥かに信頼できる。比較テストをするときは同じマウスパッド表面と同じDPIで連続して実行しないと、測定誤差のほうが差分より大きくなっちゃうから注意してね。</div></div></div>
+<div class="rc-node" id="c-ocn_p29661493"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー8</span><span class="rc-score">+1 pts</span></div><div class="rc-body">まったく同じUSBポートを使って、Performance Modeのほうでは4000Hzで綺麗に0.25msのフラットな直線を維持できているわけだから、君のWindowsのUSBスタックやDPC経路はすでに4kHzをクリーンに処理できる能力を証明しているよ。この結果からすると、Windowsがデータストリームを詰まらせているのではなく、Extreme Mode時におけるマウス内MCUまたは2.4GHzドングルのファームウェア側のスケジューリングに原因があると考えるのが妥当だね。<br>もしWindowsのRaw Inputに届く前、ケーブル/無線の段階ですでにジッターが発生しているかを証明したいなら、Wireshark + USBPcapを使ってレシーバーのUSBトラフィックをキャプチャし、両モードでのURB（USB Request Block）完了間隔を調べてみるといい。ホストPC側のスケジューリング要因を完全に除外したいなら、WPR/WPA（DPC/ISRおよびUSBプロファイル付きのETW）でトレースを取るのも手だ。もし生パケットのUSBキャプチャ時点ですでに0.1〜0.8msの縞状の乱れが出ているなら、Windows側のスレッド優先度をどう調整しようが平滑化することは不可能で、完全にファームウェア側の問題ということになるよ。</div></div></div>
+</div>
+        </section>
+
+        <section class="analysis-section">
+          <div class="section-header">
+            <h2 class="section-title">ひとことノート</h2>
+          </div>
+          <div class="analysis-prose">
+            <h3 class="analysis-subhead">1. 4000Hz動作とマウスMCUのスケジューリング問題</h3>
+<p class="analysis-para">スレ主が直面している「通常パフォーマンスモードでは0.25ms（4000Hz）のフラットな直線を維持できるが、超低遅延を謳うExtreme Modeにするとプロットが激しく乱れる」という現象は、近年の高ポーリングレート対応ワイヤレスマウスで散見されるファームウェア/MCU起因の不具合です。同一のUSBポートおよび同一のPC環境で片方のモードが安定している時点で、マザーボードのUSBホストコントローラやWindows側のDPC（Deferred Procedure Call）遅延がボトルネックになっている可能性は極めて低く、マウス内MCUの無線パケット送信間隔やドングル側の受信スケジューリングに破綻が生じていると結論づけられています。</p>
+<h3 class="analysis-subhead">2. 正確な診断手法：MouseTesterからWiresharkまで</h3>
+<p class="analysis-para">高ポーリングレートの動作検証には段階的なツール選定が不可欠です。</p>
+<p class="analysis-para">・MouseTester（コミュニティフォーク版）：Raw Inputを直接読み取り、Interval vs TimeやXY変位グラフを出力することで、レポートのドロップや重複（パケット詰まり）を一目で可視化できます。</p>
+<p class="analysis-para">・LatencyMon：オーディオドライバやネットワークドライバによるDPCレイテンシのスパイクを監視し、PC側のOSスタックに遅延要因がないかを排除するために併用されます。</p>
+<p class="analysis-para">・Wireshark + USBPcap：WindowsのRaw Input APIに渡る前のUSBパケット（URB完了間隔）を直接キャプチャする手法です。もしUSBパケットの段階ですでに0.1〜0.8ms幅のジッター（帯状のブレ）が発生している場合、Windows側のプロセス優先度調整等では改善不可能であり、製品ファームウェア側の仕様・バグであることが確定します。</p>
+<h3 class="analysis-subhead">3. Web測定サイトの技術的制約</h3>
+<p class="analysis-para">ブラウザベースの簡易測定ツールは、ブラウザ内部でマウス移動イベント（mousemove）を表示リフレッシュレート（垂直同期）に合わせて間引いて処理（Coalescing）する仕様が存在します。<code>PointerEvent.getCoalescedEvents()</code>やChromeの<code>pointerrawupdate</code>イベントを明示的に取得・解析していない安易な測定サイトでは、4000Hzや8000Hzの正確なマイクロ秒単位の挙動を追跡できないため、競技エイム環境の検証にはMouseTester等のネイティブ測定ソフトが必須となります。</p>
+          </div>
+        </section>
+
+        <nav class="related-section" aria-label="その他のスレッド">
+          <div class="section-header">
+            <h2 class="section-title">他のスレッド</h2>
+            <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
+          </div>
+          <ul class="related-list">
+            <li class="related-item"><a class="related-link" href="ocn_1818926.html">ブラウザ型ポーリングレート測定ツールの精度と限界【MouseTesterとの差】</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 5件</div></li><li class="related-item"><a class="related-link" href="1ymqg3h.html">ARTISAN直販の米国向け関税トラブルに注意、輸入時の思わぬ追加費用と対応への不満</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MousepadReview">マウスパッド・ソール</a> · コメント 7件</div></li><li class="related-item"><a class="related-link" href="ocn_1800758.html">マウス操作が浮いているような違和感（Floaty mouse）の原因と対策に関する議論</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 30件</div></li><li class="related-item"><a class="related-link" href="1yn1wic.html">マウスMod制作者が病気療養を発表。Scyrox V8とOP1シェイプを組み合わせる次期プロジェクトの目的とは？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 4件</div></li><li class="related-item"><a class="related-link" href="1yn57km.html">ATK X1 V2に突如発生した「文鎮化」問題について：これは初期不良か、それとも設計上の欠陥か？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 6件</div></li>
+          </ul>
+        </nav>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
+        </form>
+
+        <section class="gear-section gear-section-has-items">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neg">注意点あり</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=MCHOSE%20L7%20Pro%20Plus">MCHOSE L7 Pro Plus</a></h3>
+              <p class="gear-desc">4000Hz対応を謳うワイヤレスマウスだが、特定の超低遅延モード（Extreme Mode）において送信間隔が0.1〜0.8msに激しく乱れる現象が指摘されている。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="MCHOSE L7 Pro Plus" href="https://www.amazon.co.jp/s?k=MCHOSE+L7+Pro+Plus&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="MCHOSE L7 Pro Plus" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FMCHOSE%2520L7%2520Pro%2520Plus%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="x-account-section"><div class="section-header"><h2 class="section-title">X (Twitter)</h2></div><div class="x-account-box"><a class="x-account-link" href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp ↗</a></div></section>
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
+        <div>UPDATED: 2026.12.22 · 523 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
+        <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {
+      const u = window.location.href;
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }
+    function copyPageUrl(btn) {
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+  </script>
+</body>
+</html>

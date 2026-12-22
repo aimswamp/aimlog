@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>マウス操作が浮いているような違和感（Floaty mouse）の原因と対策に関する議論 | エイム沼の海外ログ</title>
+  <meta name="description" content="FPSプレイヤーを悩ませる「マウスが氷の上を滑るような感覚」の問題。ハードウェア交換やWindowsの再インストールでも解決しない不可解な現象に、コミュニティが様々な推測を出し合う。 Windowsの自動ドライバインストールや更新プログラムがマウスの動作感に悪影響を及ぼしている可能性がある。 GPU（特にN…">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GVJ6WP67D7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GVJ6WP67D7');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
+      var itemName = a.dataset.itemName || '';
+      if (!itemName) {
+        var card = a.closest('.gear-row, .rank-row, .device-summary-box, .device-index-row');
+        var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hero-name, .device-index-name') : null;
+        itemName = nameEl ? nameEl.textContent.trim() : '';
+      }
+      gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
+    });
+  </script>
+  <link rel="canonical" href="https://aimswamp.com/articles/ocn_1800758.html">
+  <link rel="alternate" type="application/atom+xml" title="エイム沼の海外ログ Atom Feed" href="https://aimswamp.com/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="マウス操作が浮いているような違和感（Floaty mouse）の原因と対策に関する議論 | エイム沼の海外ログ">
+  <meta property="og:description" content="FPSプレイヤーを悩ませる「マウスが氷の上を滑るような感覚」の問題。ハードウェア交換やWindowsの再インストールでも解決しない不可解な現象に、コミュニティが様々な推測を出し合う。 Windowsの自動ドライバインストールや更新プログラムがマウスの動作感に悪影響を及ぼしている可能性がある。 GPU（特にN…">
+  <meta property="og:url" content="https://aimswamp.com/articles/ocn_1800758.html">
+  <meta property="og:image" content="https://aimswamp.com/ogp/ogp-mouse.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.com/ogp/ogp-mouse.png">
+  <meta name="twitter:site" content="@aimswamp">
+  <meta name="twitter:title" content="マウス操作が浮いているような違和感（Floaty mouse）の原因と対策に関する議論 | エイム沼の海外ログ">
+  <meta name="twitter:description" content="FPSプレイヤーを悩ませる「マウスが氷の上を滑るような感覚」の問題。ハードウェア交換やWindowsの再インストールでも解決しない不可解な現象に、コミュニティが様々な推測を出し合う。 Windowsの自動ドライバインストールや更新プログラムがマウスの動作感に悪影響を及ぼしている可能性がある。 GPU（特にN…">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "マウス操作が浮いているような違和感（Floaty mouse）の原因と対策に関する議論", "text": "皆さん、こんにちは。Baikioです。最近、マウス操作が異常に浮いているような感覚（floaty mouse）に悩まされています。まるで氷の上でマウスを動かしているようです。正直なところ、もう諦めかけています。休暇中なのにゲームもできません。VALORANTでは1試合で25〜35キル取れていたのが、今ではどの試合でもリーダーボードの最下位です。解決できるなら金を払ってもいいくらいです。同じ問題を抱える人たちと話しましたが、誰一人として恒久的な解決策を見つけていません。現在はWindows 10 21H2を使っています。以下が詳細です…（リンク略）", "description": "FPSプレイヤーを悩ませる「マウスが氷の上を滑るような感覚」の問題。ハードウェア交換やWindowsの再インストールでも解決しない不可解な現象に、コミュニティが様々な推測を出し合う。 Windowsの自動ドライバインストールや更新プログラムがマウスの動作感に悪影響を及ぼしている可能性がある。 GPU（特にN…", "inLanguage": "ja", "url": "https://aimswamp.com/articles/ocn_1800758.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.com/articles/ocn_1800758.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "datePublished": "2026-12-22T03:18:43.665473+00:00", "dateModified": "2026-12-22T03:18:43.665473+00:00", "commentCount": 30, "articleSection": "マウス", "image": "https://aimswamp.com/ogp/ogp-mouse.png", "comment": [{"@type": "Comment", "text": "CPUやメモリ付近の前後を横切っている配線はないかな？もしあるなら、そのエリアに何もない状態にしてみてくれないか。", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/ocn_1800758.html"}, "datePublished": "2026-12-22T03:18:43.665473+00:00"}, {"@type": "Comment", "text": "ボードの裏側から？本当にそんなことが関係あるのか？", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/ocn_1800758.html"}, "datePublished": "2026-12-22T03:18:43.665473+00:00"}, {"@type": "Comment", "text": "モニターのリフレッシュレートはいくつに設定してる？", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/ocn_1800758.html"}, "datePublished": "2026-12-22T03:18:43.665473+00:00"}, {"@type": "Comment", "text": "Windows 11の最新Insiderプレビュー版を試してみて。Logicool G502で起きていた奇妙なマウスの飛び跳ね問題はそれで直ったよ。", "author": {"@type": "Person", "name": "海外ユーザー4", "url": "https://aimswamp.com/articles/ocn_1800758.html"}, "datePublished": "2026-12-22T03:18:43.665473+00:00"}, {"@type": "Comment", "text": "CPUやメモリの周りに配線はないよ。モニターはAlienware AW2518HF（240Hz）を使ってる。明日Windows 11を試してみる。あと、デバイスマネージャーのキーボード項目に3つ、マウス項目にもキーボードが2つ認識されてるんだ。キーボードはSteelSeries Apex Proを使ってる。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1800758.html"}, "datePublished": "2026-12-22T03:18:43.665473+00:00"}, {"@type": "Comment", "text": "自分ならOSを初期化してWindowsをクリーンインストールし直すかな。どのみち1〜2年おきにはやってることだし。", "author": {"@type": "Person", "name": "海外ユーザー5", "url": "https://aimswamp.com/articles/ocn_1800758.html"}, "datePublished": "2026-12-22T03:18:43.665473+00:00"}, {"@type": "Comment", "text": "ここ7〜8日で少なくとも5回はWindows 10を再インストールしたよ（笑）", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1800758.html"}, "datePublished": "2026-12-22T03:18:43.665473+00:00"}, {"@type": "Comment", "text": "問題は解決したのかい？", "author": {"@type": "Person", "name": "海外ユーザー6", "url": "https://aimswamp.com/articles/ocn_1800758.html"}, "datePublished": "2026-12-22T03:18:43.665473+00:00"}, {"@type": "Comment", "text": "あんまり解決してないね（笑）", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1800758.html"}, "datePublished": "2026-12-22T03:18:43.665473+00:00"}, {"@type": "Comment", "text": "イーサネットドライバを確認して、ちゃんとしたオーディオドライバも入れ直すといい。", "author": {"@type": "Person", "name": "海外ユーザー7", "url": "https://aimswamp.com/articles/ocn_1800758.html"}, "datePublished": "2026-12-22T03:18:43.665473+00:00"}], "keywords": "SteelSeries Apex Pro, Glorious Model O, Logicool G PRO X SUPERLIGHT, Razer DeathAdder V3", "isBasedOn": "https://www.overclock.net/threads/floaty-mouse-on-desktop-and-games.1800758/"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.com/"}, {"@type": "ListItem", "position": 2, "name": "マウス", "item": "https://aimswamp.com/index.html?sub=MouseReview"}, {"@type": "ListItem", "position": 3, "name": "マウス操作が浮いているような違和感（Floaty mouse）の原因と対策に関する議論", "item": "https://aimswamp.com/articles/ocn_1800758.html"}]}]</script>
+  <link rel="stylesheet" href="../style.css?v=a3cdbdc8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=optional" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">スレッド一覧</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a>
+            <span class="meta-sep">/</span>
+            <span>コメント 30件</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">マウス操作が浮いているような違和感（Floaty mouse）の原因と対策に関する議論</h1>
+          <p class="thread-source-line">
+            元スレッド: <a href="https://www.overclock.net/threads/floaty-mouse-on-desktop-and-games.1800758/" target="_blank" rel="noopener">Floaty mouse on Desktop and Games</a>
+          </p>
+        </header>
+
+        <section class="consensus-sheet">
+          <p class="consensus-hook">FPSプレイヤーを悩ませる「マウスが氷の上を滑るような感覚」の問題。ハードウェア交換やWindowsの再インストールでも解決しない不可解な現象に、コミュニティが様々な推測を出し合う。</p>
+          <div class="consensus-head">スレッドの要点</div>
+          <ul class="consensus-list"><li>Windowsの自動ドライバインストールや更新プログラムがマウスの動作感に悪影響を及ぼしている可能性がある。</li><li>GPU（特にNVIDIA製）のオーバーレイ機能やハードウェアアクセラレーションが、入力遅延や「浮き」の原因になり得る。</li><li>ハードウェアを全交換しても直らないケースが多く、特定のソフトウェア設定や電力供給、あるいは環境要因に起因する可能性がある。</li></ul>
+        </section>
+        <section class="gear-section gear-section-mobile-top">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=SteelSeries%20Apex%20Pro">SteelSeries Apex Pro</a></h3>
+              <p class="gear-desc">キーボードがデバイスマネージャー上で複数認識されるなど、ドライバの挙動に関連して言及された。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="SteelSeries Apex Pro" href="https://www.amazon.co.jp/s?k=SteelSeries+Apex+Pro&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="SteelSeries Apex Pro" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSteelSeries%2520Apex%2520Pro%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/glorious-model-o.html">Glorious Model O</a></h3>
+              <p class="gear-desc">ハードウェアを交換しても「浮き」の問題が解消されない例として挙げられた。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/glorious-model-o.html">海外評判まとめ（4スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Glorious Model O" href="https://www.amazon.co.jp/s?k=Glorious+Model+O&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Glorious Model O" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FGlorious%2520Model%2520O%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/logicool-g-pro-x-superlight.html">Logicool G PRO X SUPERLIGHT</a></h3>
+              <p class="gear-desc">マウスを変えても解決しない状況の例として言及された。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/logicool-g-pro-x-superlight.html">海外評判まとめ（27スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G PRO X SUPERLIGHT" href="https://www.amazon.co.jp/s?k=Logicool+G+PRO+X+SUPERLIGHT&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G PRO X SUPERLIGHT" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G%2520PRO%2520X%2520SUPERLIGHT%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/razer-deathadder-v3.html">Razer DeathAdder V3</a></h3>
+              <p class="gear-desc">デバイスマネージャーで汎用ドライバに変更した際に、一時的な改善が見られたかもしれないという報告がある。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/razer-deathadder-v3.html">海外評判まとめ（9スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Razer DeathAdder V3" href="https://www.amazon.co.jp/s?k=Razer+DeathAdder+V3&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Razer DeathAdder V3" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRazer%2520DeathAdder%2520V3%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="thread-log-section">
+          <div class="section-header">
+            <h2 class="section-title">コメント（30件）</h2>
+          </div>
+          <div class="rc-op-post" id="op-post"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span></div><div class="rc-body">皆さん、こんにちは。Baikioです。最近、マウス操作が異常に浮いているような感覚（floaty mouse）に悩まされています。まるで氷の上でマウスを動かしているようです。正直なところ、もう諦めかけています。休暇中なのにゲームもできません。VALORANTでは1試合で25〜35キル取れていたのが、今ではどの試合でもリーダーボードの最下位です。解決できるなら金を払ってもいいくらいです。同じ問題を抱える人たちと話しましたが、誰一人として恒久的な解決策を見つけていません。現在はWindows 10 21H2を使っています。以下が詳細です…（リンク略）</div></div>
+<div class="rc-tree">
+<div class="rc-node" id="c-ocn_p29031510"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">CPUやメモリ付近の前後を横切っている配線はないかな？もしあるなら、そのエリアに何もない状態にしてみてくれないか。</div></div></div>
+<div class="rc-node" id="c-ocn_p29053230"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ボードの裏側から？本当にそんなことが関係あるのか？</div></div></div>
+<div class="rc-node" id="c-ocn_p29031531"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">モニターのリフレッシュレートはいくつに設定してる？</div></div></div>
+<div class="rc-node" id="c-ocn_p29031537"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー4</span><span class="rc-score">+1 pts</span></div><div class="rc-body">Windows 11の最新Insiderプレビュー版を試してみて。Logicool G502で起きていた奇妙なマウスの飛び跳ね問題はそれで直ったよ。</div></div></div>
+<div class="rc-node" id="c-ocn_p29031560"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">CPUやメモリの周りに配線はないよ。モニターはAlienware AW2518HF（240Hz）を使ってる。明日Windows 11を試してみる。あと、デバイスマネージャーのキーボード項目に3つ、マウス項目にもキーボードが2つ認識されてるんだ。キーボードはSteelSeries Apex Proを使ってる。</div></div></div>
+<div class="rc-node" id="c-ocn_p29031615"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー5</span><span class="rc-score">+1 pts</span></div><div class="rc-body">自分ならOSを初期化してWindowsをクリーンインストールし直すかな。どのみち1〜2年おきにはやってることだし。</div></div></div>
+<div class="rc-node" id="c-ocn_p29031643"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ここ7〜8日で少なくとも5回はWindows 10を再インストールしたよ（笑）</div></div></div>
+<div class="rc-node" id="c-ocn_p29051989"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー6</span><span class="rc-score">+1 pts</span></div><div class="rc-body">問題は解決したのかい？</div></div></div>
+<div class="rc-node" id="c-ocn_p29052085"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">あんまり解決してないね（笑）</div></div></div>
+<div class="rc-node" id="c-ocn_p29052493"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー7</span><span class="rc-score">+1 pts</span></div><div class="rc-body">イーサネットドライバを確認して、ちゃんとしたオーディオドライバも入れ直すといい。</div></div></div>
+<div class="rc-node" id="c-ocn_p29052643"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">オーディオドライバとイーサネットドライバの有無を試してみたけど、基本的には変わらなかったよ。</div></div></div>
+<div class="rc-node" id="c-ocn_p29052566"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー8</span><span class="rc-score">+1 pts</span></div><div class="rc-body">最新のWindows 10 22H2アップデートを試してみたらどう？この件で助けてくれる可能性があるのはr0achという人物一人だけだったんだけど、残念ながら彼はこのフォーラムから消えてしまったんだ。</div></div></div>
+<div class="rc-node" id="c-ocn_p29052642"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">最近直ったかなと思ったんだけど、Windowsが強制的にアップデートをかけてきてダメになった。アップデートを削除してみたけど、エイムが悪い状態に戻ったよ。電源・メモリ・GPUを新調したけど、400 DPIの設定なのに1000 DPIぐらいで動いてる感覚だし、エイムが全く正確じゃない。誰も解決策を持っていないんだ。</div></div></div>
+<div class="rc-node" id="c-ocn_p29053908"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">Model O、G PRO X SUPERLIGHT、DeathAdder V3を持ってる。解決策を見つけたかもしれないけど、プラシーボ効果かも。デバイスマネージャーでRazer DeathAdder V3のドライバを「マウス入力デバイス」に変えてみたんだ。その後AimlabsのGridshotで記録（96k）を更新できた。今夜もっとテストして、直ったかまた報告するよ。</div></div></div>
+<div class="rc-node" id="c-ocn_p29054314"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー9</span><span class="rc-score">+1 pts</span></div><div class="rc-body">Razer製品は制限しないとWindowsの自動アップデートでドライバを強制インストールするよ。Sound Blasterのようなドライバも同様だ。以下のレジストリ設定でプラグアンドプレイの自動インストールをブロックできる。</div></div></div>
+<div class="rc-node" id="c-ocn_p29054336"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">それを実行済みだけど、依然としてドライバは入ってくる。何もブロックできていないよ。アプリのドライバインストールは止まるけど、デバイスマネージャーはインターネットに繋ぐとどこからかドライバを引っ張ってくるんだ。</div></div></div>
+<div class="rc-node" id="c-ocn_p29054405"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー9</span><span class="rc-score">+1 pts</span></div><div class="rc-body">問題は、既にドライバストアやキャッシュにそれらが存在していることだと思う。だから、ネットワークに繋ぐ前にこの設定をしておかないといけないんだ。</div></div></div>
+<div class="rc-node" id="c-ocn_p29054926"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">切断した状態でドライバを根こそぎ消したけど、それでもどこからか引っ張ってくる。ネットワークに再接続すると強制的にダウンロードされるんだ。もう諦めたよ。</div></div></div>
+<div class="rc-node" id="c-ocn_p29055317"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">この浮いたような感覚はWindows由来なのか、それともPC内の何かなのかずっと悩んでる。CPU（Ryzen 5 5600）とディスク1台以外は全部交換したのに問題が残ってるんだ。</div></div></div>
+<div class="rc-node" id="c-ocn_p29073388"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー10</span><span class="rc-score">+1 pts</span></div><div class="rc-body">自分も同じ問題を抱えてる。モニターや電源を含めて全パーツ交換したけど直らない。唯一試していないのは引っ越しかな。電力に関連していると言う人もいるからね。</div></div></div>
+<div class="rc-node" id="c-ocn_p29081134"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー11</span><span class="rc-score">+1 pts</span></div><div class="rc-body">何年も前から似た投稿があるのに解決策がないのが本当にイライラする。謎だし悔しい。この問題でAMDのGPUを使ってる人はいる？NVIDIA特有の問題な気がするんだけど。</div></div></div>
+<div class="rc-node" id="c-ocn_p29083315"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー12</span><span class="rc-score">+1 pts</span></div><div class="rc-body">NVIDIAのバグだよ。GeForce Experienceを実験的な機能設定でインストールする必要がある。NVIDIAオーバーレイを開いてAlt+Tabで戻る動作をゲーム中に繰り返すんだ。あとはNVIDIAの実行ファイルに管理者権限を付与して。NVIDIAは買わない方がいい。</div></div></div>
+<div class="rc-node" id="c-ocn_p29083332"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー11</span><span class="rc-score">+1 pts</span></div><div class="rc-body">よく分からないんだけど、なんで「管理者権限」をオンにする必要があるの？</div></div></div>
+<div class="rc-node" id="c-ocn_p29083335"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー12</span><span class="rc-score">+1 pts</span></div><div class="rc-body">問題の原因がGPUにあるからだよ。</div></div></div>
+<div class="rc-node" id="c-ocn_p29083664"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">……で、その証明はどこにあるんだ？</div></div></div>
+<div class="rc-node" id="c-ocn_p29083666"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー12</span><span class="rc-score">+1 pts</span></div><div class="rc-body">CPUとGPUの温度が正常で、Windowsの挙動を邪魔する全アプリ・サービスを無効にしてもダメなら、原因はGPUだと相場が決まってる！みんなマウスを変えても直らないことを確認済みなんだから、可能性は絞られてるんだよ。</div></div></div>
+<div class="rc-node" id="c-ocn_p29083669"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">自分に問題があるなんて言っていない。ただ、解決策だと言われていることが実際は役に立たないことが多いんだ。マイクロソフトが勝手に決めたドライバではなく、自分で自分のシステムを管理したいだけなんだよ。</div></div></div>
+<div class="rc-node" id="c-ocn_p29085146"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">今日までまだ直っていないよ。</div></div></div>
+<div class="rc-node" id="c-ocn_p29332507"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー13</span><span class="rc-score">+1 pts</span></div><div class="rc-body">Bonjour…解決策は見つかった？これでもう3年悩んでいて、FPSゲームをするのをやめちゃったよ。</div></div></div>
+<div class="rc-node" id="c-ocn_p29085147"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー12</span><span class="rc-score">+1 pts</span></div><div class="rc-body">F11キーを2回押すか、Windows+Dでゲームアイコンをクリックして戻って。VALORANTなら、Alt+Tabのたびにビデオ設定のNVIDIA Reflexをオフ→オン+ブーストと切り替えてみて。あとWindows 11ではGPUハードウェアスケジューリングを無効にして。</div></div></div>
+</div>
+        </section>
+
+        <section class="analysis-section">
+          <div class="section-header">
+            <h2 class="section-title">ひとことノート</h2>
+          </div>
+          <div class="analysis-prose">
+            <p class="analysis-para">1. 浮き（Floaty mouse）現象の正体</p>
+<p class="analysis-para">FPSプレイヤーの間で「マウスが浮いている」「氷の上を滑るよう」と表現されるこの現象は、主にマウスの入力遅延や加速（Mouse Acceleration）の予期せぬ発生を指します。本スレッドでは、PCパーツをすべて交換しても改善しないユーザーが散見され、単純な故障ではなく、OSのドライバ管理やGPUの処理に関連する複雑な問題として議論されています。</p>
+<p class="analysis-para">2. ソフトウェア・ドライバの影響</p>
+<p class="analysis-para">Windows Updateが勝手に適用するドライバが本来の製品専用ドライバと競合し、マウスの挙動を不安定にするという意見が有力です。解決策として、グループポリシーによる自動インストール制限や、Windows 11への移行、クリーンインストール後のオフライン環境でのセットアップが提案されています。</p>
+<p class="analysis-para">3. GPUと入力の干渉</p>
+<p class="analysis-para">特にNVIDIA環境において、オーバーレイ機能（GeForce Experienceなど）やGPUハードウェアスケジューリングが、マウス入力に悪影響を与えている可能性が指摘されています。対処法として、NVIDIA Reflex設定の切り替えや、オーバーレイの再起動、管理者権限の付与などが「気休め」または「一時的な改善策」として挙げられています。</p>
+<p class="analysis-para">4. 電気的・環境的要因</p>
+<p class="analysis-para">パーツを交換しても改善しない場合、建物内の電源品質（電力供給の安定性）が関与している可能性も議論されています。これは科学的根拠を巡って議論が分かれる分野ですが、PCパーツに起因しない問題として考慮されることが多い項目です。</p>
+          </div>
+        </section>
+
+        <nav class="related-section" aria-label="その他のスレッド">
+          <div class="section-header">
+            <h2 class="section-title">他のスレッド</h2>
+            <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
+          </div>
+          <ul class="related-list">
+            <li class="related-item"><a class="related-link" href="bb_15801.html">電源ノイズと入力遅延：自作LiFePO4バッテリー給電とUSB端子の影響</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 14件</div></li><li class="related-item"><a class="related-link" href="ocn_1818926.html">ブラウザ型ポーリングレート測定ツールの精度と限界【MouseTesterとの差】</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 5件</div></li><li class="related-item"><a class="related-link" href="1ya6uxk.html">2026年にRazer DeathAdder V3 HyperSpeedを55ユーロで買うのはアリ？海外勢の意見</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 6件</div></li><li class="related-item"><a class="related-link" href="1xab95o.html">大柄なプレイヤーの手の痛みとグリップ改善：大型マウスやストレッチの重要性</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 8件</div></li><li class="related-item"><a class="related-link" href="1yln37w.html">予算50ドルでLogicool G9風のマウスを探す海外勢、最終的に選んだのはPulsar Mini</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 6件</div></li>
+          </ul>
+        </nav>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
+        </form>
+
+        <section class="gear-section gear-section-has-items">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=SteelSeries%20Apex%20Pro">SteelSeries Apex Pro</a></h3>
+              <p class="gear-desc">キーボードがデバイスマネージャー上で複数認識されるなど、ドライバの挙動に関連して言及された。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="SteelSeries Apex Pro" href="https://www.amazon.co.jp/s?k=SteelSeries+Apex+Pro&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="SteelSeries Apex Pro" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSteelSeries%2520Apex%2520Pro%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/glorious-model-o.html">Glorious Model O</a></h3>
+              <p class="gear-desc">ハードウェアを交換しても「浮き」の問題が解消されない例として挙げられた。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/glorious-model-o.html">海外評判まとめ（4スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Glorious Model O" href="https://www.amazon.co.jp/s?k=Glorious+Model+O&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Glorious Model O" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FGlorious%2520Model%2520O%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/logicool-g-pro-x-superlight.html">Logicool G PRO X SUPERLIGHT</a></h3>
+              <p class="gear-desc">マウスを変えても解決しない状況の例として言及された。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/logicool-g-pro-x-superlight.html">海外評判まとめ（27スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G PRO X SUPERLIGHT" href="https://www.amazon.co.jp/s?k=Logicool+G+PRO+X+SUPERLIGHT&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G PRO X SUPERLIGHT" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G%2520PRO%2520X%2520SUPERLIGHT%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/razer-deathadder-v3.html">Razer DeathAdder V3</a></h3>
+              <p class="gear-desc">デバイスマネージャーで汎用ドライバに変更した際に、一時的な改善が見られたかもしれないという報告がある。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/razer-deathadder-v3.html">海外評判まとめ（9スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Razer DeathAdder V3" href="https://www.amazon.co.jp/s?k=Razer+DeathAdder+V3&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Razer DeathAdder V3" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRazer%2520DeathAdder%2520V3%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="x-account-section"><div class="section-header"><h2 class="section-title">X (Twitter)</h2></div><div class="x-account-box"><a class="x-account-link" href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp ↗</a></div></section>
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
+        <div>UPDATED: 2026.12.22 · 523 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
+        <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {
+      const u = window.location.href;
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }
+    function copyPageUrl(btn) {
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+  </script>
+</body>
+</html>

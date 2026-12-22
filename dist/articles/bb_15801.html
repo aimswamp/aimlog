@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>電源ノイズと入力遅延：自作LiFePO4バッテリー給電とUSB端子の影響 | エイム沼の海外ログ</title>
+  <meta name="description" content="マウスの浮遊感や入力遅延は商用電源のEMIノイズや配線インピーダンスが原因なのか？自作オフグリッド電源とUSBポートの見直しによる対策を巡り議論が白熱しています。 一般的な市販のポータブル電源や高周波インバーター式UPSはSwitchingノイズ（EMI）が大きく、電源品質改善の決め手になりにくい 大型トラ…">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GVJ6WP67D7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GVJ6WP67D7');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
+      var itemName = a.dataset.itemName || '';
+      if (!itemName) {
+        var card = a.closest('.gear-row, .rank-row, .device-summary-box, .device-index-row');
+        var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hero-name, .device-index-name') : null;
+        itemName = nameEl ? nameEl.textContent.trim() : '';
+      }
+      gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
+    });
+  </script>
+  <link rel="canonical" href="https://aimswamp.com/articles/bb_15801.html">
+  <link rel="alternate" type="application/atom+xml" title="エイム沼の海外ログ Atom Feed" href="https://aimswamp.com/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="電源ノイズと入力遅延：自作LiFePO4バッテリー給電とUSB端子の影響 | エイム沼の海外ログ">
+  <meta property="og:description" content="マウスの浮遊感や入力遅延は商用電源のEMIノイズや配線インピーダンスが原因なのか？自作オフグリッド電源とUSBポートの見直しによる対策を巡り議論が白熱しています。 一般的な市販のポータブル電源や高周波インバーター式UPSはSwitchingノイズ（EMI）が大きく、電源品質改善の決め手になりにくい 大型トラ…">
+  <meta property="og:url" content="https://aimswamp.com/articles/bb_15801.html">
+  <meta property="og:image" content="https://aimswamp.com/ogp/ogp-aim.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.com/ogp/ogp-aim.png">
+  <meta name="twitter:site" content="@aimswamp">
+  <meta name="twitter:title" content="電源ノイズと入力遅延：自作LiFePO4バッテリー給電とUSB端子の影響 | エイム沼の海外ログ">
+  <meta name="twitter:description" content="マウスの浮遊感や入力遅延は商用電源のEMIノイズや配線インピーダンスが原因なのか？自作オフグリッド電源とUSBポートの見直しによる対策を巡り議論が白熱しています。 一般的な市販のポータブル電源や高周波インバーター式UPSはSwitchingノイズ（EMI）が大きく、電源品質改善の決め手になりにくい 大型トラ…">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "電源ノイズと入力遅延：自作LiFePO4バッテリー給電とUSB端子の影響", "text": "鉛蓄電池と安価な高周波インバーターを使った一般的な常時インバーター給電（ダブルコンバージョン）方式のUPSでは、この問題は解決しません。解決策となるのは、Vatrerの200Ah 12Vまたは24Vバッテリーのような超低インピーダンスのリン酸鉄リチウム（LiFePO4）バッテリーと、Sungoldの低周波純正弦波インバーターを組み合わせることです。鉛蓄電池は内部抵抗が高く、PCが急激に電力を要求した際の瞬間的な大電流供給能力が制限されます。また、高周波インバーターは高周波Switchingノイズを発生させます。これらとは異なり、低周波純正弦波インバーターは巨大なトランスを使用しており、安定したAC出力で高いサージ電流を供給できるように設計されています。\nその手のUPSは新品よりは多少持ちこたえます。この手のガジェット（UPS）に投資できる多くの人たちによってテストされてきましたが、実際にはしばらくすると復旧します——即座ではないにせよ、遅延なく戻ります。\n私はオンライン／常時インバーター給電方式のUPSがどのように動作するかを理解しています。マニュアルを確認しましたが、それらの大半は鉛蓄電池を採用しており、PCの高負荷時に瞬間的な電力を供給するには理想的ではありません。また、電力系統（送配電網）から完全に隔離されているわけでもありません。\nOUPESのLiFePO4採用UPSはまだマシな選択肢ですが、依然として高周波インバーターを使用しており、そのEMIノイズレベルは未知数です。Bluetti Apex 200も別の選択肢ですが、高価な上に約650mVのEMIノイズを発生させます。\n最善の解決策は、VatrerまたはLiTimeの12Vあるいは24V 200Ah LiFePO4バッテリーに、SungoldやAMPINVTの2kW低周波純正弦波インバーターを組み合わせることです。これらのインバーターには充電器が内蔵されていますが、商用電源からバッテリーを充電している間は、PC、モニター、ルーター、モデムをインバーターから物理的に切り離す必要があります。\nこの構成により、はるかに優れた電気的アイソレーション（絶縁）が実現し、電力品質に起因する多くの問題が軽減されるはずです。\n「いや、EcoFlow DELTA 3 Classicでも直らなかったし、リング回路からラジアル配線のコンセントに変えても、オンラインUPSを試してもダメだった。どうやら私の環境では打つ手がないようだ」という意見について。\n当然です。EcoFlow DELTA 3では問題は解決しません。なぜならそのAC出力品質は途上国の電気よりもはるかに劣るからです。AC出力には2,000mVを超えるディファレンシャルモードEMIノイズが含まれており、本来なら200mV未満であるべきです。他の製品も同程度のノイズレベルだと確信しています。この動画の8分37秒を確認してください：https://youtu.be/SQu3tns6KpI?si=ajxHKOEdToTnRgxW\nStetzerフィルターなどの装置を使ってこのノイズを減らした人が多くいることは知っていますが、それらは適切なEMIフィルターではありません。誤解を招くような対策です。PC、モニター、ルーター、モデムは、理想的にはディファレンシャルモードEMIノイズが200mV未満の電力で駆動されるべきです。この動画の投稿者の家はEMIノイズが10mV未満という、フィルターなしでもほぼ神レベルのクリーンな電源環境です：https://youtu.be/z7_RaTd2QdU?si=kAn2yIwGH3KsoQAh\n私がこれまでに見たポータブル電源の中で比較的EMIノイズが低かったのはBluetti Apex 200だけです。動画の9分20秒を確認してください：https://youtu.be/Hp9outyRAhY?si=EjrLzSrDxZ796-bU 。それでも約650mVのノイズを発生させておりかなり高いですが、EcoFlow DELTA 3よりは大幅にマシです。究極的には、超低インピーダンスのLiFePO4バッテリーと低周波純正弦波インバーターを使って、自分専用のDIY電源システムを組むことが最善の解決策になります。", "description": "マウスの浮遊感や入力遅延は商用電源のEMIノイズや配線インピーダンスが原因なのか？自作オフグリッド電源とUSBポートの見直しによる対策を巡り議論が白熱しています。 一般的な市販のポータブル電源や高周波インバーター式UPSはSwitchingノイズ（EMI）が大きく、電源品質改善の決め手になりにくい 大型トラ…", "inLanguage": "ja", "url": "https://aimswamp.com/articles/bb_15801.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.com/articles/bb_15801.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "datePublished": "2026-12-22T03:20:23.232013+00:00", "dateModified": "2026-12-22T03:20:23.232013+00:00", "commentCount": 14, "articleSection": "AIM練習・理論", "image": "https://aimswamp.com/ogp/ogp-aim.png", "comment": [{"@type": "Comment", "text": "その手のUPSは新品よりは多少持ちこたえます。この手のガジェット（UPS）に投資できる多くの人たちによってテストされてきましたが、実際にはしばらくすると復旧します——即座ではないにせよ、遅延なく戻ります。\n私はオンライン／常時インバーター給電方式のUPSがどのように動作するかを理解しています。マニュアルを確認しましたが、それらの大半は鉛蓄電池を採用しており、PCの高負荷時に瞬間的な電力を供給するには理想的ではありません。また、電力系統から完全に隔離されているわけでもありません。\nOUPESのLiFePO4採用UPSはまだマシな選択肢ですが、依然として高周波インバーターを使用しており、そのEMIノイズレベルは未知数です。Bluetti Apex 200も別の選択肢ですが、高価な上に約650mVのEMIノイズを発生させます。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/bb_15801.html"}, "datePublished": "2026-12-22T03:20:23.232013+00:00"}, {"@type": "Comment", "text": "そうだけど、常時インバーター給電方式のUPSってディファレンシャルモードノイズを解消するためのものじゃないの？ それを使っても改善しないなら、そのノイズの種類自体が違ってるんじゃないか？", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/bb_15801.html"}, "datePublished": "2026-12-22T03:20:23.232013+00:00"}, {"@type": "Comment", "text": "あと、あの安物のTacima製電源コンディショナーとかじゃディファレンシャルノイズは直らないの？", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/bb_15801.html"}, "datePublished": "2026-12-22T03:20:23.232013+00:00"}, {"@type": "Comment", "text": "電力会社に頼んで自宅への電力供給を監視する「電力品質アナライザー」を設置してもらえば、問題を特定できるだろうか？ 通常1週間の監視期間でこの機器を設置してくれるらしいんだけど？？？", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/bb_15801.html"}, "datePublished": "2026-12-22T03:20:23.232013+00:00"}, {"@type": "Comment", "text": "これらのインバーターを使って家庭用電源からDCバッテリーを充電する際は、PC、モニター、ルーター、モデムをインバーターのAC出力から必ず取り外してください。", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/bb_15801.html"}, "datePublished": "2026-12-22T03:20:23.232013+00:00"}, {"@type": "Comment", "text": "電力品質アナライザーの設置について、まあ確かにそれも可能ですが、電力会社は系統インピーダンスだけでなく自宅のAC幹線インピーダンスも含めてすべてを解析する必要があります。細い電線は電気抵抗が高くなるからです。たとえ電力網自体のインピーダンスが低くても、宅内配線のインピーダンスが高いままということもあり得ます。消費電力の大きいPCの場合、配電盤からPCまでの電気配線は12 AWG以上の太さでなければなりません。さらに、伝導コモンモードEMI、ディファレンシャルモードEMI、グラウンドEMI、グラウンドループも分析する必要があります。チェックすべき項目は山ほどあります。だからこそ、超低インピーダンスのLiFePO4バッテリーと低周波純正弦波インバーターの組み合わせが電気的問題に対する究極の解決策になるのです。高インピーダンス、高いRFIノイズ、EMIノイズ、グラウンドループなどを一掃できるからです。もしこの構成を使っても全く改善が見られない場合、粗悪な電気に長期間さらされたことでPCやモニターがすでに破損しているか、そもそも電気的な問題ではなくハードウェアやソフトウェア側の問題である可能性", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/bb_15801.html"}, "datePublished": "2026-12-22T03:20:23.232013+00:00"}, {"@type": "Comment", "text": "これは電気的な入力遅延に対する大きな解決策になり得ます。しかし、それでもマウス操作にふわふわした浮遊感があるなら、マザーボードのUSBポートに問題があるかもしれません。例えば、私のMSI Z790I Edge WiFiマザーボードは背面のI/OにUSB 3.2ポートしかありません。それらすべてでマウス入力に浮遊感が生じ、背面にはUSB 2.0ポートが1つもありませんでした。\nマザーボードのマニュアルを確認したところ、内部USB 2.0ピンヘッダーが1基だけあるのを見つけました。9ピンのUSB 2.0ヘッダーからUSB-Aへの変換アダプタを使ってマウスをそこに接続したところ、その違いは即座に体感できました。マウスの入力がはるかにシャープでキビキビと反応するようになったのです。最初はプラシーボ効果かと思いましたが、MouseTester v1.5で計測したところ、ポーリングレートの安定性が58%も向上していました。（英語があまり得意ではないので文法修正にAIを使っています）", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/bb_15801.html"}, "datePublished": "2026-12-22T03:20:23.232013+00:00"}, {"@type": "Comment", "text": "3,000ドルもかけて何の保証があるんだ？ これがどうやって私たち全員の助けになるって言うんだ？ それとも単なる出鱈目のたわ言か？", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/bb_15801.html"}, "datePublished": "2026-12-22T03:20:23.232013+00:00"}, {"@type": "Comment", "text": "「3,000ドルもかけて何の保証がある？ 出鱈目じゃないか？」という点について。\nこれが本当に電気的な問題を抱えている人たちをどう救うのか説明しましょう。まず、どのような電気トラブルが起きているのかを把握する必要があります。原因は多岐にわたります。系統側のインピーダンスが高い、宅内配線が細すぎる、宅内にグラウンドループが存在する、あるいは伝導EMI、ディファレンシャルモードEMI、コモンモードEMI、サージが極めて高い、ニュートラル〜グラウンド間電圧が0.5Vを超えているなどです。これらを1つずつ個別に対策していくには別々の専用機器が必要で、かなりの費用がかかってしまいます。\nでは、なぜ超低インピーダンスのLiFePO4バッテリーと低周波純正弦波インバーターを使うことで、これほど多岐にわたる電気的問題を解決できるのか？ その理由は、低インピーダンスのLiFePO4バッテリーなら、急激な負荷変動時でも著しい電圧降下を起こさずにPCへ電力を供給できるからです。これにより電源供給側の高インピーダンス問題が解消されます。また低周波インバーターは、その回路設計次第で過度なEMIノイズを出さずに純", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/bb_15801.html"}, "datePublished": "2026-12-22T03:20:23.232013+00:00"}, {"@type": "Comment", "text": "バッテリーだけで12,000ルーブル——まあ3,000ドルじゃないにしても、100,000ルーブル近くはする。私たちが毎日追い求めて待ち望んでいる改善が得られるという証拠はどこにあるんだ？ 証拠を見せてくれ。そんなに自信満々に書くなら、その機材を一部なり一式なり持っていて、問題が解決したと言える検証動画を撮って公開できるはずだろ？！ それをやってくれたら、明日にもその一連のガラクタを全部買って大喜びして、みんなにも報告してやるよ！\n実際に機能している動画を送ってくれ。無駄金を使いたくないんだ！", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/bb_15801.html"}, "datePublished": "2026-12-22T03:20:23.232013+00:00"}], "isBasedOn": "https://forums.blurbusters.com/viewtopic.php?t=15801"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.com/"}, {"@type": "ListItem", "position": 2, "name": "AIM練習・理論", "item": "https://aimswamp.com/index.html?sub=FPSAimTrainer"}, {"@type": "ListItem", "position": 3, "name": "電源ノイズと入力遅延：自作LiFePO4バッテリー給電とUSB端子の影響", "item": "https://aimswamp.com/articles/bb_15801.html"}]}]</script>
+  <link rel="stylesheet" href="../style.css?v=a3cdbdc8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=optional" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">スレッド一覧</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a>
+            <span class="meta-sep">/</span>
+            <span>コメント 14件</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">電源ノイズと入力遅延：自作LiFePO4バッテリー給電とUSB端子の影響</h1>
+          <p class="thread-source-line">
+            元スレッド: <a href="https://forums.blurbusters.com/viewtopic.php?t=15801" target="_blank" rel="noopener">where is my input lag coming from ?</a>
+          </p>
+        </header>
+
+        <section class="consensus-sheet">
+          <p class="consensus-hook">マウスの浮遊感や入力遅延は商用電源のEMIノイズや配線インピーダンスが原因なのか？自作オフグリッド電源とUSBポートの見直しによる対策を巡り議論が白熱しています。</p>
+          <div class="consensus-head">スレッドの要点</div>
+          <ul class="consensus-list"><li>一般的な市販のポータブル電源や高周波インバーター式UPSはSwitchingノイズ（EMI）が大きく、電源品質改善の決め手になりにくい</li><li>大型トランスを積んだ低周波純正弦波インバーターと低内部抵抗なLiFePO4バッテリーの組み合わせが電気的ノイズ遮断の理論上最善策として提示された</li><li>電源設備への過度な投資を行う前に、マザーボードのUSBポート（USB 3.2 vs 内部USB 2.0ヘッダー）によるポーリングレートの安定性やハードウェア側の要因を疑うべきである</li></ul>
+        </section>
+
+        <section class="thread-log-section">
+          <div class="section-header">
+            <h2 class="section-title">コメント（14件）</h2>
+          </div>
+          <div class="rc-op-post" id="op-post"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span></div><div class="rc-body">鉛蓄電池と安価な高周波インバーターを使った一般的な常時インバーター給電（ダブルコンバージョン）方式のUPSでは、この問題は解決しません。解決策となるのは、Vatrerの200Ah 12Vまたは24Vバッテリーのような超低インピーダンスのリン酸鉄リチウム（LiFePO4）バッテリーと、Sungoldの低周波純正弦波インバーターを組み合わせることです。鉛蓄電池は内部抵抗が高く、PCが急激に電力を要求した際の瞬間的な大電流供給能力が制限されます。また、高周波インバーターは高周波Switchingノイズを発生させます。これらとは異なり、低周波純正弦波インバーターは巨大なトランスを使用しており、安定したAC出力で高いサージ電流を供給できるように設計されています。<br>その手のUPSは新品よりは多少持ちこたえます。この手のガジェット（UPS）に投資できる多くの人たちによってテストされてきましたが、実際にはしばらくすると復旧します——即座ではないにせよ、遅延なく戻ります。<br>私はオンライン／常時インバーター給電方式のUPSがどのように動作するかを理解しています。マニュアルを確認しましたが、それらの大半は鉛蓄電池を採用しており、PCの高負荷時に瞬間的な電力を供給するには理想的ではありません。また、電力系統（送配電網）から完全に隔離されているわけでもありません。<br>OUPESのLiFePO4採用UPSはまだマシな選択肢ですが、依然として高周波インバーターを使用しており、そのEMIノイズレベルは未知数です。Bluetti Apex 200も別の選択肢ですが、高価な上に約650mVのEMIノイズを発生させます。<br>最善の解決策は、VatrerまたはLiTimeの12Vあるいは24V 200Ah LiFePO4バッテリーに、SungoldやAMPINVTの2kW低周波純正弦波インバーターを組み合わせることです。これらのインバーターには充電器が内蔵されていますが、商用電源からバッテリーを充電している間は、PC、モニター、ルーター、モデムをインバーターから物理的に切り離す必要があります。<br>この構成により、はるかに優れた電気的アイソレーション（絶縁）が実現し、電力品質に起因する多くの問題が軽減されるはずです。<br>「いや、EcoFlow DELTA 3 Classicでも直らなかったし、リング回路からラジアル配線のコンセントに変えても、オンラインUPSを試してもダメだった。どうやら私の環境では打つ手がないようだ」という意見について。<br>当然です。EcoFlow DELTA 3では問題は解決しません。なぜならそのAC出力品質は途上国の電気よりもはるかに劣るからです。AC出力には2,000mVを超えるディファレンシャルモードEMIノイズが含まれており、本来なら200mV未満であるべきです。他の製品も同程度のノイズレベルだと確信しています。この動画の8分37秒を確認してください：https://youtu.be/SQu3tns6KpI?si=ajxHKOEdToTnRgxW<br>Stetzerフィルターなどの装置を使ってこのノイズを減らした人が多くいることは知っていますが、それらは適切なEMIフィルターではありません。誤解を招くような対策です。PC、モニター、ルーター、モデムは、理想的にはディファレンシャルモードEMIノイズが200mV未満の電力で駆動されるべきです。この動画の投稿者の家はEMIノイズが10mV未満という、フィルターなしでもほぼ神レベルのクリーンな電源環境です：https://youtu.be/z7_RaTd2QdU?si=kAn2yIwGH3KsoQAh<br>私がこれまでに見たポータブル電源の中で比較的EMIノイズが低かったのはBluetti Apex 200だけです。動画の9分20秒を確認してください：https://youtu.be/Hp9outyRAhY?si=EjrLzSrDxZ796-bU 。それでも約650mVのノイズを発生させておりかなり高いですが、EcoFlow DELTA 3よりは大幅にマシです。究極的には、超低インピーダンスのLiFePO4バッテリーと低周波純正弦波インバーターを使って、自分専用のDIY電源システムを組むことが最善の解決策になります。</div></div>
+<div class="rc-tree">
+<div class="rc-node" id="c-bb_p129520"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">その手のUPSは新品よりは多少持ちこたえます。この手のガジェット（UPS）に投資できる多くの人たちによってテストされてきましたが、実際にはしばらくすると復旧します——即座ではないにせよ、遅延なく戻ります。<br>私はオンライン／常時インバーター給電方式のUPSがどのように動作するかを理解しています。マニュアルを確認しましたが、それらの大半は鉛蓄電池を採用しており、PCの高負荷時に瞬間的な電力を供給するには理想的ではありません。また、電力系統から完全に隔離されているわけでもありません。<br>OUPESのLiFePO4採用UPSはまだマシな選択肢ですが、依然として高周波インバーターを使用しており、そのEMIノイズレベルは未知数です。Bluetti Apex 200も別の選択肢ですが、高価な上に約650mVのEMIノイズを発生させます。<br>最善の解決策は、VatrerまたはLiTimeの12Vあるいは24V 200Ah LiFePO4バッテリーに、SungoldやAMPINVTの2kW低周波純正弦波インバーターを組み合わせることです。これらのインバーターには充電器が内蔵されていますが、商用電源からバッテリーを充電している間は、PC、モニター、ルーター、モデムをインバーターから物理的に切り離す必要があります。<br>この構成により、はるかに優れた電気的アイソレーションが実現し、電力品質に起因する多くの問題が軽減されるはずです。<br>「みんなを代表して聞くけど、これを誰が組み立てて、いくらかかるんだ？」という疑問について。<br>自分専用の電源ステーションを組むのはかなり簡単ですが、適切なコンポーネント選びが極めて重要です。電圧降下を最小限に抑え、低内部抵抗で瞬間的に膨大な電力を供給できるLiFePO4バッテリーが必要です。私の知る限り、LiTimeとVatrerは高品質で低インピーダンスのLiFePO4バッテリーを製造しています。個人的には24V 200AhのLiFePO4バッテリーを選びます。<br>また、定格2kW以上の低周波純正弦波インバーターも必要です。私が低周波インバーターを特に推奨する理由は、巨大なトランスを用いてAC電力を生成するため、高周波インバーターに比べてEMIやRFIノイズを低く抑えられる可能性があるからです。<br>自作電源ステーションのガイドがこちらです。この動画の人物は高周波純正弦波インバーターを使用しており、彼の用途には全く問題ありませんが、私たちの特定の目的においては低周波純正弦波インバーターを推奨します。<br>動画内で使われている高周波純正弦波インバーターにはバッテリー充電器が内蔵されていませんが、低周波純正弦波インバーターには通常、充電器が組み込まれています。つまり、汚れた家庭用AC壁コンセントから直接LiFePO4バッテリーを充電できます。ソーラーパネルを使って充電することも可能ですが、余計なお金と設置工事の手間がかかります。<br>このシステムを構築する総コストは、選択するLiFePO4バッテリーの容量と品質によって変わります。<br>例えば、VatrerやLiTimeは12V 100AhのLiFePO4バッテリーを約260ドルで提供しています。ただし、PCが常時500W以上を消費する場合、12V 100Ahのバッテリーでは十分な稼働時間を確保できない可能性があります。<br>Vatrerの12V 300Ah自己発熱機能付きバッテリーは約630ドル、24V 200Ahモデルは約900ドルと、かなり高額になります。<br>私のおすすめは、まず12V 100Ahのバッテリーから始めて、同じバッテリー電圧に対応する互換性のある低周波純正弦波インバーターを選ぶことです。<br>例えば12VのLiFePO4バッテリーを購入した場合、お使いの環境に応じて12V DCから110V/120V AC、または220V/230V ACへ変換するインバーターが必要です。<br>大半のPC用電源ユニットは、100V〜240V（50/60Hz）のユニバーサルAC入力に対応しています。そのため、高品質な12Vから110Vまたは120Vへの低周波純正弦波インバーターが見つかれば、お住まいの地域の標準AC電源が220Vや240Vであっても使用可能です。インバーターの出力仕様がお使いの機材と互換性があるかだけ確認してください。<br>自作電源ステーションのガイド：<br>https://youtu.be/lMUyF4NfP2s?si=jtj35ciEMsQskvCv<br>こちらはSungoldpowerのしっかりした低周波純正弦波インバーターです：<br>https://sungoldpower.com/collections/lo ... 3210988681<br>かなり高価ですが、こちらのAmpinvtのモデルならずっと手頃な価格です：<br>https://us.ampinvt.com/products/ampinvt ... VFeQv0F7_w</div></div></div>
+<div class="rc-node" id="c-bb_p129523"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">そうだけど、常時インバーター給電方式のUPSってディファレンシャルモードノイズを解消するためのものじゃないの？ それを使っても改善しないなら、そのノイズの種類自体が違ってるんじゃないか？</div></div></div>
+<div class="rc-node" id="c-bb_p129524"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">あと、あの安物のTacima製電源コンディショナーとかじゃディファレンシャルノイズは直らないの？</div></div></div>
+<div class="rc-node" id="c-bb_p129527"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">電力会社に頼んで自宅への電力供給を監視する「電力品質アナライザー」を設置してもらえば、問題を特定できるだろうか？ 通常1週間の監視期間でこの機器を設置してくれるらしいんだけど？？？</div></div></div>
+<div class="rc-node" id="c-bb_p129528"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">これらのインバーターを使って家庭用電源からDCバッテリーを充電する際は、PC、モニター、ルーター、モデムをインバーターのAC出力から必ず取り外してください。</div></div></div>
+<div class="rc-node" id="c-bb_p129529"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">電力品質アナライザーの設置について、まあ確かにそれも可能ですが、電力会社は系統インピーダンスだけでなく自宅のAC幹線インピーダンスも含めてすべてを解析する必要があります。細い電線は電気抵抗が高くなるからです。たとえ電力網自体のインピーダンスが低くても、宅内配線のインピーダンスが高いままということもあり得ます。消費電力の大きいPCの場合、配電盤からPCまでの電気配線は12 AWG以上の太さでなければなりません。さらに、伝導コモンモードEMI、ディファレンシャルモードEMI、グラウンドEMI、グラウンドループも分析する必要があります。チェックすべき項目は山ほどあります。だからこそ、超低インピーダンスのLiFePO4バッテリーと低周波純正弦波インバーターの組み合わせが電気的問題に対する究極の解決策になるのです。高インピーダンス、高いRFIノイズ、EMIノイズ、グラウンドループなどを一掃できるからです。もしこの構成を使っても全く改善が見られない場合、粗悪な電気に長期間さらされたことでPCやモニターがすでに破損しているか、そもそも電気的な問題ではなくハードウェアやソフトウェア側の問題である可能性があります。</div></div></div>
+<div class="rc-node" id="c-bb_p129531"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">これは電気的な入力遅延に対する大きな解決策になり得ます。しかし、それでもマウス操作にふわふわした浮遊感があるなら、マザーボードのUSBポートに問題があるかもしれません。例えば、私のMSI Z790I Edge WiFiマザーボードは背面のI/OにUSB 3.2ポートしかありません。それらすべてでマウス入力に浮遊感が生じ、背面にはUSB 2.0ポートが1つもありませんでした。<br>マザーボードのマニュアルを確認したところ、内部USB 2.0ピンヘッダーが1基だけあるのを見つけました。9ピンのUSB 2.0ヘッダーからUSB-Aへの変換アダプタを使ってマウスをそこに接続したところ、その違いは即座に体感できました。マウスの入力がはるかにシャープでキビキビと反応するようになったのです。最初はプラシーボ効果かと思いましたが、MouseTester v1.5で計測したところ、ポーリングレートの安定性が58%も向上していました。（英語があまり得意ではないので文法修正にAIを使っています）</div></div></div>
+<div class="rc-node" id="c-bb_p129532"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">3,000ドルもかけて何の保証があるんだ？ これがどうやって私たち全員の助けになるって言うんだ？ それとも単なる出鱈目のたわ言か？</div></div></div>
+<div class="rc-node" id="c-bb_p129533"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">「3,000ドルもかけて何の保証がある？ 出鱈目じゃないか？」という点について。<br>これが本当に電気的な問題を抱えている人たちをどう救うのか説明しましょう。まず、どのような電気トラブルが起きているのかを把握する必要があります。原因は多岐にわたります。系統側のインピーダンスが高い、宅内配線が細すぎる、宅内にグラウンドループが存在する、あるいは伝導EMI、ディファレンシャルモードEMI、コモンモードEMI、サージが極めて高い、ニュートラル〜グラウンド間電圧が0.5Vを超えているなどです。これらを1つずつ個別に対策していくには別々の専用機器が必要で、かなりの費用がかかってしまいます。<br>では、なぜ超低インピーダンスのLiFePO4バッテリーと低周波純正弦波インバーターを使うことで、これほど多岐にわたる電気的問題を解決できるのか？ その理由は、低インピーダンスのLiFePO4バッテリーなら、急激な負荷変動時でも著しい電圧降下を起こさずにPCへ電力を供給できるからです。これにより電源供給側の高インピーダンス問題が解消されます。また低周波インバーターは、その回路設計次第で過度なEMIノイズを出さずに純正弦波のAC電力を提供できます。さらにこの構成なら、適切に絶縁・接地することで電力網由来のグラウンドループも回避できます。もしそれでも改善を体感できない場合、粗悪な電源環境に長く晒されたせいでハードウェアが故障しているか、そもそも電気以外の問題である可能性が高いです。<br>それに、3,000ドルもかける必要はありません。Vatrerの12V 100Ah LiFePO4バッテリーは約260ドルですし、約250ドルのAmpinvt製1,200W定格の低周波純正弦波インバーターが使えます。これには30AのMPPTソーラー充電器とAC充電器が付いているので、ソーラーパネルや家庭の電気からバッテリーを直接充電できます。PC、モニター、ルーター、モデムの合計消費電力が1,000W未満なら、このセットで十分です。<br>https://us.ampinvt.com/products/1200w-1 ... r-40a-mppt<br>もっと安く済ませたいなら、ソーラー充電器なしの同型インバーターもあります。つまり、完全オフグリッドの環境全体でも500ドル未満で組めるのです。3,000ドルもかける必要は全くありません。</div></div></div>
+<div class="rc-node" id="c-bb_p129535"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">バッテリーだけで12,000ルーブル——まあ3,000ドルじゃないにしても、100,000ルーブル近くはする。私たちが毎日追い求めて待ち望んでいる改善が得られるという証拠はどこにあるんだ？ 証拠を見せてくれ。そんなに自信満々に書くなら、その機材を一部なり一式なり持っていて、問題が解決したと言える検証動画を撮って公開できるはずだろ？！ それをやってくれたら、明日にもその一連のガラクタを全部買って大喜びして、みんなにも報告してやるよ！<br>実際に機能している動画を送ってくれ。無駄金を使いたくないんだ！</div></div></div>
+<div class="rc-node" id="c-bb_p129537"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">彼の最新のCS2動画を見たけど、あまりちゃんとしてるようには見えないな。コメント欄でも「75%くらいしか直ってない」と言っていて、これは僕ら全員が嫌というほどよく知っているあの感覚だよ。</div></div></div>
+<div class="rc-node" id="c-bb_p129539"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">君はまるで自分の上司か何かで、私が雇われ従業員であるかのように振る舞っていますね。君に何かを証明して私に何の得があるんですか？ 私のYouTubeチャンネル（Maiza Ayzal）でApex Legendsのプレイ動画を見てもらえばいいです。私はCounter-Strikeはプレイせず、主にApex Legendsをやっています。色々な機器を試して自分で問題を解決してみてください。何をするにもお金はかかりますし、一銭も使わずにこの問題を解決することなんてできません。<br>「普通のユーザーには高すぎるし保証もない。動画を見てもエイムが凄くないから信じない」という意見について。<br>それで構いませんよ。私の腕前はトップレベルではなく、ただのカジュアルプレイヤーです。エイムトレーナーに何時間も籠もったりCounter-Strikeをやり込んだりする時間はありません。私の動画は、ヒット登録の正確さや安定したマウス入力、操作時のふわふわした浮遊感のなさなど、すべてがいかにスムーズに動いているかを見せるためのものです。</div></div></div>
+<div class="rc-node" id="c-bb_p129540"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">別にケンカを売りたいわけじゃないんだ。腕前の話は普通のことだしね。でも何かしらテストが必要だ。例えばCSのAim Botzマップに行って、制限時間内に100体のボットを倒して、効率や命中率、スピードがどうなるか全て考慮して測定するとかね。例を挙げると、ここCIS地域では32秒で終わらせる人もいれば、僕みたいに42秒の人もいるし、調子が崩れて丸々1分かかる人だっている。</div></div></div>
+<div class="rc-node" id="c-bb_p129541"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">私の経験上、もしシステムを本当に極めていて組んだ環境がちゃんと機能しているなら、不慣れなプレイヤーであっても42秒の壁くらいは軽々と超えられるはずなんだ。</div></div></div>
+</div>
+        </section>
+
+        <section class="analysis-section">
+          <div class="section-header">
+            <h2 class="section-title">ひとことノート</h2>
+          </div>
+          <div class="analysis-prose">
+            <p class="analysis-para">本スレッドでは、PCゲームにおける原因不明の入力遅延（いわゆる「電気的遅延」「floaty mouse／浮遊感のあるマウス挙動」）の発生源として、家庭内電源の品質およびマザーボードのUSBバス設計が徹底的に議論されています。</p>
+<h3 class="analysis-subhead">1. 電源品質と「電気的入力遅延」仮説</h3>
+<p class="analysis-para">海外フォーラム（Blur Busters等）の一部コミュニティでは、家庭用AC電源に乗る電磁干渉（EMI/RFIノイズ）、接地ループ（グラウンドループ）、電圧変動、配線インピーダンスの高さがPCパーツの内部レギュレーターに悪影響を及ぼし、フレームタイムの微小な乱れや入力遅延を引き起こすという仮説が長年検証されています。スレ主は、一般的な常時インバーター給電方式UPS（鉛蓄電池使用）や市販ポータブル電源（EcoFlow等）は高周波Switchingノイズが酷く（ディファレンシャルモードEMIが2,000mV超など）、瞬間的な大電流供給にも弱いため根本解決にならないと主張しています。そこで推奨されているのが、内部抵抗が極めて低いリン酸鉄リチウム（LiFePO4）バッテリーと、大型トランスを用いた「低周波純正弦波インバーター」による完全オフグリッド給電環境のDIY構築です。</p>
+<h3 class="analysis-subhead">2. 費用対効果と検証性（コミュニティの懐疑的な視点）</h3>
+<p class="analysis-para">このDIY電源アプローチに対しては、実効性とコスト面から強い疑問符が投げかけられています。バッテリーやインバーターを揃えると500ドル〜1,000ドル以上の出費になる一方、明確な科学的データやエイム測定結果（CS2のAim Botzマップでのタイム短縮等）による裏付けが乏しく、「オカルトではないか」「75%改善したという曖昧な主観にすぎない」という批判が寄せられています。特に、電力会社にパワー品質アナライザーを借りて測定するレベルの診断を行っても、宅内配線ゲージ（12 AWG等）や共通接地など変数が多すぎる点が指摘されています。</p>
+<h3 class="analysis-subhead">3. USBポートの種類とポーリングレートの安定性</h3>
+<p class="analysis-para">スレ主自身が電源以外の要因として挙げているのが、マザーボード背面のUSBポート仕様です。最新マザーボード（例: MSI Z790I Edge WiFi）の背面I/OパネルはUSB 3.2/3.1等の高速ポートのみで構成されている場合が多く、これが原因でマウスの挙動に浮遊感が生じることがあります。スレ主がマザーボード上の「内部USB 2.0ピンヘッダー」から変換アダプタ経由でマウスを接続したところ、MouseTesterにおいてポーリングレートの安定性が大幅に改善したと報告されています。高額な電源工事やバッテリー導入に踏み切る前に、まずはUSBポートの接続先見直しや干渉排除を試すのが現実的なアプローチと言えます。</p>
+          </div>
+        </section>
+
+        <nav class="related-section" aria-label="その他のスレッド">
+          <div class="section-header">
+            <h2 class="section-title">他のスレッド</h2>
+            <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
+          </div>
+          <ul class="related-list">
+            <li class="related-item"><a class="related-link" href="bb_15942.html">時間経過で悪化するマウスの重みと入力遅延はポータブル電源でも直らない？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 5件</div></li><li class="related-item"><a class="related-link" href="ocn_1800758.html">マウス操作が浮いているような違和感（Floaty mouse）の原因と対策に関する議論</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 30件</div></li><li class="related-item"><a class="related-link" href="1ym4cg5.html">Switchingシナリオでキル数を伸ばすコツ：精密な初弾フリックとキル確認の重要性</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 27件</div></li><li class="related-item"><a class="related-link" href="1ym4nbi.html">FPS初心者だけどエイムトレーナーで伸び悩んでいます。自分はFPSを辞めるべき？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 30件</div></li><li class="related-item"><a class="related-link" href="1ym5m8w.html">Staticの技術を上達させるには？海外勢が語るフリックと感度のコツ</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 12件</div></li>
+          </ul>
+        </nav>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
+        </form>
+
+        <section class="gear-section">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          <p class="analysis-para">このスレッドでは特定製品の指定はありません（エイム技術・設定中心の議論）。</p>
+        </section>
+
+        <section class="x-account-section"><div class="section-header"><h2 class="section-title">X (Twitter)</h2></div><div class="x-account-box"><a class="x-account-link" href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp ↗</a></div></section>
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
+        <div>UPDATED: 2026.12.22 · 523 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
+        <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {
+      const u = window.location.href;
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }
+    function copyPageUrl(btn) {
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+  </script>
+</body>
+</html>

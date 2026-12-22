@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ブラウザ型ポーリングレート測定ツールの精度と限界【MouseTesterとの差】 | エイム沼の海外ログ</title>
+  <meta name="description" content="ブラウザ上でHzやジッターを計測できるチェッカーが公開され、高ポーリングレート時の挙動について議論が交わされました。専用ソフトであるMouseTesterとの数値の乖離や、ブラウザ・OSによる入力バッチ処理の影響が明らかになっています。 ブラウザ型テスターはJavaScriptのイベントループやOSのバッチ…">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GVJ6WP67D7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GVJ6WP67D7');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
+      var itemName = a.dataset.itemName || '';
+      if (!itemName) {
+        var card = a.closest('.gear-row, .rank-row, .device-summary-box, .device-index-row');
+        var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hero-name, .device-index-name') : null;
+        itemName = nameEl ? nameEl.textContent.trim() : '';
+      }
+      gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
+    });
+  </script>
+  <link rel="canonical" href="https://aimswamp.com/articles/ocn_1818926.html">
+  <link rel="alternate" type="application/atom+xml" title="エイム沼の海外ログ Atom Feed" href="https://aimswamp.com/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="ブラウザ型ポーリングレート測定ツールの精度と限界【MouseTesterとの差】 | エイム沼の海外ログ">
+  <meta property="og:description" content="ブラウザ上でHzやジッターを計測できるチェッカーが公開され、高ポーリングレート時の挙動について議論が交わされました。専用ソフトであるMouseTesterとの数値の乖離や、ブラウザ・OSによる入力バッチ処理の影響が明らかになっています。 ブラウザ型テスターはJavaScriptのイベントループやOSのバッチ…">
+  <meta property="og:url" content="https://aimswamp.com/articles/ocn_1818926.html">
+  <meta property="og:image" content="https://aimswamp.com/ogp/ogp-mouse.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.com/ogp/ogp-mouse.png">
+  <meta name="twitter:site" content="@aimswamp">
+  <meta name="twitter:title" content="ブラウザ型ポーリングレート測定ツールの精度と限界【MouseTesterとの差】 | エイム沼の海外ログ">
+  <meta name="twitter:description" content="ブラウザ上でHzやジッターを計測できるチェッカーが公開され、高ポーリングレート時の挙動について議論が交わされました。専用ソフトであるMouseTesterとの数値の乖離や、ブラウザ・OSによる入力バッチ処理の影響が明らかになっています。 ブラウザ型テスターはJavaScriptのイベントループやOSのバッチ…">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "ブラウザ型ポーリングレート測定ツールの精度と限界【MouseTesterとの差】", "text": "みなさん、こんにちは。\nブラウザ上で動作するマウスのポーリングレート測定ツールを作ったので、この手の話題に本気で関心を持っているこのコミュニティで共有したいと思いました。\nマウス・ポーリングレート・テスト｜無料オンライン・ポーリングレート・チェッカー\n\nこのツールで測定できる項目：\n・リアルタイムのポーリングレート（Hz表示。OSとブラウザによる処理を経た実効USBレート）\n・平均値、最大値、下位5%（Low 5%）の数値 — 単発の最大値よりも安定性のほうが重要です\n・標準偏差／ジッター…\n[ツール] 無料ブラウザベース・マウス・ポーリングレート・テスター – Hz・安定性・下位5%統計の表示", "description": "ブラウザ上でHzやジッターを計測できるチェッカーが公開され、高ポーリングレート時の挙動について議論が交わされました。専用ソフトであるMouseTesterとの数値の乖離や、ブラウザ・OSによる入力バッチ処理の影響が明らかになっています。 ブラウザ型テスターはJavaScriptのイベントループやOSのバッチ…", "inLanguage": "ja", "url": "https://aimswamp.com/articles/ocn_1818926.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.com/articles/ocn_1818926.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "datePublished": "2026-12-22T03:15:56.886085+00:00", "dateModified": "2026-12-22T03:15:56.886085+00:00", "commentCount": 5, "articleSection": "マウス", "image": "https://aimswamp.com/ogp/ogp-mouse.png", "comment": [{"@type": "Comment", "text": "ナイスなツールだね！ただ、測定精度がどれくらい高いのかが気になるところ。手元の環境で試した結果を載せておくよ。\na) 改造済みRazer Viper V2 Pro（HyperPolling Wireless Dongle使用、2000Hz設定）\nb) Finalmouse ULX（付属ドングル使用、1000Hz設定）\nブラウザはEdgeを使用した。君のツールで見ると、かなりのジッター（数値のバラつき）が出ているね。", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/ocn_1818926.html"}, "datePublished": "2026-12-22T03:15:56.886085+00:00"}, {"@type": "Comment", "text": "Viper V2 ProとULXの両方で時間をかけてテストしてくれて本当にありがとう！どちらも最高峰のマウスだし、君の結果はブラウザ型テスターが直面する最大の課題をまさに浮き彫りにしてくれているよ。\n精度に関する疑問に答えると、そこで見えている「ジッター」はマウスのハードウェア側の不具合ではなく、ほぼ間違いなくブラウザやOSレベルで生じているジッターなんだ。EdgeのようなChromium系ブラウザは、マウス入力をJavaScriptのイベントループを通して処理している。マウスが毎秒1000回や2000回（1msや0.5msごと）のレポートを猛烈に送り込んできた場合、ブラウザ側がそれらを完全に等間隔で処理しきれなくなるんだ。その結果、Windowsやブラウザのエンジンがそれらのイベントをまとめて一括処理（バッチ処理）したり、CPUやメインスレッドの負荷状況に応じてわずかに遅延させたりしてしまう。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1818926.html"}, "datePublished": "2026-12-22T03:15:56.886085+00:00"}, {"@type": "Comment", "text": "俺のマウスだと、このブラウザテスターでは平均300〜400Hz、最大1000Hzという表示だった。だけどMouseTester_v1.5.3を使うと、平均は約1000Hzを示してそこから上下に振れる程度だったよ。\nちなみにmouserate.exeだと平均約700Hz、MouseRate.jarだと平均1000Hz、MouseMovementRecorder_1.7だと400〜1400Hzという結果になった。", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/ocn_1818926.html"}, "datePublished": "2026-12-22T03:15:56.886085+00:00"}, {"@type": "Comment", "text": "ここまで詳細なクロス比較をしてくれて本当に感謝するよ！まさにこのコミュニティから求めていたような深い検証内容だね。\n君が得た結果は、ブラウザと低レイヤーのソフトウェアがマウス入力をどう処理しているかの決定的な違いを綺麗に表している。俺のブラウザテスターでも最大値1000Hzを検出できているということは、ブラウザ自体がマウスからの1ms間隔のレポートを正しく受け取ってはいる証拠なんだ。\nそれなのに、ブラウザ上で平均値が300〜400Hzまで落ち込んでしまった理由（MouseTesterが約1000Hzを維持できているのに対して）は、主にマウスを動かす速度とJSイベントループの仕様に起因している。\nMouseTester_v1.5.3のようなプログラムは、WindowsのRaw Inputに直接フックしている。これらは非常に感度が高く、小さく動かしたり一定の速度で動かしていなかったりしても高いHzを検知できる。一方でブラウザの場合、1000Hzのポーリングレートを完全に飽和させるには、マウスを非常に高速かつ途切れることなく大きく円を描くように動かす必要があるんだ。少しでも動かす速度を落とし", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1818926.html"}, "datePublished": "2026-12-22T03:15:56.886085+00:00"}, {"@type": "Comment", "text": "そのマウスのポーリングレート測定ツール、かなり便利そうだね。追加でソフトウェアをインストールする必要がなくて、ブラウザ上で直接動くところが気に入ったよ。", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/ocn_1818926.html"}, "datePublished": "2026-12-22T03:15:56.886085+00:00"}], "keywords": "Razer Viper V2 Pro, Finalmouse UltralightX", "isBasedOn": "https://www.overclock.net/threads/tool-free-browser-based-mouse-polling-rate-tester-%E2%80%93-shows-hz-stability-low-5-stats.1818926/"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.com/"}, {"@type": "ListItem", "position": 2, "name": "マウス", "item": "https://aimswamp.com/index.html?sub=MouseReview"}, {"@type": "ListItem", "position": 3, "name": "ブラウザ型ポーリングレート測定ツールの精度と限界【MouseTesterとの差】", "item": "https://aimswamp.com/articles/ocn_1818926.html"}]}]</script>
+  <link rel="stylesheet" href="../style.css?v=a3cdbdc8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=optional" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">スレッド一覧</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a>
+            <span class="meta-sep">/</span>
+            <span>コメント 5件</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">ブラウザ型ポーリングレート測定ツールの精度と限界【MouseTesterとの差】</h1>
+          <p class="thread-source-line">
+            元スレッド: <a href="https://www.overclock.net/threads/tool-free-browser-based-mouse-polling-rate-tester-%E2%80%93-shows-hz-stability-low-5-stats.1818926/" target="_blank" rel="noopener">[Tool] Free Browser-Based Mouse Polling Rate Tester – Shows Hz, Stability &amp; Low-5% Stats</a>
+          </p>
+        </header>
+
+        <section class="consensus-sheet">
+          <p class="consensus-hook">ブラウザ上でHzやジッターを計測できるチェッカーが公開され、高ポーリングレート時の挙動について議論が交わされました。専用ソフトであるMouseTesterとの数値の乖離や、ブラウザ・OSによる入力バッチ処理の影響が明らかになっています。</p>
+          <div class="consensus-head">スレッドの要点</div>
+          <ul class="consensus-list"><li>ブラウザ型テスターはJavaScriptのイベントループやOSのバッチ処理の影響を受けるため、ジッターが大きく出やすい。</li><li>真のハードウェア性能やクリーンな入力ログを計測するなら、WindowsのRaw Inputを直接フックするMouseTesterなどの専用ソフトが現在もゴールドスタンダードである。</li><li>ブラウザチェッカーは、マウスが125Hz制限になっていないかや公称値まで出ているかをインストール不要で手軽に確認する「簡易チェッカー（動作確認）」として有用である。</li></ul>
+        </section>
+        <section class="gear-section gear-section-mobile-top">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-pos">高評価</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Razer%20Viper%20V2%20Pro">Razer Viper V2 Pro</a></h3>
+              <p class="gear-desc">トップクラスの性能を持つマウスとして言及され、HyperPolling Wireless Dongleを用いた2000Hz環境のテストに使用された。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Razer Viper V2 Pro" href="https://www.amazon.co.jp/s?k=Razer+Viper+V2+Pro&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Razer Viper V2 Pro" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRazer%2520Viper%2520V2%2520Pro%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-pos">高評価</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Finalmouse%20UltralightX">Finalmouse UltralightX</a></h3>
+              <p class="gear-desc">付属のワイヤレスドングルを用いた1000Hz動作の検証に使用され、トップティアのデバイスとして扱われている。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Finalmouse UltralightX" href="https://www.amazon.co.jp/s?k=Finalmouse+UltralightX&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Finalmouse UltralightX" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FFinalmouse%2520UltralightX%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="thread-log-section">
+          <div class="section-header">
+            <h2 class="section-title">コメント（5件）</h2>
+          </div>
+          <div class="rc-op-post" id="op-post"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span></div><div class="rc-body">みなさん、こんにちは。<br>ブラウザ上で動作するマウスのポーリングレート測定ツールを作ったので、この手の話題に本気で関心を持っているこのコミュニティで共有したいと思いました。<br>マウス・ポーリングレート・テスト｜無料オンライン・ポーリングレート・チェッカー<br><br>このツールで測定できる項目：<br>・リアルタイムのポーリングレート（Hz表示。OSとブラウザによる処理を経た実効USBレート）<br>・平均値、最大値、下位5%（Low 5%）の数値 — 単発の最大値よりも安定性のほうが重要です<br>・標準偏差／ジッター…<br>[ツール] 無料ブラウザベース・マウス・ポーリングレート・テスター – Hz・安定性・下位5%統計の表示</div></div>
+<div class="rc-tree">
+<div class="rc-node" id="c-ocn_p29563195"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ナイスなツールだね！ただ、測定精度がどれくらい高いのかが気になるところ。手元の環境で試した結果を載せておくよ。<br>a) 改造済みRazer Viper V2 Pro（HyperPolling Wireless Dongle使用、2000Hz設定）<br>b) Finalmouse ULX（付属ドングル使用、1000Hz設定）<br>ブラウザはEdgeを使用した。君のツールで見ると、かなりのジッター（数値のバラつき）が出ているね。</div></div></div>
+<div class="rc-node" id="c-ocn_p29565394"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">Viper V2 ProとULXの両方で時間をかけてテストしてくれて本当にありがとう！どちらも最高峰のマウスだし、君の結果はブラウザ型テスターが直面する最大の課題をまさに浮き彫りにしてくれているよ。<br>精度に関する疑問に答えると、そこで見えている「ジッター」はマウスのハードウェア側の不具合ではなく、ほぼ間違いなくブラウザやOSレベルで生じているジッターなんだ。EdgeのようなChromium系ブラウザは、マウス入力をJavaScriptのイベントループを通して処理している。マウスが毎秒1000回や2000回（1msや0.5msごと）のレポートを猛烈に送り込んできた場合、ブラウザ側がそれらを完全に等間隔で処理しきれなくなるんだ。その結果、Windowsやブラウザのエンジンがそれらのイベントをまとめて一括処理（バッチ処理）したり、CPUやメインスレッドの負荷状況に応じてわずかに遅延させたりしてしまう。<br>つまり、このサイト上に表示されている標準偏差やジッターは、純粋なUSB入力そのものではなく、パイプライン全体（マウス → OS → ブラウザエンジン → JS）を反映したものなんだ。MouseTesterのような低レイヤーの専用ツールはRaw Inputデータを直接読み取っているから、いつでも遥かにクリーンなグラフを描画できるというわけさ。</div></div></div>
+<div class="rc-node" id="c-ocn_p29563285"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">俺のマウスだと、このブラウザテスターでは平均300〜400Hz、最大1000Hzという表示だった。だけどMouseTester_v1.5.3を使うと、平均は約1000Hzを示してそこから上下に振れる程度だったよ。<br>ちなみにmouserate.exeだと平均約700Hz、MouseRate.jarだと平均1000Hz、MouseMovementRecorder_1.7だと400〜1400Hzという結果になった。</div></div></div>
+<div class="rc-node" id="c-ocn_p29565398"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ここまで詳細なクロス比較をしてくれて本当に感謝するよ！まさにこのコミュニティから求めていたような深い検証内容だね。<br>君が得た結果は、ブラウザと低レイヤーのソフトウェアがマウス入力をどう処理しているかの決定的な違いを綺麗に表している。俺のブラウザテスターでも最大値1000Hzを検出できているということは、ブラウザ自体がマウスからの1ms間隔のレポートを正しく受け取ってはいる証拠なんだ。<br>それなのに、ブラウザ上で平均値が300〜400Hzまで落ち込んでしまった理由（MouseTesterが約1000Hzを維持できているのに対して）は、主にマウスを動かす速度とJSイベントループの仕様に起因している。<br>MouseTester_v1.5.3のようなプログラムは、WindowsのRaw Inputに直接フックしている。これらは非常に感度が高く、小さく動かしたり一定の速度で動かしていなかったりしても高いHzを検知できる。一方でブラウザの場合、1000Hzのポーリングレートを完全に飽和させるには、マウスを非常に高速かつ途切れることなく大きく円を描くように動かす必要があるんだ。少しでも動かす速度を落としたり、単純な左右の往復操作をしたりすると、ブラウザのJavaScriptエンジンが記録するイベント数が瞬時に減少し、計算される平均値が大きく引き下げられてしまう。<br>純粋かつハードウェアレベルの挙動を追跡するなら、君の言う通りMouseTesterが今でもゴールドスタンダードなのは間違いないよ。俺が作ったツールは、どちらかというと「マウスが誤って125Hzに制限されていないか」や「公称の最大速度まで出ているか」をサッと確認するための簡易チェックを目的としているんだ。<br>ちなみに気になったんだけど、俺のサイトで試した時は高速で連続的な円運動をしていた？それとも一般的な左右の往復運動だったかな？</div></div></div>
+<div class="rc-node" id="c-ocn_p29658493"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">そのマウスのポーリングレート測定ツール、かなり便利そうだね。追加でソフトウェアをインストールする必要がなくて、ブラウザ上で直接動くところが気に入ったよ。</div></div></div>
+</div>
+        </section>
+
+        <section class="analysis-section">
+          <div class="section-header">
+            <h2 class="section-title">ひとことノート</h2>
+          </div>
+          <div class="analysis-prose">
+            <h3 class="analysis-subhead">1. ブラウザベース測定とネイティブツールの構造的な違い</h3>
+<p class="analysis-para">ゲーミングマウスのポーリングレート測定において長年デファクトスタンダードとして使われているのが「MouseTester」などのネイティブ実行ツールです。これらはWindowsのRaw Input APIに直接フックし、カーネルレベルに近い段階でマウスから送信されるパケットの間隔（インターバル時間）を高精度に取得します。対してブラウザベースの測定ツールは、USBコントローラ→OS→ブラウザエンジン（Blink等）→JavaScriptのイベントループという多段階のパイプラインを経由します。このため、仮にハードウェア側が正確に1000Hz（1ms間隔）や2000Hz（0.5ms間隔）でパケットを送信していても、ブラウザの描画やメインスレッドの負荷によってイベントがまとめ処理（coalescing）されたり遅延したりし、結果としてグラフ上に大きな「ジッター」や極端な振れ幅として記録されてしまいます。</p>
+<h3 class="analysis-subhead">2. 飽和速度と平均値の低下問題</h3>
+<p class="analysis-para">フォーラム内での検証において、MouseTesterでは平均1000Hzを維持できている環境でも、ブラウザツールでは平均300〜400Hz程度まで落ち込む挙動が報告されました。マウスのセンサーは動かした距離・速度に応じてパケットを生成するため、1000Hzを常に飽和（サチュレート）させるには一定以上の速さでマウスを動かし続ける必要があります。Raw Inputを監視する専用ツールはわずかな移動でもポーリングレートを精密に拾いますが、ブラウザのJSエンジンは高速で大きな円運動などを継続しないとイベントの間引きが発生しやすく、平均値が低く算出される傾向があります。</p>
+<h3 class="analysis-subhead">3. 高ポーリングレート時代の簡易チェックの立ち位置</h3>
+<p class="analysis-para">近年のマウスは2000Hz〜8000Hzといったハイポーリングレート対応が一般化していますが、Windows側の設定ミスや特定ゲームの相性、あるいはファームウェアの不具合で125Hzや500Hzに固定されてしまうトラブルも珍しくありません。ブラウザベースのツールは、厳密なジッター解析やセンサーの微小なブレを暴く用途には不向きであるものの、「追加ソフトウェアをインストールしたくない」「出先や職場のPCで手軽に定格値が出ているか確認したい」という用途のファーストステップとしては利便性が認められています。</p>
+          </div>
+        </section>
+
+        <nav class="related-section" aria-label="その他のスレッド">
+          <div class="section-header">
+            <h2 class="section-title">他のスレッド</h2>
+            <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
+          </div>
+          <ul class="related-list">
+            <li class="related-item"><a class="related-link" href="ocn_1800758.html">マウス操作が浮いているような違和感（Floaty mouse）の原因と対策に関する議論</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 30件</div></li><li class="related-item"><a class="related-link" href="ocn_1820883.html">4000Hzマウスのテレメトリ診断ツールと低遅延モード不安定化の分析</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 8件</div></li><li class="related-item"><a class="related-link" href="1xfqdvx.html">【相談】手首固定つかみ持ちに最適なマウス探し：Viper V2 Proの低重心形状から脱却したい</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 6件</div></li><li class="related-item"><a class="related-link" href="1xgjd5p.html">ARTISAN 零 Sakuraの美しさと海外コミュニティのゲーミングマウス談義</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MousepadReview">マウスパッド・ソール</a> · コメント 13件</div></li><li class="related-item"><a class="related-link" href="1yn1wic.html">マウスMod制作者が病気療養を発表。Scyrox V8とOP1シェイプを組み合わせる次期プロジェクトの目的とは？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 4件</div></li>
+          </ul>
+        </nav>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
+        </form>
+
+        <section class="gear-section gear-section-has-items">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-pos">高評価</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Razer%20Viper%20V2%20Pro">Razer Viper V2 Pro</a></h3>
+              <p class="gear-desc">トップクラスの性能を持つマウスとして言及され、HyperPolling Wireless Dongleを用いた2000Hz環境のテストに使用された。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Razer Viper V2 Pro" href="https://www.amazon.co.jp/s?k=Razer+Viper+V2+Pro&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Razer Viper V2 Pro" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRazer%2520Viper%2520V2%2520Pro%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-pos">高評価</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Finalmouse%20UltralightX">Finalmouse UltralightX</a></h3>
+              <p class="gear-desc">付属のワイヤレスドングルを用いた1000Hz動作の検証に使用され、トップティアのデバイスとして扱われている。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Finalmouse UltralightX" href="https://www.amazon.co.jp/s?k=Finalmouse+UltralightX&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Finalmouse UltralightX" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FFinalmouse%2520UltralightX%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="x-account-section"><div class="section-header"><h2 class="section-title">X (Twitter)</h2></div><div class="x-account-box"><a class="x-account-link" href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp ↗</a></div></section>
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
+        <div>UPDATED: 2026.12.22 · 523 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
+        <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {
+      const u = window.location.href;
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }
+    function copyPageUrl(btn) {
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+  </script>
+</body>
+</html>

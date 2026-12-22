@@ -180609,7 +180609,7 @@
         "text": "まったく同じUSBポートを使って、Performance Modeのほうでは4000Hzで綺麗に0.25msのフラットな直線を維持できているわけだから、君のWindowsのUSBスタックやDPC経路はすでに4kHzをクリーンに処理できる能力を証明しているよ。この結果からすると、Windowsがデータストリームを詰まらせているのではなく、Extreme Mode時におけるマウス内MCUまたは2.4GHzドングルのファームウェア側のスケジューリングに原因があると考えるのが妥当だね。\nもしWindowsのRaw Inputに届く前、ケーブル/無線の段階ですでにジッターが発生しているかを証明したいなら、Wireshark + USBPcapを使ってレシーバーのUSBトラフィックをキャプチャし、両モードでのURB（USB Request Block）完了間隔を調べてみるといい。ホストPC側のスケジューリング要因を完全に除外したいなら、WPR/WPA（DPC/ISRおよびUSBプロファイル付きのETW）でトレースを取るのも手だ。もし生パケットのUSBキャプチャ時点ですでに0.1〜0.8msの縞状の乱れが出ているなら、Windows側のスレッド優先度をどう調整しようが平滑化することは不可能で、完全にファームウェア側の問題ということになるよ。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.com/articles/ocn_1820883.html",
     "x_intent_url": "https://x.com/intent/tweet?text=4000Hz%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AE%E9%80%9A%E4%BF%A1%E3%81%8C%E4%B9%B1%E3%82%8C%E3%82%8B%E5%8E%9F%E5%9B%A0%E3%81%AFPC%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E5%A4%A7%0A%0A%E3%83%BB%E9%80%9A%E5%B8%B8%E3%83%A2%E3%83%BC%E3%83%89%E3%81%A70.25ms%E7%B6%AD%E6%8C%81%E3%81%AA%E3%82%89PC%E5%81%B4%E3%81%AF%E6%AD%A3%E5%B8%B8%0A%E3%83%BB%E6%A5%B5%E7%AB%AF%E3%81%AA%E4%BD%8E%E9%81%85%E5%BB%B6%E3%83%A2%E3%83%BC%E3%83%89%E3%81%A7MCU%E3%81%AE%E5%87%A6%E7%90%86%E3%81%8C%E7%A0%B4%E7%B6%BB%0A%E3%83%BB%E6%A4%9C%E8%A8%BC%E3%81%AF%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8FMouseTester%E5%BF%85%E9%A0%88%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1820883.html",
@@ -180810,7 +180810,7 @@
         "text": "そのマウスのポーリングレート測定ツール、かなり便利そうだね。追加でソフトウェアをインストールする必要がなくて、ブラウザ上で直接動くところが気に入ったよ。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.com/articles/ocn_1818926.html",
     "x_intent_url": "https://x.com/intent/tweet?text=%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E5%9E%8B%E3%83%9E%E3%82%A6%E3%82%B9Hz%E3%83%81%E3%82%A7%E3%83%83%E3%82%AB%E3%83%BC%E3%81%AE%E9%99%90%E7%95%8C%E3%81%A8%E5%B0%82%E7%94%A8%E3%83%84%E3%83%BC%E3%83%AB%E3%81%AE%E5%B7%AE%E3%81%8C%E5%88%A4%E6%98%8E%0A%0A%E3%83%BB%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E7%B5%8C%E7%94%B1%E3%81%AFJS%E3%81%A8OS%E3%81%AE%E3%83%90%E3%83%83%E3%83%81%E5%87%A6%E7%90%86%E3%81%A7%E3%82%B8%E3%83%83%E3%82%BF%E3%83%BC%E3%81%8C%E5%A2%97%E5%A4%A7%0A%E3%83%BB%E5%8E%B3%E5%AF%86%E3%81%AA%E3%83%8F%E3%83%BC%E3%83%89%E6%80%A7%E8%83%BD%E6%B8%AC%E5%AE%9A%E3%81%AFMouseTester%E3%81%8C%E9%89%84%E6%9D%BF%0A%E3%83%BB%E6%89%8B%E8%BB%BD%E3%81%AB125Hz%E5%88%B6%E9%99%90%E3%82%84%E6%9C%80%E5%A4%A7Hz%E3%82%92%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B%E7%B0%A1%E6%98%93%E7%94%A8%E9%80%94%E3%81%AB%E3%81%AF%E6%9C%80%E9%81%A9%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1818926.html",
@@ -181575,7 +181575,7 @@
         "text": "F11キーを2回押すか、Windows+Dでゲームアイコンをクリックして戻って。VALORANTなら、Alt+Tabのたびにビデオ設定のNVIDIA Reflexをオフ→オン+ブーストと切り替えてみて。あとWindows 11ではGPUハードウェアスケジューリングを無効にして。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.com/articles/ocn_1800758.html",
     "x_intent_url": "https://x.com/intent/tweet?text=FPS%E3%81%A7%E3%83%9E%E3%82%A6%E3%82%B9%E6%93%8D%E4%BD%9C%E3%81%8C%E6%B0%B7%E3%81%AE%E4%B8%8A%E3%82%92%E6%BB%91%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E6%B5%AE%E3%81%8F%E7%8F%BE%E8%B1%A1%E3%80%81%E3%81%9D%E3%81%AE%E6%AD%A3%E4%BD%93%E3%81%A8%E5%AF%BE%E7%AD%96%E3%81%A8%E3%81%AF%EF%BC%9F%0A%E3%83%91%E3%83%BC%E3%83%84%E5%85%A8%E4%BA%A4%E6%8F%9B%E3%81%97%E3%81%A6%E3%82%82%E7%9B%B4%E3%82%89%E3%81%AA%E3%81%84%E8%AC%8E%E3%81%AE%E7%97%87%E7%8A%B6%E3%81%AB%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%8C%E8%BF%AB%E3%82%8B%E7%B5%90%E8%AB%96%E3%80%82%0A%E3%83%BB%E5%8E%9F%E5%9B%A0%E3%81%AFWindows%E3%81%AB%E3%82%88%E3%82%8B%E3%83%89%E3%83%A9%E3%82%A4%E3%83%90%E3%81%AE%E5%BC%B7%E5%88%B6%E6%9B%B8%E3%81%8D%E6%8F%9B%E3%81%88%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%0A%E3%83%BBNVIDIA%E7%B3%BBGPU%E3%81%AE%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%83%AC%E3%82%A4%E6%A9%9F%E8%83%BD%E3%82%84%E3%82%A2%E3%82%AF%E3%82%BB%E3%83%A9%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%8C%E5%BD%B1%E9%9F%BF%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1800758.html",
@@ -181961,7 +181961,7 @@
         "text": "私の経験上、もしシステムを本当に極めていて組んだ環境がちゃんと機能しているなら、不慣れなプレイヤーであっても42秒の壁くらいは軽々と超えられるはずなんだ。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.com/articles/bb_15801.html",
     "x_intent_url": "https://x.com/intent/tweet?text=%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AE%E6%B5%AE%E9%81%8A%E6%84%9F%E3%82%84%E5%85%A5%E5%8A%9B%E9%81%85%E5%BB%B6%E3%81%AF%E9%9B%BB%E6%BA%90%E3%83%8E%E3%82%A4%E3%82%BA%E3%81%8C%E5%8E%9F%E5%9B%A0%EF%BC%9F%E6%B5%B7%E5%A4%96%E6%8E%B2%E7%A4%BA%E6%9D%BF%E3%81%AE%E6%A4%9C%E8%A8%BC%E7%B5%90%E6%9E%9C%0A%0A%E3%83%BB%E3%83%9D%E3%82%BF%E9%9B%BB%E3%82%84%E9%AB%98%E5%91%A8%E6%B3%A2UPS%E3%81%AF%E9%AB%98%E5%91%A8%E6%B3%A2EMI%E3%81%A7%E9%80%86%E5%8A%B9%E6%9E%9C%E3%81%AB%E3%81%AA%E3%82%8A%E3%82%84%E3%81%99%E3%81%84%0A%E3%83%BB%E4%BD%8E%E5%91%A8%E6%B3%A2%E7%B4%94%E6%AD%A3%E5%BC%A6%E6%B3%A2%E3%82%A4%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%A8LiFePO4%E9%9B%BB%E6%B1%A0%E3%81%AEDIY%E7%B5%A6%E9%9B%BB%E3%81%8C%E8%AD%B0%E8%AB%96%0A%E3%83%BBUSB3.2%E3%81%8B%E3%82%89%E5%86%85%E9%83%A8USB2.0%E3%83%98%E3%83%83%E3%83%80%E3%83%BC%E5%A4%89%E6%9B%B4%E3%81%A7%E5%AE%89%E5%AE%9A%E6%80%A7%E5%A4%A7%E5%B9%85%E6%94%B9%E5%96%84%E3%81%AE%E5%A0%B1%E5%91%8A%E3%82%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_15801.html",
@@ -182149,10 +182149,2602 @@
         "text": "250Ahの12V鉛蓄電池を使って完全なオフグリッド化を試したよ。AC-DC変換をパスするためにDC-DCの600W電源ユニットを使って、12V駆動のモニターとルーターも全部AC-DC変換なしでバッテリーに直接繋いだんだ。でも全く改善しなかった。PCが完全に壊れてるか、何かしらの空間的なウイルス（電磁波）だよ。もう分からなくなって2ヶ月前に諦めた。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.com/articles/bb_15942.html",
     "x_intent_url": "https://x.com/intent/tweet?text=%E6%99%82%E9%96%93%E7%B5%8C%E9%81%8E%E3%81%A7%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%8C%E9%87%8D%E3%81%8F%E3%81%AA%E3%82%8B%E7%8F%BE%E8%B1%A1%E3%81%AB%E5%A4%A7%E5%AE%B9%E9%87%8F%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC%E3%81%AE%E3%82%AA%E3%83%95%E3%82%B0%E3%83%AA%E3%83%83%E3%83%89%E9%A7%86%E5%8B%95%E3%82%92%E6%A4%9C%E8%A8%BC%0A%0A%E3%83%BB%E3%83%9D%E3%82%BF%E9%9B%BB%E3%82%84%E8%93%84%E9%9B%BB%E6%B1%A0%E3%81%A7%E5%AE%8C%E5%85%A8%E9%9A%94%E9%9B%A2%E3%81%97%E3%81%A6%E3%82%82%E9%81%85%E5%BB%B6%E3%81%AF%E7%9B%B4%E3%82%89%E3%81%9A%0A%E3%83%BBLAN%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%82%92%E6%8A%9C%E3%81%84%E3%81%A6Wi-Fi%E9%81%8B%E7%94%A8%E3%81%A7%E3%82%82%E5%86%8D%E7%99%BA%0A%E3%83%BB%E9%9B%BB%E6%BA%90%E3%83%8E%E3%82%A4%E3%82%BA%E5%AF%BE%E7%AD%96%E3%82%92%E3%82%84%E3%82%8A%E5%B0%BD%E3%81%8F%E3%81%97%E3%81%9F%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%82%82%E8%AB%A6%E3%82%81%E6%B0%97%E5%91%B3%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_15942.html",
     "created_at": "2026-12-22T03:21:22.235379+00:00"
+  },
+  {
+    "id": "ocn_1588408",
+    "subreddit": "MouseReview",
+    "source": "Overclock.net (Mice)",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "teensy mod and firmware for g100s",
+    "selftext_en": "features:\n-1000hz/1ms report rate\n-5ms faster button response than g303\n-up to 10500 native(as in no firmware scaling) cpi, but with unusable amounts of jitter\n).\n-dpi steps of 83.33 like on g402 and...\nteensy mod and firmware for g100s",
+    "image_urls": [],
+    "score": 139,
+    "num_comments": 139,
+    "permalink": "https://www.overclock.net/threads/teensy-mod-and-firmware-for-g100s.1588408/",
+    "comments": [
+      "[+1] That's some massive work here man, take my respect!",
+      "[+1] Wow. Cool",
+      "[+1] I...applaud this man. I've seen him displaying nuggets of knowledge all the time around here, but this project confirms qsxcv is indeed a level 2 super-genius.",
+      "[+1] Quote:\nAgreed.",
+      "[+1] Nice work!\nWould probably buy all of this (including the G100s) if it had sidebuttons.",
+      "[+1] wOw... you did it! Great work, man!",
+      "[+1] Jesus. Christ.",
+      "[+1] Awesome work! Already ordering teensy and regulator",
+      "[+1] This is pretty awesome. I'd love some more details on performance, like how it affects max speed etc. I liked the g100s sans the low max speed.",
+      "[+1] Quote:\nAnd he persistently avoids capitalization... - fair to say he is truly: the mouse whisperer.",
+      "[+1] Nice work.\nQuote:\nMe too ^",
+      "[+1] This is awesome, just amazed by your constant progress in the pursuit of perfection!",
+      "[+1] wow, nice.\nmust be a lot of fun to try all the differences in tracking, which you can just switch back and forth in the own firmware.",
+      "[+1] That's awesome!\nI'm also interested if it influences things like tracking speed and such. Any chance for some MouseTester screens?",
+      "[+1] Impressive!\nQuote:\nMe too ^\nClick to expand...\n+1",
+      "[+1] Quote:\nThis. Please.",
+      "[+1] there's nothing especially wrong with the original firmware for any of the logitech mice, and you can get at most ~5% more by pushing the framerate\nnote: i got lucky with this particular am010; even before the mod it malfunctions a bit higher than my other g100s's: http://www.overclock.net/t/1574730/logitech-g100s/0_100#post_24471718\nthis is what i got with teensy g100s, with framerate set to max. (g100s writes 0x82 to fr register, g402 writes 0x84, lower means higher framerate, and here i used 0x80)\ni think it might be a bit higher if i used the g302's or g100s's register configs",
+      "[+1] too much work. Maybe if it was for the G1/mx300",
+      "[+1] @qsxcv what doesyour polling interval look like?\nAttempting to copy this code into my teensy 502 code results in polling every 2ms.\nCode:\nCode:\nUDINT &= ~(1<<SOFI);\nwhile(!(UDINT & (1<<SOFI)));",
+      "[+1] mine is 1ms always\nwhat does the rest of your main loop look like?",
+      "[+1] Quote:\nThis is my main loop & setup - I took some of the stuff from your 102 code because it saved on calculations.",
+      "[+1] How's the LOD ?",
+      "[+1] @furiosus is usb_mouse_update identical to mine? what if you remove the button polling?\nbtw dont do spi_reg_write(0x02, 0x00); // Clears any residual motion\nin the loop, or it will lose any motion that happens between the burst read and that.\nQuote:\nsame as g100s and g402 but you can probably adjust a register to tune it a but",
+      "[+1] That is impressive, nice job!\nIt's the beginning of a new era, where we'll be making our own firmwares and soon we'll be printing 3d shells. I CAN SEE IT!!!!\nBut anyways, have you thought about doing it with the Abyssus or even the Sensei? Maybe you'll be able to decrease the accel of the a9500, and that would be pretty cool.\nOr just remove the smoothing on the abyssus and make it usable without Razer Synapse.",
+      "[+1] Quote:\nqsxcv can do the firmware. We need someone who would do the CAD design. Then find a decent factory and raise the money. Finding a person who CAD knowledge shouldn't be hard. Raising the money might not be hard if the design is appealing enough. I guess the hardest part is the factory.\nThe \"accel\" problems for the 9500/9800 are a combination of coding and the laser. I think more so the laser. In other words, you won't be making those sensors behave like LED sensors, hence the existence of the 3310."
+    ],
+    "comment_tree": [
+      {
+        "id": "ocn_p24812035",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "That's some massive work here man, take my respect!",
+        "body_ja": "これはとんでもなく素晴らしい成果だな、心からリスペクトするよ！"
+      },
+      {
+        "id": "ocn_p24812128",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Wow. Cool",
+        "body_ja": "うわ、すごい。格好いいな。"
+      },
+      {
+        "id": "ocn_p24812136",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I...applaud this man. I've seen him displaying nuggets of knowledge all the time around here, but this project confirms qsxcv is indeed a level 2 super-genius.",
+        "body_ja": "この人に心からの拍手を送りたい。これまでも掲示板で素晴らしい知識を披露しているのを見てきたが、このプロジェクトでqsxcvがレベル2のスーパージェニウスであることが確定したね。"
+      },
+      {
+        "id": "ocn_p24812154",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nAgreed.",
+        "body_ja": "引用：\n完全に同意だ。"
+      },
+      {
+        "id": "ocn_p24812168",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Nice work!\nWould probably buy all of this (including the G100s) if it had sidebuttons.",
+        "body_ja": "素晴らしい成果だ！\nサイドボタンさえあれば、これら全て（G100sも含めて）買い揃えたいくらいだよ。"
+      },
+      {
+        "id": "ocn_p24812179",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "wOw... you did it! Great work, man!",
+        "body_ja": "うわあ…本当にやり遂げたんだね！見事な仕事だ！"
+      },
+      {
+        "id": "ocn_p24812184",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Jesus. Christ.",
+        "body_ja": "なんてことだ、凄すぎる。"
+      },
+      {
+        "id": "ocn_p24812187",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Awesome work! Already ordering teensy and regulator",
+        "body_ja": "最高にクールな作業だ！さっそくTeensyとレギュレータを注文したよ。"
+      },
+      {
+        "id": "ocn_p24812294",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "This is pretty awesome. I'd love some more details on performance, like how it affects max speed etc. I liked the g100s sans the low max speed.",
+        "body_ja": "かなり凄いね。最高追従速度にどう影響するかなど、パフォーマンスの詳細をもっと知りたいな。G100sは最高追従速度の低さ以外は大好きだったから。"
+      },
+      {
+        "id": "ocn_p24812296",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nAnd he persistently avoids capitalization... - fair to say he is truly: the mouse whisperer.",
+        "body_ja": "引用：\nしかも頑なに大文字を使わないスタイルを貫いている…まさに「マウスの囁き手（ウィスパラー）」と呼ぶにふさわしい人物だね。"
+      },
+      {
+        "id": "ocn_p24812425",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Nice work.\nQuote:\nMe too ^",
+        "body_ja": "素晴らしい成果だ。\n引用：\n自分も同じく知りたい。"
+      },
+      {
+        "id": "ocn_p24812440",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "This is awesome, just amazed by your constant progress in the pursuit of perfection!",
+        "body_ja": "本当に素晴らしい。完璧を追求し続ける君の進歩には毎回驚かされるよ！"
+      },
+      {
+        "id": "ocn_p24812986",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "wow, nice.\nmust be a lot of fun to try all the differences in tracking, which you can just switch back and forth in the own firmware.",
+        "body_ja": "うわあ、いいね。\n自作ファームウェアの中でトラッキングの違いを自在に切り替えて色々と試せるのは、きっとすごく楽しいだろうな。"
+      },
+      {
+        "id": "ocn_p24813230",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー14",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "That's awesome!\nI'm also interested if it influences things like tracking speed and such. Any chance for some MouseTester screens?",
+        "body_ja": "素晴らしいね！\nトラッキング速度などに影響があるのか自分も興味があるよ。MouseTesterのスクリーンショットを見せてもらうことはできるかい？"
+      },
+      {
+        "id": "ocn_p24813232",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー15",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Impressive!\nQuote:\nMe too ^\nClick to expand...\n+1",
+        "body_ja": "圧巻だ！\n引用：\n自分もだ。\n+1"
+      },
+      {
+        "id": "ocn_p24813331",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nThis. Please.",
+        "body_ja": "引用：\nこれだ。ぜひ頼む。"
+      },
+      {
+        "id": "ocn_p24813457",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "there's nothing especially wrong with the original firmware for any of the logitech mice, and you can get at most ~5% more by pushing the framerate\nnote: i got lucky with this particular am010; even before the mod it malfunctions a bit higher than my other g100s's: http://www.overclock.net/t/1574730/logitech-g100s/0_100#post_24471718\nthis is what i got with teensy g100s, with framerate set to max. (g100s writes 0x82 to fr register, g402 writes 0x84, lower means higher framerate, and here i used 0x80)\ni think it might be a bit higher if i used the g302's or g100s's register configs",
+        "body_ja": "Logicoolのどのマウスの純正ファームウェアも特に悪い部分があるわけではないし、フレームレートを追い込んでもせいぜい約5%向上する程度だよ。\n注：自分が使ったこのAM010個体は運が良くて、改造前から他のG100sより少し高い速度まで動作していたんだ：http://www.overclock.net/t/1574730/logitech-g100s/0_100#post_24471718\nこれはTeensy化したG100sでフレームレートを最大に設定した時のデータ。（G100sはFRレジスタに0x82を書き込み、G402は0x84を書き込む。数値が低いほど高フレームレートになり、ここでは0x80を使用した）\nG302やG100sのレジスタ設定を使えば、もう少し高くなるかもしれない。"
+      },
+      {
+        "id": "ocn_p24813577",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー16",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "too much work. Maybe if it was for the G1/mx300",
+        "body_ja": "作業量が多すぎるな。G1やMX300用だったらやったかもしれないけれど。"
+      },
+      {
+        "id": "ocn_p24813971",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "@qsxcv what doesyour polling interval look like?\nAttempting to copy this code into my teensy 502 code results in polling every 2ms.\nCode:\nCode:\nUDINT &= ~(1<<SOFI);\nwhile(!(UDINT & (1<<SOFI)));",
+        "body_ja": "@qsxcv ポーリング間隔はどんな感じになっている？\nこのコードを自分のTeensy 502用コードにコピーしようとすると、2msごとのポーリングになってしまうんだ。\nコード：\nCode:\nUDINT &= ~(1<<SOFI);\nwhile(!(UDINT & (1<<SOFI)));"
+      },
+      {
+        "id": "ocn_p24814002",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "mine is 1ms always\nwhat does the rest of your main loop look like?",
+        "body_ja": "自分の環境では常に1msになっているよ。\nメインループの残りのコードはどんな感じになっている？"
+      },
+      {
+        "id": "ocn_p24814134",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nThis is my main loop & setup - I took some of the stuff from your 102 code because it saved on calculations.",
+        "body_ja": "引用：\nこれが自分のメインループとセットアップだよ。計算が省けるから、君の102用コードからいくつか流用させてもらったんだ。"
+      },
+      {
+        "id": "ocn_p24814154",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー17",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "How's the LOD ?",
+        "body_ja": "LOD（リフトオフディスタンス）の具合はどう？"
+      },
+      {
+        "id": "ocn_p24814368",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "@furiosus is usb_mouse_update identical to mine? what if you remove the button polling?\nbtw dont do spi_reg_write(0x02, 0x00); // Clears any residual motion\nin the loop, or it will lose any motion that happens between the burst read and that.\nQuote:\nsame as g100s and g402 but you can probably adjust a register to tune it a but",
+        "body_ja": "@furiosus usb_mouse_update は自分のものと全く同じかい？ ボタンのポーリング処理を外してみたらどうなる？\nちなみに、ループ内で spi_reg_write(0x02, 0x00); // 残留モーションをクリア を実行しては駄目だよ。バーストリードとの間に発生した動きが失われてしまうからね。\n引用：\nLODはG100sやG402と同じだけど、レジスタを調整すれば少しチューニングできると思う。"
+      },
+      {
+        "id": "ocn_p24814559",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー18",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "That is impressive, nice job!\nIt's the beginning of a new era, where we'll be making our own firmwares and soon we'll be printing 3d shells. I CAN SEE IT!!!!\nBut anyways, have you thought about doing it with the Abyssus or even the Sensei? Maybe you'll be able to decrease the accel of the a9500, and that would be pretty cool.\nOr just remove the smoothing on the abyssus and make it usable without Razer Synapse.",
+        "body_ja": "本当に素晴らしい、見事な出来だ！\n自分たちで独自のファームウェアを作り、すぐに3Dプリントでシェルを作るようになる新しい時代の始まりだな。目に浮かぶよ！！！！\nところで、AbyssusやSenseiでこれを試す予定はあるかい？Avago A9500の加速度を抑えることができたら最高だし、あるいはAbyssusのスムージングを除去してRazer Synapseなしで使えるようにするとかさ。"
+      },
+      {
+        "id": "ocn_p24814628",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー19",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nqsxcv can do the firmware. We need someone who would do the CAD design. Then find a decent factory and raise the money. Finding a person who CAD knowledge shouldn't be hard. Raising the money might not be hard if the design is appealing enough. I guess the hardest part is the factory.\nThe \"accel\" problems for the 9500/9800 are a combination of coding and the laser. I think more so the laser. In other words, you won't be making those sensors behave like LED sensors, hence the existence of the 3310.",
+        "body_ja": "引用：\nqsxcvがファームウェアを作れるなら、あとはCAD設計ができる人が必要だね。それからちゃんとした工場を見つけて資金を募るんだ。CADの知識がある人を見つけるのは難しくないし、デザインが魅力的であれば資金集めも難しくないはず。一番難しいのは工場探しだろうね。\n9500/9800の「加速度」問題はコードとレーザーの組み合わせによるものだ。どちらかといえばレーザー側の影響が大きいと思う。言い換えれば、それらのセンサーをLEDセンサー（光学式）のように挙動させることはできない。だからこそPMW3310が存在するんだから。"
+      }
+    ],
+    "title_ja": "Logicool G100sのTeensyカスタムファームウェア改造：応答速度短縮とセンサー限界調整",
+    "hook_ja": "Overclock.netの改造コミュニティにて、Teensyマイクロコントローラを用いてLogicool G100sのファームウェアを自作するプロジェクトが公開されました。1000Hzポーリングレートの実現やボタン応答速度の劇的な改善、フレームレート制御による追従速度向上が検証されています。",
+    "op_post_ja": "機能：\n- 1000Hz / 1ms レポートレート\n- G303よりも5ms高速なボタン応答速度\n- ファームウェアによるスケーリングなしの最大10500ネイティブCPI（ただしジッターが大きく実用的ではないレベル）\n- G402などと同様の83.33単位のDPIステップ... \nG100s用Teensy改造およびカスタムファームウェア",
+    "consensus_points": [
+      "Teensy等のマイコンを用いた自作ファームウェア改造により、純正基板や純正ファームウェアの制限を超えた性能向上が可能。",
+      "ボタン応答速度の短縮（G303比で5ms高速化）や1000Hzポーリングレート化が実現されている。",
+      "センサー（AM010）のフレームレートレジスタ調整により、最高追従速度（PCS）がわずかに改善する。"
+    ],
+    "detailed_analysis_ja": "本スレッドは、Overclock.netのマウス改造コミュニティにおいて歴史的な名機とされる「Logicool G100s」に、Teensyマイクロコントローラを組み込んで自作ファームウェアを書き込むハードウェア・ソフトウェア双方のカスタムプロジェクトに関する技術的議論です。\n\n【1. G100sの魅力と当時の技術的課題】\nLogicool G100sは、その軽量かつシンプルな卵型形状により、多くの競技ゲーマーから長年愛されてきたマウスです。しかし、純正状態ではポーリングレートが500Hzに制限されていたり、クリック遅延や最高追従速度（PCS: Physical Control Speed）に限界があるという欠点を抱えていました。\n\n【2. Teensyマイコンによる完全制御】\n投稿者（qsxcv氏）は、マウス内部に小型マイコン「Teensy」を搭載し、光学センサー（AM010）からSPI通信で直接生データを読み取る独自ファームウェアを開発しました。これにより、標準のレポートレートを1000Hz（1ms間隔）へ引き上げると同時に、不要なデバウンス処理を排除してLogicool G303よりもさらに5ms高速なクリック応答性能を達成しています。\n\n【3. センサーレジスタの直接操作による性能追求】\n自作ファームウェアの最大の利点は、センサー内部のレジスタ値を直接書き換えられる点にあります。フレームレート制御レジスタ（FRレジスタ）の値を書き換えることで最高フレームレートでセンサーを稼働させ、耐スピード性能を約5%引き上げる検証結果が示されました。この取り組みは、後にコミュニティ内で自作マウスの設計やカスタム基板開発が活発化する大きな先駆けとなりました。",
+    "devices": [
+      {
+        "name": "Logicool G100s",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "軽量で形状の評価が高いが、純正状態では最高追従速度やポーリングレートに制限がある。カスタムファームウェアにより1000Hz化とクリック応答速度向上が達成された。"
+      },
+      {
+        "name": "Logicool G303",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "クリック応答速度の比較対象として言及され、カスタムG100sの方が5ms高速であると示された。"
+      },
+      {
+        "name": "Logicool G402",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "DPIステップの仕様やセンサーのフレームレートレジスタ設定の比較対象として言及された。"
+      }
+    ],
+    "x_main_post": "Logicool G100sを自作ファームウェアで極限まで性能引き上げ！海外有志がTeensyマイコンを組み込み以下の性能向上を達成。\n\n・ポーリングレート1000Hz対応\n・G303比でボタン応答が5ms高速化\n・センサー調整で耐スピード性能向上",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "G100sを改造して性能を上げられるのだ？",
+        "caption": "G100sを極限改造？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "マイコンを載せて自作ファームウェアを書き込む改造が話題だよ！",
+        "caption": "自作ファームで限界突破"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "具体的に何が変わるのだ？",
+        "caption": "何が変わるの？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "1000Hz化と、Logicool G303より5ms速いボタン応答を実現したんだよ！",
+        "caption": "1000Hz化＆爆速応答"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "センサーのレジスタ調整で、最高追従速度も少し伸びるんだよね！",
+        "caption": "耐スピード性能も向上"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "純正基板の限界を超えるロマン改造なのだ！",
+        "caption": "ロマンあふれる改造！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ、はんだ付けと高度なC言語の知識が必要だから注意してね！",
+        "caption": "高度な技術が必要"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "ocn_p24812035",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "これはとんでもなく素晴らしい成果だな、心からリスペクトするよ！"
+      },
+      {
+        "id": "ocn_p24812128",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "うわ、すごい。格好いいな。"
+      },
+      {
+        "id": "ocn_p24812136",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "この人に心からの拍手を送りたい。これまでも掲示板で素晴らしい知識を披露しているのを見てきたが、このプロジェクトでqsxcvがレベル2のスーパージェニウスであることが確定したね。"
+      },
+      {
+        "id": "ocn_p24812154",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "引用：\n完全に同意だ。"
+      },
+      {
+        "id": "ocn_p24812168",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "素晴らしい成果だ！\nサイドボタンさえあれば、これら全て（G100sも含めて）買い揃えたいくらいだよ。"
+      },
+      {
+        "id": "ocn_p24812179",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "うわあ…本当にやり遂げたんだね！見事な仕事だ！"
+      },
+      {
+        "id": "ocn_p24812184",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "なんてことだ、凄すぎる。"
+      },
+      {
+        "id": "ocn_p24812187",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "最高にクールな作業だ！さっそくTeensyとレギュレータを注文したよ。"
+      },
+      {
+        "id": "ocn_p24812294",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "かなり凄いね。最高追従速度にどう影響するかなど、パフォーマンスの詳細をもっと知りたいな。G100sは最高追従速度の低さ以外は大好きだったから。"
+      },
+      {
+        "id": "ocn_p24812296",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "引用：\nしかも頑なに大文字を使わないスタイルを貫いている…まさに「マウスの囁き手（ウィスパラー）」と呼ぶにふさわしい人物だね。"
+      },
+      {
+        "id": "ocn_p24812425",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "素晴らしい成果だ。\n引用：\n自分も同じく知りたい。"
+      },
+      {
+        "id": "ocn_p24812440",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "本当に素晴らしい。完璧を追求し続ける君の進歩には毎回驚かされるよ！"
+      },
+      {
+        "id": "ocn_p24812986",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "うわあ、いいね。\n自作ファームウェアの中でトラッキングの違いを自在に切り替えて色々と試せるのは、きっとすごく楽しいだろうな。"
+      },
+      {
+        "id": "ocn_p24813230",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー14",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "素晴らしいね！\nトラッキング速度などに影響があるのか自分も興味があるよ。MouseTesterのスクリーンショットを見せてもらうことはできるかい？"
+      },
+      {
+        "id": "ocn_p24813232",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー15",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "圧巻だ！\n引用：\n自分もだ。\n+1"
+      },
+      {
+        "id": "ocn_p24813331",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "引用：\nこれだ。ぜひ頼む。"
+      },
+      {
+        "id": "ocn_p24813457",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "Logicoolのどのマウスの純正ファームウェアも特に悪い部分があるわけではないし、フレームレートを追い込んでもせいぜい約5%向上する程度だよ。\n注：自分が使ったこのAM010個体は運が良くて、改造前から他のG100sより少し高い速度まで動作していたんだ：http://www.overclock.net/t/1574730/logitech-g100s/0_100#post_24471718\nこれはTeensy化したG100sでフレームレートを最大に設定した時のデータ。（G100sはFRレジスタに0x82を書き込み、G402は0x84を書き込む。数値が低いほど高フレームレートになり、ここでは0x80を使用した）\nG302やG100sのレジスタ設定を使えば、もう少し高くなるかもしれない。"
+      },
+      {
+        "id": "ocn_p24813577",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー16",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "作業量が多すぎるな。G1やMX300用だったらやったかもしれないけれど。"
+      },
+      {
+        "id": "ocn_p24813971",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "@qsxcv ポーリング間隔はどんな感じになっている？\nこのコードを自分のTeensy 502用コードにコピーしようとすると、2msごとのポーリングになってしまうんだ。\nコード：\nCode:\nUDINT &= ~(1<<SOFI);\nwhile(!(UDINT & (1<<SOFI)));"
+      },
+      {
+        "id": "ocn_p24814002",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "自分の環境では常に1msになっているよ。\nメインループの残りのコードはどんな感じになっている？"
+      },
+      {
+        "id": "ocn_p24814134",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "引用：\nこれが自分のメインループとセットアップだよ。計算が省けるから、君の102用コードからいくつか流用させてもらったんだ。"
+      },
+      {
+        "id": "ocn_p24814154",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー17",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "LOD（リフトオフディスタンス）の具合はどう？"
+      },
+      {
+        "id": "ocn_p24814368",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "@furiosus usb_mouse_update は自分のものと全く同じかい？ ボタンのポーリング処理を外してみたらどうなる？\nちなみに、ループ内で spi_reg_write(0x02, 0x00); // 残留モーションをクリア を実行しては駄目だよ。バーストリードとの間に発生した動きが失われてしまうからね。\n引用：\nLODはG100sやG402と同じだけど、レジスタを調整すれば少しチューニングできると思う。"
+      },
+      {
+        "id": "ocn_p24814559",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー18",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "本当に素晴らしい、見事な出来だ！\n自分たちで独自のファームウェアを作り、すぐに3Dプリントでシェルを作るようになる新しい時代の始まりだな。目に浮かぶよ！！！！\nところで、AbyssusやSenseiでこれを試す予定はあるかい？Avago A9500の加速度を抑えることができたら最高だし、あるいはAbyssusのスムージングを除去してRazer Synapseなしで使えるようにするとかさ。"
+      },
+      {
+        "id": "ocn_p24814628",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー19",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "引用：\nqsxcvがファームウェアを作れるなら、あとはCAD設計ができる人が必要だね。それからちゃんとした工場を見つけて資金を募るんだ。CADの知識がある人を見つけるのは難しくないし、デザインが魅力的であれば資金集めも難しくないはず。一番難しいのは工場探しだろうね。\n9500/9800の「加速度」問題はコードとレーザーの組み合わせによるものだ。どちらかといえばレーザー側の影響が大きいと思う。言い換えれば、それらのセンサーをLEDセンサー（光学式）のように挙動させることはできない。だからこそPMW3310が存在するんだから。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/ocn_1588408.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=Logicool%20G100s%E3%82%92%E8%87%AA%E4%BD%9C%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%A7%E6%A5%B5%E9%99%90%E3%81%BE%E3%81%A7%E6%80%A7%E8%83%BD%E5%BC%95%E3%81%8D%E4%B8%8A%E3%81%92%EF%BC%81%E6%B5%B7%E5%A4%96%E6%9C%89%E5%BF%97%E3%81%8CTeensy%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3%E3%82%92%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF%E4%BB%A5%E4%B8%8B%E3%81%AE%E6%80%A7%E8%83%BD%E5%90%91%E4%B8%8A%E3%82%92%E9%81%94%E6%88%90%E3%80%82%0A%0A%E3%83%BB%E3%83%9D%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%881000Hz%E5%AF%BE%E5%BF%9C%0A%E3%83%BBG303%E6%AF%94%E3%81%A7%E3%83%9C%E3%82%BF%E3%83%B3%E5%BF%9C%E7%AD%94%E3%81%8C5ms%E9%AB%98%E9%80%9F%E5%8C%96%0A%E3%83%BB%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E8%AA%BF%E6%95%B4%E3%81%A7%E8%80%90%E3%82%B9%E3%83%94%E3%83%BC%E3%83%89%E6%80%A7%E8%83%BD%E5%90%91%E4%B8%8A%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1588408.html",
+    "created_at": "2026-12-22T16:22:28.614715+00:00"
+  },
+  {
+    "id": "ocn_1589644",
+    "subreddit": "MouseReview",
+    "source": "Overclock.net (Mice)",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "USB mouse hard overclocking (2000 Hz+)",
+    "selftext_en": "Preface:\nIf you can not underclock even then you can not overclock definitely!\nDon't ask help for overclocking here without magic words \"I can set a lower rate but not a higher\".\nAnd yes, to be 100% sure of the result it's good to know before trying to test NEW device that your SYSTEM allows such kind of overclocking with help of one of the \"tested and approved\" devices listed below.\nOriginal post:\nTesters wanted!\nOne month before I modified USB overclocking software for work in...\nUSB mouse hard overclocking (2000 Hz+)",
+    "image_urls": [],
+    "score": 1315,
+    "num_comments": 1315,
+    "permalink": "https://www.overclock.net/threads/usb-mouse-hard-overclocking-2000-hz.1589644/",
+    "comments": [
+      "[+1] Cool. I get slightly more stable polling rate in Win10 with safe mode. Might try later.",
+      "[+1] games not worked at test mod",
+      "[+1] Interesting. Will try in a bit\nedit*could only downclock, but im probably doing something wrong",
+      "[+1] Quote:\nQuote:\nThis feature in the code of Windows 8/8.1/10's USBXHCI.SYS, is it possible to find it in other (3.0) controller drivers too?\nWelp, at least I can find out which mouse if any works the fastest internally in terms of buffer filling rate/motion burst read rate then.",
+      "[+1] What difference will you notice between 1000Mhz and 4000Mhz? Is it for gaming or some other performance?\nSent from my G7-L01 using Tapatalk",
+      "[+1] Edit: hertz not Mhz sorry.\nSent from my G7-L01 using Tapatalk",
+      "[+1] Marginally less input lag for one thing: On single events like clicking a mouse button USB polling adds latency up to a full poll interval, i. e. up to 1ms at 1kHz, but only 0.25ms at 4kHz; on average 750 / 2 = 375us faster input. Again, marginal.\nAdditionally a continuous flow of data as you get with standard mouse surface tracking will appear smoother; an update each 250us as opposed to each 1000us means your cursor travel/game rotation is less jumpy. You could also argue a greater polling rate more accurately reproduces the physical tracking path as lower polling introduces a kind of path correction (see Polling Misnomer: http://www.overclock.net/t/1251156/an-overview-of-mouse-technology ) as per digital sample rate logic. But as opposed to audio or whatever in mousing the reproduction accuracy for \"inbetweens\" in constant motion is largely irrelevant; you only really care where you end up at and that's the same for all poll rates. Maybe when you are drawing stuff the visually corrective effect could be annoying, but there you can simply move your mouse more slowly to circumvent this effect.",
+      "[+1] Thanks\nI'm using a corsair m65 @ 1000hz so I will see if I can reach 2000hz for research purposes\nanother question, is this easily reversible?\nSent from my G7-L01 using Tapatalk",
+      "[+1] Yes. Since you get a GUI, polling rate reversion is just a few clicks. Complete reversion works by uninstalling the hidusbf filter driver (right-click HIDUSBFU.inf and hit install) and disabling testmode.",
+      "[+1] Quote:\nIt's the feature of hardware controller, of couse, but now it can work only with MS drivers. The reason is the same as overclocking of low speed devices now not worked with Windows 7 + USB 3.0 controllers - i can't RE all OEM drivers in the world\nAnd yes, direct host controller (outside the driver) programming is possible - but this task is _huge_.",
+      "[+1] I think people need to have ps/2 keyboard/mouse. Incase things go south like me",
+      "[+1] nmouse 4k\nUsing 64 doesn't seem to work any differently to the 32 setting.\nDimr\n32: Mouserate Uncheck current rate:",
+      "[+1] Total win!!!\n>Using 64 doesn't seem to work any differently to the 32 setting.\nIt's normal - if the device don't ready to send data to controller when controller asks then controller simply drop the poll.\nP.S. 8000 hz version is not the joke\nP.P.S. Attachments below are content for the first post.",
+      "[+1] 3400 seems to be the max my motherboard can poll",
+      "[+1] Would it be possible to make a driver that would allow hz between 500 and 1000? Most people can get above 500 but not 1000 consistently, i.e. options for in between both such as 600, 700, 800, 900.?",
+      "[+1] Quote:\nAFAIK, no.\nP.S. Over-quoting is waste of energy, storage space and time of other people.",
+      "[+1] Tested System:\nWindows Server 2016 TP 4\nMouse:\nLogitech G303\nResult:\n1000Hz\n31Hz aka. 2000Hz\n62Hz aka. 4000Hz\nSo it looks like something is happening. Logitech Gaming Software has been disabled and uninstalled, just to make sure.\nusbxhci.sys seems to be the same as for Windows 10.\nAnd I've only been able to change the Hz when I checked \"Process Parent\". Maybe this helps out",
+      "[+1] I can only reduce the polling rate on my G303, tried both USB 2 and 3 ports but I can't increase the polling rate past what I've selected in the drivers.",
+      "[+1] Basically the same for me as you can see above. There is a change of like 1Hz between it, which I can reproduce basically everytime.\nSo I guess the G303 itself is the limiting factor which we probably can't do anything about.\nEdit: Just for the peaks. Otherwise it's still stable at 1kHz",
+      "[+1] wat\ni was looking into this a few days ago\ni think: i thought:\nto make use of the 125us usb microframes you need to have the usb in hi-speed mode\nand i don't think any mouse's mcu supports that\nQuote:\nmousetester interval plots are much better imo",
+      "[+1] what the fushfjwjdjfjwjdndjajjx\nW M O\nM\nO\nedit:\nmlt04 does 4000hz stably . but since dpi is 400, you need to keep the mouse moving pretty quickly:\nedit2\nlooked at usb data pin on oscilloscope\nindeed 4000hz polling works\nbut whether the mouse responds to every poll depends on the firmware\nfor instance, g100s:\nhttp://i.imgur.com/Xeoj28u.png\nstill runs at \"500hz\" because there's some limit in the firmware to only respond every 2ms.",
+      "[+1] my teensy+g100s: limited to 1000hz\n((( will try to figure out why later.\nfirst, lets look at my other mice\ng302: limited to 1000hz yes i checked process parent, and underclocking to 125hz works. probably (unintentionally) firmware limited\ng303: ^\ng402: ^\ng502brick: ^\nlogitech's intervals are always quantized to 1ms: http://i.imgur.com/JkQmzOI.png . probably because there's stuff in the firmware that's like hardcoded to run every 1ms\nfinalmouse @ 4000 polling: http://i.imgur.com/jEUNbI9.png\nfinalmouse @ 2000 polling: http://i.imgur.com/5FxMCT9.png\ntorq x5: limited to 1000hz but unlike logitech's newer mice, the interval isn't quantized to milliseconds: http://i.imgur.com/Jjj2tgs.png\ngod damn my torqx5's clicks are nice.\nkinzu v1: soo close. 2000hz: http://i.imgur.com/tMh8MkG.png 4000hz: http://i.imgur.com/my4sF7I.png\nQuote:\nnot always\nfor instance, on my computer, the jitter doesn't differ between 1ms or 2ms polling\nbut in any program that prints out the hz (e.g. dimr, mouserate, mousemovementrecorder, etc...)\nhigher polling rates will always appear to have more jitter. this is an illusion due to how the function 1/x is not linear.",
+      "[+1] It'd be interesting if 4000hz would make the Paten/Fatal1ty 1010 actually hit 999hz(stuck at 333hz at 1000hz normally). I was apparently doing it wrong since 31 made it 31hz instead. Meh, oh well. Might try another time.",
+      "[+1] make sure to enable xhci in bios\nand devicemanager should look like this\nhttp://i.imgur.com/wbm0WyX.png\nblahhh so tempting to install win10 on my main drive",
+      "[+1] Quote:\nYou have composite device, not pure hid device. But no difference.\nIf device have more than 31(62) Hz when you select 31(62) Hz - you make setup as expected and have right driver\nQuote:\nIf you have 2000+ you can see that in any rate test program\nQuote:\nHardware confirmation - nice!\nQuote:\nSo I must make what i said - wait 8000 Hz test version some time [hours] later\nQuote:\nWow!",
+      "[+1] Quote:\nIn idle they can be more or less the same; try playing music or have some other work-intensive program open though and this should change.\nQuote:\nThat's true but also obvious. The hardware USB communication between mouse and host should be rock solid because the mouse is always doing the same thing regardless and the host controller is made with these timings in mind; has an internal clock of its own (microframes timings). I. e. there's no hardware jitter. The timing disruption comes from the CPU not addressing/processing the inputs timely enough and the CPU's ability to do that properly obviously depends on the amount of stuff it has to do - including amount of inputs.\nAlso: WMO wins AGAIN? This will not make me install Windows 10. This will not make me install Windows 10. This will not make me... - I bet it even does 8kHz.\nQuote:"
+    ],
+    "comment_tree": [
+      {
+        "id": "ocn_p24847093",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Cool. I get slightly more stable polling rate in Win10 with safe mode. Might try later.",
+        "body_ja": "いいね。Win10のセーフモードだとポーリングレートが少し安定するんだよね。後で試してみるかも。"
+      },
+      {
+        "id": "ocn_p28701489",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "games not worked at test mod",
+        "body_ja": "テストモードだとゲームが起動しないな"
+      },
+      {
+        "id": "ocn_p24847101",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Interesting. Will try in a bit\nedit*could only downclock, but im probably doing something wrong",
+        "body_ja": "興味深いね。後で試してみるよ。\n編集: クロックダウンしかできなかった、たぶん何かやり方を間違えてるんだと思う。"
+      },
+      {
+        "id": "ocn_p24847328",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nQuote:\nThis feature in the code of Windows 8/8.1/10's USBXHCI.SYS, is it possible to find it in other (3.0) controller drivers too?\nWelp, at least I can find out which mouse if any works the fastest internally in terms of buffer filling rate/motion burst read rate then.",
+        "body_ja": "引用：\n引用：\nWindows 8/8.1/10のUSBXHCI.SYSコード内にあるこの機能って、他の（3.0）コントローラーのドライバーでも見つけられるのかな？\nなるほど、少なくともバッファの充填速度やモーションバーストの読み取り速度の意味で、内部的にどのマウスが一番速く動作するのか判明させられそうだね。"
+      },
+      {
+        "id": "ocn_p24847348",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "What difference will you notice between 1000Mhz and 4000Mhz? Is it for gaming or some other performance?\nSent from my G7-L01 using Tapatalk",
+        "body_ja": "1000MHzと4000MHzでどんな違いを感じ取れるの？ゲーム用なのか、それとも他のパフォーマンスのためなのかな？\nG7-L01のTapatalkから送信"
+      },
+      {
+        "id": "ocn_p24847356",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Edit: hertz not Mhz sorry.\nSent from my G7-L01 using Tapatalk",
+        "body_ja": "編集: MHzじゃなくてヘルツ（Hz）でした、すみません。\nG7-L01のTapatalkから送信"
+      },
+      {
+        "id": "ocn_p24847466",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Marginally less input lag for one thing: On single events like clicking a mouse button USB polling adds latency up to a full poll interval, i. e. up to 1ms at 1kHz, but only 0.25ms at 4kHz; on average 750 / 2 = 375us faster input. Again, marginal.\nAdditionally a continuous flow of data as you get with standard mouse surface tracking will appear smoother; an update each 250us as opposed to each 1000us means your cursor travel/game rotation is less jumpy. You could also argue a greater polling rate more accurately reproduces the physical tracking path as lower polling introduces a kind of path correction (see Polling Misnomer: http://www.overclock.net/t/1251156/an-overview-of-mouse-technology ) as per digital sample rate logic. But as opposed to audio or whatever in mousing the reproduction accuracy for \"inbetweens\" in constant motion is largely irrelevant; you only really care where you end up at and that's the same for all poll rates. Maybe when you are drawing stuff the visually corrective effect could be annoying, but there you can simply move your mouse more slowly to circumvent this effect. Plus, 1kHz is already \"path-accurate\" enough anyways - at least I don't think artists are maneuvering their hands consciously on a 1ms-scale.\nOn the flipside, swamping your CPU with 4k+ USB interrupts per second increases CPU load and decreases polling stability/precision ( http://www.overclock.net/t/1550666/usb-polling-precision ). Which basically means mouse stutter, noticeable in games primarily.\n1kHz is plenty and we don't really need more. This is just interesting fun and play. Near-instantaneous isochronous communication between host and mouse could still be worthwhile in the future, but for that we'd need a dedicated real-time interface with CPU-independent input processing and mice that internally support sending out their data at rates far beyond the USB standard (i. e. after each individual frame correlation step, which is 6000-12000 times per second?).",
+        "body_ja": "ひとつは、わずかな入力遅延の短縮だね。マウスボタンのクリックのような単発イベントでは、USBポーリングによって最大で1ポーリング周期分の遅延が加わる。つまり1kHzなら最大1msだけど、4kHzならたった0.25msになり、平均して750 / 2 = 375us入力が速くなる。繰り返しになるが、極めてわずかな差だ。\nさらに、通常の表面トラッキングで得られる連続的なデータフローがより滑らかに見えるようになる。1000usごとではなく250usごとに更新されることで、カーソル移動やゲーム内の視点回転のカクつきが減る。また、デジタルのサンプルレートの論理に従えば、ポーリングレートが低いと一種の直線補正（Polling Misnomerを参照）が発生するため、ポーリングレートが高いほど物理的なトラッキング軌跡をより正確に再現できるとも主張できる。しかしオーディオなどとは異なり、マウス操作における定常運動の「中間点」の再現精度はほとんど無意味だ。本当に重要なのは移動の最終到達点だけであり、それはどのポーリングレートでも変わらない。描画作業などをするときには視覚的な修正効果が邪魔に感じるかもしれないが、その場合は単にマウスをよりゆっくり動かせば回避できる。それに、1kHzでもすでに「軌道再現」としては十分に正確だ。少なくとも、絵を描く人が1ms単位のスケールで意識して手を動かしているとは思えない。\n裏を返せば、毎秒4k以上のUSB割り込みでCPUを溢れさせると、CPU負荷が増加し、ポーリングの安定性・精度が低下する（USB Polling Precisionを参照）。これは基本的にマウスのカクつきを意味し、主にゲーム内で顕著に現れる。\n1kHzで十分すぎるし、これ以上は本当に必要ない。これは単なる興味深い実験と遊びにすぎない。ホストとマウス間のほぼ瞬間的なアイソクロナス通信は将来的に価値があるかもしれないが、そのためにはCPUから独立した入力処理を行う専用のリアルタイムインターフェースと、USB規格を遥かに超えるレート（つまり個々のフレーム相関ステップごと、毎秒6000〜12000回？）でデータを送信することを内部的にサポートするマウスが必要になるだろう。"
+      },
+      {
+        "id": "ocn_p24847483",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Thanks\nI'm using a corsair m65 @ 1000hz so I will see if I can reach 2000hz for research purposes\nanother question, is this easily reversible?\nSent from my G7-L01 using Tapatalk",
+        "body_ja": "ありがとう。\n自分はCorsair M65を1000Hzで使ってるから、研究目的で2000Hzに届くか試してみるよ。\nもう一つ質問なんだけど、これって簡単に元に戻せる？\nG7-L01のTapatalkから送信"
+      },
+      {
+        "id": "ocn_p24847503",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Yes. Since you get a GUI, polling rate reversion is just a few clicks. Complete reversion works by uninstalling the hidusbf filter driver (right-click HIDUSBFU.inf and hit install) and disabling testmode.",
+        "body_ja": "うん。GUIがあるから、ポーリングレートを元に戻すのは数クリックで終わるよ。完全に元に戻すには、hidusbfフィルタードライバーをアンインストールして（HIDUSBFU.infを右クリックして「インストール」を押す）、テストモードを無効化するだけだ。"
+      },
+      {
+        "id": "ocn_p24847533",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Quote:\nIt's the feature of hardware controller, of couse, but now it can work only with MS drivers. The reason is the same as overclocking of low speed devices now not worked with Windows 7 + USB 3.0 controllers - i can't RE all OEM drivers in the world\nAnd yes, direct host controller (outside the driver) programming is possible - but this task is _huge_.",
+        "body_ja": "引用：\nもちろんハードウェアコントローラーの機能ですが、現時点ではマイクロソフト純正ドライバーでしか動作しません。理由は、Windows 7 + USB 3.0コントローラーでロースピードデバイスのオーバークロックが機能しないのと同じで、世界中にあるすべてのOEMドライバーをリバースエンジニアリングすることはできないからです。\nそうですね、（ドライバーを介さず）ホストコントローラーを直接プログラミングすることは可能ですが、その作業量は巨大すぎます。"
+      },
+      {
+        "id": "ocn_p24847549",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I think people need to have ps/2 keyboard/mouse. Incase things go south like me",
+        "body_ja": "みんなPS/2接続のキーボードやマウスを用意しておいた方がいいと思う。自分みたいに万が一おかしくなった時のためにね。"
+      },
+      {
+        "id": "ocn_p24847785",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "nmouse 4k\nUsing 64 doesn't seem to work any differently to the 32 setting.\nDimr\n32: Mouserate Uncheck current rate:",
+        "body_ja": "NMO 4Kを使ってる。\n64の設定を使っても、32の設定と何も変わりなさそうに見える。\nDimr\n32: Mouserate 現在のレートのチェックを外した状態:"
+      },
+      {
+        "id": "ocn_p24847841",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Total win!!!\n>Using 64 doesn't seem to work any differently to the 32 setting.\nIt's normal - if the device don't ready to send data to controller when controller asks then controller simply drop the poll.\nP.S. 8000 hz version is not the joke\nP.P.S. Attachments below are content for the first post.",
+        "body_ja": "大勝利だ！！！\n>64の設定を使っても、32の設定と何も変わりなさそうに見える。\nそれは正常な挙動です。コントローラーが問い合わせた時にデバイス側がデータを送信する準備ができていなければ、コントローラーは単にそのポーリングを棄却します。\n追記: 8000Hzバージョンも冗談ではありませんよ。\n追記2: 以下の添付ファイルが最初の投稿用のコンテンツになります。"
+      },
+      {
+        "id": "ocn_p24848135",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "3400 seems to be the max my motherboard can poll",
+        "body_ja": "うちのマザーボードだと3400Hzあたりが限界のポーリングレートみたいだ。"
+      },
+      {
+        "id": "ocn_p24848271",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Would it be possible to make a driver that would allow hz between 500 and 1000? Most people can get above 500 but not 1000 consistently, i.e. options for in between both such as 600, 700, 800, 900.?",
+        "body_ja": "500Hzと1000Hzの間のHzを設定できるドライバーを作ることは可能ですか？ほとんどの人は500Hz以上を出せても、安定して1000Hzを出せません。つまり、600、700、800、900など、その間の選択肢です。"
+      },
+      {
+        "id": "ocn_p24848329",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Quote:\nAFAIK, no.\nP.S. Over-quoting is waste of energy, storage space and time of other people.",
+        "body_ja": "引用：\n私の知る限り、不可能です。\n追記: 無駄な長文引用は、エネルギー、ストレージ容量、そして他人の時間の無駄遣いです。"
+      },
+      {
+        "id": "ocn_p24849154",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Tested System:\nWindows Server 2016 TP 4\nMouse:\nLogitech G303\nResult:\n1000Hz\n31Hz aka. 2000Hz\n62Hz aka. 4000Hz\nSo it looks like something is happening. Logitech Gaming Software has been disabled and uninstalled, just to make sure.\nusbxhci.sys seems to be the same as for Windows 10.\nAnd I've only been able to change the Hz when I checked \"Process Parent\". Maybe this helps out",
+        "body_ja": "テスト環境:\nWindows Server 2016 TP 4\nマウス:\nLogicool G303\n結果:\n1000Hz\n31Hz（＝2000Hz）\n62Hz（＝4000Hz）\nというわけで、何か変化は起きているようです。念のためLogicoolゲーミングソフトウェアは無効化してアンインストールしてあります。\nusbxhci.sysはWindows 10のものと同じに見えます。\nあと、「Process Parent」にチェックを入れた時だけHzを変更できました。参考になれば幸いです。"
+      },
+      {
+        "id": "ocn_p24849206",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I can only reduce the polling rate on my G303, tried both USB 2 and 3 ports but I can't increase the polling rate past what I've selected in the drivers.",
+        "body_ja": "自分のG303だとポーリングレートを下げることしかできないな。USB 2と3の両方のポートを試したけど、ドライバーで選択した値以上にポーリングレートを上げることはできない。"
+      },
+      {
+        "id": "ocn_p24849248",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Basically the same for me as you can see above. There is a change of like 1Hz between it, which I can reproduce basically everytime.\nSo I guess the G303 itself is the limiting factor which we probably can't do anything about.\nEdit: Just for the peaks. Otherwise it's still stable at 1kHz",
+        "body_ja": "基本的には上の人と同じで、私もそうなっています。1Hz程度の変化はあり、毎回ほぼ確実に再現できます。\nなので、G303自体が制限要因になっていて、私たちがどうにかできる問題ではないのだと思います。\n編集: あくまでピーク値の話です。それ以外は1kHzで安定しています。"
+      },
+      {
+        "id": "ocn_p24849270",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "wat\ni was looking into this a few days ago\ni think: i thought:\nto make use of the 125us usb microframes you need to have the usb in hi-speed mode\nand i don't think any mouse's mcu supports that\nQuote:\nmousetester interval plots are much better imo",
+        "body_ja": "なにっ\n数日前にこれについて調べてたんだよ\n自分が思うに：こう考えてた：\n125usのUSBマイクロフレームを活用するには、USBがHi-Speedモードになっている必要がある。\nそして、そんなのに対応したMCUを積んだマウスなんて存在しないと思うんだけど。\n引用：\nMousetesterのインターバルプロットの方がずっと分かりやすいと思う。"
+      },
+      {
+        "id": "ocn_p24849487",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "what the fushfjwjdjfjwjdndjajjx\nW M O\nM\nO\nedit:\nmlt04 does 4000hz stably . but since dpi is 400, you need to keep the mouse moving pretty quickly:\nedit2\nlooked at usb data pin on oscilloscope\nindeed 4000hz polling works\nbut whether the mouse responds to every poll depends on the firmware\nfor instance, g100s:\nhttp://i.imgur.com/Xeoj28u.png\nstill runs at \"500hz\" because there's some limit in the firmware to only respond every 2ms.",
+        "body_ja": "うそだろおいおいおい\nW M O\nM\nO\n編集：\nMLT04は4000Hzで安定して動作する。でもDPIが400だから、マウスをかなり速く動かし続ける必要があるね。\n編集2：\nオシロスコープでUSBデータピンを見てみた。\n確かに4000Hzのポーリングが機能している。\nただ、マウスがすべてのポーリングに応答するかどうかはファームウェア次第だ。\n例えばG100s:\nhttp://i.imgur.com/Xeoj28u.png\nファームウェア側に2msごとにしか応答しない制限があるため、実質「500Hz」のまま動いている。"
+      },
+      {
+        "id": "ocn_p24849597",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "my teensy+g100s: limited to 1000hz\n((( will try to figure out why later.\nfirst, lets look at my other mice\ng302: limited to 1000hz yes i checked process parent, and underclocking to 125hz works. probably (unintentionally) firmware limited\ng303: ^\ng402: ^\ng502brick: ^\nlogitech's intervals are always quantized to 1ms: http://i.imgur.com/JkQmzOI.png . probably because there's stuff in the firmware that's like hardcoded to run every 1ms\nfinalmouse @ 4000 polling: http://i.imgur.com/jEUNbI9.png\nfinalmouse @ 2000 polling: http://i.imgur.com/5FxMCT9.png\ntorq x5: limited to 1000hz but unlike logitech's newer mice, the interval isn't quantized to milliseconds: http://i.imgur.com/Jjj2tgs.png\ngod damn my torqx5's clicks are nice.\nkinzu v1: soo close. 2000hz: http://i.imgur.com/tMh8MkG.png 4000hz: http://i.imgur.com/my4sF7I.png\nQuote:\nnot always\nfor instance, on my computer, the jitter doesn't differ between 1ms or 2ms polling\nbut in any program that prints out the hz (e.g. dimr, mouserate, mousemovementrecorder, etc...)\nhigher polling rates will always appear to have more jitter. this is an illusion due to how the function 1/x is not linear.\nfor instance if you have 15us jitter, at 1ms polling, mousemovementrecorder would show numbers between 1015 and 985. but with the same amount of jitter at 2ms polling, mousemovementrecorder would show between 496 and 504.\nalso, the sort of jitter does not affect the data coming out of the mouse at all because the timing of the usb communications is not affected by this. i've checked on my oscilloscope and the jitter of the usb timing there is on the order of nanoseconds, even for my laptop, with power saving and other stuff on which makes the mousetester interval plots look quite bad.",
+        "body_ja": "自作Teensy+G100s: 1000Hzに制限されてる\n((( 後で理由を解明してみる。\nまず、他の手持ちのマウスを見てみよう\nG302: 1000Hzに制限されてる。うん、Process Parentも確認したし、125Hzへのクロックダウンは機能する。（意図的ではないにせよ）ファームウェアで制限されているっぽい\nG303: 同上\nG402: 同上\nG502重量級: 同上\nLogicoolのインターバルは常に1ms単位に量子化されてる: http://i.imgur.com/JkQmzOI.png 。たぶんファームウェア内に1msごとに実行される処理がハードコードされているため。\nFinalmouse @ 4000Hzポーリング: http://i.imgur.com/jEUNbI9.png\nFinalmouse @ 2000Hzポーリング: http://i.imgur.com/5FxMCT9.png\nTorq X5: 1000Hzに制限されているが、Logicoolの新しいマウスとは違ってインターバルがミリ秒単位に量子化されていない: http://i.imgur.com/Jjj2tgs.png\nくそっ、Torq X5のクリック感最高だな。\nKinzu v1: 惜しい。2000Hz: http://i.imgur.com/tMh8MkG.png 4000Hz: http://i.imgur.com/my4sF7I.png\n引用：\n必ずしもそうとは限らないよ。\n例えば、自分のPCではジッターは1msでも2msポーリングでも変わらない。\nでも、Hzを表示するプログラム（DIMR, Mouserate, MouseMovementRecorderなど）だと、\n高いポーリングレートほどジッターが大きく見えるようになる。これは1/xという関数の非線形性による錯覚だ。\n例えば15usのジッターがある場合、1msポーリングだとMouseMovementRecorderは1015から985の間の数値を表示する。しかし全く同じジッター量でも2msポーリングだと496から504の表示になる。\nそれに、この種のジッターはUSB通信のタイミング自体に影響されないため、マウスから出てくるデータには全く影響しない。オシロスコープで確認したけど、USBタイミングのジッターはナノ秒のオーダーだった。省電力機能などがオンになっていてMousetesterのプロットが酷く見える自分のノートPCでさえね。"
+      },
+      {
+        "id": "ocn_p24849655",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "It'd be interesting if 4000hz would make the Paten/Fatal1ty 1010 actually hit 999hz(stuck at 333hz at 1000hz normally). I was apparently doing it wrong since 31 made it 31hz instead. Meh, oh well. Might try another time.",
+        "body_ja": "4000HzでPaten/Fatal1ty 1010が実際に999Hzに達するかどうか（普段1000Hz設定でも333Hzで止まる）検証できたら面白そう。どうやら自分はやり方を間違えてたみたいで、31に設定したら本当に31Hzになっちゃった。まあいいや。また今度試すかも。"
+      },
+      {
+        "id": "ocn_p24849657",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "make sure to enable xhci in bios\nand devicemanager should look like this\nhttp://i.imgur.com/wbm0WyX.png\nblahhh so tempting to install win10 on my main drive",
+        "body_ja": "BIOSでxHCIが有効になっているか確認してね。\nデバイスマネージャーはこんな感じに見えるはず。\nhttp://i.imgur.com/wbm0WyX.png\nああー、メインドライブにWin10を入れたくなって困るな。"
+      },
+      {
+        "id": "ocn_p24849807",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Quote:\nYou have composite device, not pure hid device. But no difference.\nIf device have more than 31(62) Hz when you select 31(62) Hz - you make setup as expected and have right driver\nQuote:\nIf you have 2000+ you can see that in any rate test program\nQuote:\nHardware confirmation - nice!\nQuote:\nSo I must make what i said - wait 8000 Hz test version some time [hours] later\nQuote:\nWow!",
+        "body_ja": "引用：\n純粋なHIDデバイスではなく、複合デバイスになっていますね。ですが違いはありません。\n31(62)Hzを選択したときにデバイスが31(62)Hz以上を示すなら、期待通りに設定できており、正しいドライバーが適用されています。\n引用：\n2000Hz以上になっていれば、どんなレートテストプログラムでも確認できるはずです。\n引用：\nハードウェアでの実証、素晴らしい！\n引用：\nというわけで、先ほど言った通り、数時間後に8000Hzテストバージョンを用意しなければなりませんね。\n引用：\nうおー！"
+      },
+      {
+        "id": "ocn_p24849844",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nIn idle they can be more or less the same; try playing music or have some other work-intensive program open though and this should change.\nQuote:\nThat's true but also obvious. The hardware USB communication between mouse and host should be rock solid because the mouse is always doing the same thing regardless and the host controller is made with these timings in mind; has an internal clock of its own (microframes timings). I. e. there's no hardware jitter. The timing disruption comes from the CPU not addressing/processing the inputs timely enough and the CPU's ability to do that properly obviously depends on the amount of stuff it has to do - including amount of inputs.\nAlso: WMO wins AGAIN? This will not make me install Windows 10. This will not make me install Windows 10. This will not make me... - I bet it even does 8kHz.\nQuote:\nOh yeah, this is something I forgot to mention in that last post as a little benefit of higher polling rates. The lower the CPI and the higher the polling rate, the faster you can move the mouse before you get maximum poll latency on every input. Basically as long as count event rate < polling rate every count is a single report and gets latency anywhere between zero and full poll interval as opposed to full poll interval all the time.\n400cpi @ 1kHz: 1000 / 400 = 2.5inch/s or 6.35cm/s\n400cpi @ 4kHz: 4000 / 400 = 10inch/s or 25.4cm/s",
+        "body_ja": "引用：\nアイドル時は多かれ少なかれ同じかもしれませんが、音楽を再生したり他の負荷の大きいプログラムを開いた状態にしてみてください、変化するはずです。\n引用：\nそれは確かですが、自明のことでもあります。マウスは常に同じ処理を行っており、ホストコントローラーもこれらのタイミングを念頭に置いて作られていて独自の内部クロック（マイクロフレームタイミング）を持っているため、マウスとホスト間のハードウェアUSB通信は非常に堅牢であるはずです。つまり、ハードウェア的なジッターは存在しません。タイミングの乱れは、CPUがタイムリーに入力を処理/アドレス指定しないことから発生し、それを適切に行うCPUの能力は、当然受ける処理の量（入力の量を含む）に依存します。\nそれと：またしてもWMOの勝利？これでWindows 10を入れる気にはならないぞ。これでWindows 10を入れる気にはならないぞ。これでWindows 10を入れる気には……賭けてもいいが8kHzすら動きそうだ。\n引用：\nそうそう、これはポーリングレートが高いことのちょっとした利点として前回の投稿で言い忘れていたことだね。CPIが低くポーリングレートが高いほど、毎回の入力で最大ポーリング遅延が発生する前により速くマウスを動かすことができる。基本的にカウントイベント発生率 < ポーリングレートである限り、すべてのカウントは単一のレポートとなり、常に最大のポーリング間隔がかかるのではなく、ゼロから最大の間の遅延で済む。\n400cpi @ 1kHz: 1000 / 400 = 2.5インチ/s (6.35cm/s)\n400cpi @ 4kHz: 4000 / 400 = 10インチ/s (25.4cm/s)"
+      }
+    ],
+    "title_ja": "【過酷な検証】USBのマウスポーリングレートを無理やり2000Hz〜4000Hzへ超絶オーバークロックした結果",
+    "hook_ja": "海外のPCハードウェア掲示板にて、ドライバーレベルでUSBポーリングレートを2000Hz〜4000Hz以上へ強制引き上げする極限改造ソフトが投下されました。WMO（Microsoft Wheel Mouse Optical）などの伝説の名機が4000Hzで動作した一方、最新のゲーミングマウスがファームウェア制限で弾かれるといった興味深い検証結果が相次いでいます。",
+    "op_post_ja": "【前置き】\nクロックダウン（レートの引き下げ）すらできない環境であれば、確実にオーバークロックも不可能です！\n「レートを下げることはできるが、上げることはできない」という魔法の呪文を添えずに、ここでオーバークロックの助けを求める質問はしないでください。\nそして確実に結果を得るためには、新しいデバイスをテストする前に、お使いのシステムが下記に挙げる「テスト・動作確認済みデバイス」のいずれかを使ってこの種のオーバークロックを行える仕様になっているか確認しておくのがベストです。\n\n【元の投稿】\nテスター募集！\n1ヶ月前、私はUSBオーバークロック用ソフトウェアを以下の環境で動くよう改造しました……\n「USB mouse hard overclocking (2000 Hz+)」",
+    "consensus_points": [
+      "ドライバーを改造することでUSB 3.0 (xHCI) 環境下にて2000Hzや4000Hzでのデータリクエストは可能になる",
+      "4000Hz等の超ハイポーリングレートで実際に動作するかどうかは、マウス内部のMCUやファームウェアの制限に依存する",
+      "LogicoolのG303やG502等の主要マウスはファームウェア側で1ms単位に処理が制限されており、現状では1000Hzを超えられない"
+    ],
+    "detailed_analysis_ja": "【1. USBポーリングレートのオーバークロックの仕組みと歴史】\n従来のマウスオーバークロック（hidusbfなど）は、Windows標準のUSB 1.1 / 2.0ポートのポーリングレート（基本125Hz）を500Hzや1000Hzに引き上げる手法として広く知られていました。しかし、USB 3.0（xHCIコントローラー）環境やWindows 8.1 / 10以降では、カーネルのセキュリティやドライバー仕様（`usbxhci.sys`）が変更されたため、従来の手法では1000Hz以上の壁を超えることが極めて困難でした。本スレッドは、`usbxhci.sys`等のフィルタードライバーを直接改造し、OS側から2000Hz（31Hz表示）〜4000Hz（62Hz表示）のマイクロフレーム要求を強制発行させるという極めてハードコアな実験です。\n\n【2. マウスのMCU・ファームウェアによる「1000Hzの壁」】\nOS側からどれだけ超高速にデータ取得のリクエスト（In-Token）を送信しても、マウス側のMCU（マイコン）や内部ファームウェアがそれに応答できるかが最大の障壁となります。検証結果によると、当時のLogicool製品（Logicool G303、Logicool G402、Logicool G502等）はファームウェア内部の処理周期が1ms（1000Hz）に固定・量子化されており、OSから2000Hzや4000Hzで叩かれても2回に1回しか新しいデータを返さない仕様になっていました。一方で、伝説的な光学センサー「MLT04」を搭載したMicrosoft Wheel Mouse Optical（WMO）のような古いマウスは、ファームウェアによる制限が無く、オスシロスコープによる物理波形解析でも実際に4000Hzでの応答が確認されるという衝撃的な現象が報告されました。\n\n【3. 高ポーリングレートのメリットとCPU負荷トレードオフ】\n理論上、1000Hz（1ms間隔）から4000Hz（0.25ms間隔）に引き上げると、入力遅延は平均して0.375ms短縮され、画面上のカーソル移動やカメラ回転の追従性がスムーズになります。特にローセンシプレイヤーが高速でマウスを振る際、入力データがコマ落ちせずに忠実に伝達される利点があります。ただし、1秒間に4000回以上の割り込み処理（Interrupt）を強いるため、CPUの割り込み負荷（CPU Load）が著しく増大し、ゲームプレイ時のフレームタイムの乱れやカクつき（Stutter）の原因にもなり得ることが懸念されています。",
+    "devices": [
+      {
+        "name": "Logicool G303",
+        "category": "mouse",
+        "sentiment": "negative",
+        "comment_ja": "ドライバーレベルで2000Hz〜4000Hzを要求しても、ファームウェア側の制限により1000Hzを超えた動作が不可能であることが検証されました。"
+      },
+      {
+        "name": "Logicool G402",
+        "category": "mouse",
+        "sentiment": "negative",
+        "comment_ja": "内部処理のインターバルが1ms（1000Hz）単位に量子化されており、オーバークロック要求に応答できません。"
+      },
+      {
+        "name": "Logicool G502",
+        "category": "mouse",
+        "sentiment": "negative",
+        "comment_ja": "ファームウェアのハードコード制限により、1000Hzを超えるハイポーリングレート動作には非対応と評価されました。"
+      },
+      {
+        "name": "Logicool G100s",
+        "category": "mouse",
+        "sentiment": "negative",
+        "comment_ja": "オシロスコープを用いた検証にて、ファームウェア側に2msごとの応答制限があり、実質500Hz程度に制限されていることが確認されました。"
+      }
+    ],
+    "x_main_post": "USBマウスを4000Hzへ強制オーバークロックする改造ツールが登場！\n\n・MLT04搭載の古い名機（WMO）は4000Hzで安定動作\n・最新ゲーミングマウスはファームウェア制限で1000Hzの壁を超えず\n・CPUへの割り込み負荷増大でカクつきのリスクも判明",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "マウスを4000Hzにオーバークロックできるのだ？",
+        "caption": "4000Hz化できる？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ドライバー改造で可能だけど、マウスの内部制限に左右されるんだよね！",
+        "caption": "ファームウェア次第！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "最新のマウスなら楽勝で4000Hzが出るのだ？",
+        "caption": "最新モデルならいける？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "実は当時のLogicool製マウスは1000Hzで制限されて全滅だったんだよ！",
+        "caption": "Logicool製品は全滅！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "逆にWMOみたいな伝説の古いマウスが4000Hzで動いて話題になったんだよね！",
+        "caption": "伝説の旧型機が神動作！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "古いマウスの方が動くなんて衝撃なのだ！",
+        "caption": "まさかの逆転現象！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ割り込み負荷でCPUがカクつくこともあるから注意してね！",
+        "caption": "CPU負荷に注意！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "ocn_p24847093",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "いいね。Win10のセーフモードだとポーリングレートが少し安定するんだよね。後で試してみるかも。"
+      },
+      {
+        "id": "ocn_p28701489",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "テストモードだとゲームが起動しないな"
+      },
+      {
+        "id": "ocn_p24847101",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "興味深いね。後で試してみるよ。\n編集: クロックダウンしかできなかった、たぶん何かやり方を間違えてるんだと思う。"
+      },
+      {
+        "id": "ocn_p24847328",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "引用：\n引用：\nWindows 8/8.1/10のUSBXHCI.SYSコード内にあるこの機能って、他の（3.0）コントローラーのドライバーでも見つけられるのかな？\nなるほど、少なくともバッファの充填速度やモーションバーストの読み取り速度の意味で、内部的にどのマウスが一番速く動作するのか判明させられそうだね。"
+      },
+      {
+        "id": "ocn_p24847348",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "1000MHzと4000MHzでどんな違いを感じ取れるの？ゲーム用なのか、それとも他のパフォーマンスのためなのかな？\nG7-L01のTapatalkから送信"
+      },
+      {
+        "id": "ocn_p24847356",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "編集: MHzじゃなくてヘルツ（Hz）でした、すみません。\nG7-L01のTapatalkから送信"
+      },
+      {
+        "id": "ocn_p24847466",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ひとつは、わずかな入力遅延の短縮だね。マウスボタンのクリックのような単発イベントでは、USBポーリングによって最大で1ポーリング周期分の遅延が加わる。つまり1kHzなら最大1msだけど、4kHzならたった0.25msになり、平均して750 / 2 = 375us入力が速くなる。繰り返しになるが、極めてわずかな差だ。\nさらに、通常の表面トラッキングで得られる連続的なデータフローがより滑らかに見えるようになる。1000usごとではなく250usごとに更新されることで、カーソル移動やゲーム内の視点回転のカクつきが減る。また、デジタルのサンプルレートの論理に従えば、ポーリングレートが低いと一種の直線補正（Polling Misnomerを参照）が発生するため、ポーリングレートが高いほど物理的なトラッキング軌跡をより正確に再現できるとも主張できる。しかしオーディオなどとは異なり、マウス操作における定常運動の「中間点」の再現精度はほとんど無意味だ。本当に重要なのは移動の最終到達点だけであり、それはどのポーリングレートでも変わらない。描画作業などをするときには視覚的な修正効果が邪魔に感じるかもしれないが、その場合は単にマウスをよりゆっくり動かせば回避できる。それに、1kHzでもすでに「軌道再現」としては十分に正確だ。少なくとも、絵を描く人が1ms単位のスケールで意識して手を動かしているとは思えない。\n裏を返せば、毎秒4k以上のUSB割り込みでCPUを溢れさせると、CPU負荷が増加し、ポーリングの安定性・精度が低下する（USB Polling Precisionを参照）。これは基本的にマウスのカクつきを意味し、主にゲーム内で顕著に現れる。\n1kHzで十分すぎるし、これ以上は本当に必要ない。これは単なる興味深い実験と遊びにすぎない。ホストとマウス間のほぼ瞬間的なアイソクロナス通信は将来的に価値があるかもしれないが、そのためにはCPUから独立した入力処理を行う専用のリアルタイムインターフェースと、USB規格を遥かに超えるレート（つまり個々のフレーム相関ステップごと、毎秒6000〜12000回？）でデータを送信することを内部的にサポートするマウスが必要になるだろう。"
+      },
+      {
+        "id": "ocn_p24847483",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ありがとう。\n自分はCorsair M65を1000Hzで使ってるから、研究目的で2000Hzに届くか試してみるよ。\nもう一つ質問なんだけど、これって簡単に元に戻せる？\nG7-L01のTapatalkから送信"
+      },
+      {
+        "id": "ocn_p24847503",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "うん。GUIがあるから、ポーリングレートを元に戻すのは数クリックで終わるよ。完全に元に戻すには、hidusbfフィルタードライバーをアンインストールして（HIDUSBFU.infを右クリックして「インストール」を押す）、テストモードを無効化するだけだ。"
+      },
+      {
+        "id": "ocn_p24847533",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "引用：\nもちろんハードウェアコントローラーの機能ですが、現時点ではマイクロソフト純正ドライバーでしか動作しません。理由は、Windows 7 + USB 3.0コントローラーでロースピードデバイスのオーバークロックが機能しないのと同じで、世界中にあるすべてのOEMドライバーをリバースエンジニアリングすることはできないからです。\nそうですね、（ドライバーを介さず）ホストコントローラーを直接プログラミングすることは可能ですが、その作業量は巨大すぎます。"
+      },
+      {
+        "id": "ocn_p24847549",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "みんなPS/2接続のキーボードやマウスを用意しておいた方がいいと思う。自分みたいに万が一おかしくなった時のためにね。"
+      },
+      {
+        "id": "ocn_p24847785",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "NMO 4Kを使ってる。\n64の設定を使っても、32の設定と何も変わりなさそうに見える。\nDimr\n32: Mouserate 現在のレートのチェックを外した状態:"
+      },
+      {
+        "id": "ocn_p24847841",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "大勝利だ！！！\n>64の設定を使っても、32の設定と何も変わりなさそうに見える。\nそれは正常な挙動です。コントローラーが問い合わせた時にデバイス側がデータを送信する準備ができていなければ、コントローラーは単にそのポーリングを棄却します。\n追記: 8000Hzバージョンも冗談ではありませんよ。\n追記2: 以下の添付ファイルが最初の投稿用のコンテンツになります。"
+      },
+      {
+        "id": "ocn_p24848135",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "うちのマザーボードだと3400Hzあたりが限界のポーリングレートみたいだ。"
+      },
+      {
+        "id": "ocn_p24848271",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "500Hzと1000Hzの間のHzを設定できるドライバーを作ることは可能ですか？ほとんどの人は500Hz以上を出せても、安定して1000Hzを出せません。つまり、600、700、800、900など、その間の選択肢です。"
+      },
+      {
+        "id": "ocn_p24848329",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "引用：\n私の知る限り、不可能です。\n追記: 無駄な長文引用は、エネルギー、ストレージ容量、そして他人の時間の無駄遣いです。"
+      },
+      {
+        "id": "ocn_p24849154",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "テスト環境:\nWindows Server 2016 TP 4\nマウス:\nLogicool G303\n結果:\n1000Hz\n31Hz（＝2000Hz）\n62Hz（＝4000Hz）\nというわけで、何か変化は起きているようです。念のためLogicoolゲーミングソフトウェアは無効化してアンインストールしてあります。\nusbxhci.sysはWindows 10のものと同じに見えます。\nあと、「Process Parent」にチェックを入れた時だけHzを変更できました。参考になれば幸いです。"
+      },
+      {
+        "id": "ocn_p24849206",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "自分のG303だとポーリングレートを下げることしかできないな。USB 2と3の両方のポートを試したけど、ドライバーで選択した値以上にポーリングレートを上げることはできない。"
+      },
+      {
+        "id": "ocn_p24849248",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "基本的には上の人と同じで、私もそうなっています。1Hz程度の変化はあり、毎回ほぼ確実に再現できます。\nなので、G303自体が制限要因になっていて、私たちがどうにかできる問題ではないのだと思います。\n編集: あくまでピーク値の話です。それ以外は1kHzで安定しています。"
+      },
+      {
+        "id": "ocn_p24849270",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "なにっ\n数日前にこれについて調べてたんだよ\n自分が思うに：こう考えてた：\n125usのUSBマイクロフレームを活用するには、USBがHi-Speedモードになっている必要がある。\nそして、そんなのに対応したMCUを積んだマウスなんて存在しないと思うんだけど。\n引用：\nMousetesterのインターバルプロットの方がずっと分かりやすいと思う。"
+      },
+      {
+        "id": "ocn_p24849487",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "うそだろおいおいおい\nW M O\nM\nO\n編集：\nMLT04は4000Hzで安定して動作する。でもDPIが400だから、マウスをかなり速く動かし続ける必要があるね。\n編集2：\nオシロスコープでUSBデータピンを見てみた。\n確かに4000Hzのポーリングが機能している。\nただ、マウスがすべてのポーリングに応答するかどうかはファームウェア次第だ。\n例えばG100s:\nhttp://i.imgur.com/Xeoj28u.png\nファームウェア側に2msごとにしか応答しない制限があるため、実質「500Hz」のまま動いている。"
+      },
+      {
+        "id": "ocn_p24849597",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "自作Teensy+G100s: 1000Hzに制限されてる\n((( 後で理由を解明してみる。\nまず、他の手持ちのマウスを見てみよう\nG302: 1000Hzに制限されてる。うん、Process Parentも確認したし、125Hzへのクロックダウンは機能する。（意図的ではないにせよ）ファームウェアで制限されているっぽい\nG303: 同上\nG402: 同上\nG502重量級: 同上\nLogicoolのインターバルは常に1ms単位に量子化されてる: http://i.imgur.com/JkQmzOI.png 。たぶんファームウェア内に1msごとに実行される処理がハードコードされているため。\nFinalmouse @ 4000Hzポーリング: http://i.imgur.com/jEUNbI9.png\nFinalmouse @ 2000Hzポーリング: http://i.imgur.com/5FxMCT9.png\nTorq X5: 1000Hzに制限されているが、Logicoolの新しいマウスとは違ってインターバルがミリ秒単位に量子化されていない: http://i.imgur.com/Jjj2tgs.png\nくそっ、Torq X5のクリック感最高だな。\nKinzu v1: 惜しい。2000Hz: http://i.imgur.com/tMh8MkG.png 4000Hz: http://i.imgur.com/my4sF7I.png\n引用：\n必ずしもそうとは限らないよ。\n例えば、自分のPCではジッターは1msでも2msポーリングでも変わらない。\nでも、Hzを表示するプログラム（DIMR, Mouserate, MouseMovementRecorderなど）だと、\n高いポーリングレートほどジッターが大きく見えるようになる。これは1/xという関数の非線形性による錯覚だ。\n例えば15usのジッターがある場合、1msポーリングだとMouseMovementRecorderは1015から985の間の数値を表示する。しかし全く同じジッター量でも2msポーリングだと496から504の表示になる。\nそれに、この種のジッターはUSB通信のタイミング自体に影響されないため、マウスから出てくるデータには全く影響しない。オシロスコープで確認したけど、USBタイミングのジッターはナノ秒のオーダーだった。省電力機能などがオンになっていてMousetesterのプロットが酷く見える自分のノートPCでさえね。"
+      },
+      {
+        "id": "ocn_p24849655",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "4000HzでPaten/Fatal1ty 1010が実際に999Hzに達するかどうか（普段1000Hz設定でも333Hzで止まる）検証できたら面白そう。どうやら自分はやり方を間違えてたみたいで、31に設定したら本当に31Hzになっちゃった。まあいいや。また今度試すかも。"
+      },
+      {
+        "id": "ocn_p24849657",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "BIOSでxHCIが有効になっているか確認してね。\nデバイスマネージャーはこんな感じに見えるはず。\nhttp://i.imgur.com/wbm0WyX.png\nああー、メインドライブにWin10を入れたくなって困るな。"
+      },
+      {
+        "id": "ocn_p24849807",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "引用：\n純粋なHIDデバイスではなく、複合デバイスになっていますね。ですが違いはありません。\n31(62)Hzを選択したときにデバイスが31(62)Hz以上を示すなら、期待通りに設定できており、正しいドライバーが適用されています。\n引用：\n2000Hz以上になっていれば、どんなレートテストプログラムでも確認できるはずです。\n引用：\nハードウェアでの実証、素晴らしい！\n引用：\nというわけで、先ほど言った通り、数時間後に8000Hzテストバージョンを用意しなければなりませんね。\n引用：\nうおー！"
+      },
+      {
+        "id": "ocn_p24849844",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "引用：\nアイドル時は多かれ少なかれ同じかもしれませんが、音楽を再生したり他の負荷の大きいプログラムを開いた状態にしてみてください、変化するはずです。\n引用：\nそれは確かですが、自明のことでもあります。マウスは常に同じ処理を行っており、ホストコントローラーもこれらのタイミングを念頭に置いて作られていて独自の内部クロック（マイクロフレームタイミング）を持っているため、マウスとホスト間のハードウェアUSB通信は非常に堅牢であるはずです。つまり、ハードウェア的なジッターは存在しません。タイミングの乱れは、CPUがタイムリーに入力を処理/アドレス指定しないことから発生し、それを適切に行うCPUの能力は、当然受ける処理の量（入力の量を含む）に依存します。\nそれと：またしてもWMOの勝利？これでWindows 10を入れる気にはならないぞ。これでWindows 10を入れる気にはならないぞ。これでWindows 10を入れる気には……賭けてもいいが8kHzすら動きそうだ。\n引用：\nそうそう、これはポーリングレートが高いことのちょっとした利点として前回の投稿で言い忘れていたことだね。CPIが低くポーリングレートが高いほど、毎回の入力で最大ポーリング遅延が発生する前により速くマウスを動かすことができる。基本的にカウントイベント発生率 < ポーリングレートである限り、すべてのカウントは単一のレポートとなり、常に最大のポーリング間隔がかかるのではなく、ゼロから最大の間の遅延で済む。\n400cpi @ 1kHz: 1000 / 400 = 2.5インチ/s (6.35cm/s)\n400cpi @ 4kHz: 4000 / 400 = 10インチ/s (25.4cm/s)"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/ocn_1589644.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=USB%E3%83%9E%E3%82%A6%E3%82%B9%E3%82%924000Hz%E3%81%B8%E5%BC%B7%E5%88%B6%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AF%E3%83%AD%E3%83%83%E3%82%AF%E3%81%99%E3%82%8B%E6%94%B9%E9%80%A0%E3%83%84%E3%83%BC%E3%83%AB%E3%81%8C%E7%99%BB%E5%A0%B4%EF%BC%81%0A%0A%E3%83%BBMLT04%E6%90%AD%E8%BC%89%E3%81%AE%E5%8F%A4%E3%81%84%E5%90%8D%E6%A9%9F%EF%BC%88WMO%EF%BC%89%E3%81%AF4000Hz%E3%81%A7%E5%AE%89%E5%AE%9A%E5%8B%95%E4%BD%9C%0A%E3%83%BB%E6%9C%80%E6%96%B0%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AF%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A2%E5%88%B6%E9%99%90%E3%81%A71000Hz%E3%81%AE%E5%A3%81%E3%82%92%E8%B6%85%E3%81%88%E3%81%9A%0A%E3%83%BBCPU%E3%81%B8%E3%81%AE%E5%89%B2%E3%82%8A%E8%BE%BC%E3%81%BF%E8%B2%A0%E8%8D%B7%E5%A2%97%E5%A4%A7%E3%81%A7%E3%82%AB%E3%82%AF%E3%81%A4%E3%81%8D%E3%81%AE%E3%83%AA%E3%82%B9%E3%82%AF%E3%82%82%E5%88%A4%E6%98%8E%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1589644.html",
+    "created_at": "2026-12-22T16:24:56.275906+00:00"
+  },
+  {
+    "id": "ocn_1793910",
+    "subreddit": "MouseReview",
+    "source": "Overclock.net (Mice)",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "My sensitivity feels as if its faster and less precise on my new pc than it did on my old one",
+    "selftext_en": "I bought a new pc recently and ever since ive noticed it feels much faster and its much harder to aim because of this, im using the same dpi, in game sens, windows sens and i also have disabled mouse acceleration. im not sure what else could be causing this problem, i even had a pc guy too come round to test it out and he noticed the different between both pcs but couldnt seem to find a fix... PLEASE HELP",
+    "image_urls": [],
+    "score": 213,
+    "num_comments": 213,
+    "permalink": "https://www.overclock.net/threads/my-sensitivity-feels-as-if-its-faster-and-less-precise-on-my-new-pc-than-it-did-on-my-old-one.1793910/",
+    "comments": [
+      "[+1] Make sure there is no check in this box under mouse settings. This controls cursor acceleration which means the faster you move the mouse, the more it adds to the normal distance the cursor would travel. Which is also known as being non linear and entirely unpredictable.",
+      "[+1] are you trolling he say he disable all mouse acceleration and you post him this **** .... .",
+      "[+1] Did you switch too an internet provider?",
+      "[+1] Is this a troll thread? How in the world are we suppose to know how to respond to a nebulous, specious request like this?\nWhat new and old pc? Oc? Stock?\nDesktop or laptop? Oc? Stock?\nMessed with bcdedit?\nWhat was used before that worked?\nUsing the same mouse? No... why not?\nAre you describing mouse acceleration or something else?\nIn game? Desktop? Both?\nMost importantly, why can't you figure this out for yourself? You have more knowledge between systems then what you provided here. If you had someone look at it and can't fix it get a refund. Buy another system.",
+      "[+1] my old pc had 2080, i7 8700 16gb ram and thats all i can remeber really, my new one has 3080ti, i9 11900k 32gb ram.\nnot sure what bcdedit is but i cloned all my old pc settings on to my new one and it still feels different so probs not.\nyes im using same mouse and same dpi and everything still feels different.\nit maybe feels like mouse acceleration but its hard to describe it, it feels faster and less accurate than my old pc but i know mouse accelartion is off.\nin game and on desktop.\ncant figure out myself because ive tried everything i can possibly think of.",
+      "[+1] Yea lots of questions, new monitor too? Is the new cpu and memory faster? These things influence latency.",
+      "[+1] no new monitor, but for cpu i went from a i7 8700 to a i9 11900k. but surely the latency would feel better? like ive been playing on this pc for months now and my aim just never felt as it good on my old one ive tried it recently again and it still feels better on the old one",
+      "[+1] One post with no follow up in 3 days.",
+      "[+1] Is your resolution different on the new PC?",
+      "[+1] that was posted almost a month ago. The OP is long gone.",
+      "[+1] try disabling xhci in bios and see if there is any difference",
+      "[+1] alright ill try, what will that change?",
+      "[+1] Hi im glad this discussion did indeed continue let me explain. I have pretty much the same problem and it seems to be rare because no one has a solution and everyone still asks if mouse acceleration is on even when you open by saying its turned off. Annoying isnt it? So my aim one day suddenly felt different, it feels like you described, like its on ice. My precision is basically gone because when i tighten my grip when aiming like ive done my whole life...the mouse feels so slippery that i cant control it, also the mouse moves faster from left-to-right, therefore wrist aiming feels impossible now especially at far distances. Ive tried several different mice/dpi/sensitivity settings all drivers are up to date, there are no connection issues, mouse pad is clean. Ive tried to get use to it for several months now and i simply cant get used to it. The only differences i guess would be is that this problem first started on my old computer (msi laptop 1060gtx i7) in early 2020.",
+      "[+1] Exactly the same thing for me. Have had this problem since the end of 2020. So if u find the culprit, let me know or if u have any ideas!",
+      "[+1] Welcome back Roach!",
+      "[+1] Who is Roach?",
+      "[+1] I'm not sure if this is the case for everyone but I use a tv as my monitor and it had no problems until I got a new pc and my mouse had the same issue, after a few days of relentless searching I found something that said my tv's game mode might not be on and at first I shrugged it off because I hadn't had any problems with it before but sure enough when I checked it was off and after turning it on my problem was solved. Not sure what exactly caused it but I'd check to be safe.",
+      "[+1] any updates?",
+      "[+1] It’s something with in Bios",
+      "[+1] Enter Bios and enable Exmp profile 1",
+      "[+1] Hello, Has anyone found a fix to this problem? because I have had it ever since I got my PC and I have tried everything that I can think of.",
+      "[+1] what happened to me is that i got a new mouse, xtrfy model, and i ran firmware update more than once, and now my mouse sens and aim feels slippery. And it has been a long time since the problem started, never could find any solutions. I've even changed, mouse, motherboard, processor, ssd, operational system, but the problem still persists. Maybe i'll change ram someday just to look up to.",
+      "[+1] Yeah, at this point I'm considering just selling my pc and getting a new one because I have no clue what else to do.",
+      "[+1] hola, sigues teniendo el mismo problema con tu mouse?\nEstoy un poco confundido porque tengo el mismo problema y mi vieja pc estaba bien al principio, al final no se que paso pero me sentia como si estuviera patinando sobre hielo, podria ser 800 dpi en Windows, pero ahora es imposible, y el 400 tambien es incomodo.\nSi encontró una solución, hágamelo saber 🙏🙏🙏🙏",
+      "[+1] AFAIK Win 11 changed the mouse algo, and how processes are scheduled which can introduce input lag or make things otherwise feel \"different\".\nI installed ISLC changing the resolution timer to .5ms\nUse raw accel (you can probably skip this if you aren't into mouse accel)\nInstalled Park Control making sure no cores are parked\nEnabled the Ultimate Performance power plan (use my computers software to use quiet mode and this to ensure performance)\nA combination of these 4 things and just practice practice practice, got me feeling a lot more comfortable.",
+      "[+1] I have used Raw accel before, it is better but I want to be able to just get 1.1 input without finding work arounds. I wan't to fix this problem.",
+      "[+1] Nah bro I still have not found a fix",
+      "[+1] Just did a windows reset and just found about this, i've basically \"lost\" my control of my sens, it's weird because even if I turn it down or up im out of place and not precise as i used to. Anyone have an update for this fix? I have very specific settings and I know how they felt before and they are nowhere near it at the moment. Can't find anything that helps, and don't want to have workarounds, just want my control back.\nPS. I did the reset via USB flashdrive and I don't know if it because i've downloaded a specific windows to increase performance or not.",
+      "[+1] Hey mate, how did you end up stirring it up? I'm going through the same thing",
+      "[+1] let me know if you guys are facing these problems since using one of those chinese mechanical keyboards. I have a solution. Sort of. further poking required.",
+      "[+1] You found a solution to the slippery mouse problem.\nNo matter how hard I look I can't find a specific solution to this problem.\nI know it's terrible because in 3 new computers, the same thing has happened to me, it makes me think.",
+      "[+1] i have the SAME ISSUE MAN since august of 2023"
+    ],
+    "comment_tree": [
+      {
+        "id": "ocn_p28860393",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Make sure there is no check in this box under mouse settings. This controls cursor acceleration which means the faster you move the mouse, the more it adds to the normal distance the cursor would travel. Which is also known as being non linear and entirely unpredictable.",
+        "body_ja": "マウス設定のこの項目にチェックが入っていないか確認してくれ。これはカーソルの加速をコントロールするもので、マウスを速く動かすほど、カーソルが移動する通常の距離に上乗せされるという仕組みだ。非線形かつ完全に予測不能になることでも知られている。"
+      },
+      {
+        "id": "ocn_p28860798",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "are you trolling he say he disable all mouse acceleration and you post him this **** .... .",
+        "body_ja": "おいおい冗談だろ、スレ主はすべてのマウス加速をオフにしたって言ってるのに、お前はこんなクソみたいな機能を勧めるのかよ……。"
+      },
+      {
+        "id": "ocn_p28861167",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Did you switch too an internet provider?",
+        "body_ja": "インターネットプロバイダーを乗り換えたかい？"
+      },
+      {
+        "id": "ocn_p28861729",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Is this a troll thread? How in the world are we suppose to know how to respond to a nebulous, specious request like this?\nWhat new and old pc? Oc? Stock?\nDesktop or laptop? Oc? Stock?\nMessed with bcdedit?\nWhat was used before that worked?\nUsing the same mouse? No... why not?\nAre you describing mouse acceleration or something else?\nIn game? Desktop? Both?\nMost importantly, why can't you figure this out for yourself? You have more knowledge between systems then what you provided here. If you had someone look at it and can't fix it get a refund. Buy another system.",
+        "body_ja": "これって荒らしスレッドか？ こんな曖昧で要領を得ないリクエストに対して、どうやって返信しろって言うんだ？\n新しいPCと古いPCは何？ オーバークロック？ ノーマル？\nデスクトップかノートPCか？ OC？ ノーマル？\nbcdeditはいじった？\n以前は何を使ってうまくいっていたんだ？\n同じマウスを使っているのか？ いや、違うならなぜだ？\nマウス加速について言及しているのか、それとも別の何かか？\nゲーム内？ デスクトップ？ 両方？\n一番重要なのは、なぜ自分でこれを突き止められないんだ？ ここに提供した情報よりも、システム間の知識のほうが持ち合わせているはずだ。誰かに見てもらっても直せないなら、返金してもらって別のシステムを買いな。"
+      },
+      {
+        "id": "ocn_p28949835",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "my old pc had 2080, i7 8700 16gb ram and thats all i can remeber really, my new one has 3080ti, i9 11900k 32gb ram.\nnot sure what bcdedit is but i cloned all my old pc settings on to my new one and it still feels different so probs not.\nyes im using same mouse and same dpi and everything still feels different.\nit maybe feels like mouse acceleration but its hard to describe it, it feels faster and less accurate than my old pc but i know mouse accelartion is off.\nin game and on desktop.\ncant figure out myself because ive tried everything i can possibly think of.",
+        "body_ja": "古いPCのスペックはRTX 2080、i7-8700、16GB RAMで、思い出せるのはそれくらいだ。新しい方はRTX 3080 Ti、i9-11900K、32GB RAMだよ。\nbcdeditが何かはよくわからないけど、古いPCの設定はすべて新しい方にクローンしたから、それでもフィーリングが違うってことは、それが原因じゃないだろうね。\nああ、同じマウスとDPIを使っていて、すべて同じにしているのに、やっぱり感覚が違うんだ。\nマウス加速のような感じがするけど表現するのが難しい。古いPCよりも速く、精度が落ちるように感じるのに、マウス加速がオフなのは分かっている。\nゲーム内でもデスクトップでもそうだ。\n思いつく限りのことをすべて試したから、自分では解決できないんだよ。"
+      },
+      {
+        "id": "ocn_p28861760",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Yea lots of questions, new monitor too? Is the new cpu and memory faster? These things influence latency.",
+        "body_ja": "質問がたくさんあるな。モニターも新しくしたかい？ 新しいCPUとメモリは速いか？ こういった要素はレイテンシに影響を与えるぞ。"
+      },
+      {
+        "id": "ocn_p28949837",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "no new monitor, but for cpu i went from a i7 8700 to a i9 11900k. but surely the latency would feel better? like ive been playing on this pc for months now and my aim just never felt as it good on my old one ive tried it recently again and it still feels better on the old one",
+        "body_ja": "新しいモニターには変えていないよ。CPUはi7-8700からi9-11900Kにアップグレードしたんだ。でもレイテンシはむしろ良くなるはずじゃないか？ このPCで何ヶ月もプレイしているのに、エイムが古いPCのようには良くならなくて、最近また古い方を試したらやっぱりあっちの方が感触が良いんだよね。"
+      },
+      {
+        "id": "ocn_p28861989",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "One post with no follow up in 3 days.",
+        "body_ja": "投稿から3日間、何の音沙汰もないな。"
+      },
+      {
+        "id": "ocn_p28872233",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Is your resolution different on the new PC?",
+        "body_ja": "新しいPCで解像度が変わっていたりしないか？"
+      },
+      {
+        "id": "ocn_p28872298",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "that was posted almost a month ago. The OP is long gone.",
+        "body_ja": "それはもう1ヶ月近く前に投稿されたものだよ。スレ主はもうとっくにいなくなっているさ。"
+      },
+      {
+        "id": "ocn_p28949849",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "try disabling xhci in bios and see if there is any difference",
+        "body_ja": "BIOSでXHCIを無効化してみて、違いがあるか確かめてみなよ。"
+      },
+      {
+        "id": "ocn_p28949934",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "alright ill try, what will that change?",
+        "body_ja": "わかった、試してみるよ。それによって何が変わるんだい？"
+      },
+      {
+        "id": "ocn_p28986183",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Hi im glad this discussion did indeed continue let me explain. I have pretty much the same problem and it seems to be rare because no one has a solution and everyone still asks if mouse acceleration is on even when you open by saying its turned off. Annoying isnt it? So my aim one day suddenly felt different, it feels like you described, like its on ice. My precision is basically gone because when i tighten my grip when aiming like ive done my whole life...the mouse feels so slippery that i cant control it, also the mouse moves faster from left-to-right, therefore wrist aiming feels impossible now especially at far distances. Ive tried several different mice/dpi/sensitivity settings all drivers are up to date, there are no connection issues, mouse pad is clean. Ive tried to get use to it for several months now and i simply cant get used to it. The only differences i guess would be is that this problem first started on my old computer (msi laptop 1060gtx i7) in early 2020. So i ended up getting a new pc ( 3060gtx i7) in 2021, but the slippery issue is still there! So after several diff mice and two computers you would think that the problem is something with me right? But i KNOW this is not normal and it drives me nuts that i cant fix it. If you ever solve this, plz reach out. Thank you.",
+        "body_ja": "やあ、この議論が続いてくれて嬉しいよ。説明させてくれ。僕も全く同じ問題を抱えていて、誰も解決策を持っていなくて、マウス加速がオフだと言っているのに「加速がオンになっていないか」と聞き返されるくらいだから、かなりレアな問題のようだ。イライラするよね？\nある日突然、エイムの感触が変わってしまい、君が言ったように氷の上滑るような感じになったんだ。いつものようにエイム時にマウスを強く握ると、マウスが滑りすぎてコントロールできなくなってしまい、精度が基本的に失われてしまった。おまけに左右にマウスが速く動くようになってしまったから、特に遠距離では手首を使ったエイムが不可能に感じられるようになったんだ。\nいくつか異なるマウス、DPI、感度設定を試し、すべてのドライバーを最新にし、接続の問題もなく、マウスパッドも綺麗だ。もう何ヶ月もこの感覚に慣れようと試みたけれど、どうしても慣れることができない。\n唯一の違いといえば、この問題が最初に起きたのは2020年初期の古いコンピューター（MSIの1060 GTX、i7搭載のノートPC）だったことかな。だから2021年に新しいPC（RTX 3060、i7）を買ったんだけど、この滑る問題はそのまま残っているんだ！ だから、いくつもの異なるマウスと2台のコンピューターを経て、問題の原因は自分にあると思うかもしれないよね？ でも、これが正常ではないことは分かっているし、解決できないことで頭がおかしくなりそうだ。もしこの問題を解決できたら、どうか教えてほしい。ありがとう。"
+      },
+      {
+        "id": "ocn_p29006027",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Exactly the same thing for me. Have had this problem since the end of 2020. So if u find the culprit, let me know or if u have any ideas!",
+        "body_ja": "自分も全く同じ状況だ。2020年の終わり頃からこの問題を抱えている。だから、もし原因が分かったら教えてくれ、何かアイデアがあれば頼むよ！"
+      },
+      {
+        "id": "ocn_p29008444",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Welcome back Roach!",
+        "body_ja": "おかえり、ローチ！"
+      },
+      {
+        "id": "ocn_p29073405",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Who is Roach?",
+        "body_ja": "ローチって誰だよ？"
+      },
+      {
+        "id": "ocn_p29101356",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I'm not sure if this is the case for everyone but I use a tv as my monitor and it had no problems until I got a new pc and my mouse had the same issue, after a few days of relentless searching I found something that said my tv's game mode might not be on and at first I shrugged it off because I hadn't had any problems with it before but sure enough when I checked it was off and after turning it on my problem was solved. Not sure what exactly caused it but I'd check to be safe.",
+        "body_ja": "全員に当てはまるかは分からないけれど、僕はテレビをモニターとして使っていて、新しいPCを買うまでは何の問題もなかったのに、マウスに同じ問題が発生したんだ。しつこく数日間調べ続けた結果、テレビの「ゲームモード」がオフになっているかもしれないという情報を見つけた。最初は、今まで問題がなかったしと思って聞き流したんだけど、確認したら案の定オフになっていた。それをオンにしたら問題が解決したよ。正確に何が原因だったのかは分からないけど、確認のために見てみることをおすすめするよ。"
+      },
+      {
+        "id": "ocn_p29133163",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "any updates?",
+        "body_ja": "何か進展はあるかい？"
+      },
+      {
+        "id": "ocn_p29186073",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー14",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "It’s something with in Bios",
+        "body_ja": "BIOSのどこかに原因があるんだよ。"
+      },
+      {
+        "id": "ocn_p29186074",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー14",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Enter Bios and enable Exmp profile 1",
+        "body_ja": "BIOSに入ってEXPOプロファイル1を有効化しなよ。"
+      },
+      {
+        "id": "ocn_p29212165",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー15",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Hello, Has anyone found a fix to this problem? because I have had it ever since I got my PC and I have tried everything that I can think of.",
+        "body_ja": "こんにちは、この問題の解決策を見つけた人はいるかい？ PCを買って以来ずっとこの症状が出ていて、思いつく限りのことはすべて試したんだ。"
+      },
+      {
+        "id": "ocn_p29226073",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー16",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "what happened to me is that i got a new mouse, xtrfy model, and i ran firmware update more than once, and now my mouse sens and aim feels slippery. And it has been a long time since the problem started, never could find any solutions. I've even changed, mouse, motherboard, processor, ssd, operational system, but the problem still persists. Maybe i'll change ram someday just to look up to.",
+        "body_ja": "僕に起きたのは、新しいマウス（Xtrfy製）を手に入れてファームウェアアップデートを複数回実行したら、マウスの感度とエイムが滑るように感じられるようになってしまったことだ。問題が発生してからかなり時間が経つけれど、解決策は見つかっていない。マウス、マザーボード、プロセッサー、SSD、OSまで変えたのに、それでもこの問題は続いている。原因を探すために、いつかメモリも変えてみようかな。"
+      },
+      {
+        "id": "ocn_p29226085",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー15",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Yeah, at this point I'm considering just selling my pc and getting a new one because I have no clue what else to do.",
+        "body_ja": "ああ、こうなったらもうPCを売り払って新しいのを買おうかと考えているよ、他にどうすればいいか全く分からないからね。"
+      },
+      {
+        "id": "ocn_p29227904",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー17",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "hola, sigues teniendo el mismo problema con tu mouse?\nEstoy un poco confundido porque tengo el mismo problema y mi vieja pc estaba bien al principio, al final no se que paso pero me sentia como si estuviera patinando sobre hielo, podria ser 800 dpi en Windows, pero ahora es imposible, y el 400 tambien es incomodo.\nSi encontró una solución, hágamelo saber 🙏🙏🙏🙏",
+        "body_ja": "やあ、君はまだマウスの同じ問題に悩まされているかい？\nちょっと混乱しているんだ。僕も同じ問題を抱えていて、古いPCは最初は問題なかったのに、最終的にどうなったのか分からないけれど、まるで氷の上で滑っているような感覚になったんだ。Windowsで800 DPIに設定するのが原因かもしれないと思ったけど、今はそれだと無理だし、400 DPIもやりづらい。\nもし解決策を見つけたら教えてくれ 🙏🙏🙏🙏"
+      },
+      {
+        "id": "ocn_p29229211",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー18",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "AFAIK Win 11 changed the mouse algo, and how processes are scheduled which can introduce input lag or make things otherwise feel \"different\".\nI installed ISLC changing the resolution timer to .5ms\nUse raw accel (you can probably skip this if you aren't into mouse accel)\nInstalled Park Control making sure no cores are parked\nEnabled the Ultimate Performance power plan (use my computers software to use quiet mode and this to ensure performance)\nA combination of these 4 things and just practice practice practice, got me feeling a lot more comfortable.",
+        "body_ja": "自分が知る限り、Windows 11ではマウスのアルゴリズムやプロセスのスケジューリング方法が変更されており、それが入力遅延をもたらしたり、感覚を「異質なもの」にさせたりすることがある。\n僕の場合は、ISLCをインストールして解像度のタイマーを0.5msに変更し、\nRaw Accelを使い（マウス加速に興味がなければ飛ばしてもいい）、\nParkControlをインストールしてどのコアもパーキング状態にならないようにし、\n「最高のパフォーマンス」電源プランを有効化した（PCのソフトウェアでクワイエットモードを使いつつ、これを併用してパフォーマンスを確保している）。\nこれら4つの要素を組み合わせ、そしてひたすら練習を重ねることで、かなり快適にプレイできるようになったよ。"
+      },
+      {
+        "id": "ocn_p29229444",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー15",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I have used Raw accel before, it is better but I want to be able to just get 1.1 input without finding work arounds. I wan't to fix this problem.",
+        "body_ja": "以前にRaw Accelを使ったことはあるけど、確かにマシにはなる。でも、ワークアラウンドに頼るんじゃなくて、純粋な1対1の入力をそのまま得られるようにしたいんだ。この問題を根本から直したい。"
+      },
+      {
+        "id": "ocn_p29240243",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー15",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Nah bro I still have not found a fix",
+        "body_ja": "いや兄弟、まだ解決策は見つかっていないんだ。"
+      },
+      {
+        "id": "ocn_p29285057",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー19",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Just did a windows reset and just found about this, i've basically \"lost\" my control of my sens, it's weird because even if I turn it down or up im out of place and not precise as i used to. Anyone have an update for this fix? I have very specific settings and I know how they felt before and they are nowhere near it at the moment. Can't find anything that helps, and don't want to have workarounds, just want my control back.\nPS. I did the reset via USB flashdrive and I don't know if it because i've downloaded a specific windows to increase performance or not.",
+        "body_ja": "USBフラッシュドライブを使ってWindowsをクリーンインストールしたばかりなんだけど、まさにこれに直面したんだ。感覚のコントロールが実質的に「失われた」状態なんだよね。奇妙なことに、感度を下げたり上げたりしてもズレていて、以前のように正確に狙えない。誰かこの解決策の進展を知らないか？ 僕は非常に特定の感度設定を使っていて、以前それがどういう感触だったかを知っているのに、現在はそれとは似ても似つかない状態なんだ。助けになるものが見つからないし、ワークアラウンドなんて使いたくなくて、ただ元のコントロールを取り戻したいだけなんだ。\n追記：USBメモリ経由で再インストールしたんだけど、パフォーマンスを上げるために特定のWindowsをダウンロードしたことが原因なのかどうかは分からない。"
+      },
+      {
+        "id": "ocn_p29289544",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー20",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Hey mate, how did you end up stirring it up? I'm going through the same thing",
+        "body_ja": "おい相棒、最終的にどうやってこれを解決したんだい？ 僕もまったく同じ状況を経験しているところなんだ。"
+      },
+      {
+        "id": "ocn_p29295571",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー21",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "let me know if you guys are facing these problems since using one of those chinese mechanical keyboards. I have a solution. Sort of. further poking required.",
+        "body_ja": "中華製のメカニカルキーボードを使い始めてからこの問題に直面している人がいたら教えてくれ。解決策らしきものがあるんだ。もう少し詳しく調べる必要があるけどね。"
+      }
+    ],
+    "title_ja": "新PC移行後にマウスの感度が速く、コントロールしづらく感じる現象の謎",
+    "hook_ja": "新しいPCに移行した際、設定は同じなのにマウスが異常に速く滑るように感じ、エイムの精度が落ちる現象に悩むユーザーが続出しています。マウスアクセラレーションがオフであっても発生するこの難解な問題について、海外フォーラムでの議論を徹底解説します。",
+    "op_post_ja": "最近新しいPCを買ったんだけど、それ以来マウスがすごく速く感じられて、そのせいでエイムがめちゃくちゃ難しくなったんだ。DPIも、ゲーム内の感度も、Windowsの感度も同じだし、マウス加速もオフにしてある。何がこの問題を引き起こしているのか見当もつかないよ。PCに詳しい知人にも来てもらってテストしてもらったんだけど、2台のPCの違いには気づいたものの、解決策は見つからなかったんだ……。どうか助けてくれ！",
+    "consensus_points": [
+      "マウスアクセラレーションがオフであっても、新旧PC間でマウスの挙動や滑り方に違和感を覚える現象が一部のユーザーの間で共通して発生している。",
+      "OSのバージョン違い（Windows 11によるマウスアルゴリズムやプロセスケンスケジュールの変更など）や、BIOS設定、USBコントローラー周りが原因として疑われている。",
+      "根本的な解決に至らず、ISLCの導入や電源プランの変更、Raw Accelを用いたワークアラウンド（回避策）で何とかフィーリングを合わせようとするユーザーが多い。"
+    ],
+    "detailed_analysis_ja": "【1. 新PC移行後に起こる「滑るような違和感」の正体】\n本スレッドでは、PCを新しくした際に、DPIやゲーム内感度、Windowsのポインタ速度を完全に一致させ、マウスアクセラレーションをオフにしているにもかかわらず、「マウスが氷の上のようにつるつる滑り、コントロールが効かない」「以前より速く感じられて精度が出ない」という奇妙な問題を取り上げています。同様の症状を訴えるユーザーは複数存在し、数年間にわたりハードウェア（マザーボード、CPU、SSD、マウス本体など）を交換しても解決しないケースが報告されています。\n\n【2. 考えられるハードウェアおよびソフトウェアの要因】\n議論の中では、原因としていくつかの要素が挙げられています。一つはWindowsのバージョン（特にWindows 11）によるマウス入力処理のアルゴリズムや、CPUのコアパーキング、プロセスのスケジューリング変更に伴う入力遅延・フィーリングの変化です。また、BIOS設定におけるUSBホストコントローラー（XHCI）の動作や、メモリのプロファイル（EXPO/XMP）、さらにはモニターやテレビ側のゲームモードの有効/無効といったディスプレイ側の遅延処理も影響を与える可能性があります。\n\n【3. ユーザーによる対処法とワークアラウンド】\n根本的な原因が特定しきれない中、ユーザーの間では様々な試行錯誤が行われています。ISLC（Intelligent Standby List Cleaner）によるタイマー精度の調整、ParkControlを用いたコアパーキングの無効化、高パフォーマンス電源プランの適用、さらにはRaw Accelを導入して物理的な入力の違和感を強制的に補正するといった回避策が模索されています。完全な原因解明に至る情報は少ないものの、環境移行に伴うシステム全体の微細なレイテンシや入力処理の差異が、シビアなエイムを行うプレイヤーの感覚に大きな影響を与えている実態が浮き彫りになっています。",
+    "devices": [],
+    "x_main_post": "新PC移行後にマウスの感度が速く滑るように感じる謎現象！\n・設定やマウス加速は同じなのにエイム精度が落ちる事例が続出\n・Windowsの仕様変更やBIOS設定、USB周りが原因の候補に\n・根本的な解決に至らずRaw Accel等で補正する声も",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "新しいPCにしたらマウスが滑るのだ？",
+        "caption": "新PCでマウスが滑る？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "設定は同じなのにエイムが狂う現象にみんな悩んでるんだよね！",
+        "caption": "原因不明のエイム違和感"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "マウス加速もオフなのにどうしてなのだ？",
+        "caption": "加速オフでも発生？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "Win11の入力処理やBIOS設定が影響してるらしいよ！",
+        "caption": "OSやBIOSが原因？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "Raw AccelやISLCで調整する人が多いんだ！",
+        "caption": "対策とワークアラウンド"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "根本的な解決は難しいこともあるんだな！",
+        "caption": "根本解決は困難"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ハードを換えても直らないケースもあるから気をつけてね！",
+        "caption": "パーツ変更でも直らず"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "ocn_p28860393",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "マウス設定のこの項目にチェックが入っていないか確認してくれ。これはカーソルの加速をコントロールするもので、マウスを速く動かすほど、カーソルが移動する通常の距離に上乗せされるという仕組みだ。非線形かつ完全に予測不能になることでも知られている。"
+      },
+      {
+        "id": "ocn_p28860798",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "おいおい冗談だろ、スレ主はすべてのマウス加速をオフにしたって言ってるのに、お前はこんなクソみたいな機能を勧めるのかよ……。"
+      },
+      {
+        "id": "ocn_p28861167",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "インターネットプロバイダーを乗り換えたかい？"
+      },
+      {
+        "id": "ocn_p28861729",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "これって荒らしスレッドか？ こんな曖昧で要領を得ないリクエストに対して、どうやって返信しろって言うんだ？\n新しいPCと古いPCは何？ オーバークロック？ ノーマル？\nデスクトップかノートPCか？ OC？ ノーマル？\nbcdeditはいじった？\n以前は何を使ってうまくいっていたんだ？\n同じマウスを使っているのか？ いや、違うならなぜだ？\nマウス加速について言及しているのか、それとも別の何かか？\nゲーム内？ デスクトップ？ 両方？\n一番重要なのは、なぜ自分でこれを突き止められないんだ？ ここに提供した情報よりも、システム間の知識のほうが持ち合わせているはずだ。誰かに見てもらっても直せないなら、返金してもらって別のシステムを買いな。"
+      },
+      {
+        "id": "ocn_p28949835",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "古いPCのスペックはRTX 2080、i7-8700、16GB RAMで、思い出せるのはそれくらいだ。新しい方はRTX 3080 Ti、i9-11900K、32GB RAMだよ。\nbcdeditが何かはよくわからないけど、古いPCの設定はすべて新しい方にクローンしたから、それでもフィーリングが違うってことは、それが原因じゃないだろうね。\nああ、同じマウスとDPIを使っていて、すべて同じにしているのに、やっぱり感覚が違うんだ。\nマウス加速のような感じがするけど表現するのが難しい。古いPCよりも速く、精度が落ちるように感じるのに、マウス加速がオフなのは分かっている。\nゲーム内でもデスクトップでもそうだ。\n思いつく限りのことをすべて試したから、自分では解決できないんだよ。"
+      },
+      {
+        "id": "ocn_p28861760",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "質問がたくさんあるな。モニターも新しくしたかい？ 新しいCPUとメモリは速いか？ こういった要素はレイテンシに影響を与えるぞ。"
+      },
+      {
+        "id": "ocn_p28949837",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "新しいモニターには変えていないよ。CPUはi7-8700からi9-11900Kにアップグレードしたんだ。でもレイテンシはむしろ良くなるはずじゃないか？ このPCで何ヶ月もプレイしているのに、エイムが古いPCのようには良くならなくて、最近また古い方を試したらやっぱりあっちの方が感触が良いんだよね。"
+      },
+      {
+        "id": "ocn_p28861989",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "投稿から3日間、何の音沙汰もないな。"
+      },
+      {
+        "id": "ocn_p28872233",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "新しいPCで解像度が変わっていたりしないか？"
+      },
+      {
+        "id": "ocn_p28872298",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "それはもう1ヶ月近く前に投稿されたものだよ。スレ主はもうとっくにいなくなっているさ。"
+      },
+      {
+        "id": "ocn_p28949849",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "BIOSでXHCIを無効化してみて、違いがあるか確かめてみなよ。"
+      },
+      {
+        "id": "ocn_p28949934",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "わかった、試してみるよ。それによって何が変わるんだい？"
+      },
+      {
+        "id": "ocn_p28986183",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "やあ、この議論が続いてくれて嬉しいよ。説明させてくれ。僕も全く同じ問題を抱えていて、誰も解決策を持っていなくて、マウス加速がオフだと言っているのに「加速がオンになっていないか」と聞き返されるくらいだから、かなりレアな問題のようだ。イライラするよね？\nある日突然、エイムの感触が変わってしまい、君が言ったように氷の上滑るような感じになったんだ。いつものようにエイム時にマウスを強く握ると、マウスが滑りすぎてコントロールできなくなってしまい、精度が基本的に失われてしまった。おまけに左右にマウスが速く動くようになってしまったから、特に遠距離では手首を使ったエイムが不可能に感じられるようになったんだ。\nいくつか異なるマウス、DPI、感度設定を試し、すべてのドライバーを最新にし、接続の問題もなく、マウスパッドも綺麗だ。もう何ヶ月もこの感覚に慣れようと試みたけれど、どうしても慣れることができない。\n唯一の違いといえば、この問題が最初に起きたのは2020年初期の古いコンピューター（MSIの1060 GTX、i7搭載のノートPC）だったことかな。だから2021年に新しいPC（RTX 3060、i7）を買ったんだけど、この滑る問題はそのまま残っているんだ！ だから、いくつもの異なるマウスと2台のコンピューターを経て、問題の原因は自分にあると思うかもしれないよね？ でも、これが正常ではないことは分かっているし、解決できないことで頭がおかしくなりそうだ。もしこの問題を解決できたら、どうか教えてほしい。ありがとう。"
+      },
+      {
+        "id": "ocn_p29006027",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "自分も全く同じ状況だ。2020年の終わり頃からこの問題を抱えている。だから、もし原因が分かったら教えてくれ、何かアイデアがあれば頼むよ！"
+      },
+      {
+        "id": "ocn_p29008444",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "おかえり、ローチ！"
+      },
+      {
+        "id": "ocn_p29073405",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ローチって誰だよ？"
+      },
+      {
+        "id": "ocn_p29101356",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "全員に当てはまるかは分からないけれど、僕はテレビをモニターとして使っていて、新しいPCを買うまでは何の問題もなかったのに、マウスに同じ問題が発生したんだ。しつこく数日間調べ続けた結果、テレビの「ゲームモード」がオフになっているかもしれないという情報を見つけた。最初は、今まで問題がなかったしと思って聞き流したんだけど、確認したら案の定オフになっていた。それをオンにしたら問題が解決したよ。正確に何が原因だったのかは分からないけど、確認のために見てみることをおすすめするよ。"
+      },
+      {
+        "id": "ocn_p29133163",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "何か進展はあるかい？"
+      },
+      {
+        "id": "ocn_p29186073",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー14",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "BIOSのどこかに原因があるんだよ。"
+      },
+      {
+        "id": "ocn_p29186074",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー14",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "BIOSに入ってEXPOプロファイル1を有効化しなよ。"
+      },
+      {
+        "id": "ocn_p29212165",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー15",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "こんにちは、この問題の解決策を見つけた人はいるかい？ PCを買って以来ずっとこの症状が出ていて、思いつく限りのことはすべて試したんだ。"
+      },
+      {
+        "id": "ocn_p29226073",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー16",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "僕に起きたのは、新しいマウス（Xtrfy製）を手に入れてファームウェアアップデートを複数回実行したら、マウスの感度とエイムが滑るように感じられるようになってしまったことだ。問題が発生してからかなり時間が経つけれど、解決策は見つかっていない。マウス、マザーボード、プロセッサー、SSD、OSまで変えたのに、それでもこの問題は続いている。原因を探すために、いつかメモリも変えてみようかな。"
+      },
+      {
+        "id": "ocn_p29226085",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー15",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ああ、こうなったらもうPCを売り払って新しいのを買おうかと考えているよ、他にどうすればいいか全く分からないからね。"
+      },
+      {
+        "id": "ocn_p29227904",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー17",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "やあ、君はまだマウスの同じ問題に悩まされているかい？\nちょっと混乱しているんだ。僕も同じ問題を抱えていて、古いPCは最初は問題なかったのに、最終的にどうなったのか分からないけれど、まるで氷の上で滑っているような感覚になったんだ。Windowsで800 DPIに設定するのが原因かもしれないと思ったけど、今はそれだと無理だし、400 DPIもやりづらい。\nもし解決策を見つけたら教えてくれ 🙏🙏🙏🙏"
+      },
+      {
+        "id": "ocn_p29229211",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー18",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "自分が知る限り、Windows 11ではマウスのアルゴリズムやプロセスのスケジューリング方法が変更されており、それが入力遅延をもたらしたり、感覚を「異質なもの」にさせたりすることがある。\n僕の場合は、ISLCをインストールして解像度のタイマーを0.5msに変更し、\nRaw Accelを使い（マウス加速に興味がなければ飛ばしてもいい）、\nParkControlをインストールしてどのコアもパーキング状態にならないようにし、\n「最高のパフォーマンス」電源プランを有効化した（PCのソフトウェアでクワイエットモードを使いつつ、これを併用してパフォーマンスを確保している）。\nこれら4つの要素を組み合わせ、そしてひたすら練習を重ねることで、かなり快適にプレイできるようになったよ。"
+      },
+      {
+        "id": "ocn_p29229444",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー15",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "以前にRaw Accelを使ったことはあるけど、確かにマシにはなる。でも、ワークアラウンドに頼るんじゃなくて、純粋な1対1の入力をそのまま得られるようにしたいんだ。この問題を根本から直したい。"
+      },
+      {
+        "id": "ocn_p29240243",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー15",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "いや兄弟、まだ解決策は見つかっていないんだ。"
+      },
+      {
+        "id": "ocn_p29285057",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー19",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "USBフラッシュドライブを使ってWindowsをクリーンインストールしたばかりなんだけど、まさにこれに直面したんだ。感覚のコントロールが実質的に「失われた」状態なんだよね。奇妙なことに、感度を下げたり上げたりしてもズレていて、以前のように正確に狙えない。誰かこの解決策の進展を知らないか？ 僕は非常に特定の感度設定を使っていて、以前それがどういう感触だったかを知っているのに、現在はそれとは似ても似つかない状態なんだ。助けになるものが見つからないし、ワークアラウンドなんて使いたくなくて、ただ元のコントロールを取り戻したいだけなんだ。\n追記：USBメモリ経由で再インストールしたんだけど、パフォーマンスを上げるために特定のWindowsをダウンロードしたことが原因なのかどうかは分からない。"
+      },
+      {
+        "id": "ocn_p29289544",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー20",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "おい相棒、最終的にどうやってこれを解決したんだい？ 僕もまったく同じ状況を経験しているところなんだ。"
+      },
+      {
+        "id": "ocn_p29295571",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー21",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "中華製のメカニカルキーボードを使い始めてからこの問題に直面している人がいたら教えてくれ。解決策らしきものがあるんだ。もう少し詳しく調べる必要があるけどね。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/ocn_1793910.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E6%96%B0PC%E7%A7%BB%E8%A1%8C%E5%BE%8C%E3%81%AB%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AE%E6%84%9F%E5%BA%A6%E3%81%8C%E9%80%9F%E3%81%8F%E6%BB%91%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E6%84%9F%E3%81%98%E3%82%8B%E8%AC%8E%E7%8F%BE%E8%B1%A1%EF%BC%81%0A%E3%83%BB%E8%A8%AD%E5%AE%9A%E3%82%84%E3%83%9E%E3%82%A6%E3%82%B9%E5%8A%A0%E9%80%9F%E3%81%AF%E5%90%8C%E3%81%98%E3%81%AA%E3%81%AE%E3%81%AB%E3%82%A8%E3%82%A4%E3%83%A0%E7%B2%BE%E5%BA%A6%E3%81%8C%E8%90%BD%E3%81%A1%E3%82%8B%E4%BA%8B%E4%BE%8B%E3%81%8C%E7%B6%9A%E5%87%BA%0A%E3%83%BBWindows%E3%81%AE%E4%BB%95%E6%A7%98%E5%A4%89%E6%9B%B4%E3%82%84BIOS%E8%A8%AD%E5%AE%9A%E3%80%81USB%E5%91%A8%E3%82%8A%E3%81%8C%E5%8E%9F%E5%9B%A0%E3%81%AE%E5%80%99%E8%A3%9C%E3%81%AB%0A%E3%83%BB%E6%A0%B9%E6%9C%AC%E7%9A%84%E3%81%AA%E8%A7%A3%E6%B1%BA%E3%81%AB%E8%87%B3%E3%82%89%E3%81%9ARaw%20Accel%E7%AD%89%E3%81%A7%E8%A3%9C%E6%AD%A3%E3%81%99%E3%82%8B%E5%A3%B0%E3%82%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1793910.html",
+    "created_at": "2026-12-22T16:25:26.329928+00:00"
+  },
+  {
+    "id": "bb_15945",
+    "subreddit": "FPSAimTrainer",
+    "source": "Blur Busters Forums",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Input lag Monitor audio",
+    "selftext_en": "Guys, our issue isn't related to electricity; it’s about how our audio device functions within Windows. It’s the monitor! Sound is being transmitted via the DisplayPort cable, even when the graphics card's audio driver is disabled in Device Manager.\nThe mouse becomes much more responsive after enabling the NVIDIA High Definition driver and turning on the audio output on the monitor! I don’t know why! I have two pairs of gaming headsets—the Audeze Maxwell and the Asus ROG Theta 7.1—and both perform the same, with equally lousy sound quality. When I enable the audio output on my monitor, the sound quality improves, and the mouse movement also becomes faster.In addition to the gaming headset (which has its own driver) and the NVIDIA audio driver, something else is interfering with the audio stream.",
+    "image_urls": [],
+    "score": 5,
+    "num_comments": 5,
+    "permalink": "https://forums.blurbusters.com/viewtopic.php?t=15945",
+    "comments": [
+      "[+1] I'm sorry you've been cursed with bad electricity, get ready for years of insanity. It'll be a decade soon for me",
+      "[+1] I'm sorry you've been cursed with bad electricity, get ready for years of insanity. It'll be a decade soon for me\nEvery electrician who came to my home looked at me like I was an idiot when I explained that my computer problems were caused by the electrical system. And yes, my house has excellent grounding, and there are no issues with the wiring whatsoever.",
+      "[+1] Many people reported its related to audio, whether that be a USB headset or the bios's onboard Realtek audio driver so I wonder if your theory is right.",
+      "[+1] I'm sorry you've been cursed with bad electricity, get ready for years of insanity. It'll be a decade soon for me\nEvery electrician who came to my home looked at me like I was an idiot when I explained that my computer problems were caused by the electrical system. And yes, my house has excellent grounding, and there are no issues with the wiring whatsoever.\nI believe its the electricity quality coming in from the street. I've had it in 2 different houses and 1 apartment in the same town, I'm going to try moving to a different part of my country in the future. Don't bother buying am online ups or lithium battery power station either, they don't work/get corrupted by airborne emi",
+      "[+1] 1 Try disabling the NVIDIA audio driver.\n2 Go to Settings > Bluetooth & devices.\n3 Remove the monitor driver listed under \"Audio\" (Generic Monitor).\n4 Restart your PC and unplug the DisplayPort cable from the graphics card.\n5 Plug the DisplayPort cable back in once Windows has finished loading.\nAfter doing this, you will realize that the issue isn't related to electricity, but rather to how Windows handles the audio stream."
+    ],
+    "comment_tree": [
+      {
+        "id": "bb_p129556",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I'm sorry you've been cursed with bad electricity, get ready for years of insanity. It'll be a decade soon for me",
+        "body_ja": "悪い電気環境に呪われてしまって気の毒に思うよ、何年もの狂気の日々に備えておいたほうがいい。僕ももうすぐ10年になる。"
+      },
+      {
+        "id": "bb_p129568",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "I'm sorry you've been cursed with bad electricity, get ready for years of insanity. It'll be a decade soon for me\nEvery electrician who came to my home looked at me like I was an idiot when I explained that my computer problems were caused by the electrical system. And yes, my house has excellent grounding, and there are no issues with the wiring whatsoever.",
+        "body_ja": "> 悪い電気環境に呪われてしまって気の毒に思うよ、何年もの狂気の日々に備えておいたほうがいい。僕ももうすぐ10年になる。\n\n家に来た電気工事士はみんな、僕が「PCの問題は電気系統のせいだ」と説明すると、まるでバカを見るような目をしてきたよ。それに実際、僕の家はアースも完璧だし、配線には何の問題もないんだ。"
+      },
+      {
+        "id": "bb_p129569",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Many people reported its related to audio, whether that be a USB headset or the bios's onboard Realtek audio driver so I wonder if your theory is right.",
+        "body_ja": "USBヘッドセットであれBIOSのオンボードRealtekオーディオドライバーであれ、オーディオに関係していると報告している人は多いから、君の説が正しいのかもね。"
+      },
+      {
+        "id": "bb_p129570",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I'm sorry you've been cursed with bad electricity, get ready for years of insanity. It'll be a decade soon for me\nEvery electrician who came to my home looked at me like I was an idiot when I explained that my computer problems were caused by the electrical system. And yes, my house has excellent grounding, and there are no issues with the wiring whatsoever.\nI believe its the electricity quality coming in from the street. I've had it in 2 different houses and 1 apartment in the same town, I'm going to try moving to a different part of my country in the future. Don't bother buying am online ups or lithium battery power station either, they don't work/get corrupted by airborne emi",
+        "body_ja": "> 家に来た電気工事士はみんな、僕が「PCの問題は電気系統のせいだ」と説明すると、まるでバカを見るような目をしてきたよ。それに実際、僕の家はアースも完璧だし、配線には何の問題もないんだ。\n\n外から供給される電気の質の問題だと思うよ。同じ街の2つの一軒家と1つのアパートで同じ症状が出たから、将来は国の別の地域に引っ越してみようと思っているんだ。オンラインUPSやリチウム電池のポータブル電源を買うのも無駄だよ、効果がないか、空中のEMI（電磁干渉）でダメになるからね。"
+      },
+      {
+        "id": "bb_p129571",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "1 Try disabling the NVIDIA audio driver.\n2 Go to Settings > Bluetooth & devices.\n3 Remove the monitor driver listed under \"Audio\" (Generic Monitor).\n4 Restart your PC and unplug the DisplayPort cable from the graphics card.\n5 Plug the DisplayPort cable back in once Windows has finished loading.\nAfter doing this, you will realize that the issue isn't related to electricity, but rather to how Windows handles the audio stream.",
+        "body_ja": "1. NVIDIAのオーディオドライバーを無効にしてみる。\n2. 「設定」＞「Bluetoothとデバイス」を開く。\n3. 「オーディオ」の下に表示されているモニタードライバー（汎用モニター）を削除する。\n4. PCを再起動し、グラフィックカードからDisplayPortケーブルを抜く。\n5. Windowsの起動が完了したら、DisplayPortケーブルを差し直す。\nこれを試せば、問題が電気ではなく、Windowsがオーディオストリームをどう処理しているかにあると気づくはずだよ。"
+      }
+    ],
+    "title_ja": "入力遅延の正体は電気ではなくWindowsのモニター音声出力だった？",
+    "hook_ja": "原因不明のマウス操作の重さや入力遅延について、電気環境ではなくWindowsのモニター音声処理が原因ではないかという検証が議論されています。実際にDisplayPort経由の音声出力を切り替えることで、マウスの応答性が劇的に改善したという報告が挙がっています。",
+    "op_post_ja": "みんな、僕たちが抱えている問題は電気のせいじゃない。Windows内でオーディオデバイスがどう機能しているかの問題なんだ。原因はモニターだよ！デバイスマネージャーでグラフィックカードのオーディオドライバーを無効にしても、DisplayPortケーブル経由で音声が送信され続けているんだ。\nNVIDIA High Definitionドライバーを有効にしてモニターの音声出力をオンにすると、マウスの反応がずっと良くなる！なぜかは分からないけどね！僕はゲーミングヘッドセットを2つ（Audeze MaxwellとAsus ROG Theta 7.1）持っているんだけど、どちらも同じように音質がひどい。でもモニターの音声出力を有効にすると、音質が改善するうえにマウスの動きも速くなるんだ。ゲーミングヘッドセット（独自ドライバーあり）とNVIDIAオーディオドライバー以外にも、何かがオーディオストリームに干渉しているみたいだ。",
+    "consensus_points": [
+      "電気環境（電力品質やEMI）が入力遅延の根本原因だと主張する派閥と、Windowsのオーディオ処理が原因だと主張する派閥で意見が分かれている",
+      "USBヘッドセットやオンボードのRealtekオーディオドライバーなど、オーディオ周りが入力遅延に関係しているという報告は以前から多く存在する",
+      "DisplayPort経由のモニターオーディオドライバーを削除・再接続することで、オーディオストリームの干渉が解消される可能性がある"
+    ],
+    "detailed_analysis_ja": "【1. 入力遅延とオーディオドライバーの関係】\nBlur Busters Forumsなどの競技系ハードウェア・最適化コミュニティでは、原因不明の「マウスが重い」「入力遅延（Input Lag）がある」という現象（通称：Heavy MouseやElectricity問題）が長年議論されています。今回のスレッドでは、スレ主が「電気ではなくWindowsのオーディオ処理、特にDisplayPort経由のモニター音声出力が原因ではないか」という仮説を提示しています。\n\n【2. DisplayPort音声とDPCレイテンシ】\nWindows環境において、GPU（NVIDIAやAMD）のHDMI/DisplayPortオーディオドライバーは、システム全体の割り込み処理（DPCレイテンシ）に影響を与えることが知られています。デバイスマネージャー上で無効化していても、モニター側の汎用ドライバーやオーディオストリームがバックグラウンドで干渉し、結果としてUSBポーリングやマウス入力の応答性に悪影響を及ぼすケースが報告されています。他ユーザーからも「USBヘッドセットやマザーボードのRealtekドライバーなど、オーディオ関連が原因という報告は多い」と一定の理解が示されています。\n\n【3. 根強い「電気環境・EMI原因説」】\n一方で、長年この問題に悩まされているユーザーからは「街から供給される電気の質や電磁干渉（EMI）が原因であり、アースが完璧でもUPSやポータブル電源でも解決しない」という非常に悲観的な意見も出ています。このように、PC内部のソフトウェア・ドライバー要因と、外部の電気・環境要因のどちらが真因なのかについてはコミュニティ内でも見解が割れていますが、まずは手軽に試せるDisplayPortのオーディオドライバー削除と再認識手順を試してみる価値は十分にあると言えます。",
+    "devices": [],
+    "x_main_post": "入力遅延の正体は電気じゃなく「モニター音声」かも。\n・DPケーブル経由の音声干渉でマウスが重くなる事例\n・NVIDIA音声有効化で応答性が改善した報告も\n・汎用モニタードライバー削除と再起動が有効？",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "マウスの入力遅延って電気のせいなのだ？",
+        "caption": "入力遅延の原因は電気？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "実はWindowsのモニター音声出力が原因かもって海外で話題だよ！",
+        "caption": "モニター音声が原因かも！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "モニターの音とマウスがどう関係あるのだ？",
+        "caption": "マウスとどう関係が？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "DPケーブル経由の音声が裏で干渉して、動きが重くなることがあるんだよね。",
+        "caption": "DP音声が裏で干渉"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "設定から汎用モニターのオーディオを削除して再起動するのがおすすめされてるよ！",
+        "caption": "オーディオ削除＆再起動"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "そんなところに罠があったとは驚きなのだ！",
+        "caption": "まさかの落とし穴！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ、電気環境が原因って説も根強いから、まずは手軽に試してみてね！",
+        "caption": "まずは手軽に試そう"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "詳しい手順やスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "bb_p129556",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "悪い電気環境に呪われてしまって気の毒に思うよ、何年もの狂気の日々に備えておいたほうがいい。僕ももうすぐ10年になる。"
+      },
+      {
+        "id": "bb_p129568",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "> 悪い電気環境に呪われてしまって気の毒に思うよ、何年もの狂気の日々に備えておいたほうがいい。僕ももうすぐ10年になる。\n\n家に来た電気工事士はみんな、僕が「PCの問題は電気系統のせいだ」と説明すると、まるでバカを見るような目をしてきたよ。それに実際、僕の家はアースも完璧だし、配線には何の問題もないんだ。"
+      },
+      {
+        "id": "bb_p129569",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "USBヘッドセットであれBIOSのオンボードRealtekオーディオドライバーであれ、オーディオに関係していると報告している人は多いから、君の説が正しいのかもね。"
+      },
+      {
+        "id": "bb_p129570",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "> 家に来た電気工事士はみんな、僕が「PCの問題は電気系統のせいだ」と説明すると、まるでバカを見るような目をしてきたよ。それに実際、僕の家はアースも完璧だし、配線には何の問題もないんだ。\n\n外から供給される電気の質の問題だと思うよ。同じ街の2つの一軒家と1つのアパートで同じ症状が出たから、将来は国の別の地域に引っ越してみようと思っているんだ。オンラインUPSやリチウム電池のポータブル電源を買うのも無駄だよ、効果がないか、空中のEMI（電磁干渉）でダメになるからね。"
+      },
+      {
+        "id": "bb_p129571",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "1. NVIDIAのオーディオドライバーを無効にしてみる。\n2. 「設定」＞「Bluetoothとデバイス」を開く。\n3. 「オーディオ」の下に表示されているモニタードライバー（汎用モニター）を削除する。\n4. PCを再起動し、グラフィックカードからDisplayPortケーブルを抜く。\n5. Windowsの起動が完了したら、DisplayPortケーブルを差し直す。\nこれを試せば、問題が電気ではなく、Windowsがオーディオストリームをどう処理しているかにあると気づくはずだよ。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/bb_15945.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E5%85%A5%E5%8A%9B%E9%81%85%E5%BB%B6%E3%81%AE%E6%AD%A3%E4%BD%93%E3%81%AF%E9%9B%BB%E6%B0%97%E3%81%98%E3%82%83%E3%81%AA%E3%81%8F%E3%80%8C%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E9%9F%B3%E5%A3%B0%E3%80%8D%E3%81%8B%E3%82%82%E3%80%82%0A%E3%83%BBDP%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E7%B5%8C%E7%94%B1%E3%81%AE%E9%9F%B3%E5%A3%B0%E5%B9%B2%E6%B8%89%E3%81%A7%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%8C%E9%87%8D%E3%81%8F%E3%81%AA%E3%82%8B%E4%BA%8B%E4%BE%8B%0A%E3%83%BBNVIDIA%E9%9F%B3%E5%A3%B0%E6%9C%89%E5%8A%B9%E5%8C%96%E3%81%A7%E5%BF%9C%E7%AD%94%E6%80%A7%E3%81%8C%E6%94%B9%E5%96%84%E3%81%97%E3%81%9F%E5%A0%B1%E5%91%8A%E3%82%82%0A%E3%83%BB%E6%B1%8E%E7%94%A8%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%83%89%E3%83%A9%E3%82%A4%E3%83%90%E3%83%BC%E5%89%8A%E9%99%A4%E3%81%A8%E5%86%8D%E8%B5%B7%E5%8B%95%E3%81%8C%E6%9C%89%E5%8A%B9%EF%BC%9F%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_15945.html",
+    "created_at": "2026-12-22T16:25:36.808490+00:00"
+  },
+  {
+    "id": "bb_15937",
+    "subreddit": "FPSAimTrainer",
+    "source": "Blur Busters Forums",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "LET'S WRAP UP THE YEAR FOR 2026!",
+    "selftext_en": "Guys, there’s nothing right now, and there won’t be—not a single fix from the kids on this forum works! Not a single tweak suggested here works! Thousands of discussions! Over 1 million comments, and what do we see? It works, but it’s iffy, or the problem comes back after a while! The authors either bail or shirk responsibility, saying, “It works for some, but not for others!” It’s not like that—it’s just a matter of luck! Guys, gamers from all over the world don’t change their Windows settings or apply a ton of tweaks just to play normally—they just log in and play! They have ideal conditions! You don’t, but if you looked at Simpla, he had the same problem too, though it seems to have worked out for him. Analyze everything that’s been done over the past 15 years—it hasn’t fixed a thing! Over the past 15 years, I’ve noticed a pattern! Buy any PC component that’s been sitting around for a year and a half, plug it into your PC, and you’ll see an improvement—goodness, even if you plug in a string of Christmas lights that’s been sitting around for a year waiting for New Year’s, you’ll see an improvement—but there’s a huge BUT! After a while, everything goes back to the way it was! All the threads about input lag! About the electrical setup! No one has achieved anything! Someone gave up on the idea of developing a solution! Someone is just selling boxes that supposedly eliminate lag on the 220V grid (lies) to take your money! Some people sit here spewing tons of useless tweaks that don’t help anyone! And then there are Discord channels like Baydon’s, which sells its own software that distributes CPU threads—and yes, that works too, but not for long—about half a game’s worth of time! Most of all, I’m disappointed in the forum administration for letting these brats—13- and 14-year-olds—run wild! They don’t understand a damn thing! They should be able to add two plus two, but no—they’re absolutely convinced that some tweak will solve everything! Boss, if you’re reading this, take measures to get rid of the little ones (kids)—just ban them, and people will flock to your forum. I’ve read all kinds of nonsense here, like “heat up your RAM with a hair dryer to train it.” This person clearly wasn’t thinking straight when they figured out that memory training doesn’t depend on temperature, but on the BIOS microcode and the motherboard’s internal sensors—since some RAM modules don’t even have temperature sensors! What a load of nonsense! Everything written on this forum, specifically in this thread and all its sub-topics, is DUBIOUS or DANGEROUS! I won’t even mention the authors who spout tons of nonsense—but if you check their profiles to see what they’ve written, you’ll see just how talentless they are! Use your head!\nI CAN SUGGEST YOU GO WORK IN A CLOUD, MY NOT-SO-SMART KIDS! START BY IDENTIFYING THE PROBLEM—HE’LL GIVE YOU A TON OF ELECTRICAL PHYSICS AND EXPLANATIONS ABOUT HOW BIOS MICROCODE AND WINDOWS WORK IN GENERAL.\nHERE’S A LITTLE BONUS: amnezia wg—specifically wg—look for the configurator! It’s currently running intermittently in Russla! Try playing a matchmaking game; you’ll notice you’re getting more kills. This is because it’s rerouting you from your ISP’s path to another, less complex one! There are no complicated nodes! Give it a try! FACEIT isn’t working; it only works in MM!\nHappy upcoming New Year to everyone!",
+    "image_urls": [],
+    "score": 12,
+    "num_comments": 12,
+    "permalink": "https://forums.blurbusters.com/viewtopic.php?t=15937",
+    "comments": [
+      "[+1] I've noticed it's mostly russians posting and doing the research, so no wonder there's little to no hope haha",
+      "[+1] I agree with the OP.\nThere is a huge understanding gap between oldschool players and the new ones who are only discovering the issue now.\nInstead of promising a fix or saying \"I know 100% what is causing it\", there should be more observations made and described.",
+      "[+1] I would say some of the tweaks do work that are mentioned in the forum. But ultimately it's up to you to understand where your problem is coming from and using the right tweak to target that.\nThe Input latency issue at it's core is a CPU problem. Reduce the workload on the CPU you free up more CPU time for it to handle the GAME (If you have a low performance CPU, input latency cannot be fixed, as it just can't handle the workload in a timely manner). Many tweaks and settings affect that workload in different ways. I'll cover a few below. Also just 1 tweak alone will not \"fix\" the problem. It's a combination of tweaks and settings that will \"reduce\" the input latency. You will always have input latency, it's a matter of \"reducing\" it's impact on your gameplay.\nA poorly configured bios can be a problem. If you turn off unused hardware features in your bios, you reduce the interrupts your CPU has to deal with. Like onboard audio, which I don't use. There is also SVM Mode (virtualization/core isolation) and immo. These add an extra translation layer to EVERYTHING the CPU is doing. Which adds a significant amount of input latency.",
+      "[+1] ^\n2 kinds of people in this forum - 1) Random gamers who have experienced the issue but don't have the tech knowledge to try and explain it better. 2) Bookworms who haven't experienced anything but come here to rant and throw around words they memorized in some tech course they took and want to feel superior, thinking they explained it all.\nOnly way this will work is if one of these bookworms starts listening to some of that \"schizo\" stuff and reply to them in laymans terms. I'll start - I turn the TV on in my living room and my opponents, together with my mouse sensitivity slow down. My game colors light up and textures sharpen. I start to run faster and have instant input + hit reg. What is that and why do i have to turn on my TV to be a pro?",
+      "[+1] I can Add if someone have stutters problem can check 2 apps from GitHub , Stutters Guard and Zerohook",
+      "[+1] That's clearly the wiring problem (neutral imbalance?), it also works with clothes iron, oven, induction hob etc., the more resistive the load is the better PC works, even though its weird that it would be the TV that would work for you, it is usually something way stronger and more resistive...now you need to provide more information, like are you in a house or apartment, how old is the building, do you have tn-s, tn-c-s or basic tn-c, one, two or three phase system etc.",
+      "[+1] I could wrap up this forum regarding this issue since the beginning - all talk but no show.\nThe best and actually the only way to show others that something works (for you) is to show a recording where you completely dominate (in whatever game) and receive hackusations, kicks, bans or in very rare cases compliments (lol) on top of it.\nThat hardly ever happens though.\nOne thing you'll learn with all this desync saga is that you can't make people think by writing something, unless of course they already can relate to whatever you're saying. So best case scenario you'll find someone who's experienced similar things as you.\nHaven't seen any tough guys here saying \"you're all chronic crybabies. I could sync up my game any time and post a video of it.\" So I say cut the noise and post synced game.",
+      "[+1] I haven't really noticed any progress made by the Ukrainians, Americans, Chinese, or people from any other countries!! Or are you just a Russophobe? Smart guy? Tell us why! Maybe we just haven't figured out what the problem is in 15 years!",
+      "[+1] As for the heating elements, that actually helps—for a few minutes!\nI wrote about PC hardware once! If you have four RAM modules, remove two, let them sit for a week, and then reinsert them—you’ll see the effect! The same goes for TVs or other electronic devices, but I’m curious: is your TV always plugged in? If so, I’m really interested in how that helps your PC.",
+      "[+1] The problem is that over the past 15 years, many have given up on finding the cause. Maybe some guy at Claude will get to the bottom of it in a week and put an end to these 15 years—it’s possible—but no one has yet thought to dig into the low-level drivers to see what’s in the NVIDIA and AMD drivers, Maybe that would paint a bigger picture of the cause or at least spark some new ideas about the problem. But for that to happen, the stars would have to align—we’d need a competent person, not some 13- to 15-year-old imbecile—someone who knows the problem, understands how the system works, and actually has a brain!",
+      "[+1] https://www.youtube.com/watch?v=0171KyZVNA0&t=151s\nAs far as I'm concerned, the guy from the CIS is absolutely right!\nAnyone who knows Russlan will get it! You know what this is about, but if you don't speak Russlan, read the subtitles or use a neural network to translate the video.",
+      "[+1] I'd use the opportunity to refresh everyone's memory and most importantly hope that the newbies read these.\nhttps://web.archive.org/web/20170520205 ... 1721&pp=40\nhttps://github.com/ValveSoftware/halfli ... -249436648\nThese are from 2009 and 2013. Mind you, there are guys in the 2009 topic who said they've had the issue for years already. Anyone can do the math.\nBut I can summarize the two topics of 100s of pages and thousands of posts: game isn't running smoothly. People offer solutions, they do some testing, some solutions work for some players (temporarily), there are people who call it all a placebo, the end.\nSome fixes stand out throughout the years like audio stuff and monitors. Yet, it's always temporary.\nhttps://ibb.co/mxwvxp6\nhttps://ibb.co/KxTZ2Sb1"
+    ],
+    "comment_tree": [
+      {
+        "id": "bb_p129453",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I've noticed it's mostly russians posting and doing the research, so no wonder there's little to no hope haha",
+        "body_ja": "ロシア人が投稿して調査していることがほとんどだって気づいたよ。そりゃあ希望なんてほとんど持てないわけだ、ハハ。"
+      },
+      {
+        "id": "bb_p129454",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I agree with the OP.\nThere is a huge understanding gap between oldschool players and the new ones who are only discovering the issue now.\nInstead of promising a fix or saying \"I know 100% what is causing it\", there should be more observations made and described.",
+        "body_ja": "スレ主の言うことに同意する。\n昔からの古参プレイヤーと、この問題に最近気づいた新参者との間には、大きな理解のギャップがある。\n修正を約束したり「何が原因か100%分かっている」と言ったりする代わりに、もっと多くの観察を行って記述すべきだ。"
+      },
+      {
+        "id": "bb_p129466",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I would say some of the tweaks do work that are mentioned in the forum. But ultimately it's up to you to understand where your problem is coming from and using the right tweak to target that.\nThe Input latency issue at it's core is a CPU problem. Reduce the workload on the CPU you free up more CPU time for it to handle the GAME (If you have a low performance CPU, input latency cannot be fixed, as it just can't handle the workload in a timely manner). Many tweaks and settings affect that workload in different ways. I'll cover a few below. Also just 1 tweak alone will not \"fix\" the problem. It's a combination of tweaks and settings that will \"reduce\" the input latency. You will always have input latency, it's a matter of \"reducing\" it's impact on your gameplay.\nA poorly configured bios can be a problem. If you turn off unused hardware features in your bios, you reduce the interrupts your CPU has to deal with. Like onboard audio, which I don't use. There is also SVM Mode (virtualization/core isolation) and immo. These add an extra translation layer to EVERYTHING the CPU is doing. Which adds a significant amount of input latency. But some games require it to be on like valorant for their anti cheat, where the anti-cheat itself even if you don't have the game on, will add latency to the other games you play.\nThere's registry settings. MSI mode tweaks sets a more direct and unshared communication to your GPU also the priority of the interrupts from your GPU. I think it's obvious how that can lessen input latency. There's also \"Win32PrioritySeperation\" in the registry where it can change how the CPU prioritizes it's work and how often it will context switch between low priority work vs high priority work. This setting also has a big impact on latency if you choose the right setting for your setup. For me it's \"Decimal 41 / Hex 0x29\".\nThen there's the timer resolution tweak. I have it set to 0.500ms when gaming with my own lil app where windows original is 1ms. It controls how often your CPU wakes up to handle the workloads. Some people have a bad understanding that it makes the CPU do MORE work for no reason. Not entirely right. So lets say CPU handles 10 tasks in 1ms. If the CPU wakes up 0.500ms faster. Then it will be able to handle 20 tasks in 1ms. So it handling it's workload faster, in a sense it is doing more work in the same time span, but it is also doing it faster. Also, not all tasks will need the full 1ms to complete, so It clears out the stale scheduling queue a lot faster too for new work.\nThen there's the 8khz polling mice, your CPU doesn't even wake up that fast to be able to handle all those interrupts. All it does is add to the latency problem by overloading it with interrupts that INTERRUPT the GAME. 2khz is enough and follows the wake up cadence of 0.500ms timer resolution and won't overload your CPU or quantize the reports.\nThere's a whole lot more, but that's where I'll stop. A lot of people don't even understand what the tweaks do or understand what the real problem is and they just apply it and end up making their input latency worse. Then there's the people who tweak so hard on their input latency that they try to find connections to the input latency in the deepest rabbit hole that don't even exist. Like the mouse acceleration or the drifting problem, it's because mice don't register the slight rotation you put your on mouse correctly so it registers it as movement. You need 2 sensors to track rotation. So theres 2 people that made a fix to a problem that doesn't even exist in windows. So you are right in that context, there's a lot of people that claim theres a problem here or there when there is not and have some weird fix for it, which it doesn't do. So yes to that, this forum has now been flooded with those posts, which is sad.\nGood Luck fixing your issues and enjoy your holidays. This will most likely be my last post here. NT GG GLHF.",
+        "body_ja": "このフォーラムで言及されている調整の中には、実際に機能するものもあると言いたい。だが最終的には、自分の問題がどこから来ているのかを理解し、それをピンポイントで狙う適切な調整を使用するかどうかは自分次第だ。\n入力遅延の問題は、その核心においてCPUの問題だ。CPUの負荷を減らせば、ゲームを処理するためのCPU時間をより多く確保できる（低性能なCPUを使っている場合、タイムリーに負荷を処理しきれないため、入力遅延を直すことはできない）。多くの調整や設定は、さまざまな方法でその負荷に影響を与える。いくつか以下で解説しよう。また、たった1つの調整だけで問題が「直る」わけではない。いくつかの調整や設定の組み合わせによって、入力遅延が「軽減」されるのだ。入力遅延がなくなることは決してなく、いかにゲームプレイへの影響を「減らす」かなのだ。\n正しく設定されていないBIOSは問題になり得る。BIOSで使っていないハードウェア機能をオフにすれば、CPUが処理しなければならない割り込みを減らせる。例えば、使っていないオンボードオーディオなどだ。他にもSVMモード（仮想化／コア分離）やimmoがある。これらはCPUが実行するあらゆる処理に追加の翻訳レイヤーを挟むため、かなりの入力遅延を追加してしまう。しかしVALORANTのようなゲームでは、アンチチートのためにこれがオンであることが必須であり、アンチチート自体はゲームを起動していなくても、プレイする他のゲームに遅延を追加してしまうのだ。\nレジストリの設定もある。MSIモードの調整は、GPUとの通信をより直接的かつ非共有にし、GPUからの割り込みの優先度を設定するものだ。それがどうやって入力遅延を軽減するかは明白だろう。レジストリには「Win32PrioritySeperation」もあり、これによってCPUが作業の優先順位をどうつけるか、低優先度の作業と高優先度の作業の間でどれくらいの頻度でコンテキストスイッチを行うかを変更できる。この設定も、自分のセットアップに合った正しいものを選べば、遅延に大きな影響を与える。私にとっては「十進数 41 / 十六進数 0x29」がそれだ。\n次にタイマー解像度の調整がある。ゲームをするときは自作の小さなアプリで0.500msに設定している（Windowsの初期値は1msだ）。これはCPUが負荷を処理するためにどれくらいの頻度で目を覚ますかを制御するものだ。CPUが余計な理由で「より多くの」仕事をするようになると勘違いしている人がいるが、それは完全に間違いだ。例えば、CPUが1msで10個のタスクを処理するとしよう。もしCPUの目覚める間隔が0.500msになれば、1msで20個のタスクを処理できるようになる。つまり、より速く負荷を処理しているのであり、ある意味では同じ時間内でより多くの仕事をこなしているが、同時に処理も高速化しているのだ。また、すべてのタスクが完了するのにフルで1ms必要なわけではないため、新しい作業のために古いスケジュールキューもはるかに素早くクリアされる。\n次に8kHzポーリングレートのマウスだが、CPUはそれほど高速には目を覚まさないため、それらすべての割り込みを処理することができない。やっていることといえば、ゲームを中断させる割り込みでCPUを過負荷にし、遅延の問題を悪化させているだけだ。2kHzで十分であり、0.500msのタイマー解像度の起床ペースとも一致するため、CPUに過負荷をかけたりレポートを量子化したりすることもない。\n他にもたくさんあるが、ここで終わりにしておこう。多くの人は、調整が何をしているのかも、本当の問題が何なのかも理解していないのに、ただ適用してしまい、結果的に入力遅延を悪化させている。その一方で、入力遅延の深すぎるラビットホールに入り込み、存在もしない入力遅延との関連性を見出そうとする人たちもいる。例えば、マウスの加速やドリフトの問題だ。これはマウスがマウスに加えたわずかな回転を正しく検知できず、移動として登録してしまうからだ。回転を追跡するには2つのセンサーが必要になる。つまり、Windowsには存在すらない問題に対して修正を作った人が2人いるわけだ。その文脈において君の言う通りで、ここにはあちこちに問題があると主張して奇妙な修正を施しているが実際には何も効果がない、そんな投稿があふれている。だからその点についてはその通りだ。このフォーラムは今やそうした投稿で埋め尽くされてしまっており、悲しいことだ。\n問題を解決して良い休日を楽しんでくれ。これがここでの最後の投稿になる可能性が高い。NT GG GLHF."
+      },
+      {
+        "id": "bb_p129469",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "^\n2 kinds of people in this forum - 1) Random gamers who have experienced the issue but don't have the tech knowledge to try and explain it better. 2) Bookworms who haven't experienced anything but come here to rant and throw around words they memorized in some tech course they took and want to feel superior, thinking they explained it all.\nOnly way this will work is if one of these bookworms starts listening to some of that \"schizo\" stuff and reply to them in laymans terms. I'll start - I turn the TV on in my living room and my opponents, together with my mouse sensitivity slow down. My game colors light up and textures sharpen. I start to run faster and have instant input + hit reg. What is that and why do i have to turn on my TV to be a pro?",
+        "body_ja": "^（同意の意）\nこのフォーラムには2種類の人間がいる。1）問題は経験したものの、それをうまく説明するための技術的知識を持たない一般ゲーマー。2）何も経験していないのに、テクニカルな講義で暗記した単語を言い散らかしてマウントを取りたがり、すべてを説明できた気でいる頭だけのガキ共。\nこれが機能する唯一の方法は、こうした頭の固い連中が一部の「イカれた」意見に耳を傾け、それを分かりやすい言葉で言い返すことだ。私が手本を見せよう――リビングルームのテレビをつけると、対戦相手や自分のマウス感度がスローダウンする。ゲームの色彩が鮮やかになり、テクスチャーがシャープになる。走るのが速くなり、入力もヒット判定も瞬間的になる。なんだこれ、なんでプロになるためにテレビをつけなきゃいけないんだ？"
+      },
+      {
+        "id": "bb_p129471",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I can Add if someone have stutters problem can check 2 apps from GitHub , Stutters Guard and Zerohook",
+        "body_ja": "カクつき（スタッター）の問題を抱えている人がいたら、GitHubにある「Stutters Guard」と「Zerohook」の2つのアプリをチェックしてみるといいと付け加えておくよ。"
+      },
+      {
+        "id": "bb_p129472",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "That's clearly the wiring problem (neutral imbalance?), it also works with clothes iron, oven, induction hob etc., the more resistive the load is the better PC works, even though its weird that it would be the TV that would work for you, it is usually something way stronger and more resistive...now you need to provide more information, like are you in a house or apartment, how old is the building, do you have tn-s, tn-c-s or basic tn-c, one, two or three phase system etc.",
+        "body_ja": "それは明らかに配線の問題（ニュートラルバランスの崩れ？）だな。アイロン、オーブン、IHコンロなどでも同じ現象が起きる。負荷の抵抗が大きいほどPCの調子が良くなるんだ。ただ、君にとってそれがテレビなのは奇妙だけどね。大抵はもっと強力で抵抗の大きいものなんだが……。さあ、もっと情報を提供してもらおうか。一戸建てかアパートか、建物の築年数はどれくらいか、TN-S、TN-C-S、あるいは基本的なTN-Cのどれか、単相か2相か3相システムか、といった具合にな。"
+      },
+      {
+        "id": "bb_p129474",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I could wrap up this forum regarding this issue since the beginning - all talk but no show.\nThe best and actually the only way to show others that something works (for you) is to show a recording where you completely dominate (in whatever game) and receive hackusations, kicks, bans or in very rare cases compliments (lol) on top of it.\nThat hardly ever happens though.\nOne thing you'll learn with all this desync saga is that you can't make people think by writing something, unless of course they already can relate to whatever you're saying. So best case scenario you'll find someone who's experienced similar things as you.\nHaven't seen any tough guys here saying \"you're all chronic crybabies. I could sync up my game any time and post a video of it.\" So I say cut the noise and post synced game.",
+        "body_ja": "最初からこの問題に関するこのフォーラムを総括してやろう――口ばかりで証拠が一切ない。\n何か（自分にとって）効果があることを他人に示す最善にして唯一の方法は、完全に無双して（どのゲームでもいい）、ハゲ認定（hackusations）、キック、BAN、あるいはごく稀に賞賛（笑）を受けるところの録画を見せることだ。\nだが、そんなことはめったに起きない。\nこの同期ズレ（desync）の歴史全体を通じて学べることの一つは、他人がすでに共感できる内容でなければ、何かを書いて人々に考えさせることはできないということだ。だからベストシナリオとしては、自分と似たような経験をした誰かを見つけることくらいだ。\n「お前らは全員慢性的な泣き虫だ。いつでもゲームを同期させてその動画を投稿できるぞ」なんて威張るタフな奴は一人も見たことがない。だから口を慎んで、同期されたゲームのプレイ動画を投稿しなよ。"
+      },
+      {
+        "id": "bb_p129478",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I haven't really noticed any progress made by the Ukrainians, Americans, Chinese, or people from any other countries!! Or are you just a Russophobe? Smart guy? Tell us why! Maybe we just haven't figured out what the problem is in 15 years!",
+        "body_ja": "ウクライナ人、アメリカ人、中国人、あるいは他のどの国の人間による進展も、実際には全く見かけていないけどね！！それとも君は単なるロシア嫌い（Russophobe）なのか？賢い御仁？理由を教えてくれよ！もしかして、15年間問題が何なのか気づいてすらいないだけなんじゃないのか！"
+      },
+      {
+        "id": "bb_p129479",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "As for the heating elements, that actually helps—for a few minutes!\nI wrote about PC hardware once! If you have four RAM modules, remove two, let them sit for a week, and then reinsert them—you’ll see the effect! The same goes for TVs or other electronic devices, but I’m curious: is your TV always plugged in? If so, I’m really interested in how that helps your PC.",
+        "body_ja": "加熱要素に関しては、実際に効果がある――数分間だけな！\n以前PCハードウェアについて書いたことがある！もし4枚のRAMモジュールを持っているなら、2枚を外して1週間放置し、それから差し戻してみろ――効果が実感できるはずだ！テレビやその他の電子機器についても同様だが、気になったのは、そのテレビはいつもコンセントに繋がったままなのか？もしそうなら、それがどうやってPCの役に立つのか本当に興味深いね。"
+      },
+      {
+        "id": "bb_p129480",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "The problem is that over the past 15 years, many have given up on finding the cause. Maybe some guy at Claude will get to the bottom of it in a week and put an end to these 15 years—it’s possible—but no one has yet thought to dig into the low-level drivers to see what’s in the NVIDIA and AMD drivers, Maybe that would paint a bigger picture of the cause or at least spark some new ideas about the problem. But for that to happen, the stars would have to align—we’d need a competent person, not some 13- to 15-year-old imbecile—someone who knows the problem, understands how the system works, and actually has a brain!",
+        "body_ja": "問題は、ここ15年の間に多くの人が原因究明を諦めてしまったことだ。もしかしたらClaudeのAIが1週間で核心に迫り、この15年の歴史に終止符を打つかもしれない――あり得ることだ――だが、NVIDIAやAMDのドライバーの内部に何があるのかを調べるために、低レベルドライバを掘り下げようと考えた人はまだ誰もいない。もしかしたら、それが原因の全体像を描き出すか、少なくとも問題についての新しいアイデアのきっかけになるかもしれない。しかしそのためには、星の巡り合わせが必要だ――13歳から15歳の低脳なガキではなく、問題を把握し、システムの仕組みを理解し、実際に脳みそを持っている有能な人間が必要なのだ。"
+      },
+      {
+        "id": "bb_p129488",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "https://www.youtube.com/watch?v=0171KyZVNA0&t=151s\nAs far as I'm concerned, the guy from the CIS is absolutely right!\nAnyone who knows Russlan will get it! You know what this is about, but if you don't speak Russlan, read the subtitles or use a neural network to translate the video.",
+        "body_ja": "私に関する限り、CIS（独立国家共同体）出身の彼の言うことは完全に正しい！\nロシア語（Russlan）が分かる人なら理解できるはずだ！何についての話か分かっているだろうが、もしロシア語を話せないなら、字幕を読むかニューラルネットワークを使って動画を翻訳してくれ。"
+      },
+      {
+        "id": "bb_p129567",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I'd use the opportunity to refresh everyone's memory and most importantly hope that the newbies read these.\nhttps://web.archive.org/web/20170520205 ... 1721&pp=40\nhttps://github.com/ValveSoftware/halfli ... -249436648\nThese are from 2009 and 2013. Mind you, there are guys in the 2009 topic who said they've had the issue for years already. Anyone can do the math.\nBut I can summarize the two topics of 100s of pages and thousands of posts: game isn't running smoothly. People offer solutions, they do some testing, some solutions work for some players (temporarily), there are people who call it all a placebo, the end.\nSome fixes stand out throughout the years like audio stuff and monitors. Yet, it's always temporary.\nhttps://ibb.co/mxwvxp6\nhttps://ibb.co/KxTZ2Sb1",
+        "body_ja": "みんなの記憶をリフレッシュし、何よりも初心者にこれらを読んでもらうためにこの機会を利用させてもらうよ。\nhttps://web.archive.org/web/20170520205 ... 1721&pp=40\nhttps://github.com/ValveSoftware/halfli ... -249436648\nこれらは2009年と2013年のものだ。ちなみに、2009年のトピックには、すでに何年もの間その問題を抱えていると言っている人たちがいる。計算は誰でもできるだろう。\nだが、何百ページ、何千もの投稿があるこの2つのトピックを要約してやろう：ゲームがスムーズに動かない。人々が解決策を提示し、検証を行い、一部の解決策は（一時的に）一部のプレイヤーに効果があり、全てプラシーボだと言う人たちがいて、おしまいだ。\nオーディオ関連やモニターといった一部の修正は、長年にわたって際立っている。それでも、結局のところそれは常に一時的なものに過ぎない。\nhttps://ibb.co/mxwvxp6\nhttps://ibb.co/KxTZ2Sb1"
+      }
+    ],
+    "title_ja": "15年続くPCの入力遅延・同期ズレ問題の泥沼と、不毛な議論の総括",
+    "hook_ja": "長年議論されてきたPCの入力遅延や同期ズレ問題に対し、無数の気休め的微調整やプラシーボが溢れ返る現状をスレ主が痛烈に批判。根本的な解決に至らない泥沼の背景と、コミュニティの構造的な問題について議論が交わされています。",
+    "op_post_ja": "みんな、現状どうにもなってないし、これからも改善しない――このフォーラムのガキどもの修正方法なんて一つも機能しやしない！ここで提案される調整も一切効果なしだ！数千ものディスカッション！100万件以上のコメントがあって、何が見える？「効くには効くけど怪しい」「しばらくすると問題が再発する」ってやつばかりだ！投稿者たちは途中で逃げ出すか、「一部の人には効くが、他の人には効かない！」って責任逃れするんだ！そんなの嘘だ――ただの運任せにすぎないんだよ！みんな、世界中のゲーマーは普通にプレイするためにWindowsの設定を変えたり、山ほどの調整を適用したりなんかしない――ただログインしてプレイしてるだけだ！彼らには理想的な環境がある。お前らにはないがね。もしSimplaを見れば、彼も同じ問題を抱えていたようだが、どうやら彼にとっては解決したみたいだな。ここ15年で行われてきたことすべてを分析してみろ――何も解決してないじゃないか！過去15年間で、あるパターンに気づいたんだ！1年半ほど眠っていたPCパーツなら何でもいい、それをPCに挿してみれば改善が見られる――それどころか、新年を待って1年放置されていたクリスマス用の電飾を繋ぐだけでも改善が見られるくらいだ！だが、巨大な「しかし」がある！しばらくすると、すべてが元の状態に戻っちまうんだ！入力遅延に関するスレッドも！電気系統のセットアップに関するスレッドも！誰も何一つ成し遂げていない！解決策の開発を諦めたやつもいる！220Vグリッドの遅延をなくすという触れ込みの箱を売りつけて金を巻き上げようとする詐欺師もいる（嘘っぱちだ）！誰の役にも立たない無用な調整の数々をまき散らしている連中もここでふんぞり返っている！そして極めつきは、CPUスレッドを分配する独自ソフトを販売しているBaydonのDiscordチャンネルだ――そう、あれも確かに効果はあるが、長続きしない。せいぜいゲーム半分くらいの時間だ！何よりも失望しているのは、13歳や14歳のガキどもが我が物顔で暴れるのを放置しているフォーラムの管理体制だ！連中はクソも理解しちゃいない！2足す2いくらか計算できるはずなのに、できない――一部の調整がすべてを解決してくれると本気で信じ込んでいるんだ！ボス、もしこれを読んでるなら、ガキどもを排除する対策をとってくれ――ただバンするだけで、人々はこのフォーラムに群がるようになるだろう。「RAMをヘアドライヤーで温めて調教しろ」みたいな、頭のイカれたナンセンスもここで読んだ。メモリのトレーニングが温度に依存せず、BIOSのマイクロコードやマザーボードの内蔵センサーに依存していることすら分かっていないのは明白だ――温度センサーすらないRAMモジュールもあるというのにね！なんとナンセンスなことか！このフォーラム、特にこのスレッドとそのすべてのサブトピックに書かれていることのすべては、胡散臭いか危険かのどちらかだ！山ほどのナンセンスを吐き散らす著者たちのことなど言いたくもないが、彼らが何を書いたかプロフィールを調べれば、いかに才能がないかが分かるはずだ！頭を使え！\n頭の回らないガキども、クラウドで働くところから始めてみろよ！まずは問題の特定からだ――あいつが電気物理学や、BIOSのマイクロコード、Windows全般の仕組みについて山ほど解説してくれるさ。\nささやかなボーナスだ：amnezia wg――具体的にはwgだ――コンフィギュレーターを探せ！現在、ロシア国内では断続的に動作している！マッチメイキングの試合をプレイしてみな、キル数が増えていることに気づくはずだ。ISP（インターネット回線業者）の経路から、より単純な別の経路にルーティングが変更されるからだ！複雑なノードを経由しない！試してみな！FACEITでは動かない、マッチメイキング（MM）でのみ機能する！\n皆さん、良いお年を！",
+    "consensus_points": [
+      "長年語られている入力遅延や同期ズレの改善策の多くは一時的な効果やプラシーボであり、根本的な解決になっていない",
+      "CPUの負荷軽減（不要な機能の無効化やBIOS設定の最適化など）は入力遅延の軽減に寄与するが、単一の調整だけで全てを解決することはできない",
+      "コミュニティには技術的な実態を理解せず不確かな情報を拡散する層と、実体験に基づく検証を行う層が混在している"
+    ],
+    "detailed_analysis_ja": "【1. 15年続く入力遅延・同期ズレ論争の背景】\nPCゲーム黎明期から存在する「入力遅延」「ゲーム内の同期ズレ（Desync）」問題は、Blur Busters Forumsをはじめとするテクニカルコミュニティで長年議論の的となってきました。スレ主が指摘するように、レジストリの改変、タイマー解像度の変更、電源・電気系統の改善、果てはハードウェアの物理的調整に至るまで、無数の「神アプ微調整（Tweak）」が提唱されては消えていきました。しかし、その多くは一時的なプラシーボ効果に留まるか、根本的なシステムボトルネック（CPUの処理能力や割り込み処理の限界など）を解決するものではないという点が、長年コミュニティで繰り返されている共通のジレンマとなっています。\n\n【2. CPU割り込み処理とハードウェア最適化の現実】\n技術的な知見を持つユーザーからのコメントでは、入力遅延の本質はCPUの処理能力と割り込み（Interrupt）の管理にあると分析されています。オンボードオーディオの無効化や仮想化機能（SVM Mode）のオフ、MSIモードの適用、適切な「Win32PrioritySeparation」の設定などは、CPUの負荷を軽減しゲーム処理へのリソース配分を最適化するアプローチとして機能します。一方で、8kHzといった超高ポーリングレートのマウスは、かえってCPUに過剰な割り込みを発生させ、フレームレートや動作の安定性を損なう原因になり得ると指摘されており、ハードウェアのスペックに見合った適切な設定（2kHzなど）を選ぶ重要性が示されています。\n\n【3. 電気系統・ハードウェアにまつわる迷信とプラシーボ】\nフォーラム内では「電熱線や家電製品、さらにはRAMを温める」といった極端な物理的アプローチやオカルトじみた対策がたびたび話題に上ります。これらは電源の負荷バランスやプラシーボ、あるいは一時的な熱膨張・接触不良の偶然の改善に起因するものであり、普遍的な再現性はありません。こうした不確かな情報や検証不足の「調整」が氾濫している現状が、コミュニティの疲弊や新参者の混乱を招いていると批判されています。\n\n【4. コミュニティの分断と検証の難しさ】\n本スレッドの議論は、技術的背景を深く理解せず表面的に情報を鵜呑みにする層と、地道な検証や低レベルドライバの解析を行おうとする層の分断を浮き彫りにしています。真に有効な改善策の提示が極めて困難である理由は、ユーザーごとの環境（ハードウェア構成、OSの状態、回線環境など）が千差万別であり、他者にとっての特効薬が別の環境では全く効果を発揮しない、あるいは悪影響を及ぼすためです。",
+    "devices": [],
+    "x_main_post": "15年続くPCの入力遅延や同期ズレ問題。無数の微調整やプラシーボが溢れる現状に対し、根本的な解決に至らない泥沼の背景とコミュニティの構造的な問題が議論されています。\n\n・数々の調整や設定は一時的な効果やプラシーボに過ぎない\n・CPU負荷の軽減は遅延を減らすが単一の調整で全ては直らない\n・検証不足の情報が氾濫し新参者を混乱させている",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "PCの入力遅延って15年も解決してないって本当なのだ？",
+        "caption": "15年続く遅延問題"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "そうなんだよね！色んな調整やオカルトが試されてるけど根本解決してないんだよ！",
+        "caption": "解決していない現実"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "ネットに溢れてる数々の調整や裏技は効かないってことなのだ？",
+        "caption": "裏技は効かない？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "一時的に効いたように感じても、大半はプラシーボか一時的なものなんだよね！",
+        "caption": "大半はプラシーボ"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "CPUの負荷軽減は有効だけど、単一の設定だけで全てが直るわけじゃないんだよ！",
+        "caption": "CPU負荷の軽減"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "安易な調整に頼らずにPCの環境を正しく見極めることが大事なのだ！",
+        "caption": "環境の見極めが重要"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "検証不足の怪しい情報やデマも多いから、鵜呑みにしちゃダメだよ！",
+        "caption": "デマに注意"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "bb_p129453",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ロシア人が投稿して調査していることがほとんどだって気づいたよ。そりゃあ希望なんてほとんど持てないわけだ、ハハ。"
+      },
+      {
+        "id": "bb_p129454",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "スレ主の言うことに同意する。\n昔からの古参プレイヤーと、この問題に最近気づいた新参者との間には、大きな理解のギャップがある。\n修正を約束したり「何が原因か100%分かっている」と言ったりする代わりに、もっと多くの観察を行って記述すべきだ。"
+      },
+      {
+        "id": "bb_p129466",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "このフォーラムで言及されている調整の中には、実際に機能するものもあると言いたい。だが最終的には、自分の問題がどこから来ているのかを理解し、それをピンポイントで狙う適切な調整を使用するかどうかは自分次第だ。\n入力遅延の問題は、その核心においてCPUの問題だ。CPUの負荷を減らせば、ゲームを処理するためのCPU時間をより多く確保できる（低性能なCPUを使っている場合、タイムリーに負荷を処理しきれないため、入力遅延を直すことはできない）。多くの調整や設定は、さまざまな方法でその負荷に影響を与える。いくつか以下で解説しよう。また、たった1つの調整だけで問題が「直る」わけではない。いくつかの調整や設定の組み合わせによって、入力遅延が「軽減」されるのだ。入力遅延がなくなることは決してなく、いかにゲームプレイへの影響を「減らす」かなのだ。\n正しく設定されていないBIOSは問題になり得る。BIOSで使っていないハードウェア機能をオフにすれば、CPUが処理しなければならない割り込みを減らせる。例えば、使っていないオンボードオーディオなどだ。他にもSVMモード（仮想化／コア分離）やimmoがある。これらはCPUが実行するあらゆる処理に追加の翻訳レイヤーを挟むため、かなりの入力遅延を追加してしまう。しかしVALORANTのようなゲームでは、アンチチートのためにこれがオンであることが必須であり、アンチチート自体はゲームを起動していなくても、プレイする他のゲームに遅延を追加してしまうのだ。\nレジストリの設定もある。MSIモードの調整は、GPUとの通信をより直接的かつ非共有にし、GPUからの割り込みの優先度を設定するものだ。それがどうやって入力遅延を軽減するかは明白だろう。レジストリには「Win32PrioritySeperation」もあり、これによってCPUが作業の優先順位をどうつけるか、低優先度の作業と高優先度の作業の間でどれくらいの頻度でコンテキストスイッチを行うかを変更できる。この設定も、自分のセットアップに合った正しいものを選べば、遅延に大きな影響を与える。私にとっては「十進数 41 / 十六進数 0x29」がそれだ。\n次にタイマー解像度の調整がある。ゲームをするときは自作の小さなアプリで0.500msに設定している（Windowsの初期値は1msだ）。これはCPUが負荷を処理するためにどれくらいの頻度で目を覚ますかを制御するものだ。CPUが余計な理由で「より多くの」仕事をするようになると勘違いしている人がいるが、それは完全に間違いだ。例えば、CPUが1msで10個のタスクを処理するとしよう。もしCPUの目覚める間隔が0.500msになれば、1msで20個のタスクを処理できるようになる。つまり、より速く負荷を処理しているのであり、ある意味では同じ時間内でより多くの仕事をこなしているが、同時に処理も高速化しているのだ。また、すべてのタスクが完了するのにフルで1ms必要なわけではないため、新しい作業のために古いスケジュールキューもはるかに素早くクリアされる。\n次に8kHzポーリングレートのマウスだが、CPUはそれほど高速には目を覚まさないため、それらすべての割り込みを処理することができない。やっていることといえば、ゲームを中断させる割り込みでCPUを過負荷にし、遅延の問題を悪化させているだけだ。2kHzで十分であり、0.500msのタイマー解像度の起床ペースとも一致するため、CPUに過負荷をかけたりレポートを量子化したりすることもない。\n他にもたくさんあるが、ここで終わりにしておこう。多くの人は、調整が何をしているのかも、本当の問題が何なのかも理解していないのに、ただ適用してしまい、結果的に入力遅延を悪化させている。その一方で、入力遅延の深すぎるラビットホールに入り込み、存在もしない入力遅延との関連性を見出そうとする人たちもいる。例えば、マウスの加速やドリフトの問題だ。これはマウスがマウスに加えたわずかな回転を正しく検知できず、移動として登録してしまうからだ。回転を追跡するには2つのセンサーが必要になる。つまり、Windowsには存在すらない問題に対して修正を作った人が2人いるわけだ。その文脈において君の言う通りで、ここにはあちこちに問題があると主張して奇妙な修正を施しているが実際には何も効果がない、そんな投稿があふれている。だからその点についてはその通りだ。このフォーラムは今やそうした投稿で埋め尽くされてしまっており、悲しいことだ。\n問題を解決して良い休日を楽しんでくれ。これがここでの最後の投稿になる可能性が高い。NT GG GLHF."
+      },
+      {
+        "id": "bb_p129469",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "^（同意の意）\nこのフォーラムには2種類の人間がいる。1）問題は経験したものの、それをうまく説明するための技術的知識を持たない一般ゲーマー。2）何も経験していないのに、テクニカルな講義で暗記した単語を言い散らかしてマウントを取りたがり、すべてを説明できた気でいる頭だけのガキ共。\nこれが機能する唯一の方法は、こうした頭の固い連中が一部の「イカれた」意見に耳を傾け、それを分かりやすい言葉で言い返すことだ。私が手本を見せよう――リビングルームのテレビをつけると、対戦相手や自分のマウス感度がスローダウンする。ゲームの色彩が鮮やかになり、テクスチャーがシャープになる。走るのが速くなり、入力もヒット判定も瞬間的になる。なんだこれ、なんでプロになるためにテレビをつけなきゃいけないんだ？"
+      },
+      {
+        "id": "bb_p129471",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "カクつき（スタッター）の問題を抱えている人がいたら、GitHubにある「Stutters Guard」と「Zerohook」の2つのアプリをチェックしてみるといいと付け加えておくよ。"
+      },
+      {
+        "id": "bb_p129472",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "それは明らかに配線の問題（ニュートラルバランスの崩れ？）だな。アイロン、オーブン、IHコンロなどでも同じ現象が起きる。負荷の抵抗が大きいほどPCの調子が良くなるんだ。ただ、君にとってそれがテレビなのは奇妙だけどね。大抵はもっと強力で抵抗の大きいものなんだが……。さあ、もっと情報を提供してもらおうか。一戸建てかアパートか、建物の築年数はどれくらいか、TN-S、TN-C-S、あるいは基本的なTN-Cのどれか、単相か2相か3相システムか、といった具合にな。"
+      },
+      {
+        "id": "bb_p129474",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "最初からこの問題に関するこのフォーラムを総括してやろう――口ばかりで証拠が一切ない。\n何か（自分にとって）効果があることを他人に示す最善にして唯一の方法は、完全に無双して（どのゲームでもいい）、ハゲ認定（hackusations）、キック、BAN、あるいはごく稀に賞賛（笑）を受けるところの録画を見せることだ。\nだが、そんなことはめったに起きない。\nこの同期ズレ（desync）の歴史全体を通じて学べることの一つは、他人がすでに共感できる内容でなければ、何かを書いて人々に考えさせることはできないということだ。だからベストシナリオとしては、自分と似たような経験をした誰かを見つけることくらいだ。\n「お前らは全員慢性的な泣き虫だ。いつでもゲームを同期させてその動画を投稿できるぞ」なんて威張るタフな奴は一人も見たことがない。だから口を慎んで、同期されたゲームのプレイ動画を投稿しなよ。"
+      },
+      {
+        "id": "bb_p129478",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ウクライナ人、アメリカ人、中国人、あるいは他のどの国の人間による進展も、実際には全く見かけていないけどね！！それとも君は単なるロシア嫌い（Russophobe）なのか？賢い御仁？理由を教えてくれよ！もしかして、15年間問題が何なのか気づいてすらいないだけなんじゃないのか！"
+      },
+      {
+        "id": "bb_p129479",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "加熱要素に関しては、実際に効果がある――数分間だけな！\n以前PCハードウェアについて書いたことがある！もし4枚のRAMモジュールを持っているなら、2枚を外して1週間放置し、それから差し戻してみろ――効果が実感できるはずだ！テレビやその他の電子機器についても同様だが、気になったのは、そのテレビはいつもコンセントに繋がったままなのか？もしそうなら、それがどうやってPCの役に立つのか本当に興味深いね。"
+      },
+      {
+        "id": "bb_p129480",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "問題は、ここ15年の間に多くの人が原因究明を諦めてしまったことだ。もしかしたらClaudeのAIが1週間で核心に迫り、この15年の歴史に終止符を打つかもしれない――あり得ることだ――だが、NVIDIAやAMDのドライバーの内部に何があるのかを調べるために、低レベルドライバを掘り下げようと考えた人はまだ誰もいない。もしかしたら、それが原因の全体像を描き出すか、少なくとも問題についての新しいアイデアのきっかけになるかもしれない。しかしそのためには、星の巡り合わせが必要だ――13歳から15歳の低脳なガキではなく、問題を把握し、システムの仕組みを理解し、実際に脳みそを持っている有能な人間が必要なのだ。"
+      },
+      {
+        "id": "bb_p129488",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "私に関する限り、CIS（独立国家共同体）出身の彼の言うことは完全に正しい！\nロシア語（Russlan）が分かる人なら理解できるはずだ！何についての話か分かっているだろうが、もしロシア語を話せないなら、字幕を読むかニューラルネットワークを使って動画を翻訳してくれ。"
+      },
+      {
+        "id": "bb_p129567",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "みんなの記憶をリフレッシュし、何よりも初心者にこれらを読んでもらうためにこの機会を利用させてもらうよ。\nhttps://web.archive.org/web/20170520205 ... 1721&pp=40\nhttps://github.com/ValveSoftware/halfli ... -249436648\nこれらは2009年と2013年のものだ。ちなみに、2009年のトピックには、すでに何年もの間その問題を抱えていると言っている人たちがいる。計算は誰でもできるだろう。\nだが、何百ページ、何千もの投稿があるこの2つのトピックを要約してやろう：ゲームがスムーズに動かない。人々が解決策を提示し、検証を行い、一部の解決策は（一時的に）一部のプレイヤーに効果があり、全てプラシーボだと言う人たちがいて、おしまいだ。\nオーディオ関連やモニターといった一部の修正は、長年にわたって際立っている。それでも、結局のところそれは常に一時的なものに過ぎない。\nhttps://ibb.co/mxwvxp6\nhttps://ibb.co/KxTZ2Sb1"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/bb_15937.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=15%E5%B9%B4%E7%B6%9A%E3%81%8FPC%E3%81%AE%E5%85%A5%E5%8A%9B%E9%81%85%E5%BB%B6%E3%82%84%E5%90%8C%E6%9C%9F%E3%82%BA%E3%83%AC%E5%95%8F%E9%A1%8C%E3%80%82%E7%84%A1%E6%95%B0%E3%81%AE%E5%BE%AE%E8%AA%BF%E6%95%B4%E3%82%84%E3%83%97%E3%83%A9%E3%82%B7%E3%83%BC%E3%83%9C%E3%81%8C%E6%BA%A2%E3%82%8C%E3%82%8B%E7%8F%BE%E7%8A%B6%E3%81%AB%E5%AF%BE%E3%81%97%E3%80%81%E6%A0%B9%E6%9C%AC%E7%9A%84%E3%81%AA%E8%A7%A3%E6%B1%BA%E3%81%AB%E8%87%B3%E3%82%89%E3%81%AA%E3%81%84%E6%B3%A5%E6%B2%BC%E3%81%AE%E8%83%8C%E6%99%AF%E3%81%A8%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%81%AE%E6%A7%8B%E9%80%A0%E7%9A%84%E3%81%AA%E5%95%8F%E9%A1%8C%E3%81%8C%E8%AD%B0%E8%AB%96%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%0A%0A%E3%83%BB%E6%95%B0%E3%80%85%E3%81%AE%E8%AA%BF%E6%95%B4%E3%82%84%E8%A8%AD%E5%AE%9A%E3%81%AF%E4%B8%80%E6%99%82%E7%9A%84%E3%81%AA%E5%8A%B9%E6%9E%9C%E3%82%84%E3%83%97%E3%83%A9%E3%82%B7%E3%83%BC%E3%83%9C%E3%81%AB%E9%81%8E%E3%81%8E%E3%81%AA%E3%81%84%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_15937.html",
+    "created_at": "2026-12-22T16:26:33.392948+00:00"
   }
 ]

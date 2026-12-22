@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>時間経過で悪化するマウスの重みと入力遅延はポータブル電源でも直らない？ | エイム沼の海外ログ</title>
+  <meta name="description" content="PCを起動し続けると入力遅延やマウスの操作感が重くなる現象に悩むユーザーが、ポータブル電源によるオフグリッド給電を試案。同様の検証を行った海外ユーザーたちから驚きの結果が寄せられています。 大容量ポータブル電源や鉛蓄電池を用いて家庭用コンセントからPC・モニターを完全に隔離（オフグリッド化）しても、時間経過…">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GVJ6WP67D7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GVJ6WP67D7');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
+      var itemName = a.dataset.itemName || '';
+      if (!itemName) {
+        var card = a.closest('.gear-row, .rank-row, .device-summary-box, .device-index-row');
+        var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hero-name, .device-index-name') : null;
+        itemName = nameEl ? nameEl.textContent.trim() : '';
+      }
+      gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
+    });
+  </script>
+  <link rel="canonical" href="https://aimswamp.com/articles/bb_15942.html">
+  <link rel="alternate" type="application/atom+xml" title="エイム沼の海外ログ Atom Feed" href="https://aimswamp.com/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="時間経過で悪化するマウスの重みと入力遅延はポータブル電源でも直らない？ | エイム沼の海外ログ">
+  <meta property="og:description" content="PCを起動し続けると入力遅延やマウスの操作感が重くなる現象に悩むユーザーが、ポータブル電源によるオフグリッド給電を試案。同様の検証を行った海外ユーザーたちから驚きの結果が寄せられています。 大容量ポータブル電源や鉛蓄電池を用いて家庭用コンセントからPC・モニターを完全に隔離（オフグリッド化）しても、時間経過…">
+  <meta property="og:url" content="https://aimswamp.com/articles/bb_15942.html">
+  <meta property="og:image" content="https://aimswamp.com/ogp/ogp-aim.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.com/ogp/ogp-aim.png">
+  <meta name="twitter:site" content="@aimswamp">
+  <meta name="twitter:title" content="時間経過で悪化するマウスの重みと入力遅延はポータブル電源でも直らない？ | エイム沼の海外ログ">
+  <meta name="twitter:description" content="PCを起動し続けると入力遅延やマウスの操作感が重くなる現象に悩むユーザーが、ポータブル電源によるオフグリッド給電を試案。同様の検証を行った海外ユーザーたちから驚きの結果が寄せられています。 大容量ポータブル電源や鉛蓄電池を用いて家庭用コンセントからPC・モニターを完全に隔離（オフグリッド化）しても、時間経過…">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "時間経過で悪化するマウスの重みと入力遅延はポータブル電源でも直らない？", "text": "こんにちは。\nここ数年間、この問題を解決するために試行錯誤したものの、直らなかった内容をまとめます：EMI/RFIフィルター、CyberPower製ラインインタラクティブUPS、常時インバータ式UPS、シールド付きトロイダル絶縁トランス＋DCブロッカー、iFi Audio AC iPurifier、Isotek EVO3 IsoPlug、Audiolab DC Block（モニター用）、ケーブルに取り付けたMix 31およびMix 43フェライトコア、マルチメーターでの測定、自宅の接地（アース）確認、グラウンドループを排除するための完全アース無し環境（PC＋モニター同時および個別）、プロバイダの光回線ルーター交換、家中すべてのWi-Fiの無効化、IntelおよびAMDの複数プラットフォーム（GigabyteやASUSのマザーボード）、複数の異なるRAMキット、複数メーカーのグラフィックボード、Corsair HX1500i Shift電源、各種電源ケーブル、AOCの光ファイバーDisplayPortケーブルを含む複数のDPケーブル、HDMIケーブル、高級LANケーブル、完全LANレス（Wi-Fiのみ）、独立したPCIe USBカード、各種BIOS設定の調整や大量の機能無効化、XMPのオン/オフ（周波数変更や標準JEDEC準拠）、Windows 10やWindows 11の複数バージョンにわたるクリーンインストール、ソフトウェアおよび温度のチェック（OS最適化あり・なしの両方）、まったく異なる周辺機器（有線および無線）、リフレッシュレートや応答速度が異なる別メーカーの3台のモニター、完全に異なる2台のPC構成（一部は返品し、一部は借り物、返品できなかったものもあります。同じトラブルで無駄な時間とお金を使わないようすべて明記しておきます）……そして、このフォーラムに投稿されている他のほぼすべての論理的な提案をやり尽くしました。\n\n私は一部の部屋にTN-C-S配線が使われている集合住宅（アパート）に住んでおり、建物の別フロア・別部屋でも検証しました。昼夜を問わず、時間が経つにつれて悪化する入力遅延（プログレッシブ・インプットラグ）、同期ズレ（desync）、そしてマウスの操作感が異常に重くなる現象は直っていません。PCを起動している時間が長ければ長いほど悪化し、デスクトップ画面や通常アプリ、特にCS2では顕著です（これが原因でFACEITのレートが2400 elo以上に行けません）。ケーブルを交換したり、BIOSを変更したり、コンセントの電源タップの極性を逆に挿し直したり、パーツをいじった直後だけは遅延が発生するまでの時間が一時的に伸びますが、すぐにぶり返すこともあれば、数時間だけ落ち着くこともあります。他の症状についてはフォーラムの皆さんならご存じの通りです。\n\nそこで、時間経過に伴う入力遅延、マウスの重み、desyncに対して、コンセントから完全に抜いた状態の2048Wh LiFePO4（リン酸鉄リチウム）正弦波ポータブル電源（例：Anker SOLIX C2000 Gen 2やEcoFlow DELTA 3 Maxなど）を実際に検証したことがある方からの実践的なフィードバックを求めています。\n\n家庭用電源から完全に切り離した完全オフグリッドのバッテリー検証が私の最後の砦です。もしこれでも直らなければ完全に諦めます。空間を飛び交う空中浮遊のEMI/RFI、あるいは磁気干渉が原因なのは明白ですから。", "description": "PCを起動し続けると入力遅延やマウスの操作感が重くなる現象に悩むユーザーが、ポータブル電源によるオフグリッド給電を試案。同様の検証を行った海外ユーザーたちから驚きの結果が寄せられています。 大容量ポータブル電源や鉛蓄電池を用いて家庭用コンセントからPC・モニターを完全に隔離（オフグリッド化）しても、時間経過…", "inLanguage": "ja", "url": "https://aimswamp.com/articles/bb_15942.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.com/articles/bb_15942.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "datePublished": "2026-12-22T03:21:22.235379+00:00", "dateModified": "2026-12-22T03:21:22.235379+00:00", "commentCount": 5, "articleSection": "AIM練習・理論", "image": "https://aimswamp.com/ogp/ogp-aim.png", "comment": [{"@type": "Comment", "text": "ああ、EcoFlow DELTA 3 Classicで試したことあるけど、それでも直らなかったよ。どう考えても空間を伝わる電磁波ノイズのせいだ。もしかしたら壁のコンセントから出てるのかもしれないけど、わからないな。", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/bb_15942.html"}, "datePublished": "2026-12-22T03:21:22.235379+00:00"}, {"@type": "Comment", "text": "共有してくれてありがとう！\n壁のコンセントからは完全に抜いて、PCの有線LANも外して（Wi-Fiのみで）動かしていましたか？", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/bb_15942.html"}, "datePublished": "2026-12-22T03:21:22.235379+00:00"}, {"@type": "Comment", "text": "うん、充電後にコンセントから抜いて、Wi-Fiで試したよ。それでもモニターのボヤけ問題やdesyncはやっぱりぶり返してくるんだ。", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/bb_15942.html"}, "datePublished": "2026-12-22T03:21:22.235379+00:00"}, {"@type": "Comment", "text": "2000Whのリン酸鉄リチウム（LiFePO4）バッテリーと純正弦波インバーターを使ってる。多少はマシになった気がするけど、100%解決とはいかないね。Wi-Fi接続にして、PCとモニターは壁のコンセントから完全に切り離してるよ。", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/bb_15942.html"}, "datePublished": "2026-12-22T03:21:22.235379+00:00"}, {"@type": "Comment", "text": "250Ahの12V鉛蓄電池を使って完全なオフグリッド化を試したよ。AC-DC変換をパスするためにDC-DCの600W電源ユニットを使って、12V駆動のモニターとルーターも全部AC-DC変換なしでバッテリーに直接繋いだんだ。でも全く改善しなかった。PCが完全に壊れてるか、何かしらの空間的なウイルス（電磁波）だよ。もう分からなくなって2ヶ月前に諦めた。", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/bb_15942.html"}, "datePublished": "2026-12-22T03:21:22.235379+00:00"}], "isBasedOn": "https://forums.blurbusters.com/viewtopic.php?t=15942"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.com/"}, {"@type": "ListItem", "position": 2, "name": "AIM練習・理論", "item": "https://aimswamp.com/index.html?sub=FPSAimTrainer"}, {"@type": "ListItem", "position": 3, "name": "時間経過で悪化するマウスの重みと入力遅延はポータブル電源でも直らない？", "item": "https://aimswamp.com/articles/bb_15942.html"}]}]</script>
+  <link rel="stylesheet" href="../style.css?v=a3cdbdc8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=optional" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">スレッド一覧</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a>
+            <span class="meta-sep">/</span>
+            <span>コメント 5件</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">時間経過で悪化するマウスの重みと入力遅延はポータブル電源でも直らない？</h1>
+          <p class="thread-source-line">
+            元スレッド: <a href="https://forums.blurbusters.com/viewtopic.php?t=15942" target="_blank" rel="noopener">Progressive input lag / heavy mouse / desync</a>
+          </p>
+        </header>
+
+        <section class="consensus-sheet">
+          <p class="consensus-hook">PCを起動し続けると入力遅延やマウスの操作感が重くなる現象に悩むユーザーが、ポータブル電源によるオフグリッド給電を試案。同様の検証を行った海外ユーザーたちから驚きの結果が寄せられています。</p>
+          <div class="consensus-head">スレッドの要点</div>
+          <ul class="consensus-list"><li>大容量ポータブル電源や鉛蓄電池を用いて家庭用コンセントからPC・モニターを完全に隔離（オフグリッド化）しても、時間経過による入力遅延やマウスの重みは改善しない。</li><li>有線LANを抜いてWi-Fi接続に切り替えたり、AC-DC変換を介さない完全DC駆動を試みても同様の不具合が再発する。</li><li>コンセント由来の電源ノイズやグラウンドループではなく、空間ノイズ（電磁波/高周波干渉）や環境要因、あるいは知覚・システム側の根本的な不具合を疑い諦めるユーザーが多い。</li></ul>
+        </section>
+
+        <section class="thread-log-section">
+          <div class="section-header">
+            <h2 class="section-title">コメント（5件）</h2>
+          </div>
+          <div class="rc-op-post" id="op-post"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span></div><div class="rc-body">こんにちは。<br>ここ数年間、この問題を解決するために試行錯誤したものの、直らなかった内容をまとめます：EMI/RFIフィルター、CyberPower製ラインインタラクティブUPS、常時インバータ式UPS、シールド付きトロイダル絶縁トランス＋DCブロッカー、iFi Audio AC iPurifier、Isotek EVO3 IsoPlug、Audiolab DC Block（モニター用）、ケーブルに取り付けたMix 31およびMix 43フェライトコア、マルチメーターでの測定、自宅の接地（アース）確認、グラウンドループを排除するための完全アース無し環境（PC＋モニター同時および個別）、プロバイダの光回線ルーター交換、家中すべてのWi-Fiの無効化、IntelおよびAMDの複数プラットフォーム（GigabyteやASUSのマザーボード）、複数の異なるRAMキット、複数メーカーのグラフィックボード、Corsair HX1500i Shift電源、各種電源ケーブル、AOCの光ファイバーDisplayPortケーブルを含む複数のDPケーブル、HDMIケーブル、高級LANケーブル、完全LANレス（Wi-Fiのみ）、独立したPCIe USBカード、各種BIOS設定の調整や大量の機能無効化、XMPのオン/オフ（周波数変更や標準JEDEC準拠）、Windows 10やWindows 11の複数バージョンにわたるクリーンインストール、ソフトウェアおよび温度のチェック（OS最適化あり・なしの両方）、まったく異なる周辺機器（有線および無線）、リフレッシュレートや応答速度が異なる別メーカーの3台のモニター、完全に異なる2台のPC構成（一部は返品し、一部は借り物、返品できなかったものもあります。同じトラブルで無駄な時間とお金を使わないようすべて明記しておきます）……そして、このフォーラムに投稿されている他のほぼすべての論理的な提案をやり尽くしました。<br><br>私は一部の部屋にTN-C-S配線が使われている集合住宅（アパート）に住んでおり、建物の別フロア・別部屋でも検証しました。昼夜を問わず、時間が経つにつれて悪化する入力遅延（プログレッシブ・インプットラグ）、同期ズレ（desync）、そしてマウスの操作感が異常に重くなる現象は直っていません。PCを起動している時間が長ければ長いほど悪化し、デスクトップ画面や通常アプリ、特にCS2では顕著です（これが原因でFACEITのレートが2400 elo以上に行けません）。ケーブルを交換したり、BIOSを変更したり、コンセントの電源タップの極性を逆に挿し直したり、パーツをいじった直後だけは遅延が発生するまでの時間が一時的に伸びますが、すぐにぶり返すこともあれば、数時間だけ落ち着くこともあります。他の症状についてはフォーラムの皆さんならご存じの通りです。<br><br>そこで、時間経過に伴う入力遅延、マウスの重み、desyncに対して、コンセントから完全に抜いた状態の2048Wh LiFePO4（リン酸鉄リチウム）正弦波ポータブル電源（例：Anker SOLIX C2000 Gen 2やEcoFlow DELTA 3 Maxなど）を実際に検証したことがある方からの実践的なフィードバックを求めています。<br><br>家庭用電源から完全に切り離した完全オフグリッドのバッテリー検証が私の最後の砦です。もしこれでも直らなければ完全に諦めます。空間を飛び交う空中浮遊のEMI/RFI、あるいは磁気干渉が原因なのは明白ですから。</div></div>
+<div class="rc-tree">
+<div class="rc-node" id="c-bb_p129516"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ああ、EcoFlow DELTA 3 Classicで試したことあるけど、それでも直らなかったよ。どう考えても空間を伝わる電磁波ノイズのせいだ。もしかしたら壁のコンセントから出てるのかもしれないけど、わからないな。</div></div></div>
+<div class="rc-node" id="c-bb_p129517"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">共有してくれてありがとう！<br>壁のコンセントからは完全に抜いて、PCの有線LANも外して（Wi-Fiのみで）動かしていましたか？</div></div></div>
+<div class="rc-node" id="c-bb_p129522"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">うん、充電後にコンセントから抜いて、Wi-Fiで試したよ。それでもモニターのボヤけ問題やdesyncはやっぱりぶり返してくるんだ。</div></div></div>
+<div class="rc-node" id="c-bb_p129530"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">2000Whのリン酸鉄リチウム（LiFePO4）バッテリーと純正弦波インバーターを使ってる。多少はマシになった気がするけど、100%解決とはいかないね。Wi-Fi接続にして、PCとモニターは壁のコンセントから完全に切り離してるよ。</div></div></div>
+<div class="rc-node" id="c-bb_p129536"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">250Ahの12V鉛蓄電池を使って完全なオフグリッド化を試したよ。AC-DC変換をパスするためにDC-DCの600W電源ユニットを使って、12V駆動のモニターとルーターも全部AC-DC変換なしでバッテリーに直接繋いだんだ。でも全く改善しなかった。PCが完全に壊れてるか、何かしらの空間的なウイルス（電磁波）だよ。もう分からなくなって2ヶ月前に諦めた。</div></div></div>
+</div>
+        </section>
+
+        <section class="analysis-section">
+          <div class="section-header">
+            <h2 class="section-title">ひとことノート</h2>
+          </div>
+          <div class="analysis-prose">
+            <h3 class="analysis-subhead">1. フォーラムで議論される「プログレッシブ・インプットラグ」とマウスの重み</h3>
+<p class="analysis-para">海外フォーラムBlur Bustersにおいて長年議論されている「プログレッシブ・インプットラグ（時間経過で悪化する入力遅延）」および「Heavy Mouse（マウスカーソルが氷の上や泥の中を動いているように重く感じる現象）」は、競技FPSプレイヤーの間で極めて深刻な問題として扱われています。特にCS2のようなシビアな精密射撃が求められるタイトルでは、起動直後は軽快に動作するものの、数十分から数時間プレイし続けることでカーソル追従性が悪化し、同期ズレ（desync）やマイクロスタッターが発生すると主張されています。</p>
+<h3 class="analysis-subhead">2. 徹底的なノイズ対策と電源環境の隔離</h3>
+<p class="analysis-para">スレ主はアイソレーショントランス、フェライトコア、各種UPS、光学DisplayPortケーブル、クリーンインストール、パーツ交換など、考えられるハードウェア・ソフトウェアの対策をすべて実施しています。その最終手段として提案されたのが、住宅の電気配線（TN-C-S配線などによるダーティパワーやグラウンドループ）から物理的に完全に遮断する「ポータブル電源（LiFePO4バッテリー）による完全オフグリッド駆動」です。</p>
+<h3 class="analysis-subhead">3. バッテリー給電の検証結果とコミュニティの結論</h3>
+<p class="analysis-para">スレッド内に寄せられた実体験では、EcoFlow製のポータブル電源や2000Whクラスのリン酸鉄リチウムバッテリー、さらにはAC-DC変換ロスやノイズすら排除したDC直接駆動環境を構築したユーザー全員が「問題は解決しなかった」と報告しています。有線LAN経由のノイズ混入を防ぐためWi-Fi運用にしても症状は再発しており、仮に電源由来のノイズが存在したとしても、壁コンセントの給電を断つだけでは防げない空中電磁界（Airborne EMI/RFI）や、知覚的・心理的な要因、あるいはゲームエンジンやOS固有の蓄積レイテンシ問題である可能性が示唆されています。</p>
+          </div>
+        </section>
+
+        <nav class="related-section" aria-label="その他のスレッド">
+          <div class="section-header">
+            <h2 class="section-title">他のスレッド</h2>
+            <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
+          </div>
+          <ul class="related-list">
+            <li class="related-item"><a class="related-link" href="bb_15801.html">電源ノイズと入力遅延：自作LiFePO4バッテリー給電とUSB端子の影響</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 14件</div></li><li class="related-item"><a class="related-link" href="1ym4cg5.html">Switchingシナリオでキル数を伸ばすコツ：精密な初弾フリックとキル確認の重要性</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 27件</div></li><li class="related-item"><a class="related-link" href="1ym4nbi.html">FPS初心者だけどエイムトレーナーで伸び悩んでいます。自分はFPSを辞めるべき？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 30件</div></li><li class="related-item"><a class="related-link" href="1ym5m8w.html">Staticの技術を上達させるには？海外勢が語るフリックと感度のコツ</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 12件</div></li><li class="related-item"><a class="related-link" href="1ymei5a.html">アームカバーは本当にエイム向上に必要なのか？摩擦低減と汚れ防止のリアルな効果</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 15件</div></li>
+          </ul>
+        </nav>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
+        </form>
+
+        <section class="gear-section">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          <p class="analysis-para">このスレッドでは特定製品の指定はありません（エイム技術・設定中心の議論）。</p>
+        </section>
+
+        <section class="x-account-section"><div class="section-header"><h2 class="section-title">X (Twitter)</h2></div><div class="x-account-box"><a class="x-account-link" href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp ↗</a></div></section>
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
+        <div>UPDATED: 2026.12.22 · 523 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
+        <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {
+      const u = window.location.href;
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }
+    function copyPageUrl(btn) {
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+  </script>
+</body>
+</html>

@@ -5,10 +5,50 @@
   <id>https://aimswamp.com/</id>
   <link href="https://aimswamp.com/" rel="alternate" type="text/html"/>
   <link href="https://aimswamp.com/feed.xml" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-20T00:46:00Z</updated>
+  <updated>2026-12-22T03:21:22Z</updated>
   <author>
     <name>エイム沼の海外ログ</name>
   </author>
+  <entry>
+    <title>時間経過で悪化するマウスの重みと入力遅延はポータブル電源でも直らない？</title>
+    <id>https://aimswamp.com/articles/bb_15942.html</id>
+    <link href="https://aimswamp.com/articles/bb_15942.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-22T03:21:22Z</updated>
+    <category term="AIM練習・理論"/>
+    <summary type="text">PCを起動し続けると入力遅延やマウスの操作感が重くなる現象に悩むユーザーが、ポータブル電源によるオフグリッド給電を試案。同様の検証を行った海外ユーザーたちから驚きの結果が寄せられています。</summary>
+  </entry>
+  <entry>
+    <title>電源ノイズと入力遅延：自作LiFePO4バッテリー給電とUSB端子の影響</title>
+    <id>https://aimswamp.com/articles/bb_15801.html</id>
+    <link href="https://aimswamp.com/articles/bb_15801.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-22T03:20:23Z</updated>
+    <category term="AIM練習・理論"/>
+    <summary type="text">マウスの浮遊感や入力遅延は商用電源のEMIノイズや配線インピーダンスが原因なのか？自作オフグリッド電源とUSBポートの見直しによる対策を巡り議論が白熱しています。</summary>
+  </entry>
+  <entry>
+    <title>マウス操作が浮いているような違和感（Floaty mouse）の原因と対策に関する議論</title>
+    <id>https://aimswamp.com/articles/ocn_1800758.html</id>
+    <link href="https://aimswamp.com/articles/ocn_1800758.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-22T03:18:43Z</updated>
+    <category term="マウス"/>
+    <summary type="text">FPSプレイヤーを悩ませる「マウスが氷の上を滑るような感覚」の問題。ハードウェア交換やWindowsの再インストールでも解決しない不可解な現象に、コミュニティが様々な推測を出し合う。</summary>
+  </entry>
+  <entry>
+    <title>ブラウザ型ポーリングレート測定ツールの精度と限界【MouseTesterとの差】</title>
+    <id>https://aimswamp.com/articles/ocn_1818926.html</id>
+    <link href="https://aimswamp.com/articles/ocn_1818926.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-22T03:15:56Z</updated>
+    <category term="マウス"/>
+    <summary type="text">ブラウザ上でHzやジッターを計測できるチェッカーが公開され、高ポーリングレート時の挙動について議論が交わされました。専用ソフトであるMouseTesterとの数値の乖離や、ブラウザ・OSによる入力バッチ処理の影響が明らかになっています。</summary>
+  </entry>
+  <entry>
+    <title>4000Hzマウスのテレメトリ診断ツールと低遅延モード不安定化の分析</title>
+    <id>https://aimswamp.com/articles/ocn_1820883.html</id>
+    <link href="https://aimswamp.com/articles/ocn_1820883.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-22T03:14:52Z</updated>
+    <category term="マウス"/>
+    <summary type="text">高ポーリングレート環境で特定モードのみトラッキングが乱れる原因を徹底検証。OS側の問題かファームウェア起因かを特定する診断ツールと測定手順が議論されています。</summary>
+  </entry>
   <entry>
     <title>ARTISAN直販の米国向け関税トラブルに注意、輸入時の思わぬ追加費用と対応への不満</title>
     <id>https://aimswamp.com/articles/1ymqg3h.html</id>
@@ -4157,7 +4197,7 @@
     <title>デバイス別・海外評判まとめ一覧 | エイム沼の海外ログ</title>
     <id>https://aimswamp.com/devices/</id>
     <link href="https://aimswamp.com/devices/" rel="alternate" type="text/html"/>
-    <updated>2026-12-20T00:46:00Z</updated>
+    <updated>2026-12-22T03:21:22Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで複数回議論されたゲーミングマウス・マウスパッド・ソール全111機種の評判まとめ一覧。</summary>
   </entry>
@@ -4197,9 +4237,9 @@
     <title>Logicool G PRO X SUPERLIGHT の海外評判・レビューまとめ</title>
     <id>https://aimswamp.com/devices/logicool-g-pro-x-superlight.html</id>
     <link href="https://aimswamp.com/devices/logicool-g-pro-x-superlight.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-18T00:00:00Z</updated>
+    <updated>2026-12-22T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで26件のスレッドに登場した Logicool G PRO X SUPERLIGHT の評価・比較まとめ。</summary>
+    <summary type="text">海外Redditで27件のスレッドに登場した Logicool G PRO X SUPERLIGHT の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>ARTISAN 零 Soft の海外評判・レビューまとめ</title>
@@ -4306,6 +4346,14 @@
     <summary type="text">海外Redditで9件のスレッドに登場した Scyrox V8 の評価・比較まとめ。</summary>
   </entry>
   <entry>
+    <title>Razer DeathAdder V3 の海外評判・レビューまとめ</title>
+    <id>https://aimswamp.com/devices/razer-deathadder-v3.html</id>
+    <link href="https://aimswamp.com/devices/razer-deathadder-v3.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="デバイスまとめ"/>
+    <summary type="text">海外Redditで9件のスレッドに登場した Razer DeathAdder V3 の評価・比較まとめ。</summary>
+  </entry>
+  <entry>
     <title>ARTISAN 飛燕 の海外評判・レビューまとめ</title>
     <id>https://aimswamp.com/devices/artisan-hien.html</id>
     <link href="https://aimswamp.com/devices/artisan-hien.html" rel="alternate" type="text/html"/>
@@ -4336,14 +4384,6 @@
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで8件のスレッドに登場した VXE R1 Pro の評価・比較まとめ。</summary>
-  </entry>
-  <entry>
-    <title>Razer DeathAdder V3 の海外評判・レビューまとめ</title>
-    <id>https://aimswamp.com/devices/razer-deathadder-v3.html</id>
-    <link href="https://aimswamp.com/devices/razer-deathadder-v3.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで8件のスレッドに登場した Razer DeathAdder V3 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>Endgame Gear OP1 8K V2 の海外評判・レビューまとめ</title>
@@ -4706,6 +4746,14 @@
     <summary type="text">海外Redditで4件のスレッドに登場した Razer DeathAdder Essential の評価・比較まとめ。</summary>
   </entry>
   <entry>
+    <title>Glorious Model O の海外評判・レビューまとめ</title>
+    <id>https://aimswamp.com/devices/glorious-model-o.html</id>
+    <link href="https://aimswamp.com/devices/glorious-model-o.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="デバイスまとめ"/>
+    <summary type="text">海外Redditで4件のスレッドに登場した Glorious Model O の評価・比較まとめ。</summary>
+  </entry>
+  <entry>
     <title>X-raypad Obsidian Pro Skates の海外評判・レビューまとめ</title>
     <id>https://aimswamp.com/devices/x-raypad-obsidian-pro-skates.html</id>
     <link href="https://aimswamp.com/devices/x-raypad-obsidian-pro-skates.html" rel="alternate" type="text/html"/>
@@ -5024,14 +5072,6 @@
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで3件のスレッドに登場した Zaopin Z1 Pro の評価・比較まとめ。</summary>
-  </entry>
-  <entry>
-    <title>Glorious Model O の海外評判・レビューまとめ</title>
-    <id>https://aimswamp.com/devices/glorious-model-o.html</id>
-    <link href="https://aimswamp.com/devices/glorious-model-o.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで3件のスレッドに登場した Glorious Model O の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>Endgame Gear XM2 8k の海外評判・レビューまとめ</title>

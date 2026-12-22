@@ -19,11 +19,11 @@ https://aimswamp.com/devices/lamzu-maya-x.html
 https://aimswamp.com/devices/artisan-raiden.html
 https://aimswamp.com/devices/steelseries-qck.html
 https://aimswamp.com/devices/scyrox-v8.html
+https://aimswamp.com/devices/razer-deathadder-v3.html
 https://aimswamp.com/devices/artisan-hien.html
 https://aimswamp.com/devices/logicool-g305.html
 https://aimswamp.com/devices/x-raypad-obsidian-skates.html
 https://aimswamp.com/devices/vxe-r1-pro.html
-https://aimswamp.com/devices/razer-deathadder-v3.html
 https://aimswamp.com/devices/endgame-gear-op1-8k-v2.html
 https://aimswamp.com/devices/atk-f1-ultimate.html
 https://aimswamp.com/devices/atk-f1.html
@@ -69,6 +69,7 @@ https://aimswamp.com/devices/zowie-u2.html
 https://aimswamp.com/devices/razer-strider.html
 https://aimswamp.com/devices/razer-deathadder-v4-pro.html
 https://aimswamp.com/devices/razer-deathadder-essential.html
+https://aimswamp.com/devices/glorious-model-o.html
 https://aimswamp.com/devices/x-raypad-obsidian-pro-skates.html
 https://aimswamp.com/devices/vxe-mad-r.html
 https://aimswamp.com/devices/vxe-dragonfly-r1-pro.html
@@ -109,9 +110,13 @@ https://aimswamp.com/devices/lethal-gaming-gear-saturn.html
 https://aimswamp.com/devices/lethal-gaming-gear-jupiter-pro.html
 https://aimswamp.com/devices/artisan-key-83-soft.html
 https://aimswamp.com/devices/zaopin-z1-pro.html
-https://aimswamp.com/devices/glorious-model-o.html
 https://aimswamp.com/devices/endgame-gear-xm2-8k.html
 https://aimswamp.com/devices/endgame-gear-op1we.html
+https://aimswamp.com/articles/bb_15942.html
+https://aimswamp.com/articles/bb_15801.html
+https://aimswamp.com/articles/ocn_1800758.html
+https://aimswamp.com/articles/ocn_1818926.html
+https://aimswamp.com/articles/ocn_1820883.html
 https://aimswamp.com/articles/1ymqg3h.html
 https://aimswamp.com/articles/1ymrs0v.html
 https://aimswamp.com/articles/1yn0ldt.html
