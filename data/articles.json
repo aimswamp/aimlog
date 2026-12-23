@@ -186171,5 +186171,1442 @@
     "article_url": "https://aimswamp.com/articles/bb_15461.html",
     "x_intent_url": "https://x.com/intent/tweet?text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%A7%E7%9B%B8%E6%89%8B%E3%81%AB%E5%BC%BE%E3%81%8C%E5%BD%93%E3%81%9F%E3%82%89%E3%81%AA%E3%81%84%E3%80%8CDesync%E7%8F%BE%E8%B1%A1%E3%80%8D%E3%81%AE%E5%8E%9F%E5%9B%A0%E3%81%AF%E5%85%89%E5%9B%9E%E7%B7%9A%E3%81%AE%E5%B8%AF%E5%9F%9F%E5%85%B1%E6%9C%89%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8FISP%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%EF%BC%81%E6%B5%B7%E5%A4%96%E6%8E%B2%E7%A4%BA%E6%9D%BF%E3%81%A7%E8%AB%96%E4%BA%89%E6%BF%80%E5%8C%96%E3%80%82%0A%E3%83%BBMTR%E3%81%A7%E8%A6%8B%E3%81%88%E3%82%8B%E3%81%AE%E3%81%AF%E9%80%81%E4%BF%A1%E7%B5%8C%E8%B7%AF%EF%BC%88%E4%B8%8A%E3%82%8A%EF%BC%89%E3%81%AE%E3%81%BF%0A%E3%83%BB%E5%B8%B0%E3%82%8A%E3%81%AE%E4%B8%8B%E3%82%8A%E7%B5%8C%E8%B7%AF%E3%81%AE%E9%9D%9E%E5%AF%BE%E7%A7%B0%E3%83%AB%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%8C%E5%88%A4%E5%AE%9A%E9%81%85%E5%BB%B6%E3%82%92%E7%94%9F%E3%82%80%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_15461.html",
     "created_at": "2026-12-23T02:15:45.303548+00:00"
+  },
+  {
+    "id": "ocn_1819891",
+    "subreddit": "MouseReview",
+    "source": "Overclock.net (Mice)",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "MCHOSE A7 V2 Ultra+ Low Polling Rate",
+    "selftext_en": "The only polling rates that are accurate are 500Hz and below. When I set the polling rate to 1000 it registers in the high 700's. The same goes for the polling rates 2000, 4000, & 8000. I've tried connecting the mouse wired but the polling rate stayed at the high 700's. I have an AMD 9800X3D and an NVIDIA 5070Ti 16GB. What can I do to fix this issue?",
+    "image_urls": [],
+    "score": 4,
+    "num_comments": 4,
+    "permalink": "https://www.overclock.net/threads/mchose-a7-v2-ultra-low-polling-rate.1819891/",
+    "comments": [
+      "[+1] What are you testing polling rates with? What DPI are you using? Is the mouse set to game or competitive mode in the software? Is motion sync disabled?\nIt's pretty normal to not see full polling rate if the sensor isn't moving quickly enough over the surface being tracked for the DPI being used.",
+      "[+1] I've tested multiple online sites which don't really matter now since I contacted MCHOSE directly and they sent me their own mouse testing software. Using their software the results were: 4000-4400Hz at 8000Hz, 2500-3300Hz at 4000Hz, 1500-1800Hz at 2000Hz, 900-1000Hz at 1000Hz. I've tried all 3 modes including Performance Mode, Gaming Mode, and Extreme Mode. I've also tried a range of DPI settings from 400-42000. I also tried their software with Motion Sync enabled and disabled. Any ideas on how I can improve the polling rate?",
+      "[+1] Polling Rate is not a static value, but it can be affected by numerous things. How far is the wireless transponder from the mouse? I find it hard to believe the mouse is true 8K polling in wired mode, but there is also a lot of \"mystery\" around some of these companies that claim 8K polling at all. I'm not really familiar with the Realtek MCU that the MChose is using.. wonder if that could be the issue.",
+      "[+1] The wireless transponder is less than a foot from the mouse. The mouse came with a charging dock that the transponder plugs into. I also tried using the USB extension cable from my previous mouse which also brings the transponder within a foot of the mouse to no avail."
+    ],
+    "comment_tree": [
+      {
+        "id": "ocn_p29600989",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "What are you testing polling rates with? What DPI are you using? Is the mouse set to game or competitive mode in the software? Is motion sync disabled?\nIt's pretty normal to not see full polling rate if the sensor isn't moving quickly enough over the surface being tracked for the DPI being used.",
+        "body_ja": "ポーリングレートは何を使ってテストしていますか？ DPIはいくつに設定していますか？ ソフトウェア側でマウスはゲームモードやコンペティティブモードに設定されていますか？ Motion Syncはオフになっていますか？\n使用しているDPIに対してトラッキング対象の表面上でセンサーが十分に速く動いていない場合、最大ポーリングレートが出ないのは極めて普通のことですよ。"
+      },
+      {
+        "id": "ocn_p29601002",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "I've tested multiple online sites which don't really matter now since I contacted MCHOSE directly and they sent me their own mouse testing software. Using their software the results were: 4000-4400Hz at 8000Hz, 2500-3300Hz at 4000Hz, 1500-1800Hz at 2000Hz, 900-1000Hz at 1000Hz. I've tried all 3 modes including Performance Mode, Gaming Mode, and Extreme Mode. I've also tried a range of DPI settings from 400-42000. I also tried their software with Motion Sync enabled and disabled. Any ideas on how I can improve the polling rate?",
+        "body_ja": "いくつかのウェブサイトで試しましたが、それらはもう関係ありません。MCHOSEに直接連絡したところ、自社製のテストソフトを送ってくれました。そのソフトでの結果は、8000Hz設定で4000〜4400Hz、4000Hz設定で2500〜3300Hz、2000Hz設定で1500〜1800Hz、1000Hz設定で900〜1000Hzでした。パフォーマンスモード、ゲームモード、エクストリームモードの3種類すべて試しました。DPIも400から42000まで幅広く試しました。Motion Syncのオン・オフも両方試しています。ポーリングレートを改善するためのアイデアは何かありませんか？"
+      },
+      {
+        "id": "ocn_p29601044",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Polling Rate is not a static value, but it can be affected by numerous things. How far is the wireless transponder from the mouse? I find it hard to believe the mouse is true 8K polling in wired mode, but there is also a lot of \"mystery\" around some of these companies that claim 8K polling at all. I'm not really familiar with the Realtek MCU that the MChose is using.. wonder if that could be the issue.",
+        "body_ja": "ポーリングレートは固定された値ではなく、さまざまな要素に影響を受けます。ワイヤレスレシーバーはマウスからどのくらい離れていますか？ 有線モードでも真の8Kポーリングが出ないというのは信じがたいですが、そもそも8Kポーリングを謳う一部のメーカーには多くの「謎」が存在するのも事実です。MCHOSEが使用しているRealtekのMCUについては詳しくありませんが、それが原因ではないかと気になりますね。"
+      },
+      {
+        "id": "ocn_p29601050",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "The wireless transponder is less than a foot from the mouse. The mouse came with a charging dock that the transponder plugs into. I also tried using the USB extension cable from my previous mouse which also brings the transponder within a foot of the mouse to no avail.",
+        "body_ja": "ワイヤレスレシーバーはマウスから1フィート（約30cm）未満の位置にあります。マウスにはドックが付属しており、そこにレシーバーを挿しています。以前のマウスで使っていたUSB延長ケーブルを使ってレシーバーを1フィート以内に配置することも試しましたが、効果はありませんでした。"
+      }
+    ],
+    "title_ja": "MCHOSE A7 V2 Ultra+でポーリングレートが上がらない問題の原因と検証結果",
+    "hook_ja": "MCHOSE A7 V2 Ultra+において、ポーリングレートを1000Hz以上に設定しても実効値が大きく下回る症状が報告されています。各種設定の調整や有線接続、DPI変更を行っても期待通りの数値が出ない原因についてOverclock.netで議論されています。",
+    "op_post_ja": "正確なポーリングレートが出るのは500Hz以下だけです。1000Hzに設定しても700Hz後半しか記録されません。2000Hz、4000Hz、8000Hzでも同様です。マウスを有線で接続してみましたが、ポーリングレートは700Hz後半のままでした。私の環境はAMD Ryzen 7 9800X3DとNVIDIA RTX 5070 Ti 16GBです。この問題を解決するにはどうすればいいでしょうか？",
+    "consensus_points": [
+      "マウスのポーリングレートは固定値ではなく、マウスを動かす速度（センサーのトラッキング速度）や設定DPIに大きく依存する",
+      "高ポーリングレート（4K/8K）を安定して出すには、センサーの運動量と同時にMCUの処理能力やワイヤレス通信環境が影響する",
+      "一部の新興メーカー製マウスに搭載されているRealtek等のMCUは、8K表示仕様でも実測値が追いつかない場合がある"
+    ],
+    "detailed_analysis_ja": "Overclock.net（Mice）では、新興メーカー製の高規格ゲーミングマウスにおけるポーリングレートの実測性能について頻繁に議論が行われています。\n\n【1. ポーリングレートとDPI・移動速度の関係】\nゲーミングマウスのポーリングレートは、一定の数値を強制的に出力し続けるものではなく、マウスが動いた際の座標更新データの送信頻度を表します。そのため、低DPI設定時やゆっくり動かした状態では、指定したポーリングレート（1000Hz〜8000Hz）の理論値上限に達しないことが仕様上正常な挙動です。テスト時には高DPI設定かつ高速でマウスを振り回す必要があります。\n\n【2. 独自MCUと高ポーリングレートの課題】\n大手メーカー（LogicoolやRazer）が採用するNordic製やNordic/PixArtの最適化ファームウェアに対し、コストパフォーマンスを重視した製品に採用されるRealtek製などのMCUでは、8K設定時における通信処理やデータ送信の安定性にばらつきが見られることがあります。有線接続時でも頭打ちになる場合、ファームウェアの制御やMCU自体の処理能力が限界に達している可能性が指摘されています。",
+    "devices": [
+      {
+        "name": "MCHOSE A7 V2 Ultra+",
+        "category": "mouse",
+        "sentiment": "negative",
+        "comment_ja": "8000Hz設定時でも実計測値が4000Hz程度に留まり、有線接続やモード変更を行っても理論値に届かない症状が報告されている。"
+      }
+    ],
+    "x_main_post": "MCHOSE A7 V2 Ultra+でポーリングレートが8Kに達しない問題が発生中。\n\n・1000Hz設定で実測700Hz後半、8K設定でも約4000Hz止まり\n・手元までレシーバーを近づけても改善せず\n・MCU処理能力やセンサーの動かし方が影響する可能性",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "マウスを8Kに設定しても数値が上がらないのだ！",
+        "caption": "8K設定なのに数値が出ない？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "高ポーリングレートはマウスを速く動かさないと数値が出にくいんだよね！",
+        "caption": "速度とDPIが影響する"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "有線にしても数値が頭打ちになるのはなぜなのだ？",
+        "caption": "有線でも改善しない？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "搭載されているMCUの処理能力が追いついてない可能性があるんだよ！",
+        "caption": "MCUの処理能力が原因？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "DPIを高くして高速で動かしても改善しないならファーム側の問題かも！",
+        "caption": "テスト方法と限界"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "スペック表記だけで選ぶとハマるポイントなのだ…！",
+        "caption": "スペック表の落とし穴"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "実効値が出てるかチェックツールで確認するのが大事だよ！",
+        "caption": "実効値の確認が重要"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "ocn_p29600989",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ポーリングレートは何を使ってテストしていますか？ DPIはいくつに設定していますか？ ソフトウェア側でマウスはゲームモードやコンペティティブモードに設定されていますか？ Motion Syncはオフになっていますか？\n使用しているDPIに対してトラッキング対象の表面上でセンサーが十分に速く動いていない場合、最大ポーリングレートが出ないのは極めて普通のことですよ。"
+      },
+      {
+        "id": "ocn_p29601002",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "いくつかのウェブサイトで試しましたが、それらはもう関係ありません。MCHOSEに直接連絡したところ、自社製のテストソフトを送ってくれました。そのソフトでの結果は、8000Hz設定で4000〜4400Hz、4000Hz設定で2500〜3300Hz、2000Hz設定で1500〜1800Hz、1000Hz設定で900〜1000Hzでした。パフォーマンスモード、ゲームモード、エクストリームモードの3種類すべて試しました。DPIも400から42000まで幅広く試しました。Motion Syncのオン・オフも両方試しています。ポーリングレートを改善するためのアイデアは何かありませんか？"
+      },
+      {
+        "id": "ocn_p29601044",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ポーリングレートは固定された値ではなく、さまざまな要素に影響を受けます。ワイヤレスレシーバーはマウスからどのくらい離れていますか？ 有線モードでも真の8Kポーリングが出ないというのは信じがたいですが、そもそも8Kポーリングを謳う一部のメーカーには多くの「謎」が存在するのも事実です。MCHOSEが使用しているRealtekのMCUについては詳しくありませんが、それが原因ではないかと気になりますね。"
+      },
+      {
+        "id": "ocn_p29601050",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "ワイヤレスレシーバーはマウスから1フィート（約30cm）未満の位置にあります。マウスにはドックが付属しており、そこにレシーバーを挿しています。以前のマウスで使っていたUSB延長ケーブルを使ってレシーバーを1フィート以内に配置することも試しましたが、効果はありませんでした。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/ocn_1819891.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=MCHOSE%20A7%20V2%20Ultra%2B%E3%81%A7%E3%83%9D%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%88%E3%81%8C8K%E3%81%AB%E9%81%94%E3%81%97%E3%81%AA%E3%81%84%E5%95%8F%E9%A1%8C%E3%81%8C%E7%99%BA%E7%94%9F%E4%B8%AD%E3%80%82%0A%0A%E3%83%BB1000Hz%E8%A8%AD%E5%AE%9A%E3%81%A7%E5%AE%9F%E6%B8%AC700Hz%E5%BE%8C%E5%8D%8A%E3%80%818K%E8%A8%AD%E5%AE%9A%E3%81%A7%E3%82%82%E7%B4%844000Hz%E6%AD%A2%E3%81%BE%E3%82%8A%0A%E3%83%BB%E6%89%8B%E5%85%83%E3%81%BE%E3%81%A7%E3%83%AC%E3%82%B7%E3%83%BC%E3%83%90%E3%83%BC%E3%82%92%E8%BF%91%E3%81%A5%E3%81%91%E3%81%A6%E3%82%82%E6%94%B9%E5%96%84%E3%81%9B%E3%81%9A%0A%E3%83%BBMCU%E5%87%A6%E7%90%86%E8%83%BD%E5%8A%9B%E3%82%84%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E3%81%AE%E5%8B%95%E3%81%8B%E3%81%97%E6%96%B9%E3%81%8C%E5%BD%B1%E9%9F%BF%E3%81%99%E3%82%8B%E5%8F%AF%E8%83%BD%E6%80%A7%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1819891.html",
+    "created_at": "2026-12-23T16:07:22.398020+00:00"
+  },
+  {
+    "id": "ocn_1583032",
+    "subreddit": "MouseReview",
+    "source": "Overclock.net (Mice)",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Does anyone have the firmware required to enable FUNC MS-3 compatibility with Settings Software 1.28?",
+    "selftext_en": "I'm in need of the firmware stated in the title for the Func MS-3 (revision 1) mouse as I installed software 1.28 and now no mouse buttons register when pressed. Func support doesn't seem bothered to help me.",
+    "image_urls": [],
+    "score": 11,
+    "num_comments": 11,
+    "permalink": "https://www.overclock.net/threads/does-anyone-have-the-firmware-required-to-enable-func-ms-3-compatibility-with-settings-software-1-28.1583032/",
+    "comments": [
+      "[+1] Use the older software that came on the cd? The only firmwares for the R1 and R2 were 1.12 and 1.1c.",
+      "[+1] The 1.28 software has temporary crippled the on board memory in my mouse. I have tried using the mouse with a computer that doesn't have Func software installed and the mouse buttons still don't register. I've read reports of people having the same issue I'm experiencing and have resolved it by updating the mouses firmware.\nI have no access to any firmware as they have all been removed from the Func website.",
+      "[+1] I don't think firmware was on their website ever. Only the software packages. I also saw the many reports of issues occurring like this for the R1.",
+      "[+1] I wouldn't know I'm just going by what this guy reported:\nQuote:\nQuote:\nhttp://linustechtips.com/main/topic/95869-func-ms-3-gaming-mouse-problems-no-buttons-work/\nAnd this\nQuote:",
+      "[+1] Supposedly the firmware to solve my issue was hosted on this link. Possible to view dead links?\nhttps://support.func.net/support/solutions/articles/4000002798-func-ms-3-ms-3-settings-software-1-26-installation",
+      "[+1] Func_MS-3_Firmware_1.1c_B39C.bin (16 KB) = https://support.func.net/helpdesk/attachments/4000420496\nFunc_MS-3_Settings_Software_1_26.exe = https://support.func.net/helpdesk/attachments/4001799992\nThese links still work.\nQuote:\nAhahaha oh man what a brand.\nAnyway, that is the best I can do for you. I suggest in the future you choose a mouse that is not from this company.",
+      "[+1] Quote:\nOMG bro, thank you so much, I could kiss you. Got it working. Uninstalled V1.28 as I have no way of knowing if that 1.1C firmware is compatible with it. So I'll stick with V1.26 for now otherwise I could potentially be stuck at square 1 again. Won't have to worry about buying anything from Func again, I believe they went bankrupt and were bought out, hence most of the content on their webpage is wiped. Huge thanks again, you're a miracle man.\nIn the event someone discovers this thread experiencing the same issue I was and those links don't work, I've uploaded them to my dropbox.\nhttps://www.dropbox.com/sh/szlryhq3vgmhqr5/AADSrWfg8bvbYdDSIBQTosaVa?dl=0",
+      "[+1] 6 year later and your forethought of uploading those files to your Dropbox helped me out big time. Found my old, yet beloved, Func MS-3 in storage and have been looking all over for the software.\nTHANK YOU!",
+      "[+1] Thank you!",
+      "[+1] Hi\nIf anyone is thinking about selling their Func 3 mouse, am interesting in buying it.\nSend me a PM\nThanks",
+      "[+1] If anyone still looking for working link I have one. Doesn't let me post it tho"
+    ],
+    "comment_tree": [
+      {
+        "id": "ocn_p24673296",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Use the older software that came on the cd? The only firmwares for the R1 and R2 were 1.12 and 1.1c.",
+        "body_ja": "CDに付属していた古いソフトウェアを使ってみては？R1とR2向けのファームウェアは1.12と1.1cだけだったはずですよ。"
+      },
+      {
+        "id": "ocn_p24673369",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "The 1.28 software has temporary crippled the on board memory in my mouse. I have tried using the mouse with a computer that doesn't have Func software installed and the mouse buttons still don't register. I've read reports of people having the same issue I'm experiencing and have resolved it by updating the mouses firmware.\nI have no access to any firmware as they have all been removed from the Func website.",
+        "body_ja": "1.28のソフトウェアのせいで、マウスのオンボードメモリが一時的に壊れた状態になっています。Funcのソフトウェアが入っていない別のPCでも試しましたが、やはりマウスボタンが反応しません。同じ症状に遭った人が、マウスのファームウェアを更新して解決したという報告を読みました。\nただ、Funcのウェブサイトからすべて削除されているため、ファームウェアを一切入手できないのです。"
+      },
+      {
+        "id": "ocn_p24673378",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I don't think firmware was on their website ever. Only the software packages. I also saw the many reports of issues occurring like this for the R1.",
+        "body_ja": "そもそも彼らのウェブサイトにファームウェアが載っていたことはなかったと思いますよ。あったのはソフトウェアパッケージだけです。R1でこういった問題が起きているという報告は私もたくさん見かけました。"
+      },
+      {
+        "id": "ocn_p24673414",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "I wouldn't know I'm just going by what this guy reported:\nQuote:\nQuote:\nhttp://linustechtips.com/main/topic/95869-func-ms-3-gaming-mouse-problems-no-buttons-work/\nAnd this\nQuote:",
+        "body_ja": "よく分かりませんが、私はこの人が報告していた内容を参考にしているだけです：\n引用：\n引用：\nhttp://linustechtips.com/main/topic/95869-func-ms-3-gaming-mouse-problems-no-buttons-work/\nそれとこれも\n引用："
+      },
+      {
+        "id": "ocn_p24674693",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Supposedly the firmware to solve my issue was hosted on this link. Possible to view dead links?\nhttps://support.func.net/support/solutions/articles/4000002798-func-ms-3-ms-3-settings-software-1-26-installation",
+        "body_ja": "おそらく、このリンクに私の問題を解決するファームウェアが置かれていたようです。リンク切れを見る方法はありますか？\nhttps://support.func.net/support/solutions/articles/4000002798-func-ms-3-ms-3-settings-software-1-26-installation"
+      },
+      {
+        "id": "ocn_p24675764",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Func_MS-3_Firmware_1.1c_B39C.bin (16 KB) = https://support.func.net/helpdesk/attachments/4000420496\nFunc_MS-3_Settings_Software_1_26.exe = https://support.func.net/helpdesk/attachments/4001799992\nThese links still work.\nQuote:\nAhahaha oh man what a brand.\nAnyway, that is the best I can do for you. I suggest in the future you choose a mouse that is not from this company.",
+        "body_ja": "Func_MS-3_Firmware_1.1c_B39C.bin (16 KB) = https://support.func.net/helpdesk/attachments/4000420496\nFunc_MS-3_Settings_Software_1_26.exe = https://support.func.net/helpdesk/attachments/4001799992\nこれらのリンクはまだ生きています。\n引用：\nあはは、なんというブランドだ。\nとにかく、私にできるのはこれが精一杯です。今後はここの会社以外のマウスを選ぶことをおすすめします。"
+      },
+      {
+        "id": "ocn_p24676146",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Quote:\nOMG bro, thank you so much, I could kiss you. Got it working. Uninstalled V1.28 as I have no way of knowing if that 1.1C firmware is compatible with it. So I'll stick with V1.26 for now otherwise I could potentially be stuck at square 1 again. Won't have to worry about buying anything from Func again, I believe they went bankrupt and were bought out, hence most of the content on their webpage is wiped. Huge thanks again, you're a miracle man.\nIn the event someone discovers this thread experiencing the same issue I was and those links don't work, I've uploaded them to my dropbox.\nhttps://www.dropbox.com/sh/szlryhq3vgmhqr5/AADSrWfg8bvbYdDSIBQTosaVa?dl=0",
+        "body_ja": "引用：\nうわーマジか、本当にありがとう、キスしたいくらい感謝してるよ。動くようになった！1.1CファームウェアがV1.28と互換性があるか分からないので、V1.28はアンインストールした。また振り出しに戻る可能性もあるから、今はV1.26のままにしておくよ。もうFuncの製品を買う心配はしなくていいな、確か倒産して買収されたからウェブページのほとんどのコンテンツが消されたんだと思う。改めて本当にありがとう、あなたは奇跡の人だ。\nもし同じ問題に遭ってこのスレッドを見つけた人のために、そしてそのリンクが切れていた場合に備えて、自分のDropboxにアップロードしておいたよ。\nhttps://www.dropbox.com/sh/szlryhq3vgmhqr5/AADSrWfg8bvbYdDSIBQTosaVa?dl=0"
+      },
+      {
+        "id": "ocn_p28902927",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "6 year later and your forethought of uploading those files to your Dropbox helped me out big time. Found my old, yet beloved, Func MS-3 in storage and have been looking all over for the software.\nTHANK YOU!",
+        "body_ja": "6年経った今、あなたが先見の明を持ってDropboxにファイルをアップロードしておいてくれたおかげで本当に助かりました。倉庫から古くて愛着のあるFunc MS-3を見つけて、ずっとソフトウェアを探し回っていたんです。\nありがとうございます！"
+      },
+      {
+        "id": "ocn_p28418794",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Thank you!",
+        "body_ja": "ありがとう！"
+      },
+      {
+        "id": "ocn_p29170736",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Hi\nIf anyone is thinking about selling their Func 3 mouse, am interesting in buying it.\nSend me a PM\nThanks",
+        "body_ja": "こんにちは\nもしFunc 3マウスを売りたいと考えている方がいたら、購入したいです。\nPMを送ってください\nよろしくお願いします"
+      },
+      {
+        "id": "ocn_p29600010",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "If anyone still looking for working link I have one. Doesn't let me post it tho",
+        "body_ja": "もし今でも生きているリンクを探している人がいたら、私が持っていますよ。ただ、ここに投稿できないみたいですが"
+      }
+    ],
+    "title_ja": "Func MS-3のボタン無反応トラブルをファームウェア1.1cとソフト1.26で復旧した事例",
+    "hook_ja": "Func MS-3（Revision 1）にSettings Software 1.28をインストールしたところ、全ボタンが反応しなくなる不具合が発生。メーカーサイトからファイルが消える中、生き残っていたファームウェア1.1cとソフト1.26の直リンクが共有され、無事に復旧したスレッドです。",
+    "op_post_ja": "Func MS-3（Revision 1）マウス用の、タイトルに記載したファームウェアを必要としています。ソフトウェア1.28をインストールしたところ、どのマウスボタンを押しても反応しなくなってしまいました。Funcのサポートは助けてくれる気がなさそうです。",
+    "consensus_points": [
+      "Settings Software 1.28をFunc MS-3（R1）に導入すると、オンボードメモリが破損したようにボタンが一切反応しなくなる不具合が報告されている。",
+      "ファームウェア「1.1c（B39C.bin）」と旧ソフトウェア「1.26」を導入することで正常に復旧できる。",
+      "Funcはすでに倒産・買収されており公式ページのコンテンツが消えているため、スレ主がDropboxへバックアップをアップロードし、6年後のユーザーにも役立った。"
+    ],
+    "detailed_analysis_ja": "【1. 不具合の概要と原因】\nFunc MS-3（Revision 1）に対して、設定ソフトウェアのバージョン1.28を適用すると、マウス側のオンボードメモリが正常に機能しなくなり、別のPCに繋いでもボタンが一切反応しなくなる事例が発生しています。メーカーのサポートページも閉鎖・削除が進んでおり、公式から通常の導線でファームウェアを入手することが困難な状態でした。\n\n【2. 復旧方法とファイルの入手】\nスレッド内では、有志のユーザーがサポートサイトの生き残っていた添付ファイル直リンク（ファームウェア `Func_MS-3_Firmware_1.1c_B39C.bin` およびソフトウェア `Func_MS-3_Settings_Software_1_26.exe`）を発掘して共有しました。スレ主はV1.28をアンインストールした上でこれらを適用し、無事にマウスを復旧させています。\n\n【3. バックアップの重要性と長期的な反響】\nFuncは倒産・買収によって公式サイトの資料が失われたため、スレ主は同じ問題で困る人のために自身のDropboxへファイルをアップロードしました。その結果、6年後になっても「倉庫から見つけた古いFunc MS-3を動かすために非常に助かった」という感謝のコメントが寄せられるなど、アーカイブとしての価値が高いスレッドとなっています。",
+    "devices": [
+      {
+        "name": "Func MS-3",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "Settings Software 1.28を適用するとボタンが反応しなくなる不具合が報告されているが、ファームウェア1.1cとソフト1.26で復旧可能。6年後に倉庫から出して使うユーザーがいるなど根強い愛着も持たれている。"
+      }
+    ],
+    "x_main_post": "Func MS-3（R1）にソフト1.28を入れてボタンが全滅した事例、無事に復旧。\n・ファームウェア1.1c＋ソフト1.26で動作復活\n・メーカー倒産で公式消滅も、有志の直リンクとDropbox保存で6年後のユーザーも救済",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "古いマウスのソフトを入れたらボタンが全滅したのだ！",
+        "caption": "マウスが全滅！？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "Func MS-3のソフト1.28を入れると起きる有名な不具合だよ！",
+        "caption": "有名な不具合だよ"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "メーカーサイトも消えてるし、もう直す方法はないのだ？",
+        "caption": "直す方法はない？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "有志が生き残ってたファームウェア1.1cとソフト1.26を見つけたんだよね",
+        "caption": "有志がファイル発掘"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "それを適用したら無事に復旧して、スレ主がDropboxに保存したよ！",
+        "caption": "Dropboxで共有"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "6年後のユーザーまで助かってるのはすごいのだ！",
+        "caption": "6年後も大活躍！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ1.28とは互換性が不明だから、1.26のまま使うのが安心だよ！",
+        "caption": "1.26のまま使おう"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "ocn_p24673296",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "CDに付属していた古いソフトウェアを使ってみては？R1とR2向けのファームウェアは1.12と1.1cだけだったはずですよ。"
+      },
+      {
+        "id": "ocn_p24673369",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "1.28のソフトウェアのせいで、マウスのオンボードメモリが一時的に壊れた状態になっています。Funcのソフトウェアが入っていない別のPCでも試しましたが、やはりマウスボタンが反応しません。同じ症状に遭った人が、マウスのファームウェアを更新して解決したという報告を読みました。\nただ、Funcのウェブサイトからすべて削除されているため、ファームウェアを一切入手できないのです。"
+      },
+      {
+        "id": "ocn_p24673378",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "そもそも彼らのウェブサイトにファームウェアが載っていたことはなかったと思いますよ。あったのはソフトウェアパッケージだけです。R1でこういった問題が起きているという報告は私もたくさん見かけました。"
+      },
+      {
+        "id": "ocn_p24673414",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "よく分かりませんが、私はこの人が報告していた内容を参考にしているだけです：\n引用：\n引用：\nhttp://linustechtips.com/main/topic/95869-func-ms-3-gaming-mouse-problems-no-buttons-work/\nそれとこれも\n引用："
+      },
+      {
+        "id": "ocn_p24674693",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "おそらく、このリンクに私の問題を解決するファームウェアが置かれていたようです。リンク切れを見る方法はありますか？\nhttps://support.func.net/support/solutions/articles/4000002798-func-ms-3-ms-3-settings-software-1-26-installation"
+      },
+      {
+        "id": "ocn_p24675764",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Func_MS-3_Firmware_1.1c_B39C.bin (16 KB) = https://support.func.net/helpdesk/attachments/4000420496\nFunc_MS-3_Settings_Software_1_26.exe = https://support.func.net/helpdesk/attachments/4001799992\nこれらのリンクはまだ生きています。\n引用：\nあはは、なんというブランドだ。\nとにかく、私にできるのはこれが精一杯です。今後はここの会社以外のマウスを選ぶことをおすすめします。"
+      },
+      {
+        "id": "ocn_p24676146",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "引用：\nうわーマジか、本当にありがとう、キスしたいくらい感謝してるよ。動くようになった！1.1CファームウェアがV1.28と互換性があるか分からないので、V1.28はアンインストールした。また振り出しに戻る可能性もあるから、今はV1.26のままにしておくよ。もうFuncの製品を買う心配はしなくていいな、確か倒産して買収されたからウェブページのほとんどのコンテンツが消されたんだと思う。改めて本当にありがとう、あなたは奇跡の人だ。\nもし同じ問題に遭ってこのスレッドを見つけた人のために、そしてそのリンクが切れていた場合に備えて、自分のDropboxにアップロードしておいたよ。\nhttps://www.dropbox.com/sh/szlryhq3vgmhqr5/AADSrWfg8bvbYdDSIBQTosaVa?dl=0"
+      },
+      {
+        "id": "ocn_p28902927",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "6年経った今、あなたが先見の明を持ってDropboxにファイルをアップロードしておいてくれたおかげで本当に助かりました。倉庫から古くて愛着のあるFunc MS-3を見つけて、ずっとソフトウェアを探し回っていたんです。\nありがとうございます！"
+      },
+      {
+        "id": "ocn_p28418794",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ありがとう！"
+      },
+      {
+        "id": "ocn_p29170736",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "こんにちは\nもしFunc 3マウスを売りたいと考えている方がいたら、購入したいです。\nPMを送ってください\nよろしくお願いします"
+      },
+      {
+        "id": "ocn_p29600010",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "もし今でも生きているリンクを探している人がいたら、私が持っていますよ。ただ、ここに投稿できないみたいですが"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/ocn_1583032.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=Func%20MS-3%EF%BC%88R1%EF%BC%89%E3%81%AB%E3%82%BD%E3%83%95%E3%83%881.28%E3%82%92%E5%85%A5%E3%82%8C%E3%81%A6%E3%83%9C%E3%82%BF%E3%83%B3%E3%81%8C%E5%85%A8%E6%BB%85%E3%81%97%E3%81%9F%E4%BA%8B%E4%BE%8B%E3%80%81%E7%84%A1%E4%BA%8B%E3%81%AB%E5%BE%A9%E6%97%A7%E3%80%82%0A%E3%83%BB%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A21.1c%EF%BC%8B%E3%82%BD%E3%83%95%E3%83%881.26%E3%81%A7%E5%8B%95%E4%BD%9C%E5%BE%A9%E6%B4%BB%0A%E3%83%BB%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E5%80%92%E7%94%A3%E3%81%A7%E5%85%AC%E5%BC%8F%E6%B6%88%E6%BB%85%E3%82%82%E3%80%81%E6%9C%89%E5%BF%97%E3%81%AE%E7%9B%B4%E3%83%AA%E3%83%B3%E3%82%AF%E3%81%A8Dropbox%E4%BF%9D%E5%AD%98%E3%81%A76%E5%B9%B4%E5%BE%8C%E3%81%AE%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%82%82%E6%95%91%E6%B8%88%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1583032.html",
+    "created_at": "2026-12-23T16:07:43.672528+00:00"
+  },
+  {
+    "id": "ocn_1713090",
+    "subreddit": "MouseReview",
+    "source": "Overclock.net (Mice)",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "How to make mouse switches lighter?",
+    "selftext_en": "Hi, I want to make my mouse switch have very low click force. Since all gsming mice come with rather hard clicks I want to modify it.\nIs there a way?",
+    "image_urls": [],
+    "score": 17,
+    "num_comments": 17,
+    "permalink": "https://www.overclock.net/threads/how-to-make-mouse-switches-lighter.1713090/",
+    "comments": [
+      "[+1] there are lighter switches than the 0.74N standard. there's d2f-01fl2 (0.25) and d2f-01fl3 (0.39N)\nhttps://eu.mouser.com/datasheet/2/307/en-d2f-587403.pdf",
+      "[+1] I think those switches are just 0.74N, and the thing that makes them lighter to click is the length of the arm.",
+      "[+1] Heavy use will do it. Or buy ones with lower force. My 10 year old switches in IE3.0 are feather light from use. They are the genuine Japan Omron switches not the newer China clones (still Omron I suppose but made in China not Japan anymore) that are probably used in everything nowadays. At least today switches are easy to buy and there is a selection. Back in the day you had very little choice and getting switches was hard and not cheap, only very few sellers sold switches like this in low volume to normal people. Today you can buy most switches on eBay even.\nI would not recommend taking them apart and bending the spring.",
+      "[+1] Yeah, it's pretty much game over.",
+      "[+1] I'm planning to buy the rival 600. No idea what switches it uses. I want almost no resistance at all. Lighter than Logitech mice. And Logitech mice are already using the Japanese omron switches if I'm not wrong.\nI want really really light. Half the force that's needed on the original mouse clicks",
+      "[+1] Logitech use Chinese Omrons as well. R600 has way harder clicks than most Logi mice.",
+      "[+1] Does N stands for click force?",
+      "[+1] 1N is a newton, which is ~98 grams force.\nAs for inherent spring strength, D2F-01 is 150gf, D2F-01F is 75gf. Leverage can change this further within that series.\nTo get a lower inherent spring strength, you're looking at clones from other manufacturers.",
+      "[+1] I want the lightest possible",
+      "[+1] just bend the spring",
+      "[+1] The current spring or buy new switch then bend?\nguys u sure the new lever spring fits into anyy mouse?\nAnd if possible I want 0 resistence",
+      "[+1] You're going to have a very hard time bending the spring without destroying the switch. To do it accurately enough to end up with matching switches, you'd need to build a custom jig that confines the spring, with a micrometer adjustment(search term is \"micrometer head\") to increase force on the spring until it yields a specific amount. Preferably while the spring is still installed in the switch, otherwise you're likely to overbend the spring just reinstalling it. This is a very small part, the material is only 0.1mm thick, with the part you're trying to bend being about 2mmx2mm.\nAlso, if you bend it so far there's zero resistance, the switch won't return to the NC position after you release pressure. It needs to at minimum be strong enough to lift the button back to its resting position.\nHonestly, you're better off modifying the PCB and/or shell of the mouse to fit a switch that comes with a lower actuation force. Either modify the shell to fit a switch with a lever actuator, or modify both the shell and PCB for a switch that comes with a weaker spring.",
+      "[+1] Yea, desolder the switch and change it to a lighter switch is probably the best way to go about it.\nDesoldering sucks though if you've never done it before. I suggest practicing soldering/desoldering before attempting it on a mouse pcb (speaking from experience).",
+      "[+1] yo, im back. I still havent found a way to have light switches. And my index finger hurts. A need to modifty the clicks so that they are feather light to press. Pls help",
+      "[+1] happened to find this while looking for something even lighter than 0,5 N-switches. Leaving this here in case anyone else lands here while looking:\nYou can bend the contacts in the switch, rather than the spring, so that they are a bit closer together.\nTried that in some mice, and it works perfectly.\nYou do need work a bit carefully to not loose something while opening the switch and to put everything back together the right way, but it is doable without any repair background.\n(also, if your mouse does unwanted double-clicking, just clean those contacts)."
+    ],
+    "comment_tree": [
+      {
+        "id": "ocn_p27712056",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "there are lighter switches than the 0.74N standard. there's d2f-01fl2 (0.25) and d2f-01fl3 (0.39N)\nhttps://eu.mouser.com/datasheet/2/307/en-d2f-587403.pdf",
+        "body_ja": "0.74Nの標準よりも軽いスイッチはあるよ。d2f-01fl2（0.25）やd2f-01fl3（0.39N）がある。"
+      },
+      {
+        "id": "ocn_p27712424",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I think those switches are just 0.74N, and the thing that makes them lighter to click is the length of the arm.",
+        "body_ja": "これらのスイッチは単に0.74Nで、クリックを軽く感じさせる要因はアームの長さだと思う。"
+      },
+      {
+        "id": "ocn_p27712088",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Heavy use will do it. Or buy ones with lower force. My 10 year old switches in IE3.0 are feather light from use. They are the genuine Japan Omron switches not the newer China clones (still Omron I suppose but made in China not Japan anymore) that are probably used in everything nowadays. At least today switches are easy to buy and there is a selection. Back in the day you had very little choice and getting switches was hard and not cheap, only very few sellers sold switches like this in low volume to normal people. Today you can buy most switches on eBay even.\nI would not recommend taking them apart and bending the spring.",
+        "body_ja": "使い込むことでも軽くなるよ。あるいは最初から荷重の低いものを買うことだね。俺の10年物のIE3.0のスイッチは、使い込まれてフェザーのように軽いよ。あれは最近のどこにでもあるような中国製クローンじゃなくて、本物の日本製オムロン製スイッチだからね。少なくとも今の時代はスイッチを手に入れやすいし選択肢もある。昔は選択肢がほとんどなくて、スイッチを手に入れるのも難しかったし安くなかった。分解してスプリングを曲げるのはおすすめしないな。"
+      },
+      {
+        "id": "ocn_p27712388",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Yeah, it's pretty much game over.",
+        "body_ja": "ああ、ほぼ詰みってことだな。"
+      },
+      {
+        "id": "ocn_p27712212",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "I'm planning to buy the rival 600. No idea what switches it uses. I want almost no resistance at all. Lighter than Logitech mice. And Logitech mice are already using the Japanese omron switches if I'm not wrong.\nI want really really light. Half the force that's needed on the original mouse clicks",
+        "body_ja": "Rival 600を買おうと思っているんだ。どんなスイッチが使われているかは分からないけど。抵抗感がほとんどないものが欲しいんだよ。Logicoolのマウスよりも軽くしたい。それにLogicoolのマウスは、俺が間違っていなければすでに日本のオムロン製スイッチを使っているはずだしね。本当にめちゃくちゃ軽いのが欲しいんだ。元のマウスのクリックに必要な力の半分くらいがいい。"
+      },
+      {
+        "id": "ocn_p27712236",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Logitech use Chinese Omrons as well. R600 has way harder clicks than most Logi mice.",
+        "body_ja": "Logicoolも中国製のオムロンを使っているよ。Rival 600はほとんどのLogicoolのマウスよりもかなり硬いクリック感だ。"
+      },
+      {
+        "id": "ocn_p27712830",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Does N stands for click force?",
+        "body_ja": "Nってクリック荷重のこと？"
+      },
+      {
+        "id": "ocn_p27712984",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "1N is a newton, which is ~98 grams force.\nAs for inherent spring strength, D2F-01 is 150gf, D2F-01F is 75gf. Leverage can change this further within that series.\nTo get a lower inherent spring strength, you're looking at clones from other manufacturers.",
+        "body_ja": "1Nはニュートンのことで、約98グラムの力に相当するよ。固有のスプリングの強さに関して言うと、D2F-01は150gf、D2F-01Fは75gfだ。てこの原理を使えば、そのシリーズ内でさらに調整できる。より低い固有スプリングの強さを求めるなら、他メーカーのクローンを探すことになるね。"
+      },
+      {
+        "id": "ocn_p27714568",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "I want the lightest possible",
+        "body_ja": "できる限り一番軽いのが欲しいんだ。"
+      },
+      {
+        "id": "ocn_p27714690",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "just bend the spring",
+        "body_ja": "スプリングを曲げればいいんだよ。"
+      },
+      {
+        "id": "ocn_p27714742",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "The current spring or buy new switch then bend?\nguys u sure the new lever spring fits into anyy mouse?\nAnd if possible I want 0 resistence",
+        "body_ja": "今入っているスプリングを曲げるの？それとも新しいスイッチを買ってから曲げるの？みんな、新しいレバー付きスプリングがどんなマウスにも本当にフィットするって確信してる？できれば抵抗感ゼロにしたいんだけど。"
+      },
+      {
+        "id": "ocn_p27715838",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "You're going to have a very hard time bending the spring without destroying the switch. To do it accurately enough to end up with matching switches, you'd need to build a custom jig that confines the spring, with a micrometer adjustment(search term is \"micrometer head\") to increase force on the spring until it yields a specific amount. Preferably while the spring is still installed in the switch, otherwise you're likely to overbend the spring just reinstalling it. This is a very small part, the material is only 0.1mm thick, with the part you're trying to bend being about 2mmx2mm.\nAlso, if you bend it so far there's zero resistance, the switch won't return to the NC position after you release pressure. It needs to at minimum be strong enough to lift the button back to its resting position.\nHonestly, you're better off modifying the PCB and/or shell of the mouse to fit a switch that comes with a lower actuation force. Either modify the shell to fit a switch with a lever actuator, or modify both the shell and PCB for a switch that comes with a weaker spring.",
+        "body_ja": "スイッチを破壊せずにスプリングを曲げるのはかなり至難の業だよ。左右で同じクリック感になるよう正確に曲げるには、スプリングを固定するカスタム治具を作って、マイクロメーター（「マイクロメーターヘッド」で検索）で特定の量だけたわむまで圧力を調整する必要がある。できればスプリングがスイッチに組み込まれた状態のほうがいい。そうしないと、再組み込みの際に曲げすぎてしまう可能性が高い。これは非常に小さなパーツで、厚さはわずか0.1mm、曲げようとする部分は約2mm×2mmしかないんだ。それに、抵抗がゼロになるまで曲げてしまうと、圧力を放した後にスイッチがNCポジションに戻らなくなる。ボタンを元の位置まで押し上げるだけの強さが最低限必要なんだよ。正直なところ、より低い動作荷重のスイッチが収まるようにマウスのPCBやシェルを改造する方がまともなやり方だ。シェルを削ってレバーアクチュエータ付きのスイッチが入るようにするか、あるいはより弱いスプリングを持つスイッチが入るようにシェルとPCBの両方を加工した方がいい。"
+      },
+      {
+        "id": "ocn_p27716414",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Yea, desolder the switch and change it to a lighter switch is probably the best way to go about it.\nDesoldering sucks though if you've never done it before. I suggest practicing soldering/desoldering before attempting it on a mouse pcb (speaking from experience).",
+        "body_ja": "そうだね、スイッチのハンダを外してより軽いスイッチに交換するのが一番の近道だろうね。ただ、ハンダ外しをやったことがないなら結構大変だけど。マウスの基板で試す前に、ハンダ付けやハンダ外しの練習をしておくことを勧めるよ（実体験から言わせてもらうとね）。"
+      },
+      {
+        "id": "ocn_p28654543",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "yo, im back. I still havent found a way to have light switches. And my index finger hurts. A need to modifty the clicks so that they are feather light to press. Pls help",
+        "body_ja": "やあ、戻ってきたよ。軽いスイッチにする方法がまだ見つかっていないんだ。それに人差し指が痛む。フェザーのように軽く押せるようにクリック感を改造する必要があるんだ。助けてくれ。"
+      },
+      {
+        "id": "ocn_p29599435",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "happened to find this while looking for something even lighter than 0,5 N-switches. Leaving this here in case anyone else lands here while looking:\nYou can bend the contacts in the switch, rather than the spring, so that they are a bit closer together.\nTried that in some mice, and it works perfectly.\nYou do need work a bit carefully to not loose something while opening the switch and to put everything back together the right way, but it is doable without any repair background.\n(also, if your mouse does unwanted double-clicking, just clean those contacts).",
+        "body_ja": "0.5N未満のスイッチをもっと探している最中に偶然これを見つけたよ。同じように探してここに辿り着いた人のために残しておく。スプリングじゃなくて、スイッチ内の接点を少し近づくように曲げるという方法があるんだ。いくつかのマウスで試してみたけど、完璧に機能するよ。スイッチを開くときや、すべてを正しく元に戻すときにパーツをなくさないように少し慎重に作業する必要はあるけれど、修理の経験がなくても十分に実行可能だよ。（あと、もしマウスが勝手にダブルクリックしてしまう現象が起きたら、単にその接点を掃除すれば直るよ）。"
+      }
+    ],
+    "title_ja": "マウスのクリック荷重を極限まで軽くする方法とスイッチ改造の現実",
+    "hook_ja": "市販マウスの硬いクリック感を改善し、指の負担を減らすためのスイッチ交換や内部改造について海外フォーラムで議論されています。",
+    "op_post_ja": "やあ、マウスのスイッチをめちゃくちゃ軽いクリック感に改造したいんだ。すべてのゲーミングマウスは結構硬めのクリックだから改造したくてさ。何か方法はある？",
+    "consensus_points": [
+      "低荷重なスイッチ（オムロンのD2F-01FやD2F-01FL2など）へハンダ付けを伴う交換を行うのが最も確実である",
+      "マウス内部のスプリングを直接曲げる改造は、パーツが極小かつ精度が必要なため極めて難易度が高く非推奨である",
+      "クリック荷重をゼロにしてしまうと、スイッチが元の位置に戻らなくなるため最低限の反発力は必要である"
+    ],
+    "detailed_analysis_ja": "【1. マウスのクリック荷重とスイッチの構造】\nゲーミングマウスのクリック感は、主にマイクロスイッチ内部の板バネ（スプリング）の硬さ、シェル（外殻）の構造、そしてスイッチまでの距離（てこの原理）によって決まります。市販マウスの多くは耐久性と誤作動防止の観点からある程度しっかりとした荷重に設定されていますが、長時間使用で指や関節に痛みを感じるユーザーの間では、より軽いスイッチへの換装や改造が長年模索されています。\n\n【2. スイッチ交換というアプローチ】\n最も現実的かつ確実な方法として挙げられているのが、基板から既存のスイッチを取り外し（ハンダ吸い取り）、より動作荷重の低いスイッチへと付け替える手法です。オムロン（Omron）製の日本製スイッチや、より荷重の低いモデル、あるいは他社製のクローン系スイッチなどが選択肢となります。ただし、ハンダごてを用いた作業が必要になるため、初心者がいきなり本番のマウスで行うのはリスクが伴います。\n\n【3. スプリング曲げ加工の難易度】\nクリック荷重を下げようと内部のスプリングを自分で曲げようとする試みは、厚さ0.1mm、2mm×2mm程度の極小パーツを扱うため、一歩間違えればスイッチ自体を破壊するリスクがあります。また、仮に完全に抵抗をなくしてしまうと、クリック後にスイッチが元の位置（NCポジション）に戻らなくなるという致命的な問題が発生するため、物理的な限界が存在します。",
+    "devices": [],
+    "x_main_post": "マウスのクリック荷重を極限まで軽くする方法を海外フォーラムで徹底議論！\n・スプリングを直接曲げる改造はパーツが極小かつ復帰しなくなるため非推奨\n・低荷重スイッチへのハンダ交換が現実的だが初心者には難易度が高い\n・スイッチ内部の接点を微調整するアプローチも紹介",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "マウスのクリックをめちゃ軽くしたいのだ！",
+        "caption": "クリックを軽くしたい"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "低荷重スイッチへの交換が一番確実なんだよね！",
+        "caption": "スイッチ交換が確実"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "内部のスプリングを自分で曲げちゃダメなの？",
+        "caption": "バネを曲げるのは？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "パーツが極小だし元に戻らなくなるから超危険だよ！",
+        "caption": "難易度が高すぎる"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "オムロンの低荷重モデルへのハンダ交換がおすすめされてるよ！",
+        "caption": "低荷重モデルに換装"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "ハンダ付けの技術が必要なのだ...",
+        "caption": "ハンダ付けが必要"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "基板を傷つけないように練習してから挑んでね！",
+        "caption": "事前の練習が必須"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "ocn_p27712056",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "0.74Nの標準よりも軽いスイッチはあるよ。d2f-01fl2（0.25）やd2f-01fl3（0.39N）がある。"
+      },
+      {
+        "id": "ocn_p27712424",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "これらのスイッチは単に0.74Nで、クリックを軽く感じさせる要因はアームの長さだと思う。"
+      },
+      {
+        "id": "ocn_p27712088",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "使い込むことでも軽くなるよ。あるいは最初から荷重の低いものを買うことだね。俺の10年物のIE3.0のスイッチは、使い込まれてフェザーのように軽いよ。あれは最近のどこにでもあるような中国製クローンじゃなくて、本物の日本製オムロン製スイッチだからね。少なくとも今の時代はスイッチを手に入れやすいし選択肢もある。昔は選択肢がほとんどなくて、スイッチを手に入れるのも難しかったし安くなかった。分解してスプリングを曲げるのはおすすめしないな。"
+      },
+      {
+        "id": "ocn_p27712388",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ああ、ほぼ詰みってことだな。"
+      },
+      {
+        "id": "ocn_p27712212",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "Rival 600を買おうと思っているんだ。どんなスイッチが使われているかは分からないけど。抵抗感がほとんどないものが欲しいんだよ。Logicoolのマウスよりも軽くしたい。それにLogicoolのマウスは、俺が間違っていなければすでに日本のオムロン製スイッチを使っているはずだしね。本当にめちゃくちゃ軽いのが欲しいんだ。元のマウスのクリックに必要な力の半分くらいがいい。"
+      },
+      {
+        "id": "ocn_p27712236",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Logicoolも中国製のオムロンを使っているよ。Rival 600はほとんどのLogicoolのマウスよりもかなり硬いクリック感だ。"
+      },
+      {
+        "id": "ocn_p27712830",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "Nってクリック荷重のこと？"
+      },
+      {
+        "id": "ocn_p27712984",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "1Nはニュートンのことで、約98グラムの力に相当するよ。固有のスプリングの強さに関して言うと、D2F-01は150gf、D2F-01Fは75gfだ。てこの原理を使えば、そのシリーズ内でさらに調整できる。より低い固有スプリングの強さを求めるなら、他メーカーのクローンを探すことになるね。"
+      },
+      {
+        "id": "ocn_p27714568",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "できる限り一番軽いのが欲しいんだ。"
+      },
+      {
+        "id": "ocn_p27714690",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "スプリングを曲げればいいんだよ。"
+      },
+      {
+        "id": "ocn_p27714742",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "今入っているスプリングを曲げるの？それとも新しいスイッチを買ってから曲げるの？みんな、新しいレバー付きスプリングがどんなマウスにも本当にフィットするって確信してる？できれば抵抗感ゼロにしたいんだけど。"
+      },
+      {
+        "id": "ocn_p27715838",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "スイッチを破壊せずにスプリングを曲げるのはかなり至難の業だよ。左右で同じクリック感になるよう正確に曲げるには、スプリングを固定するカスタム治具を作って、マイクロメーター（「マイクロメーターヘッド」で検索）で特定の量だけたわむまで圧力を調整する必要がある。できればスプリングがスイッチに組み込まれた状態のほうがいい。そうしないと、再組み込みの際に曲げすぎてしまう可能性が高い。これは非常に小さなパーツで、厚さはわずか0.1mm、曲げようとする部分は約2mm×2mmしかないんだ。それに、抵抗がゼロになるまで曲げてしまうと、圧力を放した後にスイッチがNCポジションに戻らなくなる。ボタンを元の位置まで押し上げるだけの強さが最低限必要なんだよ。正直なところ、より低い動作荷重のスイッチが収まるようにマウスのPCBやシェルを改造する方がまともなやり方だ。シェルを削ってレバーアクチュエータ付きのスイッチが入るようにするか、あるいはより弱いスプリングを持つスイッチが入るようにシェルとPCBの両方を加工した方がいい。"
+      },
+      {
+        "id": "ocn_p27716414",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "そうだね、スイッチのハンダを外してより軽いスイッチに交換するのが一番の近道だろうね。ただ、ハンダ外しをやったことがないなら結構大変だけど。マウスの基板で試す前に、ハンダ付けやハンダ外しの練習をしておくことを勧めるよ（実体験から言わせてもらうとね）。"
+      },
+      {
+        "id": "ocn_p28654543",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "やあ、戻ってきたよ。軽いスイッチにする方法がまだ見つかっていないんだ。それに人差し指が痛む。フェザーのように軽く押せるようにクリック感を改造する必要があるんだ。助けてくれ。"
+      },
+      {
+        "id": "ocn_p29599435",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "0.5N未満のスイッチをもっと探している最中に偶然これを見つけたよ。同じように探してここに辿り着いた人のために残しておく。スプリングじゃなくて、スイッチ内の接点を少し近づくように曲げるという方法があるんだ。いくつかのマウスで試してみたけど、完璧に機能するよ。スイッチを開くときや、すべてを正しく元に戻すときにパーツをなくさないように少し慎重に作業する必要はあるけれど、修理の経験がなくても十分に実行可能だよ。（あと、もしマウスが勝手にダブルクリックしてしまう現象が起きたら、単にその接点を掃除すれば直るよ）。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/ocn_1713090.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AE%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E8%8D%B7%E9%87%8D%E3%82%92%E6%A5%B5%E9%99%90%E3%81%BE%E3%81%A7%E8%BB%BD%E3%81%8F%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95%E3%82%92%E6%B5%B7%E5%A4%96%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0%E3%81%A7%E5%BE%B9%E5%BA%95%E8%AD%B0%E8%AB%96%EF%BC%81%0A%E3%83%BB%E3%82%B9%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%92%E7%9B%B4%E6%8E%A5%E6%9B%B2%E3%81%92%E3%82%8B%E6%94%B9%E9%80%A0%E3%81%AF%E3%83%91%E3%83%BC%E3%83%84%E3%81%8C%E6%A5%B5%E5%B0%8F%E3%81%8B%E3%81%A4%E5%BE%A9%E5%B8%B0%E3%81%97%E3%81%AA%E3%81%8F%E3%81%AA%E3%82%8B%E3%81%9F%E3%82%81%E9%9D%9E%E6%8E%A8%E5%A5%A8%0A%E3%83%BB%E4%BD%8E%E8%8D%B7%E9%87%8D%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%81%B8%E3%81%AE%E3%83%8F%E3%83%B3%E3%83%80%E4%BA%A4%E6%8F%9B%E3%81%8C%E7%8F%BE%E5%AE%9F%E7%9A%84%E3%81%A0%E3%81%8C%E5%88%9D%E5%BF%83%E8%80%85%E3%81%AB%E3%81%AF%E9%9B%A3%E6%98%93%E5%BA%A6%E3%81%8C%E9%AB%98%E3%81%84%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1713090.html",
+    "created_at": "2026-12-23T16:08:23.223961+00:00"
+  },
+  {
+    "id": "bb_15943",
+    "subreddit": "FPSAimTrainer",
+    "source": "Blur Busters Forums",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Game feels slow and heavy over time, only unplugging the monitor's power fixes it",
+    "selftext_en": "Hi everyone,\nSorry in advance for the length, I'd rather give too much information than too little.\nI've been dealing with a strange problem in Call of Duty for a long time and I've run out of ideas, so I'm hoping someone here can help. I've seen a few older threads here with similar symptoms, but none of them reached a solution. Sorry in advance for the length, I tested a lot of things.\nWhen it goes bad, the whole game feels slower, almost like slow motion. My character and slides feel heavy, the aim gets jelly-like and loses precision, and turning the camera feels heavy too. Enemies react before me and my shots don't register. The strange part is that the mouse itself doesn't feel delayed. It's the game that feels a step behind. I did a blind test where someone changed things without telling me and I got it right 3 out of 3, so it's not in my head.\nIt's not a frame rate problem. I get around 240 FPS in 4K, 270 in 1440p and 310 in 1080p. I also recorded PresentMon, GPU clocks, HWiNFO temperatures and packet loss, and everything looks clean even when the game plays horribly.\nBot lobbies usually start fast and multiplayer goes bad quickly. But a lot of times the bot lobby is already bad from the start too, especially when the PC has been on for a while, even if it was just sitting on the desktop for 40 or 50 minutes before I opened the game.\nThe only thing that fixes it, and only for a while, is unplugging the power cord of the monitor I'm using for 15 to 20 seconds. The game comes back fast and responsive right away, then it gets worse again, sometimes in the same match.\nThere's also a visual thing. Right after I do that, the image looks much sharper, almost like a higher resolution, and very clean on fast turns. As it gets heavy again it loses definition, and a weird blur starts showing up on the sides when I turn, and later on the whole screen. Motion blur is off in the game and in the config file.\nWhat doesn't fix it: the monitor's power button, unplugging the DisplayPort cable (about 5 seconds better, then back to bad), unplugging a second monitor on the same card, Win+Ctrl+Shift+B, Device Manager or pnputil, or rebooting the PC without cutting the monitor's power.\nIt happens on three screens: an LG 32GS95UV (OLED 4K 240 Hz), an LG C2 TV (4K 120 Hz, no DSC) and an AOC 1080p 165 Hz (no DSC). G-Sync/VRR, HDR and HAGS are off.\nLate at night it runs noticeably faster and stays good for more matches. I have no idea if it's the internet, the power grid or something else. I had this in MW2 and BO6. MW3 was fine. BO7 started bad and then was great for a long time. Now it's back in MW4. I moved to a different city in between.\nThings I tested one at a time, none of them fixed it:\nturned off every air conditioner in the house at the breaker\nplugged the monitor into another room on a different breaker\ntook the PC and monitor to an internet provider's building, on a fully dedicated link right next to their servers. It played better, but still got worse over time.\nthree different power supplies and three different PCs over the years, all NVIDIA\nHDMI and DisplayPort, new cables, clean driver installs with DDU (now on 621.14), 4K, 1440p and 1080p\na lot of Windows 11 registry tweaks and two paid optimizers\nan electrician redid the grounding at the meter and at the panel (neutral to ground near 0 V now)\nPC:\nRTX 5080\nRyzen 7 9800X3D\nMSI X870 Tomahawk\nG.Skill 2x16 GB DDR5-6000 CL26 (EXPO)\nPSU Thermaltake Toughpower GT 1200W\nWindows 11 IoT Enterprise LTSC 24H2\nSo I'm asking for any help or clue you can give me. Does anyone have an idea of what could be going on? Why would cutting the monitor's power fix it, when unplugging the cable or restarting the PC doesn't? And why does it play so much better late at night?\nIf you've had something similar, here or anywhere else, and found what fixed it, I'd really like to hear it. Any idea helps, even one that sounds crazy.\nThanks for reading.",
+    "image_urls": [],
+    "score": 10,
+    "num_comments": 10,
+    "permalink": "https://forums.blurbusters.com/viewtopic.php?t=15943",
+    "comments": [
+      "[+1] What setting are you using for low latency mode? Verify Reflex is disabled. I'm only asking because you mentioned it blurs on the sides.",
+      "[+1] u need try to move to another apartment/house, but still u have low chances to fix this issue",
+      "[+1] Проверь как будет себя вести монитор с включеным и отключеным аудиовыходом?",
+      "[+1] Hey, Dude!\nI've got it turned off right now since that's the best combo I've found so far. I also feel like my gameplay gets worse as the match goes on, or after a few matches, when it's on. It's been a while since I last used it though, so I can give it another shot and see.",
+      "[+1] Hey F1!\nI've moved 6 times in the last 6 years, sometimes to a new city, sometimes just to a different house. In all that time there's really only been one stretch where the game played great, and that was MW3. The weird part is I had problems with MW2 in that exact same house.\nSo what do you think it could be?",
+      "[+1] Проверь как будет себя вести монитор с включеным и отключеным аудиовыходом?\nHey PewPew!\nI'm running a dedicated sound card, a Sound Blaster AE-9. I've played without it too, just using my motherboard's onboard audio, and I'm pretty sure I've also had my headphones plugged straight into the monitor at some point while testing different stuff.\nI'll check the monitor's menu and see if there's an option to turn the audio off completely. Don't think I've tried that one yet.",
+      "[+1] This is a stubborn problem that no one seems able to solve—don’t waste your time, my friend. I have the exact same issue, and I’ve spent a lot of money trying to fix it, but to no avail; every \"solution\" turned out to be either fake or only effective for a very short while.\nTake a look at this person—he’s a well-known YouTuber who struggled with this same problem for over two months, and then it just disappeared.\nWatch the first two clips in the video to see how the colors look and how shots fail to register; then, look at the rest of the clips—the colors have improved, and the hit registration is noticeably better.\nI asked him during a live stream how he fixed it, and he told me he just installed a fresh version of Windows. (Honestly, I feel like these YouTubers are lying and just don’t want to reveal the real solution.)\nhttps://youtu.be/g1hpFaWu6J8?si=s9WGhuL8MgVuQHRJ",
+      "[+1] Hey unexpected8!\nThere's no way nobody knows what's causing this. I did see that other people have reported the same thing, but I never actually found a fix.\nScratch that, I found a bunch of fixes, just none that worked for me. I've tried everything you can think of, plus some stuff you probably couldn't lol\nHonestly, I'm starting to lose the urge to play.\nDid that streamer say which version of Windows he installed?\nSome people really are just super selfish.",
+      "[+1] The problem is obviously something related to the body/individual, maybe this forum can help to start to think in this direction\nThe people I talked to, that are like 3-4k faceit elo and semi pros that have this problem, ALL say that they felt this even on bootcamps, tournaments etc. One guy that I talked to played against molodoy in some lan, he had the same problem on that lan, while other people were playing normal, there are multiple GOOD players saying this exact thing.\nIt could be something related to static electricity or some other energy the body radiates, also when in aim botz, if you release your hands from the mouse and keyboard and everything, and come back after 30 seconds, there is no input lag for a short time like 30 seconds, and then it degrades and degrades.\nStatic electricity post about an Ikea chair that generated enough static and was turning off monitors at IT company\nhttps://www.tomshardware.com/news/ikea- ... ur-display",
+      "[+1] Hey, justflow11!\nSo, my friend, at this point nothing in this world would surprise me.\nI do believe there could be variables that are out of our control or just out of our reach. I just don't think I'm one of the unlucky ones.\nI mean, we're all blessed, right? We all got the gift of being here at some point, some of us more than others. But I'm not sure I belong with the less blessed, because I've had the game running really well for good long stretches. Like I mentioned in my post, last year on Black Ops 7 I was playing great. The game felt really good and I finished it with a 2.6 KD, which is pretty solid for a CoD with that demonic SBMM. I also pointed out that back in 2024, if I remember right, I was on fire in Modern Warfare 3. I did have some issues that year. Out of the game's 12 months, I'd say about 3 were rough, no idea why. It went bad out of nowhere, then got good again out of nowhere. So I don't know if I've got that cursed touch lol\nThat chair thing you sent me is honestly scary. I never would've imagined something like that could happen with our setups. So nothing should get written off as crazy talk in these discussions."
+    ],
+    "comment_tree": [
+      {
+        "id": "bb_p129550",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "What setting are you using for low latency mode? Verify Reflex is disabled. I'm only asking because you mentioned it blurs on the sides.",
+        "body_ja": "Low Latency Mode（低遅延モード）の設定は何を使っていますか？Reflexが効いていないか確認してみてください。視界の端がボケると言っていたので気になりました。"
+      },
+      {
+        "id": "bb_p129551",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "u need try to move to another apartment/house, but still u have low chances to fix this issue",
+        "body_ja": "別の家やマンションに引っ越してみる必要がありますね。ただ、それでもこの問題を解決できる確率は低いですが。"
+      },
+      {
+        "id": "bb_p129558",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Проверь как будет себя вести монитор с включеным и отключеным аудиовыходом?",
+        "body_ja": "モニタの音声出力を有効にした場合と無効にした場合で、挙動がどう変わるか試してみていただけますか？"
+      },
+      {
+        "id": "bb_p129562",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Hey, Dude!\nI've got it turned off right now since that's the best combo I've found so far. I also feel like my gameplay gets worse as the match goes on, or after a few matches, when it's on. It's been a while since I last used it though, so I can give it another shot and see.",
+        "body_ja": "やあ！今はオフに設定しています。それがこれまで試した中で一番マシな組み合わせだったからです。有効にしていると、マッチが進むにつれて、あるいは数マッチ遊んだ後に操作感が悪化していくように感じます。最後に使ってからしばらく経つので、もう一度試して確認してみますね。"
+      },
+      {
+        "id": "bb_p129564",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Hey F1!\nI've moved 6 times in the last 6 years, sometimes to a new city, sometimes just to a different house. In all that time there's really only been one stretch where the game played great, and that was MW3. The weird part is I had problems with MW2 in that exact same house.\nSo what do you think it could be?",
+        "body_ja": "やあ！過去6年間で6回引越しをしていて、別の街に引っ越したこともあれば、同じ街の別の家に移ったこともあります。その全期間の中でゲームが快適に動いていたのは『MW3』の時期だけでした。奇妙なのは、全く同じ家で『MW2』をプレイしていた時は問題が発生していたことです。一体何が原因だと思いますか？"
+      },
+      {
+        "id": "bb_p129565",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Проверь как будет себя вести монитор с включеным и отключеным аудиовыходом?\nHey PewPew!\nI'm running a dedicated sound card, a Sound Blaster AE-9. I've played without it too, just using my motherboard's onboard audio, and I'm pretty sure I've also had my headphones plugged straight into the monitor at some point while testing different stuff.\nI'll check the monitor's menu and see if there's an option to turn the audio off completely. Don't think I've tried that one yet.",
+        "body_ja": "（返信元: bb_p129558）\nやあ！現在は Sound Blaster AE-9 というサウンドカードを使っています。サウンドカードを外してマザーボードのオンボードオーディオを使ったり、検証中にヘッドホンをモニタの端子に直接挿してプレイしたこともあります。モニタの設定メニューを確認して、音声を完全にオフにする項目があるか見てみます。その検証はまだ試していなかったと思います。"
+      },
+      {
+        "id": "bb_p129572",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "This is a stubborn problem that no one seems able to solve—don’t waste your time, my friend. I have the exact same issue, and I’ve spent a lot of money trying to fix it, but to no avail; every \"solution\" turned out to be either fake or only effective for a very short while.\nTake a look at this person—he’s a well-known YouTuber who struggled with this same problem for over two months, and then it just disappeared.\nWatch the first two clips in the video to see how the colors look and how shots fail to register; then, look at the rest of the clips—the colors have improved, and the hit registration is noticeably better.\nI asked him during a live stream how he fixed it, and he told me he just installed a fresh version of Windows. (Honestly, I feel like these YouTubers are lying and just don’t want to reveal the real solution.)\nhttps://youtu.be/g1hpFaWu6J8?si=s9WGhuL8MgVuQHRJ",
+        "body_ja": "これは誰も解決できていない根深い問題ですから、時間を無駄にしない方がいいですよ。私もまったく同じ症状を抱えていて、解決のために大金を費やしましたが成果はありませんでした。「解決策」と謳われるものはすべて嘘か、ごく短時間しか効果がないものばかりでした。この有名配信者の動画を見てみてください。彼も2ヶ月以上この問題に悩まされ、その後理由もわからず自然に消え去りました。動画の最初の2つのクリップでは発色が狂い弾が当たっていないのに対し、後半のクリップでは発色が改善しヒット登録が明らかに良くなっているのが分かります。配信中にどうやって直したのか訊いたら、Windowsをクリーンインストールしただけと言われました（正直、彼らチューバーは真の解決法を隠すために嘘をついている気がしますが）。https://youtu.be/g1hpFaWu6J8?si=s9WGhuL8MgVuQHRJ"
+      },
+      {
+        "id": "bb_p129577",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Hey unexpected8!\nThere's no way nobody knows what's causing this. I did see that other people have reported the same thing, but I never actually found a fix.\nScratch that, I found a bunch of fixes, just none that worked for me. I've tried everything you can think of, plus some stuff you probably couldn't lol\nHonestly, I'm starting to lose the urge to play.\nDid that streamer say which version of Windows he installed?\nSome people really are just super selfish.",
+        "body_ja": "（返信元: bb_p129572）\nやあ！誰ひとり原因を知らないなんてこと、あるわけがないですよね。同じ症状を報告している人は見かけましたが、確固たる解決策は見つかりませんでした。いや、無数の「解決法」自体は見かけましたが、私に効果があったものは一つもありませんでした。思いつく限りのことはやり尽くしましたし、普通なら思いつかないようなことまで試しました（笑）。正直、プレイする意欲すら失いかけています。その配信者はどのバージョンのWindowsを入れたか言っていましたか？ 本当に自己中心的な人がいて困りますね。"
+      },
+      {
+        "id": "bb_p129578",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "The problem is obviously something related to the body/individual, maybe this forum can help to start to think in this direction\nThe people I talked to, that are like 3-4k faceit elo and semi pros that have this problem, ALL say that they felt this even on bootcamps, tournaments etc. One guy that I talked to played against molodoy in some lan, he had the same problem on that lan, while other people were playing normal, there are multiple GOOD players saying this exact thing.\nIt could be something related to static electricity or some other energy the body radiates, also when in aim botz, if you release your hands from the mouse and keyboard and everything, and come back after 30 seconds, there is no input lag for a short time like 30 seconds, and then it degrades and degrades.\nStatic electricity post about an Ikea chair that generated enough static and was turning off monitors at IT company\nhttps://www.tomshardware.com/news/ikea- ... ur-display\nAlso, one thing i did that completely removed the desync for like a whole day and stayed kinda consistent was removing any audio device from motherboard and disabling the audio devices, and just played DM and aimbotz like this, it's been couple days so it might degrade back of course but its some combo of stuff that causes this degradation.\nI think, where the solution lies, is to figure out WHY the random fixes work for short time and \"refresh\" something, like changing new mouse, it refreshes some energy or something so it works good for a little bit, even if u change mouse pad this will happen, new pc, new windows, the solution is behind WHAT these fixes do that provides a refresh.",
+        "body_ja": "この問題は明らかに身体や個人に起因する何かです。この掲示板がその方向性で検討を始めるきっかけになればと思います。私が話をしたFACEIT Elo 3,000〜4,000台の半プロ選手たちも、ブートキャンプやオフライン大会の現場でさえ同じ遅延を感じたと口を揃えて言っています。ある選手はLAN大会でmolodoy選手と対戦した際、相手は何ともなさそうなのに自分だけ同じ現象が起きていたと言っていました。実力のあるプレイヤーたちが全く同じ症状を証言しているのです。静電気や人体が発するエネルギーの影響かもしれません。実際、AIM BOOTZの練習中にマウスやキーボードから完全に手を離し、30秒ほど放置してから触ると、短時間（30秒間ほど）だけ入力遅延が消え、そこから徐々に悪化していく現象が起きます。IT企業のオフィスでモニタの表示をカットさせていたIKEA製椅子の静電気に関する記事もあります。https://www.tomshardware.com/news/ikea-chair-shuts-down-monitors-it-company。また、私が試して丸一日デシンクが完全に消え、比較的安定した方法として、マザーボードから全オーディオデバイスを取り外し無効化してデスマッチ等をプレイする方法がありました。数日経つと悪化し戻るかもしれませんが、複数の要素が重なってこの劣化を引き起こしているはずです。解決の鍵は、「なぜランダムな対処法が一時的にシステムを『リフレッシュ』させるのか」を突き止めることです。マウスの新規購入、マウスパッドの交換、新PCの構築、Windowsの再インストールなど、あらゆる変更が一時的なエネルギーのリフレッシュを生み出しているのです。"
+      },
+      {
+        "id": "bb_p129579",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Hey, justflow11!\nSo, my friend, at this point nothing in this world would surprise me.\nI do believe there could be variables that are out of our control or just out of our reach. I just don't think I'm one of the unlucky ones.\nI mean, we're all blessed, right? We all got the gift of being here at some point, some of us more than others. But I'm not sure I belong with the less blessed, because I've had the game running really well for good long stretches. Like I mentioned in my post, last year on Black Ops 7 I was playing great. The game felt really good and I finished it with a 2.6 KD, which is pretty solid for a CoD with that demonic SBMM. I also pointed out that back in 2024, if I remember right, I was on fire in Modern Warfare 3. I did have some issues that year. Out of the game's 12 months, I'd say about 3 were rough, no idea why. It went bad out of nowhere, then got good again out of nowhere. So I don't know if I've got that cursed touch lol\nThat chair thing you sent me is honestly scary. I never would've imagined something like that could happen with our setups. So nothing should get written off as crazy talk in these discussions.\nI also think what I'm dealing with is something only a tiny fraction of people run into. Then again, they say a lot of people have it but only a few can actually notice it, right? There's that side of it too. I've read about people who live with this kind of problem but aren't sensitive enough to realize they're going through it too. Most of the time they just blame their internet, which I'm not ruling out either.\nI think there has to be a fix. I don't really know what my problem is, whether it's a bunch of things stacked together or whether I'm part of it, but I refuse to believe there isn't a solution out there somewhere. What I've seen here on the forum is that a lot of people had problems like mine and found fixes that did nothing for me. That makes me think different causes can lead to very similar symptoms.",
+        "body_ja": "（返信元: bb_p129578）\nやあ！もうここまで来たら、この世のどんな奇想天外な理由であっても驚きません。自分たちの制御や理解を超えた変数が存在する可能性はあると思っています。ただ、自分が呪われた不運な人間だとは思い込まずにいたいです。皆生きているだけで恵まれていますが、私自身がその「恵まれていない側の人間」だとは思っていません。なぜなら、過去に長期間ゲームが極めて快適に動作していた時期があったからです。本文にも書いた通り、去年の『BO7』は最高に快適で、極めて厳しいSBMM環境下でもKD 2.6を出せました。2024年の『MW3』の時も絶好調でした。もちろん年間12ヶ月のうち3ヶ月ほどは理由不明で悪化する時期もありましたが、突然悪くなり、突然直るのです。だから自分が呪われた手を持っているとは思いません（笑）。紹介してくれた椅子の静電気の記事は本当に恐ろしいですね。環境の中にそんな罠があるとは想像もつきません。だからどんな突拍子もない意見でも排除すべきではないですね。また、この症状に直面しているのはごく一部の人々だけだと感じています。あるいは、大勢が発症しているものの気づける感度を持っているのが一部だけ、という説もありますよね。問題に直面していても鈍感で気づかず、単に回線のせいにしている人も多いはずです。絶対に解決策はあると信じています。原因が環境の複合要素なのか自分自身にあるのかは分かりませんが、解決策が存在しないなんて信じたくありません。掲示板で他人に効果があった方法が自分には効かないのを見ると、異なる原因が非常によく似た症状を引き起こしているのだと感じます。"
+      }
+    ],
+    "title_ja": "ゲーム操作が重く遅くなる謎の現象はモニタのコンセント抜差しで一時改善？電磁波や静電気の影響か",
+    "hook_ja": "プレイ時間経過に伴いエイムの精度低下や入力遅延が生じ、モニタの電源コードを抜差しすると一時的に直る現象について Blur Busters で議論されています。電力環境や静電気、オーディオデバイス干渉など多角的なアプローチが検討されています。",
+    "op_post_ja": "皆さん、こんにちは。\n長文になってしまい申し訳ありませんが、情報が少なすぎるよりは詳しい方が良いと思い投稿しました。\n\n長期間『Call of Duty』で発生している奇妙な問題に悩まされており、万策尽きたためここで誰かのアドバイスを頂ければと思っています。掲示板内で類似の症状を訴える過去スレッドをいくつか見かけましたが、どれも解決には至っていませんでした。色々とテストを行ったため長文になりますがご容赦ください。\n\n症状が悪化すると、ゲーム全体がスローモーションのように遅く感じられます。操作キャラクターやスライディングの挙動が重くなり、エイムはグニャグニャとした感触で精度を失い、カメラ回転も重くなります。敵の反応がこちらより速く感じられ、弾の着弾判定（ヒット登録）も登録されなくなります。奇妙なのは、マウス自体の操作遅延ではなく、ゲーム側が一歩遅れているように感じられる点です。他人に設定を隠して変更してもらうブラインドテストを3回行いましたが、3回とも症状の有無を正確に言い当てられたため、思い込みではありません。\n\nフレームレートの問題ではありません。4Kで約240 FPS、1440pで270 FPS、1080pで310 FPSを出力できています。PresentMon、GPUクロック、HWiNFOによる温度、パケットロスも記録しましたが、ゲームプレイが劣悪な状態であっても数値上はすべて正常でクリーンです。\n\nボットマッチは開始時点では動作が軽く、マルチプレイヤーに入ると急速に悪化するのが通例です。しかし、PCを起動してからデスクトップ画面のまま40〜50分放置した後にゲームを起動した場合など、ボットマッチの時点ですでに悪化していることも多々あります。\n\n唯一の解決策（それも一時的なものに過ぎませんが）は、使用しているモニタの電源コードを15〜20秒ほど抜くことです。抜差しを行うと直ちにゲームの応答性が良好に戻りますが、同一マッチ内であっても再び悪化します。\n\n視覚的な変化もあります。電源コードを抜差しした直後は、解像度が上がったかのように映像が非常に鮮明になり、素早い視点移動でも輪郭が非常にくっきりと見えます。しかし重さが戻るにつれて解像感が失われ、視点移動時に画面端に奇妙な残像・ブレ（ボケ）が発生し、最終的には画面全体に広がります。なお、ゲーム内および設定ファイルのモーションブルー（Motion Blur）はオフにしています。\n\n【効果がなかった対処法】\n・モニタの電源ボタンでのオフ/オン\n・DisplayPortケーブルの抜差し（5秒ほど改善するがすぐ悪化）\n・同一グラフィックボードに接続したサブモニタの取り外し\n・Win + Ctrl + Shift + B によるグラフィックドライバーリセット\n・デバイスマネージャーや pnputil での操作\n・モニタの電源を切らずにPC本体のみ再起動\n\nこの症状は、LG 32GS95UV（OLED 4K 240Hz）、LG C2 TV（4K 120Hz、DSCなし）、AOC 1080p 165Hz（DSCなし）の3種類のディスプレイすべてで発生します。G-Sync/VRR、HDR、HAGS（ハードウェアアクセラレータによるGPUスケジュール）はすべてオフです。\n\n深夜帯になると明らかに動作が軽くなり、良い状態が複数マッチ持続します。回線環境、電力網、あるいは別の要素が原因なのか判断がつきません。『MW2』や『BO6』で発症し、『MW3』では正常でした。『BO7』は当初悪質でしたが長期間良好な状態が続き、現在の『MW4』で再び再発しています。この間に別の市へ引っ越しも行いました。\n\n【個別に試した項目（いずれも改善せず）】\n・ブレーカー単位で家中の全エアコンを停止\n・モニタを別の部屋（別系統のブレーカー）のコンセントに接続\n・PCとモニタをプロバイダー（ISP）の自社ビルに持ち込み、サーバー直結の専用回線でテスト（動作は改善したものの時間経過で悪化）\n・長年にわたり3種類の電源ユニット、3台のPC構成（すべてNVIDIA）で検証\n・HDMIおよびDisplayPortの新品ケーブル交換、DDUによるドライバークリーンインストール（現在は621.14）\n・解像度変更（4K、1440p、1080p）\n・Windows 11のレジストリ調整、および2種類の有料最適化ツールの使用\n・電気工事士によるメーターおよび分電盤の接地（アース）工事（中性線と接地間は現在0V近く）\n\n【現在のPC構成】\n・GPU: RTX 5080\n・CPU: Ryzen 7 9800X3D\n・マザーボード: MSI X870 Tomahawk\n・メモリ: G.Skill 2x16 GB DDR5-6000 CL26 (EXPO)\n・電源: Thermaltake Toughpower GT 1200W\n・OS: Windows 11 IoT Enterprise LTSC 24H2\n\nどのようなヒントでも構いませんので知恵をお貸しください。ケーブルの脱着やPC再起動では直らず、なぜモニタの電源コード完全遮断（完全放電）でのみ直るのでしょうか？ また、なぜ深夜帯になると極めて良好に動作するのでしょうか？\n類似の経験や解決策をご存じの方がいらっしゃいましたら、どんなに奇抜な内容でも構いませんので教えていただけると幸いです。\nご覧いただきありがとうございました。",
+    "consensus_points": [
+      "モニタの物理的な電源遮断（放電）によって一時的に入力遅延や映像の濁りがリセットされる現象が存在する",
+      "静電気の帯電や、マザーボード・モニタのオーディオ機能（オーディオデバイス干渉）がシステム内部の同期ズレを誘発する可能性が指摘されている",
+      "PCパーツや設置環境の変更によって一時的に症状が和らぐ「一時的リセット効果」が報告されているが、根本解決には至らないケースが多い"
+    ],
+    "detailed_analysis_ja": "海外の競技FPSコミュニティやディスプレイ検証フォーラムにおいて、「フレームレートは高く維持されているにもかかわらず、プレイ時間の経過とともに操作感が重くなり、着弾判定（Hit Registration）や視認性が悪化する」という謎のインプットラグ悪化現象は長年議論の対象となっています。\n\n【1. モニタの主電源遮断による改善のメカニズム】\n本スレッドで最も注目されているのは、DisplayPortケーブルの抜差しやOSの再起動では変化がないものの、「モニタの電源コードを物理的に抜いて完全放電させる」と一時的に鮮明さと応答性が復元する点です。液晶やOLEDパネル内部のスケーラー基板や内部バッファ、あるいは内部回路に帯電した静電気・電荷が、映像同期（Display Port Configuration Dataなど）に微小なズレを生じさせている可能性が考察されています。特定のゲーミング椅子（IKEAのMarkus等）が立着席時に強力な静電気を発生させ、モニタの表示を遮断させた事例（Tom's Hardware掲載）のように、環境由来の帯電が影響を与えるケースが実証されています。\n\n【2. オーディオドライバおよびハードウェア干渉】\nコメント欄では、マザーボード上のオンボードオーディオやサウンドカード（Sound Blaster等）を無効化することで、システムのDPC Latency（Deferred Procedure Call遅延）や割り込み処理の競合が解消され、一時的にデシンク（同期ズレ）が消滅したという体験談が挙がっています。Windowsにおける音響デバイスとグラフィックドライバー間の競合は、FPSゲームにおける内部フレーム処理の遅延要因になり得ることが知られています。\n\n【3. 人体帯電説や時間帯による電力・回線密度の影響】\nスレッド内では、プロゲーマー層（FACEIT高Elo層）でも大会環境やブートキャンプで同様の遅延を感じるプレイヤーが存在することが語られています。深夜帯に動作が改善する理由としては、地域電力網のノイズ減少（インバーター家電の使用停止による高調波ノイズ低下）や、ISP側のノード混雑緩和によるパケット到達精度の向上が考えられますが、現時点では「単一のパーツ交換では根治せず、複数の環境要素が複合して発生している」という見方が有力です。",
+    "devices": [],
+    "x_main_post": "ゲームが時間経過で重くなり弾が出にくくなる現象の原因とは？\n海外掲示板で話題の解決策まとめ！\n\n・モニタ電源コードの抜差しで一時改善\n・オーディオデバイス無効化で遅延軽減\n・帯電やDPC遅延の競合が影響か",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "ゲームを遊んでるとだんだん操作が重くなるのだ！",
+        "caption": "操作が重くなるのだ！"
+      },
+      {
+        "tsumugi": "それ、モニタの電源コードを抜差しすると一時的に直るらしいよ！",
+        "caption": "電源プラグ抜差しで改善？"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "えっ！？PC再起動じゃなくてモニタのコンセント抜くだけなのだ？",
+        "caption": "コンセント抜くだけ？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "内部基板の完全放電や帯電リセットが影響してる説があるんだよね！",
+        "caption": "帯電リセットの効果？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "あとマザーボードのオーディオ機能をオフにすると改善する報告もあるよ！",
+        "caption": "オーディオ無効化も有効"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "静電気やデバイスの干渉が入力遅延を作ってたのだ…！",
+        "caption": "静電気や干渉が原因？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "パーツ交換でも一瞬直るから、要因の特定が大事なんだよね！",
+        "caption": "一時的な改善に注意"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "bb_p129550",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Low Latency Mode（低遅延モード）の設定は何を使っていますか？Reflexが効いていないか確認してみてください。視界の端がボケると言っていたので気になりました。"
+      },
+      {
+        "id": "bb_p129551",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "別の家やマンションに引っ越してみる必要がありますね。ただ、それでもこの問題を解決できる確率は低いですが。"
+      },
+      {
+        "id": "bb_p129558",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "モニタの音声出力を有効にした場合と無効にした場合で、挙動がどう変わるか試してみていただけますか？"
+      },
+      {
+        "id": "bb_p129562",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "やあ！今はオフに設定しています。それがこれまで試した中で一番マシな組み合わせだったからです。有効にしていると、マッチが進むにつれて、あるいは数マッチ遊んだ後に操作感が悪化していくように感じます。最後に使ってからしばらく経つので、もう一度試して確認してみますね。"
+      },
+      {
+        "id": "bb_p129564",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "やあ！過去6年間で6回引越しをしていて、別の街に引っ越したこともあれば、同じ街の別の家に移ったこともあります。その全期間の中でゲームが快適に動いていたのは『MW3』の時期だけでした。奇妙なのは、全く同じ家で『MW2』をプレイしていた時は問題が発生していたことです。一体何が原因だと思いますか？"
+      },
+      {
+        "id": "bb_p129565",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "（返信元: bb_p129558）\nやあ！現在は Sound Blaster AE-9 というサウンドカードを使っています。サウンドカードを外してマザーボードのオンボードオーディオを使ったり、検証中にヘッドホンをモニタの端子に直接挿してプレイしたこともあります。モニタの設定メニューを確認して、音声を完全にオフにする項目があるか見てみます。その検証はまだ試していなかったと思います。"
+      },
+      {
+        "id": "bb_p129572",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "これは誰も解決できていない根深い問題ですから、時間を無駄にしない方がいいですよ。私もまったく同じ症状を抱えていて、解決のために大金を費やしましたが成果はありませんでした。「解決策」と謳われるものはすべて嘘か、ごく短時間しか効果がないものばかりでした。この有名配信者の動画を見てみてください。彼も2ヶ月以上この問題に悩まされ、その後理由もわからず自然に消え去りました。動画の最初の2つのクリップでは発色が狂い弾が当たっていないのに対し、後半のクリップでは発色が改善しヒット登録が明らかに良くなっているのが分かります。配信中にどうやって直したのか訊いたら、Windowsをクリーンインストールしただけと言われました（正直、彼らチューバーは真の解決法を隠すために嘘をついている気がしますが）。https://youtu.be/g1hpFaWu6J8?si=s9WGhuL8MgVuQHRJ"
+      },
+      {
+        "id": "bb_p129577",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "（返信元: bb_p129572）\nやあ！誰ひとり原因を知らないなんてこと、あるわけがないですよね。同じ症状を報告している人は見かけましたが、確固たる解決策は見つかりませんでした。いや、無数の「解決法」自体は見かけましたが、私に効果があったものは一つもありませんでした。思いつく限りのことはやり尽くしましたし、普通なら思いつかないようなことまで試しました（笑）。正直、プレイする意欲すら失いかけています。その配信者はどのバージョンのWindowsを入れたか言っていましたか？ 本当に自己中心的な人がいて困りますね。"
+      },
+      {
+        "id": "bb_p129578",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "この問題は明らかに身体や個人に起因する何かです。この掲示板がその方向性で検討を始めるきっかけになればと思います。私が話をしたFACEIT Elo 3,000〜4,000台の半プロ選手たちも、ブートキャンプやオフライン大会の現場でさえ同じ遅延を感じたと口を揃えて言っています。ある選手はLAN大会でmolodoy選手と対戦した際、相手は何ともなさそうなのに自分だけ同じ現象が起きていたと言っていました。実力のあるプレイヤーたちが全く同じ症状を証言しているのです。静電気や人体が発するエネルギーの影響かもしれません。実際、AIM BOOTZの練習中にマウスやキーボードから完全に手を離し、30秒ほど放置してから触ると、短時間（30秒間ほど）だけ入力遅延が消え、そこから徐々に悪化していく現象が起きます。IT企業のオフィスでモニタの表示をカットさせていたIKEA製椅子の静電気に関する記事もあります。https://www.tomshardware.com/news/ikea-chair-shuts-down-monitors-it-company。また、私が試して丸一日デシンクが完全に消え、比較的安定した方法として、マザーボードから全オーディオデバイスを取り外し無効化してデスマッチ等をプレイする方法がありました。数日経つと悪化し戻るかもしれませんが、複数の要素が重なってこの劣化を引き起こしているはずです。解決の鍵は、「なぜランダムな対処法が一時的にシステムを『リフレッシュ』させるのか」を突き止めることです。マウスの新規購入、マウスパッドの交換、新PCの構築、Windowsの再インストールなど、あらゆる変更が一時的なエネルギーのリフレッシュを生み出しているのです。"
+      },
+      {
+        "id": "bb_p129579",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "（返信元: bb_p129578）\nやあ！もうここまで来たら、この世のどんな奇想天外な理由であっても驚きません。自分たちの制御や理解を超えた変数が存在する可能性はあると思っています。ただ、自分が呪われた不運な人間だとは思い込まずにいたいです。皆生きているだけで恵まれていますが、私自身がその「恵まれていない側の人間」だとは思っていません。なぜなら、過去に長期間ゲームが極めて快適に動作していた時期があったからです。本文にも書いた通り、去年の『BO7』は最高に快適で、極めて厳しいSBMM環境下でもKD 2.6を出せました。2024年の『MW3』の時も絶好調でした。もちろん年間12ヶ月のうち3ヶ月ほどは理由不明で悪化する時期もありましたが、突然悪くなり、突然直るのです。だから自分が呪われた手を持っているとは思いません（笑）。紹介してくれた椅子の静電気の記事は本当に恐ろしいですね。環境の中にそんな罠があるとは想像もつきません。だからどんな突拍子もない意見でも排除すべきではないですね。また、この症状に直面しているのはごく一部の人々だけだと感じています。あるいは、大勢が発症しているものの気づける感度を持っているのが一部だけ、という説もありますよね。問題に直面していても鈍感で気づかず、単に回線のせいにしている人も多いはずです。絶対に解決策はあると信じています。原因が環境の複合要素なのか自分自身にあるのかは分かりませんが、解決策が存在しないなんて信じたくありません。掲示板で他人に効果があった方法が自分には効かないのを見ると、異なる原因が非常によく似た症状を引き起こしているのだと感じます。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/bb_15943.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%8C%E6%99%82%E9%96%93%E7%B5%8C%E9%81%8E%E3%81%A7%E9%87%8D%E3%81%8F%E3%81%AA%E3%82%8A%E5%BC%BE%E3%81%8C%E5%87%BA%E3%81%AB%E3%81%8F%E3%81%8F%E3%81%AA%E3%82%8B%E7%8F%BE%E8%B1%A1%E3%81%AE%E5%8E%9F%E5%9B%A0%E3%81%A8%E3%81%AF%EF%BC%9F%0A%E6%B5%B7%E5%A4%96%E6%8E%B2%E7%A4%BA%E6%9D%BF%E3%81%A7%E8%A9%B1%E9%A1%8C%E3%81%AE%E8%A7%A3%E6%B1%BA%E7%AD%96%E3%81%BE%E3%81%A8%E3%82%81%EF%BC%81%0A%0A%E3%83%BB%E3%83%A2%E3%83%8B%E3%82%BF%E9%9B%BB%E6%BA%90%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AE%E6%8A%9C%E5%B7%AE%E3%81%97%E3%81%A7%E4%B8%80%E6%99%82%E6%94%B9%E5%96%84%0A%E3%83%BB%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%AA%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E7%84%A1%E5%8A%B9%E5%8C%96%E3%81%A7%E9%81%85%E5%BB%B6%E8%BB%BD%E6%B8%9B%0A%E3%83%BB%E5%B8%AF%E9%9B%BB%E3%82%84DPC%E9%81%85%E5%BB%B6%E3%81%AE%E7%AB%B6%E5%90%88%E3%81%8C%E5%BD%B1%E9%9F%BF%E3%81%8B%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_15943.html",
+    "created_at": "2026-12-23T16:10:23.284609+00:00"
+  },
+  {
+    "id": "bb_15940",
+    "subreddit": "FPSAimTrainer",
+    "source": "Blur Busters Forums",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "causes of input lag, desync.",
+    "selftext_en": "Hi guys, it’s me again.\nOver the course of a few years, I’ve learned a lot from my own experience about the issue of desync and input lag.\nI haven’t always been skeptical about this topic, but over time—through my own experience and that of others—I’ve come to realize that it’s a misconception.\nIn the end, I resolved all the technical issues!\nBut I still haven’t gotten rid of the problem that arises day and night.\nAnd in my case, the cause of this problem is static electricity.\nTo address this problem, I tried using a humidifier, but it didn’t help. I know there are various solutions to this issue, but there are certain nuances involved.\nhttps://attackshark.com/blogs/knowledge ... jitter-fix",
+    "image_urls": [],
+    "score": 7,
+    "num_comments": 7,
+    "permalink": "https://forums.blurbusters.com/viewtopic.php?t=15940",
+    "comments": [
+      "[+1] As far as I know, this guy has already fixed the input lag with a software tweak something about Secure Boot and I don't know what else. xdd",
+      "[+1] The first solution to the problem with desync and input lag is to configure the BIOS and Windows.\nConnect the mouse and keyboard to special USB ports.\nThe second solution to the problem is to eliminate static electricity.\n(There is a workaround to reduce the impact of static electricity, and the method involves using all devices in wired mode.)\nThe second solution to the problem will not work if the first solution is not implemented, and vice versa.",
+      "[+1] There are no \"special ports\", you need to use basic black usb 2.0 ports for optimal performance, and the problem is not static electricity either, go somewhere else with your constant crap and bullshit, static electricity is literally just a momentary discharge and not something that would 24/7 affect your PC, so even if static would be problem it would last for 5 seconds and then it would be back to normal",
+      "[+1] Static Buildup in Dry Climates: Solving Sensor Jitter on Cloth",
+      "[+1] Is it enough to maintain a humidity level of 40–50% to protect against static electricity?\nThe figure of 40% alone does not guarantee protection. What matters is not relative humidity, but absolute humidity — the number of grams of water per cubic meter of air. At 25°C and 40%, the air contains 9.2 g/m³ of water, while at 15°C and the same 40%, it contains only 5.1 g/m³. This is almost half as much.\nTherefore, at low temperatures, even 60% relative humidity may not produce the desired effect. You need to focus on the combination of temperature and humidity: the warmer the air, the more water vapor is available to disperse the charge.",
+      "[+1] Static Buildup in Dry Climates: Solving Sensor Jitter on Cloth\nIts just the company trying to sell you their \"lag free\" mouses and mouse pads, why do you believe bullshit like that, attackshark.com lol, very reliable website.",
+      "[+1] Static Buildup in Dry Climates: Solving Sensor Jitter on Cloth\nI live in a very damp warm environment, doesn't help, and neither does a dehumidifier"
+    ],
+    "comment_tree": [
+      {
+        "id": "bb_p129489",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "As far as I know, this guy has already fixed the input lag with a software tweak something about Secure Boot and I don't know what else. xdd",
+        "body_ja": "俺の知る限り、こいつはすでにセキュアブートか何かよくわからないソフトウェアの調整で入力遅延を直したはずなんだけどな（笑）"
+      },
+      {
+        "id": "bb_p129493",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "The first solution to the problem with desync and input lag is to configure the BIOS and Windows.\nConnect the mouse and keyboard to special USB ports.\nThe second solution to the problem is to eliminate static electricity.\n(There is a workaround to reduce the impact of static electricity, and the method involves using all devices in wired mode.)\nThe second solution to the problem will not work if the first solution is not implemented, and vice versa.",
+        "body_ja": "デシンクと入力遅延の問題に対する1つ目の解決策は、BIOSとWindowsを設定することだ。\nマウスとキーボードを特別なUSBポートに接続する。\n2つ目の解決策は、静電気を除去することだ。\n（静電気の影響を減らす回避策があり、その方法はすべてのデバイスを有線モードで使用することだ。）\n1つ目の解決策が実行されていなければ2つ目の解決策は機能しないし、その逆もまた然りだ。"
+      },
+      {
+        "id": "bb_p129499",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "There are no \"special ports\", you need to use basic black usb 2.0 ports for optimal performance, and the problem is not static electricity either, go somewhere else with your constant crap and bullshit, static electricity is literally just a momentary discharge and not something that would 24/7 affect your PC, so even if static would be problem it would last for 5 seconds and then it would be back to normal",
+        "body_ja": "「特別なポート」なんてものは存在しない。最適なパフォーマンスを得るには標準的な黒いUSB 2.0ポートを使う必要があるし、問題の原因も静電気ではない。その絶え間ないデタラメと戯言はよそでやってくれ。静電気は文字通りただの一時的な放電であって、24時間365日PCに影響を与え続けるようなものではない。だから仮に静電気が問題だったとしても、5秒間続いて元に戻るはずだ。"
+      },
+      {
+        "id": "bb_p129543",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Static Buildup in Dry Climates: Solving Sensor Jitter on Cloth",
+        "body_ja": "乾燥した気候における静電気の蓄積：布製マウスパッド上でのセンサージッターを解決する"
+      },
+      {
+        "id": "bb_p129544",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Is it enough to maintain a humidity level of 40–50% to protect against static electricity?\nThe figure of 40% alone does not guarantee protection. What matters is not relative humidity, but absolute humidity — the number of grams of water per cubic meter of air. At 25°C and 40%, the air contains 9.2 g/m³ of water, while at 15°C and the same 40%, it contains only 5.1 g/m³. This is almost half as much.\nTherefore, at low temperatures, even 60% relative humidity may not produce the desired effect. You need to focus on the combination of temperature and humidity: the warmer the air, the more water vapor is available to disperse the charge.",
+        "body_ja": "静電気から保護するには40〜50%の湿度レベルを維持するだけで十分だろうか？\n40%という数字だけでは保護は保証されない。重要なのは相対湿度ではなく絶対湿度——つまり空気1立方メートルあたりの水分量（グラム数）だ。25℃で40%の場合、空気中には9.2 g/m³の水分が含まれているが、15℃で同じ40%の場合、わずか5.1 g/m³しか含まれていない。これはほぼ半分だ。\nしたがって、低温下では相対湿度が60%であっても望ましい効果が得られない可能性がある。温度と湿度の組み合わせに注目する必要がある。空気が暖かいほど、電荷を分散させるために利用できる水蒸気が多くなるんだ。"
+      },
+      {
+        "id": "bb_p129549",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Static Buildup in Dry Climates: Solving Sensor Jitter on Cloth\nIts just the company trying to sell you their \"lag free\" mouses and mouse pads, why do you believe bullshit like that, attackshark.com lol, very reliable website.",
+        "body_ja": "＞乾燥した気候における静電気の蓄積：布製マウスパッド上でのセンサージッターを解決する\nそれは単に企業が「遅延のない」マウスやマウスパッドを君に売りつけようとしているだけだ。なぜそんなデタラメを信じるんだ？attackshark.com（笑）、実に信頼できるウェブサイトだな。"
+      },
+      {
+        "id": "bb_p129559",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Static Buildup in Dry Climates: Solving Sensor Jitter on Cloth\nI live in a very damp warm environment, doesn't help, and neither does a dehumidifier",
+        "body_ja": "＞乾燥した気候における静電気の蓄積：布製マウスパッド上でのセンサージッターを解決する\n俺は非常に高温多湿な環境に住んでいるが何の助けにもならないし、除湿機を使ってもダメだ。"
+      }
+    ],
+    "title_ja": "入力遅延とデシンクの原因は静電気？海外フォーラムでの主張と厳しい反論",
+    "hook_ja": "入力遅延やデシンクの真因を「静電気」だと主張するスレ主に対し、海外フォーラムの住民から懐疑的なツッコミが相次ぐ議論。USB 2.0ポートの活用や湿度の捉え方など、PC環境における入力遅延論争の実態を追います。",
+    "op_post_ja": "みんな、また俺だよ。\nここ数年の間に、俺は自分自身の経験からデシンク（同期ズレ）や入力遅延の問題について多くのことを学んだ。\n昔からこの話題に懐疑的だったわけじゃないんだけど、時が経つにつれて——自分や他の人の経験を通して——それは誤解だったと気づいたんだ。\n最終的に、俺は技術的な問題をすべて解決した！\nでも、昼夜を問わず発生する問題は未だに取り除けていない。\nそして俺の場合、この問題の原因は「静電気」なんだ。\nこの問題に対処するために加湿器を使ってみたけど、効果はなかった。この問題にはいろいろな解決策があるのは知っているけど、そこには一定のニュアンス（微妙な違い）が関わってくるんだ。\nhttps://attackshark.com/blogs/knowledge ... jitter-fix",
+    "consensus_points": [
+      "静電気は一時的な放電現象であり、24時間PCに悪影響を与え続ける入力遅延の原因にはなり得ないという反論が強い。",
+      "マウスやキーボードは「特別なポート」ではなく、標準的な黒いUSB 2.0ポートに接続するのが最適とされている。",
+      "静電気対策やセンサーのジッター改善を謳うメーカーのブログ記事は、自社製品を売るための宣伝に過ぎないという懐疑的な見方が多い。"
+    ],
+    "detailed_analysis_ja": "【1. 議論の背景：入力遅延と「静電気原因説」】\nBlur Busters Forumsなどの海外ハードウェア・遅延検証コミュニティでは、原因不明の入力遅延（インプットラグ）やゲームの同期ズレ（デシンク）について日夜議論が交わされています。今回のスレッドでは、スレ主が「技術的な問題はすべて解決したが、昼夜を問わず発生する問題の原因は静電気である」と主張し、加湿器を使っても改善しなかったと述べています。さらに、BIOSやWindowsの設定、特別なUSBポートへの接続、そしてすべてのデバイスを有線モードで使用することによる静電気の排除が解決策だと語っています。\n\n【2. 「特別なUSBポート」とUSB 2.0の定説】\nスレ主の「マウスやキーボードを特別なUSBポートに接続する」という主張に対し、他のユーザーからは「特別なポートなど存在しない。最適なパフォーマンスを得るには標準的な黒いUSB 2.0ポートを使うべきだ」と明確に否定されています。実際に競技シーンや遅延を気にするユーザーの間では、チップセット経由ではなくCPU直結やシンプルな構成のUSB 2.0ポートが安定性やポーリングレートの観点から好まれる傾向があります。また、静電気原因説に対しても「静電気は文字通り一瞬の放電であり、24時間365日PCに影響を与え続けるようなものではない。仮に問題が起きたとしても5秒で元に戻るはずだ」と手厳しい批判が寄せられています。\n\n【3. 絶対湿度とマーケティングへの懐疑論】\nスレ主は静電気対策として相対湿度（40〜50%）ではなく「絶対湿度（空気1立方メートルあたりの水分量）」が重要であり、気温が低いと相対湿度60%でも十分な効果が得られないと解説しています。しかし、これに対して「非常に高温多湿な環境に住んでいるが改善しないし、除湿機を使ってもダメだ」という実体験に基づく反論も出ています。さらに、スレ主が根拠として貼ったAttack Sharkのブログ記事（乾燥した気候での静電気蓄積と布製マウスパッド上のセンサージッター解決法）についても、「遅延のないマウスやマウスパッドを売りたい企業が書いた宣伝文句をなぜ信じるのか」と、メーカー発の情報を鵜呑みにすることへの強い懐疑論で締めくくられています。",
+    "devices": [],
+    "x_main_post": "海外勢「入力遅延の原因は静電気」に対しフォーラム民が総ツッコミ\n・静電気は一瞬の放電で24時間PCに影響しない\n・マウスは特別なポートではなく黒いUSB 2.0が最適\n・メーカーの静電気対策記事はただの宣伝文句",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "入力遅延の原因が静電気って本当なのだ？",
+        "caption": "入力遅延の原因は静電気？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "海外フォーラムでは「それはデタラメだ！」って総ツッコミされてるよ！",
+        "caption": "海外勢が総ツッコミ"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "ええっ！？どうして全否定されてるのだ？",
+        "caption": "なぜ否定される？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "静電気は一瞬の放電だから、24時間PCに影響するわけないって指摘されてるんだよね。",
+        "caption": "ポイント①"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "あとマウスは「特別なポート」じゃなくて、普通の黒いUSB 2.0が最適って言われてるよ！",
+        "caption": "ポイント②"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "なるほどなのだ！メーカーの記事も宣伝文句かもしれないのだ！",
+        "caption": "目からウロコ！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ高温多湿でも直らない人もいるから、思い込みには気をつけてね！",
+        "caption": "注意点"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "bb_p129489",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "俺の知る限り、こいつはすでにセキュアブートか何かよくわからないソフトウェアの調整で入力遅延を直したはずなんだけどな（笑）"
+      },
+      {
+        "id": "bb_p129493",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "デシンクと入力遅延の問題に対する1つ目の解決策は、BIOSとWindowsを設定することだ。\nマウスとキーボードを特別なUSBポートに接続する。\n2つ目の解決策は、静電気を除去することだ。\n（静電気の影響を減らす回避策があり、その方法はすべてのデバイスを有線モードで使用することだ。）\n1つ目の解決策が実行されていなければ2つ目の解決策は機能しないし、その逆もまた然りだ。"
+      },
+      {
+        "id": "bb_p129499",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "「特別なポート」なんてものは存在しない。最適なパフォーマンスを得るには標準的な黒いUSB 2.0ポートを使う必要があるし、問題の原因も静電気ではない。その絶え間ないデタラメと戯言はよそでやってくれ。静電気は文字通りただの一時的な放電であって、24時間365日PCに影響を与え続けるようなものではない。だから仮に静電気が問題だったとしても、5秒間続いて元に戻るはずだ。"
+      },
+      {
+        "id": "bb_p129543",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "乾燥した気候における静電気の蓄積：布製マウスパッド上でのセンサージッターを解決する"
+      },
+      {
+        "id": "bb_p129544",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "静電気から保護するには40〜50%の湿度レベルを維持するだけで十分だろうか？\n40%という数字だけでは保護は保証されない。重要なのは相対湿度ではなく絶対湿度——つまり空気1立方メートルあたりの水分量（グラム数）だ。25℃で40%の場合、空気中には9.2 g/m³の水分が含まれているが、15℃で同じ40%の場合、わずか5.1 g/m³しか含まれていない。これはほぼ半分だ。\nしたがって、低温下では相対湿度が60%であっても望ましい効果が得られない可能性がある。温度と湿度の組み合わせに注目する必要がある。空気が暖かいほど、電荷を分散させるために利用できる水蒸気が多くなるんだ。"
+      },
+      {
+        "id": "bb_p129549",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "＞乾燥した気候における静電気の蓄積：布製マウスパッド上でのセンサージッターを解決する\nそれは単に企業が「遅延のない」マウスやマウスパッドを君に売りつけようとしているだけだ。なぜそんなデタラメを信じるんだ？attackshark.com（笑）、実に信頼できるウェブサイトだな。"
+      },
+      {
+        "id": "bb_p129559",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "＞乾燥した気候における静電気の蓄積：布製マウスパッド上でのセンサージッターを解決する\n俺は非常に高温多湿な環境に住んでいるが何の助けにもならないし、除湿機を使ってもダメだ。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/bb_15940.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%80%8C%E5%85%A5%E5%8A%9B%E9%81%85%E5%BB%B6%E3%81%AE%E5%8E%9F%E5%9B%A0%E3%81%AF%E9%9D%99%E9%9B%BB%E6%B0%97%E3%80%8D%E3%81%AB%E5%AF%BE%E3%81%97%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0%E6%B0%91%E3%81%8C%E7%B7%8F%E3%83%84%E3%83%83%E3%82%B3%E3%83%9F%0A%E3%83%BB%E9%9D%99%E9%9B%BB%E6%B0%97%E3%81%AF%E4%B8%80%E7%9E%AC%E3%81%AE%E6%94%BE%E9%9B%BB%E3%81%A724%E6%99%82%E9%96%93PC%E3%81%AB%E5%BD%B1%E9%9F%BF%E3%81%97%E3%81%AA%E3%81%84%0A%E3%83%BB%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AF%E7%89%B9%E5%88%A5%E3%81%AA%E3%83%9D%E3%83%BC%E3%83%88%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E9%BB%92%E3%81%84USB%202.0%E3%81%8C%E6%9C%80%E9%81%A9%0A%E3%83%BB%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%AE%E9%9D%99%E9%9B%BB%E6%B0%97%E5%AF%BE%E7%AD%96%E8%A8%98%E4%BA%8B%E3%81%AF%E3%81%9F%E3%81%A0%E3%81%AE%E5%AE%A3%E4%BC%9D%E6%96%87%E5%8F%A5%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_15940.html",
+    "created_at": "2026-12-23T16:10:41.548133+00:00"
   }
 ]
