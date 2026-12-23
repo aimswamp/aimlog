@@ -138,13 +138,8 @@ ARTISAN(?=(?:零|飛燕|疾風乙|雷電|紫電改|99式|キ83)),ARTISAN ,artisa
 (?i)トラッキング[（(]\s*Tracking\s*[）)],Tracking,aim,true,
 (?i)Tracking[（(]\s*トラッキング\s*[）)],Tracking,aim,true,
 (?<![A-Za-z])tracking(?![A-Za-z]),Tracking,aim,true,
-(?i)https?://(?:www\.)?(?:overclock\.net|forums?\.blurbusters\.com)[^\s<>\)\]）]+,（海外フォーラムの過去スレッド）,forum,true,
-海外フォーラム[（(]\s*(?:Blur\s*Busters|Overclock\.net|OCN)(?:等|など)?\s*[）)],海外フォーラム,forum,true,記事本文・要約・要点・解説・コメント訳・X投稿・ショート台本に「Overclock.net」「OCN」「Blur Busters」「Blur Busters Forums」等の出典フォーラム名やそのURLは記載せず「海外フォーラム」「海外コミュニティ」等に言い換える
-(?i)海外フォーラム\s*(?:Blur\s*Busters(?:\s*Forums?|フォーラム)?|Overclock\.net(?:[（(]\s*OCN\s*[）)])?),海外フォーラム,forum,true,
-(?i)(?:Blur\s*Busters(?:\s*Forums?|フォーラム)?|Overclock\.net(?:[（(]\s*OCN\s*[）)])?)(?:等|など)の海外(?:フォーラム|掲示板|コミュニティ),海外フォーラム,forum,true,
-(?i)Blur\s*Busters(?:\s*Forums?|フォーラム)?,海外フォーラム,forum,true,
-(?i)BlurBusters(?:\.com)?,海外フォーラム,forum,true,
-(?i)Overclock\.net(?:[（(]\s*OCN\s*[）)])?,海外フォーラム,forum,true,
-(?i)元\s*OCN(?:の)?,元海外フォーラムの,forum,true,
-(?i)\bOCN\b,海外フォーラム,forum,true,
+(?i)Overclock\.net[（(]\s*OCN\s*[）)],Overclock.net,forum,true,Overclock.netは略称「OCN」を使わず「Overclock.net」に統一する
+(?i)元\s*OCN(?:の)?,元Overclock.netの,forum,true,
+(?i)\bOCN\b,Overclock.net,forum,true,
+サーバーの裏判定,サーバーとの同期ズレ,typo,false,
 "(?i)([A-Za-z][A-Za-z0-9' -]{1,30}|キ83|99式)[（(]\s*\1\s*[）)]",\1,cleanup,true,

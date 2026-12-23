@@ -15,7 +15,7 @@
     <link href="https://aimswamp.com/articles/bb_15461.html" rel="alternate" type="text/html"/>
     <updated>2026-12-23T02:15:45Z</updated>
     <category term="AIM練習・理論"/>
-    <summary type="text">ゲーム内で「サーバーの裏判定（Desync）」や弾の当たり判定の遅れを感じる現象について、GPON/XGS-PONの共有回線帯域が原因なのか、それともプロバイダ（ISP）のルーティングや非対称通信が原因なのかを巡り徹底議論されています。実測データや監視ツールの精度を巡る海外ユーザーたちの激しい議論を解説します。</summary>
+    <summary type="text">ゲーム内で「サーバーとの同期ズレ（Desync）」や弾の当たり判定の遅れを感じる現象について、GPON/XGS-PONの共有回線帯域が原因なのか、それともプロバイダ（ISP）のルーティングや非対称通信が原因なのかを巡り徹底議論されています。実測データや監視ツールの精度を巡る海外ユーザーたちの激しい議論を解説します。</summary>
   </entry>
   <entry>
     <title>【入力遅延・スタッター解消劇】CPUとマザーボード刷新で解決かと思いきや……最終的に原因不明で問題が再発した悲劇</title>
@@ -32,6 +32,14 @@
     <updated>2026-12-23T02:09:13Z</updated>
     <category term="マウス"/>
     <summary type="text">Noctua製ファンを内蔵した180ドルのゲーミングマウスが登場し、マウス内部の発熱冷却ではなく手汗対策という用途に注目が集まっています。一方で価格設定への疑問や過去の類似ギミックとの比較など、賛否両論の議論が交わされています。</summary>
+  </entry>
+  <entry>
+    <title>マウスの内部構造・仕組みを学べる情報源は？海外フォーラムの推薦ソース</title>
+    <id>https://aimswamp.com/articles/ocn_1820175.html</id>
+    <link href="https://aimswamp.com/articles/ocn_1820175.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-23T02:06:41Z</updated>
+    <category term="マウス"/>
+    <summary type="text">マウスのハードウェア仕様やセンサーの仕組みを詳しく調べたいスレ主に対し、Overclock.netの住人が情報源を提示。過剰なDPIやポーリングレートの現実、過去のセンサー技術の歴史、そして詳細な技術レビューを読めるサイトが共有されています。</summary>
   </entry>
   <entry>
     <title>撥水仕様のカスタムマウスパッドを求める海外スレッド：鳥のフン対策とラミネート加工について</title>
@@ -79,7 +87,7 @@
     <link href="https://aimswamp.com/articles/ocn_1588408.html" rel="alternate" type="text/html"/>
     <updated>2026-12-22T16:22:28Z</updated>
     <category term="マウス"/>
-    <summary type="text">海外フォーラムの改造コミュニティにて、Teensyマイクロコントローラを用いてLogicool G100sのファームウェアを自作するプロジェクトが公開されました。1000Hzポーリングレートの実現やボタン応答速度の劇的な改善、フレームレート制御による追従速度向上が検証されています。</summary>
+    <summary type="text">Overclock.netの改造コミュニティにて、Teensyマイクロコントローラを用いてLogicool G100sのファームウェアを自作するプロジェクトが公開されました。1000Hzポーリングレートの実現やボタン応答速度の劇的な改善、フレームレート制御による追従速度向上が検証されています。</summary>
   </entry>
   <entry>
     <title>時間経過で悪化するマウスの重みと入力遅延はポータブル電源でも直らない？</title>

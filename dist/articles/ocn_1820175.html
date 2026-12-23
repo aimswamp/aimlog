@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>マウスの内部構造・仕組みを学べる情報源は？海外フォーラムの推薦ソース | エイム沼の海外ログ</title>
+  <meta name="description" content="マウスのハードウェア仕様やセンサーの仕組みを詳しく調べたいスレ主に対し、Overclock.netの住人が情報源を提示。過剰なDPIやポーリングレートの現実、過去のセンサー技術の歴史、そして詳細な技術レビューを読めるサイトが共有されています。 現在のOverclock.netのマウス板は過疎化しているため、…">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GVJ6WP67D7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GVJ6WP67D7');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
+      var itemName = a.dataset.itemName || '';
+      if (!itemName) {
+        var card = a.closest('.gear-row, .rank-row, .device-summary-box, .device-index-row');
+        var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hero-name, .device-index-name') : null;
+        itemName = nameEl ? nameEl.textContent.trim() : '';
+      }
+      gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
+    });
+  </script>
+  <link rel="canonical" href="https://aimswamp.com/articles/ocn_1820175.html">
+  <link rel="alternate" type="application/atom+xml" title="エイム沼の海外ログ Atom Feed" href="https://aimswamp.com/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="マウスの内部構造・仕組みを学べる情報源は？海外フォーラムの推薦ソース | エイム沼の海外ログ">
+  <meta property="og:description" content="マウスのハードウェア仕様やセンサーの仕組みを詳しく調べたいスレ主に対し、Overclock.netの住人が情報源を提示。過剰なDPIやポーリングレートの現実、過去のセンサー技術の歴史、そして詳細な技術レビューを読めるサイトが共有されています。 現在のOverclock.netのマウス板は過疎化しているため、…">
+  <meta property="og:url" content="https://aimswamp.com/articles/ocn_1820175.html">
+  <meta property="og:image" content="https://aimswamp.com/ogp/ogp-mouse.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.com/ogp/ogp-mouse.png">
+  <meta name="twitter:site" content="@aimswamp">
+  <meta name="twitter:title" content="マウスの内部構造・仕組みを学べる情報源は？海外フォーラムの推薦ソース | エイム沼の海外ログ">
+  <meta name="twitter:description" content="マウスのハードウェア仕様やセンサーの仕組みを詳しく調べたいスレ主に対し、Overclock.netの住人が情報源を提示。過剰なDPIやポーリングレートの現実、過去のセンサー技術の歴史、そして詳細な技術レビューを読めるサイトが共有されています。 現在のOverclock.netのマウス板は過疎化しているため、…">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "マウスの内部構造・仕組みを学べる情報源は？海外フォーラムの推薦ソース", "text": "マウスの仕組み（スペックやハードウェアからソフトウェアに至るまで全て）について調べているのですが、参考になる良い情報源をご存じないでしょうか。困っているのは、見つかるサイトのほとんどが情報が古いか信頼性が低いか、あるいは極めて表面的な内容しか扱っていないことです。\nhttps://tl.net/forum/tech-support/333648-an-overview-of-mouse-technology\nこれまではこのページを読んでいて、今のところかなり良い内容ではあるのですが、正直なところ一部の内容が……\n調査への協力を求めています。", "description": "マウスのハードウェア仕様やセンサーの仕組みを詳しく調べたいスレ主に対し、Overclock.netの住人が情報源を提示。過剰なDPIやポーリングレートの現実、過去のセンサー技術の歴史、そして詳細な技術レビューを読めるサイトが共有されています。 現在のOverclock.netのマウス板は過疎化しているため、…", "inLanguage": "ja", "url": "https://aimswamp.com/articles/ocn_1820175.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.com/articles/ocn_1820175.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "datePublished": "2026-12-23T02:06:41.030553+00:00", "dateModified": "2026-12-23T02:06:41.030553+00:00", "commentCount": 3, "articleSection": "マウス", "image": "https://aimswamp.com/ogp/ogp-mouse.png", "comment": [{"@type": "Comment", "text": "別のフォーラムへのリンクを貼るボットはあまり見かけないし、答えてみるか。\nマウスについて何を知りたいんだ？\nもしマルウェアみたいなソフトが入っていないマウスが欲しいなら、俺はCorsairが気に入っている。特にiCueを常駐させる必要がなく、Webブラウザ経由で設定できる最近のモデルは良い。ライティング等の無駄な機能のためにソフトを入れる必要がないからな。\n例えばRazerなんかは、Windowsのドライバ自動ダウンロードを無効にしていないと、PCに挿した瞬間にブロートウェアを勝手にインストールしてくる。あれは本当に大嫌いだ。他社も追随してきているがな。\nDPIなんてのは単なる販売戦略だ。実際問題、1200〜1600DPIを大きく超えたらまともにゲームなんてプレイできない。だから世間で宣伝されている30,000DPIマウスなんてのは、ゲーム用として売るなら単なるインチキ商品だよ。ハイエンドなAutoCADとか、アプリ内で極端にズームするような作図作業でもしない限り何のメリットもない。", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/ocn_1820175.html"}, "datePublished": "2026-12-23T02:06:41.030553+00:00"}, {"@type": "Comment", "text": "レーザーマウスみたいな仕組みのことか？ 確かかなり複雑だったはずだ。\n（年寄りだから）技術の発展をリアルタイムで見てきた記憶をたどると、マウスは要するに一種の測定器なんだよ。どんな表面にもあるわずかな凹凸や模様、そして人間の腕の動く速度限界を利用して、ポーリングごとに写真を撮り、それを比較してどれだけ移動したかを計算している。表面が完全に綺麗で透明すぎたり、ポーリングレートが低すぎたりすると動作しない。初期のレーザーマウスは線が引かれた専用のマウスパッドが必要だった。マイクロソフトの初期製品には、ボール全体に精密なドットが配置されたトラックボールがあったのを覚えている。あれは今でも売っているんじゃないかな、かなり良く動いたよ。今ではその最低動作要件が劇的に下がったから、どんな表面でもほぼ動くようになった。なぜレーザー光が使われるのかは忘れてしまったが、おそらくとんでもなく賢い理由があるんだろう。", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/ocn_1820175.html"}, "datePublished": "2026-12-23T02:06:41.030553+00:00"}, {"@type": "Comment", "text": "その質問なら、xbabtech.comのDiscordで聞いた方がいい。オーナーはこのトピックに詳しい昔のOverclock.netユーザー（qsxcv氏）だからな。\nあと、TechPowerUpにあるpzogel氏のマウスレビューも、何を測定していてそれがなぜ重要なのかを解説しているからおすすめだ。\nここで質問しても答えは得られないぞ、このサブフォーラムは完全に過疎っているからな。", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/ocn_1820175.html"}, "datePublished": "2026-12-23T02:06:41.030553+00:00"}], "keywords": "Corsair Harpoon RGB Wireless, Corsair M75, Corsair Nightsword RGB", "isBasedOn": "https://www.overclock.net/threads/need-help-with-research.1820175/"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.com/"}, {"@type": "ListItem", "position": 2, "name": "マウス", "item": "https://aimswamp.com/index.html?sub=MouseReview"}, {"@type": "ListItem", "position": 3, "name": "マウスの内部構造・仕組みを学べる情報源は？海外フォーラムの推薦ソース", "item": "https://aimswamp.com/articles/ocn_1820175.html"}]}]</script>
+  <link rel="stylesheet" href="../style.css?v=a3cdbdc8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=optional" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">スレッド一覧</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a>
+            <span class="meta-sep">/</span>
+            <span>コメント 3件</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">マウスの内部構造・仕組みを学べる情報源は？海外フォーラムの推薦ソース</h1>
+          <p class="thread-source-line">
+            元スレッド: <a href="https://www.overclock.net/threads/need-help-with-research.1820175/" target="_blank" rel="noopener">Need help with research</a>
+          </p>
+        </header>
+
+        <section class="consensus-sheet">
+          <p class="consensus-hook">マウスのハードウェア仕様やセンサーの仕組みを詳しく調べたいスレ主に対し、Overclock.netの住人が情報源を提示。過剰なDPIやポーリングレートの現実、過去のセンサー技術の歴史、そして詳細な技術レビューを読めるサイトが共有されています。</p>
+          <div class="consensus-head">スレッドの要点</div>
+          <ul class="consensus-list"><li>現在のOverclock.netのマウス板は過疎化しているため、元Overclock.netの技術者（qsxcv）が運営するコミュニティやTechPowerUpのレビュー（pzogel氏執筆）を参照するのが最も確実。</li><li>実用面ではDPIは1200〜1600程度で十分であり、極端な高DPI（30,000等）はマーケティング戦略に過ぎない。</li><li>ポーリングレートも1000Hz（500〜1000Hz）が堅実なスイートスポットであり、過度な数値はCPU負荷を増大させるリスクがある。</li></ul>
+        </section>
+        <section class="gear-section gear-section-mobile-top">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Corsair%20Harpoon%20RGB%20Wireless">Corsair Harpoon RGB Wireless</a></h3>
+              <p class="gear-desc">軽量でソフトウェア不要のWeb設定に対応する扱いやすさがある一方、手の大きさによっては前方のサイドボタンに指が届きにくい点が指摘されている。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Corsair Harpoon RGB Wireless" href="https://www.amazon.co.jp/s?k=Corsair+Harpoon+RGB+Wireless&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Corsair Harpoon RGB Wireless" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FCorsair%2520Harpoon%2520RGB%2520Wireless%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neg">注意点あり</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Corsair%20M75">Corsair M75</a></h3>
+              <p class="gear-desc">マグネット着脱式のサイドボタンを採用しているが、落下時の衝撃でボタンパーツが激しく飛散してしまう構造が不評を買っている。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Corsair M75" href="https://www.amazon.co.jp/s?k=Corsair+M75&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Corsair M75" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FCorsair%2520M75%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Corsair%20Nightsword%20RGB">Corsair Nightsword RGB</a></h3>
+              <p class="gear-desc">追加ボタンを多数備えたエルゴノミクス形状のマウスとして所有リストに挙げられている。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Corsair Nightsword RGB" href="https://www.amazon.co.jp/s?k=Corsair+Nightsword+RGB&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Corsair Nightsword RGB" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FCorsair%2520Nightsword%2520RGB%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="thread-log-section">
+          <div class="section-header">
+            <h2 class="section-title">コメント（3件）</h2>
+          </div>
+          <div class="rc-op-post" id="op-post"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span></div><div class="rc-body">マウスの仕組み（スペックやハードウェアからソフトウェアに至るまで全て）について調べているのですが、参考になる良い情報源をご存じないでしょうか。困っているのは、見つかるサイトのほとんどが情報が古いか信頼性が低いか、あるいは極めて表面的な内容しか扱っていないことです。<br>https://tl.net/forum/tech-support/333648-an-overview-of-mouse-technology<br>これまではこのページを読んでいて、今のところかなり良い内容ではあるのですが、正直なところ一部の内容が……<br>調査への協力を求めています。</div></div>
+<div class="rc-tree">
+<div class="rc-node" id="c-ocn_p29613147"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">別のフォーラムへのリンクを貼るボットはあまり見かけないし、答えてみるか。<br>マウスについて何を知りたいんだ？<br>もしマルウェアみたいなソフトが入っていないマウスが欲しいなら、俺はCorsairが気に入っている。特にiCueを常駐させる必要がなく、Webブラウザ経由で設定できる最近のモデルは良い。ライティング等の無駄な機能のためにソフトを入れる必要がないからな。<br>例えばRazerなんかは、Windowsのドライバ自動ダウンロードを無効にしていないと、PCに挿した瞬間にブロートウェアを勝手にインストールしてくる。あれは本当に大嫌いだ。他社も追随してきているがな。<br>DPIなんてのは単なる販売戦略だ。実際問題、1200〜1600DPIを大きく超えたらまともにゲームなんてプレイできない。だから世間で宣伝されている30,000DPIマウスなんてのは、ゲーム用として売るなら単なるインチキ商品だよ。ハイエンドなAutoCADとか、アプリ内で極端にズームするような作図作業でもしない限り何のメリットもない。<br>リフレッシュレート（Hz / ポーリングレート）も1000Hzを超えたら無駄だし、一部のCPUでは1000Hz以上になるとパフォーマンスに悪影響が出る。500〜1000Hzがスイートスポットだ。<br>プロゲーマーのDPIはだいたい1000〜1600で、1200前後に落ち着くことが多いようだ。ポーリングレートも大半は1000Hzだが、古いCPUを使っているなら負荷が重すぎる場合がある。最新のハードウェアを持っていないなら、500Hzと1000Hzの違いなんて見分けがつかないはずだ。500Hzでも十分すぎる。多くの人が使っている120〜240fpsのモニターでプレイしているなら、500Hzは240Hz/FPSのモニター更新レートの2倍以上の頻度でデータを更新していることになる。<br>軍の訓練を受けたジェット機のパイロットが200fps相当を認識できると記録されているのを見て、自分の動体視力や手眼協調がそれ以上だと思い込んでいる奴もいるが、彼らは命懸けの猛訓練を受けているんだ。そもそも人間はFPS単位で物を見ているわけではないが、普通の人間はおよそ90fps程度が限界というのが現実だ。<br>要するに、脳が処理できる速度の10倍も速く反応するマウスなんて必要ないってことだ。<br>追加ボタンのあるマウスは素晴らしいツールになり得る。FPSでグレネードをマウスのボタンに割り当てたり、キーボードでは押しにくいキーの機能を割り当てたりするのは最高だ。ただ、左右両側にボタンがあるマウスに手を出すのはやめた方がいい、まず使わないから。右利きなら左側にだけボタンがあるマウスを探すべきだ。両側にボタンがあるのは大抵左利き用の設計だからな。<br>俺はCorsairのマウスを3つ持っている。M75、Nightsword V2、Harpoon V2だ。Stream Deck機能が必要ないならHarpoon V2は良いが、一つだけ不満がある。左側のサイドボタンのうち、前方にあるボタンが遠すぎるんだ。俺のように手が大きいと、指の長さに合わせて親指が後ろ側に位置するため、前側のボタンに指が届かない。一番気に入らないのはM75だ。俺はソファーに座ってキーボードとマウスを台の上に置く変わった環境なんだが、M75はサイドボタンがマグネット式になっている。たまにマウスを落とすと、床に激突した瞬間に4つのボタン全部が銀河の彼方まで吹き飛んでいく。大がかりな宇宙探査隊を派遣してようやく見つかるレベルだ。<br>重量も重要だ。軽量マウスは動かしやすく、FPSのようなゲームでの反応速度を高めることが証明されている。だから金属製のマウスには近寄るな。あんなものはただのギミックだ。プラスチック製でもマウスは十分頑丈だし、マウスが壊れる前に内蔵の充電池が寿命を迎える。さっき挙げた3つのマウスはどれも非常に軽い。<br>もしDPIやHzの本当の技術的詳細を知りたいなら、お前がボットじゃないと納得させてくれたらもっと詳しく教えるよ。だが今のところは、大半の人が知りたいのはこういう内容のはずだ。</div></div></div>
+<div class="rc-node" id="c-ocn_p29613251"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">レーザーマウスみたいな仕組みのことか？ 確かかなり複雑だったはずだ。<br>（年寄りだから）技術の発展をリアルタイムで見てきた記憶をたどると、マウスは要するに一種の測定器なんだよ。どんな表面にもあるわずかな凹凸や模様、そして人間の腕の動く速度限界を利用して、ポーリングごとに写真を撮り、それを比較してどれだけ移動したかを計算している。表面が完全に綺麗で透明すぎたり、ポーリングレートが低すぎたりすると動作しない。初期のレーザーマウスは線が引かれた専用のマウスパッドが必要だった。マイクロソフトの初期製品には、ボール全体に精密なドットが配置されたトラックボールがあったのを覚えている。あれは今でも売っているんじゃないかな、かなり良く動いたよ。今ではその最低動作要件が劇的に下がったから、どんな表面でもほぼ動くようになった。なぜレーザー光が使われるのかは忘れてしまったが、おそらくとんでもなく賢い理由があるんだろう。<br>最終的な目標は、動かした方向に追従するX座標とY座標を出力することだ。これまで様々な方式が使われてきた。初期には電荷を利用したものがあって、かなり高精度だった。前方に小さな窓があって、2本のワイヤーが直角に埋め込まれて十字線のようになっていたんだ。主に設計図をトレースするために使われていて、専用のテーブルの上でしか動かなかった。2つの可変抵抗器を使ったボール式マウスもあったな。安価だったが精度は低かった。最終的にはレーザー式がそれらを完全に駆逐した。出始めの頃は高価でかなり扱いにくい代物だったがね。<br>これは全部俺の曖昧な記憶（人によっては適当なデタラメと言うかもしれないが）から話しているから、間違っている部分もあるはずだ。<br>この手の話ならWikipediaがかなり役に立つぞ。多くの部品や要素が組み合わさっているから、たくさんの記事が見つかるはずだ。</div></div></div>
+<div class="rc-node" id="c-ocn_p29613273"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">その質問なら、xbabtech.comのDiscordで聞いた方がいい。オーナーはこのトピックに詳しい昔のOverclock.netユーザー（qsxcv氏）だからな。<br>あと、TechPowerUpにあるpzogel氏のマウスレビューも、何を測定していてそれがなぜ重要なのかを解説しているからおすすめだ。<br>ここで質問しても答えは得られないぞ、このサブフォーラムは完全に過疎っているからな。</div></div></div>
+</div>
+        </section>
+
+        <section class="analysis-section">
+          <div class="section-header">
+            <h2 class="section-title">ひとことノート</h2>
+          </div>
+          <div class="analysis-prose">
+            <p class="analysis-para">マウスの技術的探求において、かつてOverclock.netは「センサーの挙動解析」「スムージングの有無」「マイクロコントローラ（MCU）の入力遅延」などを徹底的に検証するマニアの集結地でした。しかし近年は主要なコミュニティがDiscordや各種テック系メディアへ移行しています。本スレッドでは、本格的なマウスの仕組みを学ぶための現実的なルートと、長年蓄積された知見が語られています。</p>
+<h3 class="analysis-subhead">1. 信頼できる技術情報源の変遷</h3>
+<p class="analysis-para">スレ主が提示したTeam Liquidのフォーラム記事（2012年）は、光学式・レーザー式センサーの動作原理を包括的に解説した名著として知られています。しかし、PixArt社製センサー（PAW3395やPAW3950など）の進化や無線技術、Motion Sync（モーションシンク）などの最新仕様には対応していません。コメント欄で紹介されているTechPowerUpの「pzogel」氏によるレビューは、現在最も信頼性の高い公開データの一つです。オシロスコープを用いたクリック遅延測定や、x-yプロットによる追従性・スムージングの有無などを詳細に可視化しており、マウスの挙動を深く理解する上で必読とされています。また、元Overclock.netの伝説的ユーザーqsxcv氏が関わるコミュニティも、ファームウェアレベルの技術的議論を求める層にとって重要な拠点です。</p>
+<h3 class="analysis-subhead">2. 実用的なDPIとポーリングレートの考察</h3>
+<p class="analysis-para">コメント内では、近年の過熱するスペック競争（30,000超のDPIや8000Hzポーリングレート）に対する冷静な指摘がなされています。センサーのネイティブ解像度を超えた超高DPIは、微細な手振れやセンサーノイズを拾いやすくなるため、競技シーンでも800〜1600DPI前後が主流です。また、高ポーリングレートはPCのCPU処理負荷を大きく引き上げるため、マシンスペックが追いついていない環境ではフレームレートの低下やスタッター（カクつき）の原因になります。500Hz〜1000Hzが最も安定した動作を提供する基準点であるという指摘は、現代のゲーミング環境においても非常に実用的な助言といえます。</p>
+          </div>
+        </section>
+
+        <nav class="related-section" aria-label="その他のスレッド">
+          <div class="section-header">
+            <h2 class="section-title">他のスレッド</h2>
+            <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
+          </div>
+          <ul class="related-list">
+            <li class="related-item"><a class="related-link" href="ocn_1819917.html">180ドルのマウスに冷却ファンは必要か？Noctuaコラボモデルを巡る議論</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 13件</div></li><li class="related-item"><a class="related-link" href="ocn_1820161.html">撥水仕様のカスタムマウスパッドを求める海外スレッド：鳥のフン対策とラミネート加工について</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MousepadReview">マウスパッド・ソール</a> · コメント 6件</div></li><li class="related-item"><a class="related-link" href="ocn_1793910.html">新PC移行後にマウスの感度が速く、コントロールしづらく感じる現象の謎</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 30件</div></li><li class="related-item"><a class="related-link" href="ocn_1589644.html">【過酷な検証】USBのマウスポーリングレートを無理やり2000Hz〜4000Hzへ超絶オーバークロックした結果</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 26件</div></li><li class="related-item"><a class="related-link" href="ocn_1588408.html">Logicool G100sのTeensyカスタムファームウェア改造：応答速度短縮とセンサー限界調整</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 25件</div></li>
+          </ul>
+        </nav>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
+        </form>
+
+        <section class="gear-section gear-section-has-items">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Corsair%20Harpoon%20RGB%20Wireless">Corsair Harpoon RGB Wireless</a></h3>
+              <p class="gear-desc">軽量でソフトウェア不要のWeb設定に対応する扱いやすさがある一方、手の大きさによっては前方のサイドボタンに指が届きにくい点が指摘されている。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Corsair Harpoon RGB Wireless" href="https://www.amazon.co.jp/s?k=Corsair+Harpoon+RGB+Wireless&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Corsair Harpoon RGB Wireless" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FCorsair%2520Harpoon%2520RGB%2520Wireless%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neg">注意点あり</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Corsair%20M75">Corsair M75</a></h3>
+              <p class="gear-desc">マグネット着脱式のサイドボタンを採用しているが、落下時の衝撃でボタンパーツが激しく飛散してしまう構造が不評を買っている。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Corsair M75" href="https://www.amazon.co.jp/s?k=Corsair+M75&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Corsair M75" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FCorsair%2520M75%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Corsair%20Nightsword%20RGB">Corsair Nightsword RGB</a></h3>
+              <p class="gear-desc">追加ボタンを多数備えたエルゴノミクス形状のマウスとして所有リストに挙げられている。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Corsair Nightsword RGB" href="https://www.amazon.co.jp/s?k=Corsair+Nightsword+RGB&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Corsair Nightsword RGB" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FCorsair%2520Nightsword%2520RGB%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="x-account-section"><div class="section-header"><h2 class="section-title">X (Twitter)</h2></div><div class="x-account-box"><a class="x-account-link" href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp ↗</a></div></section>
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview / Overclock.net / Blur Busters</div>
+        <div>UPDATED: 2026.12.23 · 533 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
+        <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {
+      const u = window.location.href;
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }
+    function copyPageUrl(btn) {
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+  </script>
+</body>
+</html>
