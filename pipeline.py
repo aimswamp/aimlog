@@ -184,7 +184,11 @@ def clean_ja_terminology(text: Any, csv_path: Path = GLOSSARY_FILE) -> Any:
     protected_urls: list[str] = []
 
     def _stash_url(m: re.Match[str]) -> str:
-        protected_urls.append(m.group(0))
+        u = m.group(0)
+        # 記事本文内に直貼りされた Overclock.net / Blur Busters の生URLは隠蔽ルールへ通す
+        if re.search(r"(?:overclock\.net|blurbusters\.com)", u, re.IGNORECASE):
+            return u
+        protected_urls.append(u)
         return f"\x00URL{len(protected_urls) - 1}\x00"
 
     work = _URL_PROTECT_RE.sub(_stash_url, text)
@@ -1389,7 +1393,12 @@ def summarize_with_gemini(thread: dict[str, Any]) -> dict[str, Any]:
 
     glossary_section = build_glossary_prompt_section()
     glossary_block = f"{glossary_section}\n\n" if glossary_section else ""
-    source_label = str(thread.get("source") or f"Reddit r/{thread['subreddit']}").strip()
+    raw_source = str(thread.get("source") or f"Reddit r/{thread['subreddit']}").strip()
+    # Overclock.net / Blur Busters は記事本文にサイト名が出ないようプロンプト上も抽象化する
+    if re.search(r"overclock\.net|blur\s*busters?", raw_source, re.IGNORECASE):
+        source_label = "海外フォーラム"
+    else:
+        source_label = raw_source
 
     prompt = (
         "あなたはFPSの競技エイム（KovaaK's / Aimlabs / Voltaic）およびゲーミングマウス・マウスパッドに精通した専門翻訳者・キュレーターです。\n"
@@ -1399,6 +1408,7 @@ def summarize_with_gemini(thread: dict[str, Any]) -> dict[str, Any]:
         "2. **1対1の忠実な全文翻訳**: `op_post_ja` にはスレ主の本文を省略せず全文翻訳してください。`comment_translations` には、入力された【実在コメント一覧】のすべての `id` に対して1対1で、省略・要約せず自然な日本語の全文翻訳（`body_ja`）を返してください。親コメントへの返信（`reply_to=...`）は文脈を踏まえて自然な口語で訳してください。\n"
         "3. `devices` にはスレッド内で実際に言及された市販のマウス (`mouse`)・マウスパッド (`mousepad`)・ソール (`skates`) のみを抽出し、国内名称（`Logitech` → `Logicool`、`Artisan Raiden` → `ARTISAN 雷電`、`Artisan Zero` → `ARTISAN 零`、`Artisan Type-99` → `ARTISAN 99式`、`Artisan Key-83` → `ARTISAN キ83`）に統一してください。また `comment_ja` には『スレ主が〜』『OPが〜』という主語は入れず、製品への評価として記述してください。\n"
         "4. `short_script` は必ず8発言以上で、`zundamon`（ずんだもん：「〜なのだ！」）と `tsumugi`（春日部つむぎ：埼玉ギャル風「〜だよ！」「〜なんだよね」）の2人で構成し、最後の8発言目では必ず『登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！』のようにプロフィールのリンクへ誘導する一言で締めてください。\n"
+        "5. **特定外部フォーラム名の非記載**: 記事本文・要約・要点・解説ノート・コメント翻訳・X投稿文・ショート動画台本の中に「Overclock.net」「OCN」「Blur Busters」「Blur Busters Forums」等の出典フォーラム名やそのURLは記載しないでください。文脈上必要な場合は「海外フォーラム」「海外コミュニティ」「海外掲示板」等の自然な表現に言い換えてください。\n"
         f"{glossary_block}"
         "出力は必ず以下のJSON形式（キー名を完全一致）のみを返してください。\n\n"
         f"【出力JSON形式】:\n{json_template}\n\n"
@@ -7593,6 +7603,14 @@ def self_test() -> None:
         assert clean_ja_terminology("かぶせ持ち（パームグリップ）とつまみ持ち（Fingertip Grip）") == "かぶせ持ちとつまみ持ち"
         assert clean_ja_terminology("ピンガー・クロウグリッドとリラックスクラウグリップ") == "ピンサークローとリラックスクロー"
         assert _truncate_cleanly("First sentence. Second sentence is very long.", 20) == "First sentence."
+
+        # Overclock.net / OCN / Blur Busters 非露出テスト（通常URLは保護）
+        forum_clean = clean_ja_terminology(
+            "Overclock.net（OCN）の住人やBlur Busters Forumsでの議論。元OCN勢と http://www.overclock.net/t/12345 や https://example.com/ok を参照。"
+        )
+        assert not re.search(r"overclock\.net|\bOCN\b|blur\s*busters?", forum_clean, re.IGNORECASE), forum_clean
+        assert "https://example.com/ok" in forum_clean
+        assert clean_ja_terminology(forum_clean) == forum_clean
 
     print("SELF_TEST_OK")
 

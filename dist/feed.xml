@@ -5,10 +5,42 @@
   <id>https://aimswamp.com/</id>
   <link href="https://aimswamp.com/" rel="alternate" type="text/html"/>
   <link href="https://aimswamp.com/feed.xml" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-22T16:26:33Z</updated>
+  <updated>2026-12-23T02:15:45Z</updated>
   <author>
     <name>エイム沼の海外ログ</name>
   </author>
+  <entry>
+    <title>オンラインゲームの「サーバー遅延・ヒット登録ズレ（Desync）」の原因はPON光回線かISPルーティングか</title>
+    <id>https://aimswamp.com/articles/bb_15461.html</id>
+    <link href="https://aimswamp.com/articles/bb_15461.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-23T02:15:45Z</updated>
+    <category term="AIM練習・理論"/>
+    <summary type="text">ゲーム内で「サーバーの裏判定（Desync）」や弾の当たり判定の遅れを感じる現象について、GPON/XGS-PONの共有回線帯域が原因なのか、それともプロバイダ（ISP）のルーティングや非対称通信が原因なのかを巡り徹底議論されています。実測データや監視ツールの精度を巡る海外ユーザーたちの激しい議論を解説します。</summary>
+  </entry>
+  <entry>
+    <title>【入力遅延・スタッター解消劇】CPUとマザーボード刷新で解決かと思いきや……最終的に原因不明で問題が再発した悲劇</title>
+    <id>https://aimswamp.com/articles/bb_14302.html</id>
+    <link href="https://aimswamp.com/articles/bb_14302.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-23T02:10:06Z</updated>
+    <category term="AIM練習・理論"/>
+    <summary type="text">12700Kから14700Kへ、マザーボードも交換して入力遅延とスタッターが完璧に解消されたと報告したスレ主。しかし、ハイエンドPCを丸ごと新調したにもかかわらず、わずか1週間で不快な遅延が再発するという悲痛な結末を迎えました。</summary>
+  </entry>
+  <entry>
+    <title>180ドルのマウスに冷却ファンは必要か？Noctuaコラボモデルを巡る議論</title>
+    <id>https://aimswamp.com/articles/ocn_1819917.html</id>
+    <link href="https://aimswamp.com/articles/ocn_1819917.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-23T02:09:13Z</updated>
+    <category term="マウス"/>
+    <summary type="text">Noctua製ファンを内蔵した180ドルのゲーミングマウスが登場し、マウス内部の発熱冷却ではなく手汗対策という用途に注目が集まっています。一方で価格設定への疑問や過去の類似ギミックとの比較など、賛否両論の議論が交わされています。</summary>
+  </entry>
+  <entry>
+    <title>撥水仕様のカスタムマウスパッドを求める海外スレッド：鳥のフン対策とラミネート加工について</title>
+    <id>https://aimswamp.com/articles/ocn_1820161.html</id>
+    <link href="https://aimswamp.com/articles/ocn_1820161.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-23T02:04:37Z</updated>
+    <category term="マウスパッド・ソール"/>
+    <summary type="text">布製のような柔らかさを持ちつつ、液体をはじくラミネート加工や防水仕様のカスタムマウスパッドを探すスレッド。ペットの鳥のフン汚染を防ぐための特殊な要件や、アスペクト比の計算、ガラス製パッドへの言及が議論されています。</summary>
+  </entry>
   <entry>
     <title>15年続くPCの入力遅延・同期ズレ問題の泥沼と、不毛な議論の総括</title>
     <id>https://aimswamp.com/articles/bb_15937.html</id>
@@ -47,7 +79,7 @@
     <link href="https://aimswamp.com/articles/ocn_1588408.html" rel="alternate" type="text/html"/>
     <updated>2026-12-22T16:22:28Z</updated>
     <category term="マウス"/>
-    <summary type="text">Overclock.netの改造コミュニティにて、Teensyマイクロコントローラを用いてLogicool G100sのファームウェアを自作するプロジェクトが公開されました。1000Hzポーリングレートの実現やボタン応答速度の劇的な改善、フレームレート制御による追従速度向上が検証されています。</summary>
+    <summary type="text">海外フォーラムの改造コミュニティにて、Teensyマイクロコントローラを用いてLogicool G100sのファームウェアを自作するプロジェクトが公開されました。1000Hzポーリングレートの実現やボタン応答速度の劇的な改善、フレームレート制御による追従速度向上が検証されています。</summary>
   </entry>
   <entry>
     <title>時間経過で悪化するマウスの重みと入力遅延はポータブル電源でも直らない？</title>
@@ -4237,7 +4269,7 @@
     <title>デバイス別・海外評判まとめ一覧 | エイム沼の海外ログ</title>
     <id>https://aimswamp.com/devices/</id>
     <link href="https://aimswamp.com/devices/" rel="alternate" type="text/html"/>
-    <updated>2026-12-22T16:26:33Z</updated>
+    <updated>2026-12-23T02:15:45Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで複数回議論されたゲーミングマウス・マウスパッド・ソール全112機種の評判まとめ一覧。</summary>
   </entry>
@@ -4317,9 +4349,9 @@
     <title>Wallhack SP-005 の海外評判・レビューまとめ</title>
     <id>https://aimswamp.com/devices/wallhack-sp-005.html</id>
     <link href="https://aimswamp.com/devices/wallhack-sp-005.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-16T00:00:00Z</updated>
+    <updated>2026-12-23T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで14件のスレッドに登場した Wallhack SP-005 の評価・比較まとめ。</summary>
+    <summary type="text">海外Redditで15件のスレッドに登場した Wallhack SP-005 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>Razer Viper V4 Pro の海外評判・レビューまとめ</title>

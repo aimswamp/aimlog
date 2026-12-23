@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>オンラインゲームの「サーバー遅延・ヒット登録ズレ（Desync）」の原因はPON光回線かISPルーティングか | エイム沼の海外ログ</title>
+  <meta name="description" content="ゲーム内で「サーバーの裏判定（Desync）」や弾の当たり判定の遅れを感じる現象について、GPON/XGS-PONの共有回線帯域が原因なのか、それともプロバイダ（ISP）のルーティングや非対称通信が原因なのかを巡り徹底議論されています。実測データや監視ツールの精度を巡る海外ユーザーたちの激しい議論を解説しま…">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GVJ6WP67D7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GVJ6WP67D7');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
+      var itemName = a.dataset.itemName || '';
+      if (!itemName) {
+        var card = a.closest('.gear-row, .rank-row, .device-summary-box, .device-index-row');
+        var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hero-name, .device-index-name') : null;
+        itemName = nameEl ? nameEl.textContent.trim() : '';
+      }
+      gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
+    });
+  </script>
+  <link rel="canonical" href="https://aimswamp.com/articles/bb_15461.html">
+  <link rel="alternate" type="application/atom+xml" title="エイム沼の海外ログ Atom Feed" href="https://aimswamp.com/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="オンラインゲームの「サーバー遅延・ヒット登録ズレ（Desync）」の原因はPON光回線かISPルーティングか | エイム沼の海外ログ">
+  <meta property="og:description" content="ゲーム内で「サーバーの裏判定（Desync）」や弾の当たり判定の遅れを感じる現象について、GPON/XGS-PONの共有回線帯域が原因なのか、それともプロバイダ（ISP）のルーティングや非対称通信が原因なのかを巡り徹底議論されています。実測データや監視ツールの精度を巡る海外ユーザーたちの激しい議論を解説しま…">
+  <meta property="og:url" content="https://aimswamp.com/articles/bb_15461.html">
+  <meta property="og:image" content="https://aimswamp.com/ogp/ogp-aim.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.com/ogp/ogp-aim.png">
+  <meta name="twitter:site" content="@aimswamp">
+  <meta name="twitter:title" content="オンラインゲームの「サーバー遅延・ヒット登録ズレ（Desync）」の原因はPON光回線かISPルーティングか | エイム沼の海外ログ">
+  <meta name="twitter:description" content="ゲーム内で「サーバーの裏判定（Desync）」や弾の当たり判定の遅れを感じる現象について、GPON/XGS-PONの共有回線帯域が原因なのか、それともプロバイダ（ISP）のルーティングや非対称通信が原因なのかを巡り徹底議論されています。実測データや監視ツールの精度を巡る海外ユーザーたちの激しい議論を解説しま…">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "オンラインゲームの「サーバー遅延・ヒット登録ズレ（Desync）」の原因はPON光回線かISPルーティングか", "text": "あなたの基本的な概念は合っていますが、問題はジャンクションポイント（すべての接続がOLTに繋がる場所）よりもさらに下流で発生しています。そのため、全般的にPONやXGS-PONは現時点では非常に優れています。\n現場で何年も働いてきた身としては、GPONやXGS-PONを「良い」とは口が裂けても言えません。32〜64世帯で共有されている光技術のどこが良いのでしょうか？「顧客間で共有されている技術だからダメだ」と言われてDOCSISから乗り換えたのに、ISPが選んだPONファルターは結局何でしたか？ご想像通り、また共有型の光技術ですよ笑。\n共有型PONが良くないと思う例をあげましょう。「Dynamic Bandwidth Allocation (DBA)」という技術があります。これはOLT（ISP側）にあるアルゴリズムで、報告されたキューのステータスに基づいて上りスロットを割り当てるものです。\n簡単に言えば、アップロードするデータ量が多いほど、OLTはより多くのスロット時間をONTに割り当てます。\n授業でよく発言する子には先生が注目し、おとなしい子（アップロードをあまりしないONT）には注目しないようなものです。\nつまり基本的には、アップロードを乱用するほど、OLTは「優先権」すなわち上りスロットを多く与えるわけです…\nここで2つのことを非常に明確にしておきましょう。第一に、「サーバーの裏判定（Desync）」感や高いバッファリングは、ほぼ確実に下り（ダウンストリーム）の問題であり、上り（アップストリーム）ではありません。ヒット登録は両方に依存します。上りがあなたの操作を送信し、下りがサーバーからの確認を持ち帰ることでクライアントがキルマークを表示できるのです。\nOLTタイムスロットについては、私も以前試したことがあります。標準偏差を下げるために、hping3を使ってISPのファーストホップIPへ3,000 pps以上を送信していた時期がありました（ゲームパケットはWANのシェーパーでEFタグを維持してキューに並ばないようにしつつ、hping3側をCS0タグで送信）。目的はOLTの上りタイムスロットをより多く獲得するためです。しかし、ゲーム内で実際に違いが出たでしょうか？上りが既にひどくジッターを起こしている場合を除いて、全く効果はありませんでした。サーバーのティックレートの半分以下のジッター値であれば、非常に良好とみなされます。\n次に共有帯域幅についてですが、GPONの速度は下り2.4 Gbps、上り1.25 Gbpsです。プロバイダの最大プランが下り1 Gbps/上り500 Mbpsと仮定すると、ノードを完全に飽和させるには同時に2.5人が回線を使い切るだけで済みます。理論上は可能ですが、実用上、上りの飽和は非常に稀です。2〜3人のユーザーが同時に50GBのゲームをダウンロードする極端なケースでも、飽和状態はせいぜい約6分間しか続きません（彼らのハードウェアがその速度で書き込める前提ですが）。一般的な例として、4KのNetflixストリーミングは最大25 Mbpsしか使わないため、GPONの下りを使い切るには50台の同時4Kストリーミングが必要です。ではなぜピーク時に接続が悪く感じる人がいるのでしょうか？それはほぼ常に下り側ですが、ローカルノードの混雑ではなく、ルーティングやピアリングの問題によって引き起こされるのが一般的です。\nXGS-PON（10 Gbps）は実践においては完全に別次元で、飽和させることはほぼ不可能です。PCやサーバーを除けば、2 Gbpsすら引き出せる消費者向けデバイスはほとんど存在しませんし、できたとしても1〜2分程度です。4分未満で100GBをダウンロードできますが、その速度で無制限にダウンロードし続けられるストレージ構成を持っている人はいません。\n極端なケースでのGPON下りの飽和を否定するわけではありませんが、上りの飽和は例外的に稀です。ボトルネックはほぼ常にOLTの先、つまりISPのルーティングとピアリングにあります。私も以前はGPONやXGS-PONがゲームに悪いと思っていましたが、現在の要求水準からすれば全くそんなことはありません。GPONは近いうちに古さを露呈するかもしれませんが、XGS-PONなら少なくとも今後10年間は余裕で素晴らしいパフォーマンスを発揮するでしょう。\nISPプロバイダのモデレーターによるGPON飽和に関するこの調査を見てみてください。翻訳を使って読んでほしいのですが、全ての変数に対応しているわけではないものの、この文脈における優れた透明性が得られます。\nhttps://lafibre.info/gpon/le-gpon-ne-sature-pas-en-pratique-la-preuve\nまた、すべてのプレーヤーが同じPON技術を使用していることも覚えておいてください。\nせっかく長文を書いたのに、最後のリンクで自分自身と矛盾していませんか？\n翻訳して最初の投稿あたりを読んだのですが、文字通りこう書かれています：\n「データレートは制限されておらず、全員がフルスピードです。（念のため、GPONは最大2.5 Gbpsをサポートしているため、容量にはまだ十分な余裕があります。）一方で… ISPが異なる自治体の複数のOLTを次々と数珠繋ぎに配置している場合、アップリンクは混雑問題を顕著に表します（ここではやっていませんが）。これだけでも、ピーク時には1.4 Gbpsに達します（最初のOLTなので、実質的にほぼ満杯です）。その時点では、GPON、10G-EPON、DOCSIS/ケーブルなどは関係ありません。上りが追いつかない場合…」\nあなたは問題が上りではなく下りにあると言っていますが、この人物はすべての消費者が下りではまだフルスピードを出せているものの、上りは既に飽和している状況について言及しています…\n最後までしっかり読んでいないようですね。2ページ目を読めば、スレ主がグラフはOLTからのもの、つまりインバウンド（OLTへのインターネットトラフィック、すなわち下り）であると述べていることがわかります。表面的な理解は誤解を招くため、本当に理解するには深く掘り下げる必要があります。", "description": "ゲーム内で「サーバーの裏判定（Desync）」や弾の当たり判定の遅れを感じる現象について、GPON/XGS-PONの共有回線帯域が原因なのか、それともプロバイダ（ISP）のルーティングや非対称通信が原因なのかを巡り徹底議論されています。実測データや監視ツールの精度を巡る海外ユーザーたちの激しい議論を解説しま…", "inLanguage": "ja", "url": "https://aimswamp.com/articles/bb_15461.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.com/articles/bb_15461.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "datePublished": "2026-12-23T02:15:45.303548+00:00", "dateModified": "2026-12-23T02:15:45.303548+00:00", "commentCount": 14, "articleSection": "AIM練習・理論", "image": "https://aimswamp.com/ogp/ogp-aim.png", "comment": [{"@type": "Comment", "text": "2つのことを非常に明確にしておきましょう。第一に、「サーバーの裏判定」感や高いバッファリングは、ほぼ確実に下り（ダウンストリーム）の問題であり、上り（アップストリーム）ではありません。ヒット登録は両方に依存します。上りがあなたの操作を送信し、下りがサーバーからの確認を持ち帰ることでクライアントがキルマークを表示できるのです。\nOLTタイムスロットについては、私も以前試したことがあります。標準偏差を下げるために、hping3を使ってISPのファーストホップIPへ3,000 pps以上を送信していた時期がありました（ゲームパケットはWANのシェーパーでEFタグを維持してキューに並ばないようにしつつ、hping3側をCS0タグで送信）。目的はOLTの上りタイムスロットをより多く獲得するためです。しかし、ゲーム内で実際に違いが出たでしょうか？上りが既にひどくジッターを起こしている場合を除いて、全く効果はありませんでした。サーバーのティックレートの半分以下のジッター値であれば、非常に良好とみなされます。", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/bb_15461.html"}, "datePublished": "2026-12-23T02:15:45.303548+00:00"}, {"@type": "Comment", "text": "せっかく長文を書いたのに、最後のリンクで自分自身と矛盾していませんか？\n翻訳して最初の投稿あたりを読んだのですが、文字通りこう書かれています：\n「データレートは制限されておらず、全員がフルスピードです。（念のため、GPONは最大2.5 Gbpsをサポートしているため、容量にはまだ十分な余裕があります。）一方で… ISPが異なる自治体の複数のOLTを次々と数珠繋ぎに配置している場合、アップリンクは混雑問題を顕著に表します（ここではやっていませんが）。これだけでも、ピーク時には1.4 Gbpsに達します（最初のOLTなので、実質的にほぼ満杯です）。その時点では、GPON、10G-EPON、DOCSIS/ケーブルなどは関係ありません。上りが追いつかない場合…」\nあなたは問題が上りではなく下りにあると言っていますが、この人物はすべての消費者が下りではまだフルスピードを出せているものの、上りは既に飽和している状況について言及しています…", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/bb_15461.html"}, "datePublished": "2026-12-23T02:15:45.303548+00:00"}, {"@type": "Comment", "text": "自分が共有したグラフがどう機能しているのか理解すらしていませんね笑… このグラフが継続的な監視ソフトウェアではないことが分かっていますか？\n以下のように機能します：5分ごとにOLTでのDLとUPの値をスナップショットとして撮影します。\n例えるなら、マクドナルドに座っていて客を数えるのがあなたの仕事だが、5分間は目を閉じ、一瞬だけ目を開けて急いで客を数え、紙に書き留めてからまた5分間目を閉じる、これを繰り返すようなものです。このグラフが表しているのはそういうことです… 現実を正しく表していません。\n目を閉じている5分間の合間に多数の客が出入りしたとしても、目を閉じているためそれらを見落とすことになります。\nこの手のデータをISPの管理者に提示すれば、鼻で笑われるでしょう。提供されたリンクでこのデータを共有した人物は、フォーラムで自慢したり格好つけたりしたかっただけでしょうが、心の底ではこのグラフが無価値であることを知っているはずです。", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/bb_15461.html"}, "datePublished": "2026-12-23T02:15:45.303548+00:00"}, {"@type": "Comment", "text": "自分が共有したグラフがどう機能しているのか理解すらしていませんね笑… このグラフが継続的な監視ソフトウェアではないことが分かっていますか？\n以下のように機能します：5分ごとにOLTでのDLとUPの値をスナップショットとして撮影します。\n例えるなら、マクドナルドに座っていて客を数えるのがあなたの仕事だが、5分間は目を閉じ、一瞬だけ目を開けて急いで客を数え、紙に書き留めてからまた5分間目を閉じる、これを繰り返すようなものです。このグラフが表しているのはそういうことです… 現実を正しく表していません。\n目を閉じている5分間の合間に多数の客が出入りしたとしても、目を閉じているためそれらを見落とすことになります。\nこの手のデータをISPの管理者に提示すれば、鼻で笑われるでしょう。提供されたリンクでこのデータを共有した人物は、フォーラムで自慢したり格好つけたりしたかっただけでしょうが、心の底ではこのグラフが無価値であることを知っているはずです。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/bb_15461.html"}, "datePublished": "2026-12-23T02:15:45.303548+00:00"}, {"@type": "Comment", "text": "個人的には、ISPの問題および物理的なネットワーク自体が原因だと思います。CS:GO / CS2でも同じことが起きており（何年も私を悩ませており、可能なテストはすべてやりました）、ほぼすべてのFPSゲーム（VALORANT、Apex Legends、CoDなど）でほぼ同じです。CoDは比較的目立ちにくいですが、それでも発生します（UDPパケットに依存）。深夜、近所や全体のインターネット使用量が少ない時間帯には判定が非常によく通ります。\n住んでいる地域やインフラの質によって、インターネットは最悪になり得ます。GPON光回線では、近隣に入ってくる最初の信号接続が64〜128人に分割・共有されます。ISPが行うノードやルートにも依存します。\n私は離島に住んでいますが、他の街の人が良好なヒット登録を得ている時に、自分は何も当たらないという現象を目にします。そして時には、彼らが当たらない時に自分が当たることもあります。しかし、私の街はエリアに関わらずビルが多く最大の街であるため、大半の時間帯でヒット登録は最悪です。そして当然、多くのゲームで全員が適切に弾を当てられなくなります。離島ではノードが非", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/bb_15461.html"}, "datePublished": "2026-12-23T02:15:45.303548+00:00"}, {"@type": "Comment", "text": "ええ、私のLTEネットワークは、XGS-PON（ジッター1ms未満）よりも遥かに快適です。", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/bb_15461.html"}, "datePublished": "2026-12-23T02:15:45.303548+00:00"}, {"@type": "Comment", "text": "その通りです。人々が気づいていないのは、近頃のほとんどのISPが非対称ルーティングを使用しているということです。言い換えれば、出ていくトラフィック（アウトバウンド）と戻ってくるトラフィック（インバウンド）で同じ経路を使用しないということです。\n消費者であるあなたが見ることができるのは、アウトバウンドトラフィック（通常のWinMTR）のみであり、インバウンドの経路を見ることはできず、ISPしか把握していません。\n例をあげましょう：私の現在のISPは、インバウンドトラフィックにはTier 1ルーティングを使用していますが、アウトバウンドには使用していません（多くのIPトランジットを持つ独自のTier 3を使用）。\nその結果は？\nキエフからブリュッセルへのインバウンド：5ホップ\nブリュッセルからキエフへのアウトバウンド：16ホップ\n私のパケットがキエフの目的地に到達するには16台のルーターを経由する必要がありますが、キエフから入ってくるパケットは？たったの5ホップです。\n2つ目の例：\nイスタンブールからブリュッセルへのインバウンド：7ホップ", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/bb_15461.html"}, "datePublished": "2026-12-23T02:15:45.303548+00:00"}, {"@type": "Comment", "text": "じゃあ、なぜ私も同じ問題を抱えているんでしょうか？ドイツ出身で、Ping 4のドイツFaceitサーバーでプレイしています。WinMTRのインバウンドは最大5ホップですが、どうやって確認すればいいかわかりません。じゃあ私の問題は何なんですか笑", "author": {"@type": "Person", "name": "海外ユーザー4", "url": "https://aimswamp.com/articles/bb_15461.html"}, "datePublished": "2026-12-23T02:15:45.303548+00:00"}, {"@type": "Comment", "text": "勘弁してくださいよ、少しは読んで理解する努力をしてください… インバウンドのルーティング経路を知ることは不可能です。WinMTRで見えているのは「アウトバウンド経路」です。\nみんな読解力に深刻な問題がありますね。過去に大いに貢献してくれたユーザーたちが皆このフォーラムを去っていった理由がよく分かります…\nあと、ドイツ、オーストリア、ポーランドについては触れないでおきましょう。この3ヶ国はルーティングの問題で悪名高いですから。ちなみにドイツは以前、安かったという理由でアメリカからIPトランジットを購入していたほどです。", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/bb_15461.html"}, "datePublished": "2026-12-23T02:15:45.303548+00:00"}, {"@type": "Comment", "text": "じゃあISPが問題なら、解決策は何なんですか？", "author": {"@type": "Person", "name": "海外ユーザー5", "url": "https://aimswamp.com/articles/bb_15461.html"}, "datePublished": "2026-12-23T02:15:45.303548+00:00"}], "isBasedOn": "https://forums.blurbusters.com/viewtopic.php?t=15461"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.com/"}, {"@type": "ListItem", "position": 2, "name": "AIM練習・理論", "item": "https://aimswamp.com/index.html?sub=FPSAimTrainer"}, {"@type": "ListItem", "position": 3, "name": "オンラインゲームの「サーバー遅延・ヒット登録ズレ（Desync）」の原因はPON光回線かISPルーティングか", "item": "https://aimswamp.com/articles/bb_15461.html"}]}]</script>
+  <link rel="stylesheet" href="../style.css?v=a3cdbdc8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=optional" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">スレッド一覧</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a>
+            <span class="meta-sep">/</span>
+            <span>コメント 14件</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">オンラインゲームの「サーバー遅延・ヒット登録ズレ（Desync）」の原因はPON光回線かISPルーティングか</h1>
+          <p class="thread-source-line">
+            元スレッド: <a href="https://forums.blurbusters.com/viewtopic.php?t=15461" target="_blank" rel="noopener">Has anyone found a fix to desync in games? (Behind the server feeling)</a>
+          </p>
+        </header>
+
+        <section class="consensus-sheet">
+          <p class="consensus-hook">ゲーム内で「サーバーの裏判定（Desync）」や弾の当たり判定の遅れを感じる現象について、GPON/XGS-PONの共有回線帯域が原因なのか、それともプロバイダ（ISP）のルーティングや非対称通信が原因なのかを巡り徹底議論されています。実測データや監視ツールの精度を巡る海外ユーザーたちの激しい議論を解説します。</p>
+          <div class="consensus-head">スレッドの要点</div>
+          <ul class="consensus-list"><li>ゲーム内の「サーバーの裏判定（Desync）」やヒット登録不良は、近所のノード混雑よりもISPのルーティング（ピアリング）や非対称ルーティング（行きと帰りの経路の違い）が原因である可能性が高い。</li><li>光回線のGPON/XGS-PONにおける帯域共有問題は、理論上は発生し得るが、現実のプレイ感悪化の直接原因としてはルーティング遅延が支配的である。</li><li>一般的なMTR（WinMTR等）で確認できるのは自分のPCから出ていく「アウトバウンド（上り経路）」のみであり、サーバーから手元へ戻ってくる「インバウンド（下り経路）」を個人が測定・可視化することは困難である。</li></ul>
+        </section>
+
+        <section class="thread-log-section">
+          <div class="section-header">
+            <h2 class="section-title">コメント（14件）</h2>
+          </div>
+          <div class="rc-op-post" id="op-post"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span></div><div class="rc-body">あなたの基本的な概念は合っていますが、問題はジャンクションポイント（すべての接続がOLTに繋がる場所）よりもさらに下流で発生しています。そのため、全般的にPONやXGS-PONは現時点では非常に優れています。<br>現場で何年も働いてきた身としては、GPONやXGS-PONを「良い」とは口が裂けても言えません。32〜64世帯で共有されている光技術のどこが良いのでしょうか？「顧客間で共有されている技術だからダメだ」と言われてDOCSISから乗り換えたのに、ISPが選んだPONファルターは結局何でしたか？ご想像通り、また共有型の光技術ですよ笑。<br>共有型PONが良くないと思う例をあげましょう。「Dynamic Bandwidth Allocation (DBA)」という技術があります。これはOLT（ISP側）にあるアルゴリズムで、報告されたキューのステータスに基づいて上りスロットを割り当てるものです。<br>簡単に言えば、アップロードするデータ量が多いほど、OLTはより多くのスロット時間をONTに割り当てます。<br>授業でよく発言する子には先生が注目し、おとなしい子（アップロードをあまりしないONT）には注目しないようなものです。<br>つまり基本的には、アップロードを乱用するほど、OLTは「優先権」すなわち上りスロットを多く与えるわけです…<br>ここで2つのことを非常に明確にしておきましょう。第一に、「サーバーの裏判定（Desync）」感や高いバッファリングは、ほぼ確実に下り（ダウンストリーム）の問題であり、上り（アップストリーム）ではありません。ヒット登録は両方に依存します。上りがあなたの操作を送信し、下りがサーバーからの確認を持ち帰ることでクライアントがキルマークを表示できるのです。<br>OLTタイムスロットについては、私も以前試したことがあります。標準偏差を下げるために、hping3を使ってISPのファーストホップIPへ3,000 pps以上を送信していた時期がありました（ゲームパケットはWANのシェーパーでEFタグを維持してキューに並ばないようにしつつ、hping3側をCS0タグで送信）。目的はOLTの上りタイムスロットをより多く獲得するためです。しかし、ゲーム内で実際に違いが出たでしょうか？上りが既にひどくジッターを起こしている場合を除いて、全く効果はありませんでした。サーバーのティックレートの半分以下のジッター値であれば、非常に良好とみなされます。<br>次に共有帯域幅についてですが、GPONの速度は下り2.4 Gbps、上り1.25 Gbpsです。プロバイダの最大プランが下り1 Gbps/上り500 Mbpsと仮定すると、ノードを完全に飽和させるには同時に2.5人が回線を使い切るだけで済みます。理論上は可能ですが、実用上、上りの飽和は非常に稀です。2〜3人のユーザーが同時に50GBのゲームをダウンロードする極端なケースでも、飽和状態はせいぜい約6分間しか続きません（彼らのハードウェアがその速度で書き込める前提ですが）。一般的な例として、4KのNetflixストリーミングは最大25 Mbpsしか使わないため、GPONの下りを使い切るには50台の同時4Kストリーミングが必要です。ではなぜピーク時に接続が悪く感じる人がいるのでしょうか？それはほぼ常に下り側ですが、ローカルノードの混雑ではなく、ルーティングやピアリングの問題によって引き起こされるのが一般的です。<br>XGS-PON（10 Gbps）は実践においては完全に別次元で、飽和させることはほぼ不可能です。PCやサーバーを除けば、2 Gbpsすら引き出せる消費者向けデバイスはほとんど存在しませんし、できたとしても1〜2分程度です。4分未満で100GBをダウンロードできますが、その速度で無制限にダウンロードし続けられるストレージ構成を持っている人はいません。<br>極端なケースでのGPON下りの飽和を否定するわけではありませんが、上りの飽和は例外的に稀です。ボトルネックはほぼ常にOLTの先、つまりISPのルーティングとピアリングにあります。私も以前はGPONやXGS-PONがゲームに悪いと思っていましたが、現在の要求水準からすれば全くそんなことはありません。GPONは近いうちに古さを露呈するかもしれませんが、XGS-PONなら少なくとも今後10年間は余裕で素晴らしいパフォーマンスを発揮するでしょう。<br>ISPプロバイダのモデレーターによるGPON飽和に関するこの調査を見てみてください。翻訳を使って読んでほしいのですが、全ての変数に対応しているわけではないものの、この文脈における優れた透明性が得られます。<br>https://lafibre.info/gpon/le-gpon-ne-sature-pas-en-pratique-la-preuve<br>また、すべてのプレーヤーが同じPON技術を使用していることも覚えておいてください。<br>せっかく長文を書いたのに、最後のリンクで自分自身と矛盾していませんか？<br>翻訳して最初の投稿あたりを読んだのですが、文字通りこう書かれています：<br>「データレートは制限されておらず、全員がフルスピードです。（念のため、GPONは最大2.5 Gbpsをサポートしているため、容量にはまだ十分な余裕があります。）一方で… ISPが異なる自治体の複数のOLTを次々と数珠繋ぎに配置している場合、アップリンクは混雑問題を顕著に表します（ここではやっていませんが）。これだけでも、ピーク時には1.4 Gbpsに達します（最初のOLTなので、実質的にほぼ満杯です）。その時点では、GPON、10G-EPON、DOCSIS/ケーブルなどは関係ありません。上りが追いつかない場合…」<br>あなたは問題が上りではなく下りにあると言っていますが、この人物はすべての消費者が下りではまだフルスピードを出せているものの、上りは既に飽和している状況について言及しています…<br>最後までしっかり読んでいないようですね。2ページ目を読めば、スレ主がグラフはOLTからのもの、つまりインバウンド（OLTへのインターネットトラフィック、すなわち下り）であると述べていることがわかります。表面的な理解は誤解を招くため、本当に理解するには深く掘り下げる必要があります。</div></div>
+<div class="rc-tree">
+<div class="rc-node" id="c-bb_p126694"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">2つのことを非常に明確にしておきましょう。第一に、「サーバーの裏判定」感や高いバッファリングは、ほぼ確実に下り（ダウンストリーム）の問題であり、上り（アップストリーム）ではありません。ヒット登録は両方に依存します。上りがあなたの操作を送信し、下りがサーバーからの確認を持ち帰ることでクライアントがキルマークを表示できるのです。<br>OLTタイムスロットについては、私も以前試したことがあります。標準偏差を下げるために、hping3を使ってISPのファーストホップIPへ3,000 pps以上を送信していた時期がありました（ゲームパケットはWANのシェーパーでEFタグを維持してキューに並ばないようにしつつ、hping3側をCS0タグで送信）。目的はOLTの上りタイムスロットをより多く獲得するためです。しかし、ゲーム内で実際に違いが出たでしょうか？上りが既にひどくジッターを起こしている場合を除いて、全く効果はありませんでした。サーバーのティックレートの半分以下のジッター値であれば、非常に良好とみなされます。<br>次に共有帯域幅についてですが、GPONの速度は下り2.4 Gbps、上り1.25 Gbpsです。プロバイダの最大プランが下り1 Gbps/上り500 Mbpsと仮定すると、ノードを完全に飽和させるには同時に2.5人が回線を使い切るだけで済みます。理論上は可能ですが、実用上、上りの飽和は非常に稀です。2〜3人のユーザーが同時に50GBのゲームをダウンロードする極端なケースでも、飽和状態はせいぜい約6分間しか続きません（彼らのハードウェアがその速度で書き込める前提ですが）。一般的な例として、4KのNetflixストリーミングは最大25 Mbpsしか使わないため、GPONの下りを使い切るには50台の同時4Kストリーミングが必要です。ではなぜピーク時に接続が悪く感じる人がいるのでしょうか？それはほぼ常に下り側ですが、ローカルノードの混雑ではなく、ルーティングやピアリングの問題によって引き起こされるのが一般的です。<br>XGS-PON（10 Gbps）は実践においては完全に別次元で、飽和させることはほぼ不可能です。PCやサーバーを除けば、2 Gbpsすら引き出せる消費者向けデバイスはほとんど存在しませんし、できたとしても1〜2分程度です。4分未満で100GBをダウンロードできますが、その速度で無制限にダウンロードし続けられるストレージ構成を持っている人はいません。<br>極端なケースでのGPON下りの飽和を否定するわけではありませんが、上りの飽和は例外的に稀です。ボトルネックはほぼ常にOLTの先、つまりISPのルーティングとピアリングにあります。私も以前はGPONやXGS-PONがゲームに悪いと思っていましたが、現在の要求水準からすれば全くそんなことはありません。GPONは近いうちに古さを露呈するかもしれませんが、XGS-PONなら少なくとも今後10年間は余裕で素晴らしいパフォーマンスを発揮するでしょう。<br>ISPプロバイダのモデレーターによるGPON飽和に関するこの調査を見てみてください。翻訳を使って読んでほしいのですが、全ての変数に対応しているわけではないものの、この文脈における優れた透明性が得られます。<br>https://lafibre.info/gpon/le-gpon-ne-sature-pas-en-pratique-la-preuve<br>また、すべてのプレーヤーが同じPON技術を使用していることも覚えておいてください。<br>せっかく長文を書いたのに、最後のリンクで自分自身と矛盾していませんか？<br>翻訳して最初の投稿あたりを読んだのですが、文字通りこう書かれています：<br>「データレートは制限されておらず、全員がフルスピードです。（念のため、GPONは最大2.5 Gbpsをサポートしているため、容量にはまだ十分な余裕があります。）一方で… ISPが異なる自治体の複数のOLTを次々と数珠繋ぎに配置している場合、アップリンクは混雑問題を顕著に表します（ここではやっていませんが）。これだけでも、ピーク時には1.4 Gbpsに達します（最初のOLTなので、実質的にほぼ満杯です）。その時点では、GPON、10G-EPON、DOCSIS/ケーブルなどは関係ありません。上りが追いつかない場合…」<br>あなたは問題が上りではなく下りにあると言っていますが、この人物はすべての消費者が下りではまだフルスピードを出せているものの、上りは既に飽和している状況について言及しています…<br>最後までしっかり読んでいないようですね。2ページ目を読めば、スレ主がグラフはOLTからのもの、つまりインバウンド（OLTへのインターネットトラフィック、すなわち下り）であると述べていることがわかります。表面的な理解は誤解を招くため、本当に理解するには深く掘り下げる必要があります。</div></div></div>
+<div class="rc-node" id="c-bb_p126714"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">せっかく長文を書いたのに、最後のリンクで自分自身と矛盾していませんか？<br>翻訳して最初の投稿あたりを読んだのですが、文字通りこう書かれています：<br>「データレートは制限されておらず、全員がフルスピードです。（念のため、GPONは最大2.5 Gbpsをサポートしているため、容量にはまだ十分な余裕があります。）一方で… ISPが異なる自治体の複数のOLTを次々と数珠繋ぎに配置している場合、アップリンクは混雑問題を顕著に表します（ここではやっていませんが）。これだけでも、ピーク時には1.4 Gbpsに達します（最初のOLTなので、実質的にほぼ満杯です）。その時点では、GPON、10G-EPON、DOCSIS/ケーブルなどは関係ありません。上りが追いつかない場合…」<br>あなたは問題が上りではなく下りにあると言っていますが、この人物はすべての消費者が下りではまだフルスピードを出せているものの、上りは既に飽和している状況について言及しています…<br>最後までしっかり読んでいないようですね。2ページ目を読めば、スレ主がグラフはOLTからのもの、つまりインバウンド（OLTへのインターネットトラフィック、すなわち下り）であると述べていることがわかります。表面的な理解は誤解を招くため、本当に理解するには深く掘り下げる必要があります。<br>拡大してよく見たら、こんなものを真に受けることはできませんね。これらのグラフは、64世帯の光回線クライアントに対して24時間で最大145.63Mbpsのアウトバウンドトラフィックを報告しています。これって一体どれくらいですか？<br>クライアントあたり2mb/sですか？本気ですか？それに、これらのグラフには何の価値もありません。もし業界の人間なら、ISPが極めて高度な監視ソフトウェアを持っていることを知っているはずです。私が言っているそうした高度なソフトウェアは常に秘密保持契約（NDA）下にあるため、誰かがそうしたデータを公に共有した場合、即座に解雇されることは間違いありません。<br>ですから、そうした価値のないグラフはフォーラムで現実を偽って自慢するために共有されているだけです。<br>まず第一に、クライアントあたり2mb/sという捉え方自体が間違っています。全員が同時に2mb/sをアップロードしているというロジックですよね。そんなことは絶対に起こりません。私たちが話しているのはアップロードです。あなたの24時間アップロード監視データを共有できますか？丸1分間100mbのピークに達するかどうか見せてください。5gbのファイルをアップロードしている場合でも、100mbの速度なら50秒かかります。それでも承服できないなら、OLT側の証拠を示して自説を証明してみてください。</div></div></div>
+<div class="rc-node" id="c-bb_p126721"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">自分が共有したグラフがどう機能しているのか理解すらしていませんね笑… このグラフが継続的な監視ソフトウェアではないことが分かっていますか？<br>以下のように機能します：5分ごとにOLTでのDLとUPの値をスナップショットとして撮影します。<br>例えるなら、マクドナルドに座っていて客を数えるのがあなたの仕事だが、5分間は目を閉じ、一瞬だけ目を開けて急いで客を数え、紙に書き留めてからまた5分間目を閉じる、これを繰り返すようなものです。このグラフが表しているのはそういうことです… 現実を正しく表していません。<br>目を閉じている5分間の合間に多数の客が出入りしたとしても、目を閉じているためそれらを見落とすことになります。<br>この手のデータをISPの管理者に提示すれば、鼻で笑われるでしょう。提供されたリンクでこのデータを共有した人物は、フォーラムで自慢したり格好つけたりしたかっただけでしょうが、心の底ではこのグラフが無価値であることを知っているはずです。<br>ISPの監視ソフトウェアはNDA（秘密保持契約）下にあり、公開フォーラムで機密データを共有する人などいないと理解していますか？共有したグラフがそうしたものだと思っているなら、本当に世間知らずですね。</div></div></div>
+<div class="rc-node" id="c-bb_p126761"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">自分が共有したグラフがどう機能しているのか理解すらしていませんね笑… このグラフが継続的な監視ソフトウェアではないことが分かっていますか？<br>以下のように機能します：5分ごとにOLTでのDLとUPの値をスナップショットとして撮影します。<br>例えるなら、マクドナルドに座っていて客を数えるのがあなたの仕事だが、5分間は目を閉じ、一瞬だけ目を開けて急いで客を数え、紙に書き留めてからまた5分間目を閉じる、これを繰り返すようなものです。このグラフが表しているのはそういうことです… 現実を正しく表していません。<br>目を閉じている5分間の合間に多数の客が出入りしたとしても、目を閉じているためそれらを見落とすことになります。<br>この手のデータをISPの管理者に提示すれば、鼻で笑われるでしょう。提供されたリンクでこのデータを共有した人物は、フォーラムで自慢したり格好つけたりしたかっただけでしょうが、心の底ではこのグラフが無価値であることを知っているはずです。<br>ISPの監視ソフトウェアはNDA（秘密保持契約）下にあり、公開フォーラムで機密データを共有する人などいないと理解していますか？共有したグラフがそうしたものだと思っているなら、本当に世間知らずですね。<br>証拠で何も証明できないあなたのような人ほど、知り尽くしているかのように自慢するんですよね。ええ、5分間隔で取得されていますが、あなたのロジックで言えば、その5分間の間で常に正確に飽和しているとでも言うのですか？監視ツールがNDA下にあるという理由の裏に自分の論理を隠すのはやめなさい。データで証明してください。ここは議論する場所であり、誰かと意見が異なるならデータや調査で証明すべきです。皮肉を言っても正しくなるわけではなく、時間を割いて読んでいる全員に対する不敬でしかありません。時間の無駄です。</div></div></div>
+<div class="rc-node" id="c-bb_p126762"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">個人的には、ISPの問題および物理的なネットワーク自体が原因だと思います。CS:GO / CS2でも同じことが起きており（何年も私を悩ませており、可能なテストはすべてやりました）、ほぼすべてのFPSゲーム（VALORANT、Apex Legends、CoDなど）でほぼ同じです。CoDは比較的目立ちにくいですが、それでも発生します（UDPパケットに依存）。深夜、近所や全体のインターネット使用量が少ない時間帯には判定が非常によく通ります。<br>住んでいる地域やインフラの質によって、インターネットは最悪になり得ます。GPON光回線では、近隣に入ってくる最初の信号接続が64〜128人に分割・共有されます。ISPが行うノードやルートにも依存します。<br>私は離島に住んでいますが、他の街の人が良好なヒット登録を得ている時に、自分は何も当たらないという現象を目にします。そして時には、彼らが当たらない時に自分が当たることもあります。しかし、私の街はエリアに関わらずビルが多く最大の街であるため、大半の時間帯でヒット登録は最悪です。そして当然、多くのゲームで全員が適切に弾を当てられなくなります。離島ではノードが非常に限られています。ビルが密集したエリアでテストしましたが、どのISPであっても、小規模な住宅街より遥かに最悪でした。<br>悪夢のようなヒット登録のピークは、休日や週末、あるいは誰もが家でスマホやTVを見始める夜の始まりによく発生します。現実のイベントでほとんどの人が外出している時には、ヒット登録が非常に良好になることに気づきました。<br>住宅街の建物に囲まれているほど、この問題に悩まされることになると思います。<br>4つのISP、光回線、4G、5G、さらにはStarlinkまでテストしました。Starlinkも私の地域では同じ問題に苦しんでいます（アフリカに依存しており、非常に少ない全体帯域幅に多数のアフリカ人が集中しているため）。<br>このウェブサイトではStarlinkを含む多くのISP帯域幅を確認できます！ https://www.peeringdb.com/<br>ウェブサイトを見れば、帯域幅が目的地やルートに依存していることがわかります。例えば私のISPの場合、シンガポールへ10Gb、南アフリカへ100Gb、フランスへ10Gb、島内ネットワークは2Gbとなっています。<br>帯域幅の使用量の取り扱い方が、UDPパケットに歪みを生じさせているに違いありません。<br>EMI理論、電気環境、多数の異なるPC、異なる場所をテストしました。<br>結論として、原因はISPです。</div></div></div>
+<div class="rc-node" id="c-bb_p126769"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ええ、私のLTEネットワークは、XGS-PON（ジッター1ms未満）よりも遥かに快適です。</div></div></div>
+<div class="rc-node" id="c-bb_p126770"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">その通りです。人々が気づいていないのは、近頃のほとんどのISPが非対称ルーティングを使用しているということです。言い換えれば、出ていくトラフィック（アウトバウンド）と戻ってくるトラフィック（インバウンド）で同じ経路を使用しないということです。<br>消費者であるあなたが見ることができるのは、アウトバウンドトラフィック（通常のWinMTR）のみであり、インバウンドの経路を見ることはできず、ISPしか把握していません。<br>例をあげましょう：私の現在のISPは、インバウンドトラフィックにはTier 1ルーティングを使用していますが、アウトバウンドには使用していません（多くのIPトランジットを持つ独自のTier 3を使用）。<br>その結果は？<br>キエフからブリュッセルへのインバウンド：5ホップ<br>ブリュッセルからキエフへのアウトバウンド：16ホップ<br>私のパケットがキエフの目的地に到達するには16台のルーターを経由する必要がありますが、キエフから入ってくるパケットは？たったの5ホップです。<br>2つ目の例：<br>イスタンブールからブリュッセルへのインバウンド：7ホップ<br>ブリュッセルからイスタンブールへのアウトバウンド：19ホップ<br>繰り返しになりますが、私のパケットがイスタンブールに到達するには19台のルーターを経由する必要がありますが、イスタンブールのトルコ人はたった7ホップで私に到達できます。<br>私の考えでは、この種のルーティングのズレこそが、オンラインゲームにおける同期ズレ感を生み出すことに深く結びついているのです。<br>5分間のスナップショット間隔の間で常に飽和していると私がどこで言いましたか？一度も言っていません。私が言ったのは、それが現実の誤った表現であり、業界の誰一人としてその手のグラフを真に受けていないということです。内部的にISPははるかに高度な「継続的」監視ソフトウェアを持っているからです。<br>繰り返しになりますが、あなたが以前共有したグラフは、例えば数秒ごとにピンを送信するといった優れた粒度を使用する代わりに、5分ごとに単一のIPアドレスに1回だけピンを打っているのと同等です。</div></div></div>
+<div class="rc-node" id="c-bb_p126773"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー4</span><span class="rc-score">+1 pts</span></div><div class="rc-body">じゃあ、なぜ私も同じ問題を抱えているんでしょうか？ドイツ出身で、Ping 4のドイツFaceitサーバーでプレイしています。WinMTRのインバウンドは最大5ホップですが、どうやって確認すればいいかわかりません。じゃあ私の問題は何なんですか笑</div></div></div>
+<div class="rc-node" id="c-bb_p126777"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">勘弁してくださいよ、少しは読んで理解する努力をしてください… インバウンドのルーティング経路を知ることは不可能です。WinMTRで見えているのは「アウトバウンド経路」です。<br>みんな読解力に深刻な問題がありますね。過去に大いに貢献してくれたユーザーたちが皆このフォーラムを去っていった理由がよく分かります…<br>あと、ドイツ、オーストリア、ポーランドについては触れないでおきましょう。この3ヶ国はルーティングの問題で悪名高いですから。ちなみにドイツは以前、安かったという理由でアメリカからIPトランジットを購入していたほどです。</div></div></div>
+<div class="rc-node" id="c-bb_p126786"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー5</span><span class="rc-score">+1 pts</span></div><div class="rc-body">じゃあISPが問題なら、解決策は何なんですか？</div></div></div>
+<div class="rc-node" id="c-bb_p126788"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">混雑の少ない場所を探すことです。テストするために、家がたくさんある小さな町のAirbnbを借りようかと考えています。私にとって本当の希望は空からやってきます。StarlinkやAmazon LEOが改善を続ければの話ですが。<br>Starlinkは最近私の島で大幅に改善され、切断もなくなりPingは36から50の間です。あと6ヶ月から1年で、さらにPingが低い新世代の衛星を使用し始める予定です！<br>ところでどこにお住まいですか？私はレユニオン島です。</div></div></div>
+<div class="rc-node" id="c-bb_p126790"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー5</span><span class="rc-score">+1 pts</span></div><div class="rc-body">スペインです。</div></div></div>
+<div class="rc-node" id="c-bb_p126871"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー6</span><span class="rc-score">+1 pts</span></div><div class="rc-body">blah blah blah</div></div></div>
+<div class="rc-node" id="c-bb_p129545"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー7</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ねえ、それらのメールを削除したことで本当にラグは直ったの？今でも100%直ったまま？それとも、そこまで酷くはないにしても再発した？</div></div></div>
+</div>
+        </section>
+
+        <section class="analysis-section">
+          <div class="section-header">
+            <h2 class="section-title">ひとことノート</h2>
+          </div>
+          <div class="analysis-prose">
+            <p class="analysis-para">オンラインゲーム、特に高フレームレートかつシビアな判定が要求されるFPS（VALORANT、CS2、Apex Legends等）において、相手に弾が当たらない、障害物の影に入ったのに倒される（「Desync」や「Behind the server」と呼ばれる現象）という悩みは世界中のプレイヤーを悩ませています。</p>
+<h3 class="analysis-subhead">1. PON技術と帯域共有のリアル</h3>
+<p class="analysis-para">光回線のインフラにおいて、1本の光ファイバーを分岐して複数世帯で共有するGPON（下り2.4Gbps/上り1.25Gbps）や、次世代のXGS-PON（上下10Gbps）が広く普及しています。スレッド内では「近隣住民が回線を使い切ることでパケット遅延が起きるのではないか」という懸念が示されていますが、ネットワークに詳しいユーザーからは、単なる近所の帯域圧迫（ローカルノードの混雑）がヒット判定のズレを引き起こすケースは極めて稀であると指摘されています。</p>
+<h3 class="analysis-subhead">2. 非対称ルーティング（Asymmetric Routing）の罠</h3>
+<p class="analysis-para">最も大きな議論の焦点となっているのが、ISP内部およびプロバイダ間における「非対称ルーティング」です。データパケットが自分のPCからゲームサーバーへ向かうルート（アウトバウンド）と、ゲームサーバーから自分のPCへ戻ってくるルート（インバウンド）は、必ずしも同じ経路を通りません。ユーザーがWinMTRなどのツールで測定できるのはアウトバウンドのホップ数（経路）のみであり、インバウンド側で多くのルーターを経由して遅延やパケットゆらぎ（Jitter）が発生していても、ユーザー側からそれを可視化することは不可能です。</p>
+<h3 class="analysis-subhead">3. 地域・インフラ依存の問題と解決策</h3>
+<p class="analysis-para">離島や地方、あるいは特定のプロバイダ（ドイツやスペイン等の事例が挙げられています）では、プロバイダが所有するピアリング帯域の不足により特定時間帯（休日や夜間）にパケットの歪みが発生しやすくなります。これに対する実質的な解決策としては、プロバイダの変更、よりルーティング経路の空いている地域への引っ越し、あるいは次世代Starlinkなどの低軌道衛星通信への期待などが語られています。</p>
+          </div>
+        </section>
+
+        <nav class="related-section" aria-label="その他のスレッド">
+          <div class="section-header">
+            <h2 class="section-title">他のスレッド</h2>
+            <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
+          </div>
+          <ul class="related-list">
+            <li class="related-item"><a class="related-link" href="bb_14302.html">【入力遅延・スタッター解消劇】CPUとマザーボード刷新で解決かと思いきや……最終的に原因不明で問題が再発した悲劇</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 9件</div></li><li class="related-item"><a class="related-link" href="bb_15937.html">15年続くPCの入力遅延・同期ズレ問題の泥沼と、不毛な議論の総括</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 12件</div></li><li class="related-item"><a class="related-link" href="bb_15945.html">入力遅延の正体は電気ではなくWindowsのモニター音声出力だった？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 5件</div></li><li class="related-item"><a class="related-link" href="bb_15942.html">時間経過で悪化するマウスの重みと入力遅延はポータブル電源でも直らない？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 5件</div></li><li class="related-item"><a class="related-link" href="bb_15801.html">電源ノイズと入力遅延：自作LiFePO4バッテリー給電とUSB端子の影響</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 14件</div></li>
+          </ul>
+        </nav>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
+        </form>
+
+        <section class="gear-section">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          <p class="analysis-para">このスレッドでは特定製品の指定はありません（エイム技術・設定中心の議論）。</p>
+        </section>
+
+        <section class="x-account-section"><div class="section-header"><h2 class="section-title">X (Twitter)</h2></div><div class="x-account-box"><a class="x-account-link" href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp ↗</a></div></section>
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
+        <div>UPDATED: 2026.12.23 · 532 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
+        <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {
+      const u = window.location.href;
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }
+    function copyPageUrl(btn) {
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+  </script>
+</body>
+</html>
