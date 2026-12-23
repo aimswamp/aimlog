@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Logicool G100sのTeensyカスタムファームウェア改造：応答速度短縮とセンサー限界調整 | エイム沼の海外ログ</title>
+  <meta name="description" content="Overclock.netの改造コミュニティにて、Teensyマイクロコントローラを用いてLogicool G100sのファームウェアを自作するプロジェクトが公開されました。1000Hzポーリングレートの実現やボタン応答速度の劇的な改善、フレームレート制御による追従速度向上が検証されています。 Teensy…">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GVJ6WP67D7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GVJ6WP67D7');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
+      var itemName = a.dataset.itemName || '';
+      if (!itemName) {
+        var card = a.closest('.gear-row, .rank-row, .device-summary-box, .device-index-row');
+        var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hero-name, .device-index-name') : null;
+        itemName = nameEl ? nameEl.textContent.trim() : '';
+      }
+      gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
+    });
+  </script>
+  <link rel="canonical" href="https://aimswamp.com/articles/ocn_1588408.html">
+  <link rel="alternate" type="application/atom+xml" title="エイム沼の海外ログ Atom Feed" href="https://aimswamp.com/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="Logicool G100sのTeensyカスタムファームウェア改造：応答速度短縮とセンサー限界調整 | エイム沼の海外ログ">
+  <meta property="og:description" content="Overclock.netの改造コミュニティにて、Teensyマイクロコントローラを用いてLogicool G100sのファームウェアを自作するプロジェクトが公開されました。1000Hzポーリングレートの実現やボタン応答速度の劇的な改善、フレームレート制御による追従速度向上が検証されています。 Teensy…">
+  <meta property="og:url" content="https://aimswamp.com/articles/ocn_1588408.html">
+  <meta property="og:image" content="https://aimswamp.com/ogp/ogp-mouse.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.com/ogp/ogp-mouse.png">
+  <meta name="twitter:site" content="@aimswamp">
+  <meta name="twitter:title" content="Logicool G100sのTeensyカスタムファームウェア改造：応答速度短縮とセンサー限界調整 | エイム沼の海外ログ">
+  <meta name="twitter:description" content="Overclock.netの改造コミュニティにて、Teensyマイクロコントローラを用いてLogicool G100sのファームウェアを自作するプロジェクトが公開されました。1000Hzポーリングレートの実現やボタン応答速度の劇的な改善、フレームレート制御による追従速度向上が検証されています。 Teensy…">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "Logicool G100sのTeensyカスタムファームウェア改造：応答速度短縮とセンサー限界調整", "text": "機能：\n- 1000Hz / 1ms レポートレート\n- G303よりも5ms高速なボタン応答速度\n- ファームウェアによるスケーリングなしの最大10500ネイティブCPI（ただしジッターが大きく実用的ではないレベル）\n- G402などと同様の83.33単位のDPIステップ... \nG100s用Teensy改造およびカスタムファームウェア", "description": "Overclock.netの改造コミュニティにて、Teensyマイクロコントローラを用いてLogicool G100sのファームウェアを自作するプロジェクトが公開されました。1000Hzポーリングレートの実現やボタン応答速度の劇的な改善、フレームレート制御による追従速度向上が検証されています。 Teensy…", "inLanguage": "ja", "url": "https://aimswamp.com/articles/ocn_1588408.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.com/articles/ocn_1588408.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "datePublished": "2026-12-22T16:22:28.614715+00:00", "dateModified": "2026-12-22T16:22:28.614715+00:00", "commentCount": 25, "articleSection": "マウス", "image": "https://aimswamp.com/ogp/ogp-mouse.png", "comment": [{"@type": "Comment", "text": "これはとんでもなく素晴らしい成果だな、心からリスペクトするよ！", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/ocn_1588408.html"}, "datePublished": "2026-12-22T16:22:28.614715+00:00"}, {"@type": "Comment", "text": "うわ、すごい。格好いいな。", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/ocn_1588408.html"}, "datePublished": "2026-12-22T16:22:28.614715+00:00"}, {"@type": "Comment", "text": "この人に心からの拍手を送りたい。これまでも掲示板で素晴らしい知識を披露しているのを見てきたが、このプロジェクトでqsxcvがレベル2のスーパージェニウスであることが確定したね。", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/ocn_1588408.html"}, "datePublished": "2026-12-22T16:22:28.614715+00:00"}, {"@type": "Comment", "text": "引用：\n完全に同意だ。", "author": {"@type": "Person", "name": "海外ユーザー4", "url": "https://aimswamp.com/articles/ocn_1588408.html"}, "datePublished": "2026-12-22T16:22:28.614715+00:00"}, {"@type": "Comment", "text": "素晴らしい成果だ！\nサイドボタンさえあれば、これら全て（G100sも含めて）買い揃えたいくらいだよ。", "author": {"@type": "Person", "name": "海外ユーザー5", "url": "https://aimswamp.com/articles/ocn_1588408.html"}, "datePublished": "2026-12-22T16:22:28.614715+00:00"}, {"@type": "Comment", "text": "うわあ…本当にやり遂げたんだね！見事な仕事だ！", "author": {"@type": "Person", "name": "海外ユーザー6", "url": "https://aimswamp.com/articles/ocn_1588408.html"}, "datePublished": "2026-12-22T16:22:28.614715+00:00"}, {"@type": "Comment", "text": "なんてことだ、凄すぎる。", "author": {"@type": "Person", "name": "海外ユーザー7", "url": "https://aimswamp.com/articles/ocn_1588408.html"}, "datePublished": "2026-12-22T16:22:28.614715+00:00"}, {"@type": "Comment", "text": "最高にクールな作業だ！さっそくTeensyとレギュレータを注文したよ。", "author": {"@type": "Person", "name": "海外ユーザー8", "url": "https://aimswamp.com/articles/ocn_1588408.html"}, "datePublished": "2026-12-22T16:22:28.614715+00:00"}, {"@type": "Comment", "text": "かなり凄いね。最高追従速度にどう影響するかなど、パフォーマンスの詳細をもっと知りたいな。G100sは最高追従速度の低さ以外は大好きだったから。", "author": {"@type": "Person", "name": "海外ユーザー9", "url": "https://aimswamp.com/articles/ocn_1588408.html"}, "datePublished": "2026-12-22T16:22:28.614715+00:00"}, {"@type": "Comment", "text": "引用：\nしかも頑なに大文字を使わないスタイルを貫いている…まさに「マウスの囁き手（ウィスパラー）」と呼ぶにふさわしい人物だね。", "author": {"@type": "Person", "name": "海外ユーザー10", "url": "https://aimswamp.com/articles/ocn_1588408.html"}, "datePublished": "2026-12-22T16:22:28.614715+00:00"}], "keywords": "Logicool G100s, Logicool G303, Logicool G402", "isBasedOn": "https://www.overclock.net/threads/teensy-mod-and-firmware-for-g100s.1588408/"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.com/"}, {"@type": "ListItem", "position": 2, "name": "マウス", "item": "https://aimswamp.com/index.html?sub=MouseReview"}, {"@type": "ListItem", "position": 3, "name": "Logicool G100sのTeensyカスタムファームウェア改造：応答速度短縮とセンサー限界調整", "item": "https://aimswamp.com/articles/ocn_1588408.html"}]}]</script>
+  <link rel="stylesheet" href="../style.css?v=a3cdbdc8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=optional" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">スレッド一覧</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a>
+            <span class="meta-sep">/</span>
+            <span>コメント 25件</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">Logicool G100sのTeensyカスタムファームウェア改造：応答速度短縮とセンサー限界調整</h1>
+          <p class="thread-source-line">
+            元スレッド: <a href="https://www.overclock.net/threads/teensy-mod-and-firmware-for-g100s.1588408/" target="_blank" rel="noopener">teensy mod and firmware for g100s</a>
+          </p>
+        </header>
+
+        <section class="consensus-sheet">
+          <p class="consensus-hook">Overclock.netの改造コミュニティにて、Teensyマイクロコントローラを用いてLogicool G100sのファームウェアを自作するプロジェクトが公開されました。1000Hzポーリングレートの実現やボタン応答速度の劇的な改善、フレームレート制御による追従速度向上が検証されています。</p>
+          <div class="consensus-head">スレッドの要点</div>
+          <ul class="consensus-list"><li>Teensy等のマイコンを用いた自作ファームウェア改造により、純正基板や純正ファームウェアの制限を超えた性能向上が可能。</li><li>ボタン応答速度の短縮（G303比で5ms高速化）や1000Hzポーリングレート化が実現されている。</li><li>センサー（AM010）のフレームレートレジスタ調整により、最高追従速度（PCS）がわずかに改善する。</li></ul>
+        </section>
+        <section class="gear-section gear-section-mobile-top">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-pos">高評価</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Logicool%20G100s">Logicool G100s</a></h3>
+              <p class="gear-desc">軽量で形状の評価が高いが、純正状態では最高追従速度やポーリングレートに制限がある。カスタムファームウェアにより1000Hz化とクリック応答速度向上が達成された。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G100s" href="https://www.amazon.co.jp/s?k=Logicool+G100s&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G100s" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G100s%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/logicool-g303.html">Logicool G303</a></h3>
+              <p class="gear-desc">クリック応答速度の比較対象として言及され、カスタムG100sの方が5ms高速であると示された。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/logicool-g303.html">海外評判まとめ（4スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G303" href="https://www.amazon.co.jp/s?k=Logicool+G303&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G303" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G303%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Logicool%20G402">Logicool G402</a></h3>
+              <p class="gear-desc">DPIステップの仕様やセンサーのフレームレートレジスタ設定の比較対象として言及された。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G402" href="https://www.amazon.co.jp/s?k=Logicool+G402&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G402" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G402%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="thread-log-section">
+          <div class="section-header">
+            <h2 class="section-title">コメント（25件）</h2>
+          </div>
+          <div class="rc-op-post" id="op-post"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span></div><div class="rc-body">機能：<br>・1000Hz / 1ms レポートレート<br>・G303よりも5ms高速なボタン応答速度<br>・ファームウェアによるスケーリングなしの最大10500ネイティブCPI（ただしジッターが大きく実用的ではないレベル）<br>・G402などと同様の83.33単位のDPIステップ...<br>G100s用Teensy改造およびカスタムファームウェア</div></div>
+<div class="rc-tree">
+<div class="rc-node" id="c-ocn_p24812035"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">これはとんでもなく素晴らしい成果だな、心からリスペクトするよ！</div></div></div>
+<div class="rc-node" id="c-ocn_p24812128"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">うわ、すごい。格好いいな。</div></div></div>
+<div class="rc-node" id="c-ocn_p24812136"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">この人に心からの拍手を送りたい。これまでも掲示板で素晴らしい知識を披露しているのを見てきたが、このプロジェクトでqsxcvがレベル2のスーパージェニウスであることが確定したね。</div></div></div>
+<div class="rc-node" id="c-ocn_p24812154"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー4</span><span class="rc-score">+1 pts</span></div><div class="rc-body">引用：<br>完全に同意だ。</div></div></div>
+<div class="rc-node" id="c-ocn_p24812168"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー5</span><span class="rc-score">+1 pts</span></div><div class="rc-body">素晴らしい成果だ！<br>サイドボタンさえあれば、これら全て（G100sも含めて）買い揃えたいくらいだよ。</div></div></div>
+<div class="rc-node" id="c-ocn_p24812179"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー6</span><span class="rc-score">+1 pts</span></div><div class="rc-body">うわあ…本当にやり遂げたんだね！見事な仕事だ！</div></div></div>
+<div class="rc-node" id="c-ocn_p24812184"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー7</span><span class="rc-score">+1 pts</span></div><div class="rc-body">なんてことだ、凄すぎる。</div></div></div>
+<div class="rc-node" id="c-ocn_p24812187"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー8</span><span class="rc-score">+1 pts</span></div><div class="rc-body">最高にクールな作業だ！さっそくTeensyとレギュレータを注文したよ。</div></div></div>
+<div class="rc-node" id="c-ocn_p24812294"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー9</span><span class="rc-score">+1 pts</span></div><div class="rc-body">かなり凄いね。最高追従速度にどう影響するかなど、パフォーマンスの詳細をもっと知りたいな。G100sは最高追従速度の低さ以外は大好きだったから。</div></div></div>
+<div class="rc-node" id="c-ocn_p24812296"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー10</span><span class="rc-score">+1 pts</span></div><div class="rc-body">引用：<br>しかも頑なに大文字を使わないスタイルを貫いている…まさに「マウスの囁き手（ウィスパラー）」と呼ぶにふさわしい人物だね。</div></div></div>
+<div class="rc-node" id="c-ocn_p24812425"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー11</span><span class="rc-score">+1 pts</span></div><div class="rc-body">素晴らしい成果だ。<br>引用：<br>自分も同じく知りたい。</div></div></div>
+<div class="rc-node" id="c-ocn_p24812440"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー12</span><span class="rc-score">+1 pts</span></div><div class="rc-body">本当に素晴らしい。完璧を追求し続ける君の進歩には毎回驚かされるよ！</div></div></div>
+<div class="rc-node" id="c-ocn_p24812986"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー13</span><span class="rc-score">+1 pts</span></div><div class="rc-body">うわあ、いいね。<br>自作ファームウェアの中でトラッキングの違いを自在に切り替えて色々と試せるのは、きっとすごく楽しいだろうな。</div></div></div>
+<div class="rc-node" id="c-ocn_p24813230"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー14</span><span class="rc-score">+1 pts</span></div><div class="rc-body">素晴らしいね！<br>トラッキング速度などに影響があるのか自分も興味があるよ。MouseTesterのスクリーンショットを見せてもらうことはできるかい？</div></div></div>
+<div class="rc-node" id="c-ocn_p24813232"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー15</span><span class="rc-score">+1 pts</span></div><div class="rc-body">圧巻だ！<br>引用：<br>自分もだ。<br>+1</div></div></div>
+<div class="rc-node" id="c-ocn_p24813331"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">引用：<br>これだ。ぜひ頼む。</div></div></div>
+<div class="rc-node" id="c-ocn_p24813457"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">Logicoolのどのマウスの純正ファームウェアも特に悪い部分があるわけではないし、フレームレートを追い込んでもせいぜい約5%向上する程度だよ。<br>注：自分が使ったこのAM010個体は運が良くて、改造前から他のG100sより少し高い速度まで動作していたんだ：http://www.overclock.net/t/1574730/logitech-g100s/0_100#post_24471718<br>これはTeensy化したG100sでフレームレートを最大に設定した時のデータ。（G100sはFRレジスタに0x82を書き込み、G402は0x84を書き込む。数値が低いほど高フレームレートになり、ここでは0x80を使用した）<br>G302やG100sのレジスタ設定を使えば、もう少し高くなるかもしれない。</div></div></div>
+<div class="rc-node" id="c-ocn_p24813577"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー16</span><span class="rc-score">+1 pts</span></div><div class="rc-body">作業量が多すぎるな。G1やMX300用だったらやったかもしれないけれど。</div></div></div>
+<div class="rc-node" id="c-ocn_p24813971"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー12</span><span class="rc-score">+1 pts</span></div><div class="rc-body">@qsxcv ポーリング間隔はどんな感じになっている？<br>このコードを自分のTeensy 502用コードにコピーしようとすると、2msごとのポーリングになってしまうんだ。<br>コード：<br>Code:<br>UDINT &amp;= ~(1&lt;&lt;SOFI);<br>while(!(UDINT &amp; (1&lt;&lt;SOFI)));</div></div></div>
+<div class="rc-node" id="c-ocn_p24814002"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">自分の環境では常に1msになっているよ。<br>メインループの残りのコードはどんな感じになっている？</div></div></div>
+<div class="rc-node" id="c-ocn_p24814134"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー12</span><span class="rc-score">+1 pts</span></div><div class="rc-body">引用：<br>これが自分のメインループとセットアップだよ。計算が省けるから、君の102用コードからいくつか流用させてもらったんだ。</div></div></div>
+<div class="rc-node" id="c-ocn_p24814154"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー17</span><span class="rc-score">+1 pts</span></div><div class="rc-body">LOD（リフトオフディスタンス）の具合はどう？</div></div></div>
+<div class="rc-node" id="c-ocn_p24814368"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">@furiosus usb_mouse_update は自分のものと全く同じかい？ ボタンのポーリング処理を外してみたらどうなる？<br>ちなみに、ループ内で spi_reg_write(0x02, 0x00); // 残留モーションをクリア を実行しては駄目だよ。バーストリードとの間に発生した動きが失われてしまうからね。<br>引用：<br>LODはG100sやG402と同じだけど、レジスタを調整すれば少しチューニングできると思う。</div></div></div>
+<div class="rc-node" id="c-ocn_p24814559"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー18</span><span class="rc-score">+1 pts</span></div><div class="rc-body">本当に素晴らしい、見事な出来だ！<br>自分たちで独自のファームウェアを作り、すぐに3Dプリントでシェルを作るようになる新しい時代の始まりだな。目に浮かぶよ！！！！<br>ところで、AbyssusやSenseiでこれを試す予定はあるかい？Avago A9500の加速度を抑えることができたら最高だし、あるいはAbyssusのスムージングを除去してRazer Synapseなしで使えるようにするとかさ。</div></div></div>
+<div class="rc-node" id="c-ocn_p24814628"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー19</span><span class="rc-score">+1 pts</span></div><div class="rc-body">引用：<br>qsxcvがファームウェアを作れるなら、あとはCAD設計ができる人が必要だね。それからちゃんとした工場を見つけて資金を募るんだ。CADの知識がある人を見つけるのは難しくないし、デザインが魅力的であれば資金集めも難しくないはず。一番難しいのは工場探しだろうね。<br>9500/9800の「加速度」問題はコードとレーザーの組み合わせによるものだ。どちらかといえばレーザー側の影響が大きいと思う。言い換えれば、それらのセンサーをLEDセンサー（光学式）のように挙動させることはできない。だからこそPMW3310が存在するんだから。</div></div></div>
+</div>
+        </section>
+
+        <section class="analysis-section">
+          <div class="section-header">
+            <h2 class="section-title">ひとことノート</h2>
+          </div>
+          <div class="analysis-prose">
+            <p class="analysis-para">本スレッドは、Overclock.netのマウス改造コミュニティにおいて歴史的な名機とされる「Logicool G100s」に、Teensyマイクロコントローラを組み込んで自作ファームウェアを書き込むハードウェア・ソフトウェア双方のカスタムプロジェクトに関する技術的議論です。</p>
+<h3 class="analysis-subhead">1. G100sの魅力と当時の技術的課題</h3>
+<p class="analysis-para">Logicool G100sは、その軽量かつシンプルな卵型形状により、多くの競技ゲーマーから長年愛されてきたマウスです。しかし、純正状態ではポーリングレートが500Hzに制限されていたり、クリック遅延や最高追従速度（PCS: Physical Control Speed）に限界があるという欠点を抱えていました。</p>
+<h3 class="analysis-subhead">2. Teensyマイコンによる完全制御</h3>
+<p class="analysis-para">投稿者（qsxcv氏）は、マウス内部に小型マイコン「Teensy」を搭載し、光学センサー（AM010）からSPI通信で直接生データを読み取る独自ファームウェアを開発しました。これにより、標準のレポートレートを1000Hz（1ms間隔）へ引き上げると同時に、不要なデバウンス処理を排除してLogicool G303よりもさらに5ms高速なクリック応答性能を達成しています。</p>
+<h3 class="analysis-subhead">3. センサーレジスタの直接操作による性能追求</h3>
+<p class="analysis-para">自作ファームウェアの最大の利点は、センサー内部のレジスタ値を直接書き換えられる点にあります。フレームレート制御レジスタ（FRレジスタ）の値を書き換えることで最高フレームレートでセンサーを稼働させ、耐スピード性能を約5%引き上げる検証結果が示されました。この取り組みは、後にコミュニティ内で自作マウスの設計やカスタム基板開発が活発化する大きな先駆けとなりました。</p>
+          </div>
+        </section>
+
+        <nav class="related-section" aria-label="その他のスレッド">
+          <div class="section-header">
+            <h2 class="section-title">他のスレッド</h2>
+            <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
+          </div>
+          <ul class="related-list">
+            <li class="related-item"><a class="related-link" href="ocn_1589644.html">【過酷な検証】USBのマウスポーリングレートを無理やり2000Hz〜4000Hzへ超絶オーバークロックした結果</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 26件</div></li><li class="related-item"><a class="related-link" href="bb_15942.html">時間経過で悪化するマウスの重みと入力遅延はポータブル電源でも直らない？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 5件</div></li><li class="related-item"><a class="related-link" href="1yizm8o.html">Endgame Gear EL1の3D形状比較レビュー｜EC2やDAV4より細長い新エルゴ</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 8件</div></li><li class="related-item"><a class="related-link" href="1xv1o8x.html">Logicool G303の正統後継を目指す「Kira V2」形状テスト第2弾が開始！元祖とSE版の架け橋となるか議論が過熱</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 22件</div></li><li class="related-item"><a class="related-link" href="ocn_1793910.html">新PC移行後にマウスの感度が速く、コントロールしづらく感じる現象の謎</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 30件</div></li>
+          </ul>
+        </nav>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
+        </form>
+
+        <section class="gear-section gear-section-has-items">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-pos">高評価</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Logicool%20G100s">Logicool G100s</a></h3>
+              <p class="gear-desc">軽量で形状の評価が高いが、純正状態では最高追従速度やポーリングレートに制限がある。カスタムファームウェアにより1000Hz化とクリック応答速度向上が達成された。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G100s" href="https://www.amazon.co.jp/s?k=Logicool+G100s&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G100s" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G100s%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/logicool-g303.html">Logicool G303</a></h3>
+              <p class="gear-desc">クリック応答速度の比較対象として言及され、カスタムG100sの方が5ms高速であると示された。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/logicool-g303.html">海外評判まとめ（4スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G303" href="https://www.amazon.co.jp/s?k=Logicool+G303&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G303" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G303%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Logicool%20G402">Logicool G402</a></h3>
+              <p class="gear-desc">DPIステップの仕様やセンサーのフレームレートレジスタ設定の比較対象として言及された。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G402" href="https://www.amazon.co.jp/s?k=Logicool+G402&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G402" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G402%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="x-account-section"><div class="section-header"><h2 class="section-title">X (Twitter)</h2></div><div class="x-account-box"><a class="x-account-link" href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp ↗</a></div></section>
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
+        <div>UPDATED: 2026.12.23 · 528 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
+        <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {
+      const u = window.location.href;
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }
+    function copyPageUrl(btn) {
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+  </script>
+</body>
+</html>

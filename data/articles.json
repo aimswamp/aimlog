@@ -182796,7 +182796,7 @@
         "text": "引用：\nqsxcvがファームウェアを作れるなら、あとはCAD設計ができる人が必要だね。それからちゃんとした工場を見つけて資金を募るんだ。CADの知識がある人を見つけるのは難しくないし、デザインが魅力的であれば資金集めも難しくないはず。一番難しいのは工場探しだろうね。\n9500/9800の「加速度」問題はコードとレーザーの組み合わせによるものだ。どちらかといえばレーザー側の影響が大きいと思う。言い換えれば、それらのセンサーをLEDセンサー（光学式）のように挙動させることはできない。だからこそPMW3310が存在するんだから。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.com/articles/ocn_1588408.html",
     "x_intent_url": "https://x.com/intent/tweet?text=Logicool%20G100s%E3%82%92%E8%87%AA%E4%BD%9C%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%A7%E6%A5%B5%E9%99%90%E3%81%BE%E3%81%A7%E6%80%A7%E8%83%BD%E5%BC%95%E3%81%8D%E4%B8%8A%E3%81%92%EF%BC%81%E6%B5%B7%E5%A4%96%E6%9C%89%E5%BF%97%E3%81%8CTeensy%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3%E3%82%92%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF%E4%BB%A5%E4%B8%8B%E3%81%AE%E6%80%A7%E8%83%BD%E5%90%91%E4%B8%8A%E3%82%92%E9%81%94%E6%88%90%E3%80%82%0A%0A%E3%83%BB%E3%83%9D%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%881000Hz%E5%AF%BE%E5%BF%9C%0A%E3%83%BBG303%E6%AF%94%E3%81%A7%E3%83%9C%E3%82%BF%E3%83%B3%E5%BF%9C%E7%AD%94%E3%81%8C5ms%E9%AB%98%E9%80%9F%E5%8C%96%0A%E3%83%BB%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E8%AA%BF%E6%95%B4%E3%81%A7%E8%80%90%E3%82%B9%E3%83%94%E3%83%BC%E3%83%89%E6%80%A7%E8%83%BD%E5%90%91%E4%B8%8A%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1588408.html",
@@ -183471,7 +183471,7 @@
         "text": "引用：\nアイドル時は多かれ少なかれ同じかもしれませんが、音楽を再生したり他の負荷の大きいプログラムを開いた状態にしてみてください、変化するはずです。\n引用：\nそれは確かですが、自明のことでもあります。マウスは常に同じ処理を行っており、ホストコントローラーもこれらのタイミングを念頭に置いて作られていて独自の内部クロック（マイクロフレームタイミング）を持っているため、マウスとホスト間のハードウェアUSB通信は非常に堅牢であるはずです。つまり、ハードウェア的なジッターは存在しません。タイミングの乱れは、CPUがタイムリーに入力を処理/アドレス指定しないことから発生し、それを適切に行うCPUの能力は、当然受ける処理の量（入力の量を含む）に依存します。\nそれと：またしてもWMOの勝利？これでWindows 10を入れる気にはならないぞ。これでWindows 10を入れる気にはならないぞ。これでWindows 10を入れる気には……賭けてもいいが8kHzすら動きそうだ。\n引用：\nそうそう、これはポーリングレートが高いことのちょっとした利点として前回の投稿で言い忘れていたことだね。CPIが低くポーリングレートが高いほど、毎回の入力で最大ポーリング遅延が発生する前により速くマウスを動かすことができる。基本的にカウントイベント発生率 < ポーリングレートである限り、すべてのカウントは単一のレポートとなり、常に最大のポーリング間隔がかかるのではなく、ゼロから最大の間の遅延で済む。\n400cpi @ 1kHz: 1000 / 400 = 2.5インチ/s (6.35cm/s)\n400cpi @ 4kHz: 4000 / 400 = 10インチ/s (25.4cm/s)"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.com/articles/ocn_1589644.html",
     "x_intent_url": "https://x.com/intent/tweet?text=USB%E3%83%9E%E3%82%A6%E3%82%B9%E3%82%924000Hz%E3%81%B8%E5%BC%B7%E5%88%B6%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AF%E3%83%AD%E3%83%83%E3%82%AF%E3%81%99%E3%82%8B%E6%94%B9%E9%80%A0%E3%83%84%E3%83%BC%E3%83%AB%E3%81%8C%E7%99%BB%E5%A0%B4%EF%BC%81%0A%0A%E3%83%BBMLT04%E6%90%AD%E8%BC%89%E3%81%AE%E5%8F%A4%E3%81%84%E5%90%8D%E6%A9%9F%EF%BC%88WMO%EF%BC%89%E3%81%AF4000Hz%E3%81%A7%E5%AE%89%E5%AE%9A%E5%8B%95%E4%BD%9C%0A%E3%83%BB%E6%9C%80%E6%96%B0%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AF%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A2%E5%88%B6%E9%99%90%E3%81%A71000Hz%E3%81%AE%E5%A3%81%E3%82%92%E8%B6%85%E3%81%88%E3%81%9A%0A%E3%83%BBCPU%E3%81%B8%E3%81%AE%E5%89%B2%E3%82%8A%E8%BE%BC%E3%81%BF%E8%B2%A0%E8%8D%B7%E5%A2%97%E5%A4%A7%E3%81%A7%E3%82%AB%E3%82%AF%E3%81%A4%E3%81%8D%E3%81%AE%E3%83%AA%E3%82%B9%E3%82%AF%E3%82%82%E5%88%A4%E6%98%8E%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1589644.html",
@@ -184211,7 +184211,7 @@
         "text": "中華製のメカニカルキーボードを使い始めてからこの問題に直面している人がいたら教えてくれ。解決策らしきものがあるんだ。もう少し詳しく調べる必要があるけどね。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.com/articles/ocn_1793910.html",
     "x_intent_url": "https://x.com/intent/tweet?text=%E6%96%B0PC%E7%A7%BB%E8%A1%8C%E5%BE%8C%E3%81%AB%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AE%E6%84%9F%E5%BA%A6%E3%81%8C%E9%80%9F%E3%81%8F%E6%BB%91%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E6%84%9F%E3%81%98%E3%82%8B%E8%AC%8E%E7%8F%BE%E8%B1%A1%EF%BC%81%0A%E3%83%BB%E8%A8%AD%E5%AE%9A%E3%82%84%E3%83%9E%E3%82%A6%E3%82%B9%E5%8A%A0%E9%80%9F%E3%81%AF%E5%90%8C%E3%81%98%E3%81%AA%E3%81%AE%E3%81%AB%E3%82%A8%E3%82%A4%E3%83%A0%E7%B2%BE%E5%BA%A6%E3%81%8C%E8%90%BD%E3%81%A1%E3%82%8B%E4%BA%8B%E4%BE%8B%E3%81%8C%E7%B6%9A%E5%87%BA%0A%E3%83%BBWindows%E3%81%AE%E4%BB%95%E6%A7%98%E5%A4%89%E6%9B%B4%E3%82%84BIOS%E8%A8%AD%E5%AE%9A%E3%80%81USB%E5%91%A8%E3%82%8A%E3%81%8C%E5%8E%9F%E5%9B%A0%E3%81%AE%E5%80%99%E8%A3%9C%E3%81%AB%0A%E3%83%BB%E6%A0%B9%E6%9C%AC%E7%9A%84%E3%81%AA%E8%A7%A3%E6%B1%BA%E3%81%AB%E8%87%B3%E3%82%89%E3%81%9ARaw%20Accel%E7%AD%89%E3%81%A7%E8%A3%9C%E6%AD%A3%E3%81%99%E3%82%8B%E5%A3%B0%E3%82%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1793910.html",
@@ -184399,7 +184399,7 @@
         "text": "1. NVIDIAのオーディオドライバーを無効にしてみる。\n2. 「設定」＞「Bluetoothとデバイス」を開く。\n3. 「オーディオ」の下に表示されているモニタードライバー（汎用モニター）を削除する。\n4. PCを再起動し、グラフィックカードからDisplayPortケーブルを抜く。\n5. Windowsの起動が完了したら、DisplayPortケーブルを差し直す。\nこれを試せば、問題が電気ではなく、Windowsがオーディオストリームをどう処理しているかにあると気づくはずだよ。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.com/articles/bb_15945.html",
     "x_intent_url": "https://x.com/intent/tweet?text=%E5%85%A5%E5%8A%9B%E9%81%85%E5%BB%B6%E3%81%AE%E6%AD%A3%E4%BD%93%E3%81%AF%E9%9B%BB%E6%B0%97%E3%81%98%E3%82%83%E3%81%AA%E3%81%8F%E3%80%8C%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E9%9F%B3%E5%A3%B0%E3%80%8D%E3%81%8B%E3%82%82%E3%80%82%0A%E3%83%BBDP%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E7%B5%8C%E7%94%B1%E3%81%AE%E9%9F%B3%E5%A3%B0%E5%B9%B2%E6%B8%89%E3%81%A7%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%8C%E9%87%8D%E3%81%8F%E3%81%AA%E3%82%8B%E4%BA%8B%E4%BE%8B%0A%E3%83%BBNVIDIA%E9%9F%B3%E5%A3%B0%E6%9C%89%E5%8A%B9%E5%8C%96%E3%81%A7%E5%BF%9C%E7%AD%94%E6%80%A7%E3%81%8C%E6%94%B9%E5%96%84%E3%81%97%E3%81%9F%E5%A0%B1%E5%91%8A%E3%82%82%0A%E3%83%BB%E6%B1%8E%E7%94%A8%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%83%89%E3%83%A9%E3%82%A4%E3%83%90%E3%83%BC%E5%89%8A%E9%99%A4%E3%81%A8%E5%86%8D%E8%B5%B7%E5%8B%95%E3%81%8C%E6%9C%89%E5%8A%B9%EF%BC%9F%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_15945.html",
@@ -184741,10 +184741,1435 @@
         "text": "みんなの記憶をリフレッシュし、何よりも初心者にこれらを読んでもらうためにこの機会を利用させてもらうよ。\nhttps://web.archive.org/web/20170520205 ... 1721&pp=40\nhttps://github.com/ValveSoftware/halfli ... -249436648\nこれらは2009年と2013年のものだ。ちなみに、2009年のトピックには、すでに何年もの間その問題を抱えていると言っている人たちがいる。計算は誰でもできるだろう。\nだが、何百ページ、何千もの投稿があるこの2つのトピックを要約してやろう：ゲームがスムーズに動かない。人々が解決策を提示し、検証を行い、一部の解決策は（一時的に）一部のプレイヤーに効果があり、全てプラシーボだと言う人たちがいて、おしまいだ。\nオーディオ関連やモニターといった一部の修正は、長年にわたって際立っている。それでも、結局のところそれは常に一時的なものに過ぎない。\nhttps://ibb.co/mxwvxp6\nhttps://ibb.co/KxTZ2Sb1"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.com/articles/bb_15937.html",
     "x_intent_url": "https://x.com/intent/tweet?text=15%E5%B9%B4%E7%B6%9A%E3%81%8FPC%E3%81%AE%E5%85%A5%E5%8A%9B%E9%81%85%E5%BB%B6%E3%82%84%E5%90%8C%E6%9C%9F%E3%82%BA%E3%83%AC%E5%95%8F%E9%A1%8C%E3%80%82%E7%84%A1%E6%95%B0%E3%81%AE%E5%BE%AE%E8%AA%BF%E6%95%B4%E3%82%84%E3%83%97%E3%83%A9%E3%82%B7%E3%83%BC%E3%83%9C%E3%81%8C%E6%BA%A2%E3%82%8C%E3%82%8B%E7%8F%BE%E7%8A%B6%E3%81%AB%E5%AF%BE%E3%81%97%E3%80%81%E6%A0%B9%E6%9C%AC%E7%9A%84%E3%81%AA%E8%A7%A3%E6%B1%BA%E3%81%AB%E8%87%B3%E3%82%89%E3%81%AA%E3%81%84%E6%B3%A5%E6%B2%BC%E3%81%AE%E8%83%8C%E6%99%AF%E3%81%A8%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%81%AE%E6%A7%8B%E9%80%A0%E7%9A%84%E3%81%AA%E5%95%8F%E9%A1%8C%E3%81%8C%E8%AD%B0%E8%AB%96%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%0A%0A%E3%83%BB%E6%95%B0%E3%80%85%E3%81%AE%E8%AA%BF%E6%95%B4%E3%82%84%E8%A8%AD%E5%AE%9A%E3%81%AF%E4%B8%80%E6%99%82%E7%9A%84%E3%81%AA%E5%8A%B9%E6%9E%9C%E3%82%84%E3%83%97%E3%83%A9%E3%82%B7%E3%83%BC%E3%83%9C%E3%81%AB%E9%81%8E%E3%81%8E%E3%81%AA%E3%81%84%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_15937.html",
     "created_at": "2026-12-22T16:26:33.392948+00:00"
+  },
+  {
+    "id": "ocn_1820161",
+    "subreddit": "MousepadReview",
+    "source": "Overclock.net (Mice)",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Looking for custom mouse pad with smooth laminated surface finish",
+    "selftext_en": "I have seen quite a no. of custom mouse pad where the surface is some sort of clothign type material or it's rubber. Is there any member who bought a custom mouse pad that the surface is laminated? like hard or semi hard plastic so if you drink some water on the surface, the surface will not absorb it\nand what website or market place you go to for the above",
+    "image_urls": [],
+    "score": 6,
+    "num_comments": 6,
+    "permalink": "https://www.overclock.net/threads/looking-for-custom-mouse-pad-with-smooth-laminated-surface-finish.1820161/",
+    "comments": [
+      "[+1] uses a pizza box\nI’ve seen mouse pads with sheets of hard plastic glued to the top. Is that what you mean? For the smoothest hardest surface I would look at some opaque glass from a stained glass maker. Clear glass probably won’t reflect the laser very well, and etched glass is gonna be REAL rough, even if the tooth is small.",
+      "[+1] like Gaming Mouse Mats and Pads - Computer Mouse Pad Lineup | Razer United Kingdom",
+      "[+1] no, they are too hard. I have seen too many mouse not responding to those surface, too dicey. I can put up w/ some sort of soft surface providing:\na) no chemical smell\nb) if I spill water / sauce etc. on it, it can be easily clean off\nI have an old mouse pad that the surface is laminated by some plastic, so nothing gets thru. If there is something like that, it would be perfect.\nMy problem is, I have a bird that is free range, he will sit on my monitor, then he will poo, benneath the monitor is my mouse pad. So right now, my old mouse pad has his \"deposit\" on it, and I can't clean it off. So for me to get a new giant mouse pad / desk mat, I need a surface that no bird poo deposit can be absorbed by the mouse pad material.\nP.S. and it has to be custom, so I can add my own image\nregardless, is there a conversion chart:\nsay my JPG for my custom mouse pad is 7151 x 2807, what is the conversion ratio of the mouse pad I should buy: for e.g., it comes with:\n60 cm x 30 cm,\n60 cm x 35 cm,\n65 cm x 35 cm,\n35 cm x 25 cm,\nplease help",
+      "[+1] Bird poo is weird stuff. It used to be coveted for making gunpowder. The British would claim otherwise deserted islands just because there was a solid foot of bird dung on them. I do not know if this would matter for what type of plastic. It might though.\nwe used to do a free range bird too when I was a kid. My dad would clip his fight feathers some but not a lot, so he sort of flew like a 747 with one engine.\nThe Christmas tree was always a trial.\nFreddie (who was a solitary love bird which is not normal and unusually means they are unpleasant. In his case it meant he had a personality a lot like crankshaft) loved the Christmas tree. When it was time to put the thing out (we used live trees with a root ball and planted them in the spring) my dad would have to put on a welding glove because he did not leave the thing voluntarily and would bite as hard as he could, which is unfunny in any parrot relative.",
+      "[+1] 1) I have since fig. out the pad I need is called Ultra Wide, at 21:9 aspect ratio or 53cm x 23cm, the problem is there is no mouse pad at that size. I wonder if I should round to their closest size, for e.g. 60 x 30cm, or ask them to cut me a 53x23cm\n2) Now all I need is to find a wallpaper: I want a super robot wallpaper, I have already went to Reddit superrobot forums, as well searching Image files at google. So far I only found 1 sheet w/ 4 super robot. I am hoping for 1 to 2 dozen. If anyone so happen to be super robot fans and knows a website that has superrobot JPG, let me know",
+      "[+1] Sounds like glass pad is something for you. Better mouse pad is hard to find\nSP-005 (Black) Glass Gaming Mousepad | Wallhack\nThe Glass Mousepad for purpose-built performance. The SP-005 embodies technical excellence and timeless design.\nwallhack.com"
+    ],
+    "comment_tree": [
+      {
+        "id": "ocn_p29611859",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "uses a pizza box\nI’ve seen mouse pads with sheets of hard plastic glued to the top. Is that what you mean? For the smoothest hardest surface I would look at some opaque glass from a stained glass maker. Clear glass probably won’t reflect the laser very well, and etched glass is gonna be REAL rough, even if the tooth is small.",
+        "body_ja": "ピザの箱を使ってるよ。\nトップに硬いプラスチックのシートが接着されているマウスパッドを見たことがあるけど、そういうことかな？一番滑らかで硬い表面を求めるなら、ステンドグラスのメーカーから不透明なガラスを探してみるかな。透明なガラスはおそらくレーザーをうまく反射しないだろうし、エッチングガラスはたとえ目の細かいものでも本当にザラザラになるはずだ。"
+      },
+      {
+        "id": "ocn_p29612259",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "like Gaming Mouse Mats and Pads - Computer Mouse Pad Lineup | Razer United Kingdom",
+        "body_ja": "Razerのゲーミングマウスパッド・マットのラインナップみたいな感じ（リンク）"
+      },
+      {
+        "id": "ocn_p29612271",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "no, they are too hard. I have seen too many mouse not responding to those surface, too dicey. I can put up w/ some sort of soft surface providing:\na) no chemical smell\nb) if I spill water / sauce etc. on it, it can be easily clean off\nI have an old mouse pad that the surface is laminated by some plastic, so nothing gets thru. If there is something like that, it would be perfect.\nMy problem is, I have a bird that is free range, he will sit on my monitor, then he will poo, benneath the monitor is my mouse pad. So right now, my old mouse pad has his \"deposit\" on it, and I can't clean it off. So for me to get a new giant mouse pad / desk mat, I need a surface that no bird poo deposit can be absorbed by the mouse pad material.\nP.S. and it has to be custom, so I can add my own image\nregardless, is there a conversion chart:\nsay my JPG for my custom mouse pad is 7151 x 2807, what is the conversion ratio of the mouse pad I should buy: for e.g., it comes with:\n60 cm x 30 cm,\n60 cm x 35 cm,\n65 cm x 35 cm,\n35 cm x 25 cm,\nplease help",
+        "body_ja": "いや、それらは硬すぎるんだ。そういった表面でマウスが反応しなくなるのを何度も見てきたし、リスクが高すぎる。以下の条件を満たすソフトな表面なら妥協できるよ：\na) 化学物質の臭いがしないこと\nb) 水やソースなどをこぼしたときに、簡単にきれいに拭き取れること\n表面が何らかのプラスチックでラミネート加工されていて、何も染み込まない古いマウスパッドを持っているんだ。そういうものがあれば完璧なんだけどね。\n私の問題は、放し飼いにしている鳥がいることで、彼はモニターの上に座って、それからフンをするんだ。モニターの下にはマウスパッドがある。だから今、私の古いマウスパッドには彼の「落とし物」がついてしまって、きれいに掃除できないんだよ。だから、新しい巨大なマウスパッドやデスクマットを手に入れるためには、鳥のフンの落とし物をマウスパッドの素材が絶対に吸収しない表面が必要なんだ。\nP.S. それと、自分の画像を追加できるようにカスタムである必要がある。\nそれはさておき、換算表みたいなものはあるかな？\n例えば、カスタムマウスパッド用のJPG画像が7151 x 2807の場合、購入すべきマウスパッドの変換比率はどうなるだろうか：例えば、以下のようなサイズがある。\n60 cm x 30 cm,\n60 cm x 35 cm,\n65 cm x 35 cm,\n35 cm x 25 cm,\n助けてほしい。"
+      },
+      {
+        "id": "ocn_p29612477",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Bird poo is weird stuff. It used to be coveted for making gunpowder. The British would claim otherwise deserted islands just because there was a solid foot of bird dung on them. I do not know if this would matter for what type of plastic. It might though.\nwe used to do a free range bird too when I was a kid. My dad would clip his fight feathers some but not a lot, so he sort of flew like a 747 with one engine.\nThe Christmas tree was always a trial.\nFreddie (who was a solitary love bird which is not normal and unusually means they are unpleasant. In his case it meant he had a personality a lot like crankshaft) loved the Christmas tree. When it was time to put the thing out (we used live trees with a root ball and planted them in the spring) my dad would have to put on a welding glove because he did not leave the thing voluntarily and would bite as hard as he could, which is unfunny in any parrot relative.",
+        "body_ja": "鳥のフンって変な代物だよな。昔は火薬を作るために珍重されていたし、イギリスはわずか1フィートの鳥のフンがあるというだけの理由で、それまで無人だった島を自分たちの領有権だと主張したりしていた。これがプラスチックの種類にとって重要かどうかは分からないけどね。でも関係あるかもしれない。\n私が子供の頃も、家で鳥を放し飼いにしていたよ。父が風切り羽を少しだけ、でもあまり多くはなくて、だからエンジンが1基のボーイング747みたいな感じで飛ぶようにクリップしていたんだ。\nクリスマスツリーはいつも試練の場だった。\nフレディー（オキナインコの一羽飼いで、それは普通ではなく、通常は性格が良くないことを意味する。彼のケースでは、クランクシャフトに非常によく似た性格をしているということだった）はクリスマスツリーが大好きだった。それを片付ける時期（根球付きの生木を使って、春に植え替えていた）になると、父は溶接用の手袋をはめなければならなかった。なぜなら彼は自分から進んで離れようとせず、できる限りの力で噛みついてきたからで、オウムの仲間としては全然笑えないんだよね。"
+      },
+      {
+        "id": "ocn_p29613475",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "1) I have since fig. out the pad I need is called Ultra Wide, at 21:9 aspect ratio or 53cm x 23cm, the problem is there is no mouse pad at that size. I wonder if I should round to their closest size, for e.g. 60 x 30cm, or ask them to cut me a 53x23cm\n2) Now all I need is to find a wallpaper: I want a super robot wallpaper, I have already went to Reddit superrobot forums, as well searching Image files at google. So far I only found 1 sheet w/ 4 super robot. I am hoping for 1 to 2 dozen. If anyone so happen to be super robot fans and knows a website that has superrobot JPG, let me know",
+        "body_ja": "1) 必要としているパッドのサイズが、21:9のアスペクト比、または53cm x 23cmの「ウルトラワイド」と呼ばれるものであることがようやくわかった。問題は、そのサイズのマウスパッドがどこにもないことだ。例えば60 x 30cmのような一番近いサイズに丸めるべきか、それとも53x23cmでカットしてもらうよう頼むべきか悩んでいる。\n2) あとは壁紙を見つけるだけだ：スーパーロボットの壁紙がほしいんだ。すでにRedditのスーパーロボットフォーラムに行ったり、Googleで画像ファイルを検索したりした。これまでに4体のスーパーロボットが載った1枚のシートしか見つかっていない。1ダースから2ダースくらいほしいと思っている。もしスーパーロボットのファンで、スーパーロボットのJPG画像があるウェブサイトを知っている人がいたら教えてほしい。"
+      },
+      {
+        "id": "ocn_p29613483",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Sounds like glass pad is something for you. Better mouse pad is hard to find\nSP-005 (Black) Glass Gaming Mousepad | Wallhack\nThe Glass Mousepad for purpose-built performance. The SP-005 embodies technical excellence and timeless design.\nwallhack.com",
+        "body_ja": "ガラスパッドが君に向いているように思えるね。これより優れたマウスパッドを見つけるのは難しいよ。\nSP-005 (Black) Glass Gaming Mousepad | Wallhack\n目的主導型パフォーマンスのためのガラス製マウスパッド。SP-005は技術的卓越性とタイムレスなデザインを具現化している。\nwallhack.com"
+      }
+    ],
+    "title_ja": "撥水仕様のカスタムマウスパッドを求める海外スレッド：鳥のフン対策とラミネート加工について",
+    "hook_ja": "布製のような柔らかさを持ちつつ、液体をはじくラミネート加工や防水仕様のカスタムマウスパッドを探すスレッド。ペットの鳥のフン汚染を防ぐための特殊な要件や、アスペクト比の計算、ガラス製パッドへの言及が議論されています。",
+    "op_post_ja": "表面が布素材やゴムのようなカスタムマウスパッドをかなり多く見かけました。表面がラミネート加工されている（ハードやセミハードのプラスチックのような感じで、表面に水をこぼしても吸収されないような）カスタムマウスパッドを買ったことがあるメンバーはいますか？また、上記のような製品はどこのウェブサイトやマーケットプレイスで手に入りますか？",
+    "consensus_points": [
+      "プラスチックやガラスのような硬い表面は、マウスのセンサーが反応しないリスクや、滑りすぎて扱いにくいという懸念がある",
+      "ペット（鳥など）のフンや液体を弾き、簡単に拭き取れる防水・防汚性能が求められている",
+      "カスタム印刷を行う際のデザインの解像度やアスペクト比（縦横比）の比率計算・サイズ選びに苦心している"
+    ],
+    "detailed_analysis_ja": "【1. 難航する防水・防汚カスタムマウスパッド探し】\nスレッドの主目的は、一般的な布製やゴム製のデスクマットとは異なり、表面がラミネート加工されたような液体を弾くカスタムマウスパッドの探索です。市販されている多くのデスクマットは布やマイクロファイバーが採用されており、水分や汚れを吸収してしまうため、液体をこぼした際の耐性がありません。\n\n【2. ペット（鳥）のフン害という特殊な環境要件】\nスレッド後半で、スレ主が防水・防汚にこだわる理由が「放し飼いの鳥がモニターの上からフンを落とすため、従来の布製マウスパッドでは掃除が不可能である」というユニークかつ深刻な環境要因であることが明かされています。化学物質の臭いがせず、簡単に拭き取れる表面加工が絶対条件となっています。\n\n【3. ハードパッドやガラスパッドに対する懸念】\nコメントでは硬質プラスチックやガラス製マウスパッド（Wallhackなど）が提案されていますが、スレ主はセンサーのトラッキング不良や硬すぎる質感を懸念し、柔軟性がありつつも汚れを弾く素材を希望しています。また、カスタム印刷用画像の縦横比（アスペクト比）の計算や、特殊なサイズ（53cm x 23cmなど）の特注についても議論されています。",
+    "devices": [
+      {
+        "name": "Wallhack SP-005",
+        "category": "mousepad",
+        "sentiment": "positive",
+        "comment_ja": "非常に優れた性能を持つガラス製ゲーミングマウスパッドとして提案されている。"
+      }
+    ],
+    "x_main_post": "海外フォーラムで話題の液体や汚れを弾くカスタムマウスパッドの探し方！\n・布製やゴム製は水分や汚れを吸収するため防水・ラミネート加工が注目される\n・ペットの汚れ対策にはガラス製パッドなども選択肢に挙がる\n・カスタム印刷時のアスペクト比計算やサイズ選びの重要性",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "液体を弾くカスタムマウスパッドが欲しいのだ！",
+        "caption": "防水パッドが欲しい！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "海外ではガラス製パッドがおすすめされているんだよ！",
+        "caption": "ガラス製がおすすめ？"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "ガラスだとセンサーが心配なのだ？",
+        "caption": "センサーは大丈夫？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "硬すぎる素材だと反応しないリスクがあるんだよね",
+        "caption": "硬さの懸念点"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "Wallhackのガラスパッドなどが話題になっているよ！",
+        "caption": "Wallhackが人気"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "汚れがサッと拭き取れるのは魅力的なのだ！",
+        "caption": "お手入れが簡単！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただサイズやカスタム印刷の比率には気をつけてね！",
+        "caption": "サイズ選びに注意"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "ocn_p29611859",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ピザの箱を使ってるよ。\nトップに硬いプラスチックのシートが接着されているマウスパッドを見たことがあるけど、そういうことかな？一番滑らかで硬い表面を求めるなら、ステンドグラスのメーカーから不透明なガラスを探してみるかな。透明なガラスはおそらくレーザーをうまく反射しないだろうし、エッチングガラスはたとえ目の細かいものでも本当にザラザラになるはずだ。"
+      },
+      {
+        "id": "ocn_p29612259",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Razerのゲーミングマウスパッド・マットのラインナップみたいな感じ（リンク）"
+      },
+      {
+        "id": "ocn_p29612271",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "いや、それらは硬すぎるんだ。そういった表面でマウスが反応しなくなるのを何度も見てきたし、リスクが高すぎる。以下の条件を満たすソフトな表面なら妥協できるよ：\na) 化学物質の臭いがしないこと\nb) 水やソースなどをこぼしたときに、簡単にきれいに拭き取れること\n表面が何らかのプラスチックでラミネート加工されていて、何も染み込まない古いマウスパッドを持っているんだ。そういうものがあれば完璧なんだけどね。\n私の問題は、放し飼いにしている鳥がいることで、彼はモニターの上に座って、それからフンをするんだ。モニターの下にはマウスパッドがある。だから今、私の古いマウスパッドには彼の「落とし物」がついてしまって、きれいに掃除できないんだよ。だから、新しい巨大なマウスパッドやデスクマットを手に入れるためには、鳥のフンの落とし物をマウスパッドの素材が絶対に吸収しない表面が必要なんだ。\nP.S. それと、自分の画像を追加できるようにカスタムである必要がある。\nそれはさておき、換算表みたいなものはあるかな？\n例えば、カスタムマウスパッド用のJPG画像が7151 x 2807の場合、購入すべきマウスパッドの変換比率はどうなるだろうか：例えば、以下のようなサイズがある。\n60 cm x 30 cm,\n60 cm x 35 cm,\n65 cm x 35 cm,\n35 cm x 25 cm,\n助けてほしい。"
+      },
+      {
+        "id": "ocn_p29612477",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "鳥のフンって変な代物だよな。昔は火薬を作るために珍重されていたし、イギリスはわずか1フィートの鳥のフンがあるというだけの理由で、それまで無人だった島を自分たちの領有権だと主張したりしていた。これがプラスチックの種類にとって重要かどうかは分からないけどね。でも関係あるかもしれない。\n私が子供の頃も、家で鳥を放し飼いにしていたよ。父が風切り羽を少しだけ、でもあまり多くはなくて、だからエンジンが1基のボーイング747みたいな感じで飛ぶようにクリップしていたんだ。\nクリスマスツリーはいつも試練の場だった。\nフレディー（オキナインコの一羽飼いで、それは普通ではなく、通常は性格が良くないことを意味する。彼のケースでは、クランクシャフトに非常によく似た性格をしているということだった）はクリスマスツリーが大好きだった。それを片付ける時期（根球付きの生木を使って、春に植え替えていた）になると、父は溶接用の手袋をはめなければならなかった。なぜなら彼は自分から進んで離れようとせず、できる限りの力で噛みついてきたからで、オウムの仲間としては全然笑えないんだよね。"
+      },
+      {
+        "id": "ocn_p29613475",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "1) 必要としているパッドのサイズが、21:9のアスペクト比、または53cm x 23cmの「ウルトラワイド」と呼ばれるものであることがようやくわかった。問題は、そのサイズのマウスパッドがどこにもないことだ。例えば60 x 30cmのような一番近いサイズに丸めるべきか、それとも53x23cmでカットしてもらうよう頼むべきか悩んでいる。\n2) あとは壁紙を見つけるだけだ：スーパーロボットの壁紙がほしいんだ。すでにRedditのスーパーロボットフォーラムに行ったり、Googleで画像ファイルを検索したりした。これまでに4体のスーパーロボットが載った1枚のシートしか見つかっていない。1ダースから2ダースくらいほしいと思っている。もしスーパーロボットのファンで、スーパーロボットのJPG画像があるウェブサイトを知っている人がいたら教えてほしい。"
+      },
+      {
+        "id": "ocn_p29613483",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ガラスパッドが君に向いているように思えるね。これより優れたマウスパッドを見つけるのは難しいよ。\nSP-005 (Black) Glass Gaming Mousepad | Wallhack\n目的主導型パフォーマンスのためのガラス製マウスパッド。SP-005は技術的卓越性とタイムレスなデザインを具現化している。\nwallhack.com"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/ocn_1820161.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E6%B5%B7%E5%A4%96%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0%E3%81%A7%E8%A9%B1%E9%A1%8C%E3%81%AE%E6%B6%B2%E4%BD%93%E3%82%84%E6%B1%9A%E3%82%8C%E3%82%92%E5%BC%BE%E3%81%8F%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%83%9E%E3%82%A6%E3%82%B9%E3%83%91%E3%83%83%E3%83%89%E3%81%AE%E6%8E%A2%E3%81%97%E6%96%B9%EF%BC%81%0A%E3%83%BB%E5%B8%83%E8%A3%BD%E3%82%84%E3%82%B4%E3%83%A0%E8%A3%BD%E3%81%AF%E6%B0%B4%E5%88%86%E3%82%84%E6%B1%9A%E3%82%8C%E3%82%92%E5%90%B8%E5%8F%8E%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E9%98%B2%E6%B0%B4%E3%83%BB%E3%83%A9%E3%83%9F%E3%83%8D%E3%83%BC%E3%83%88%E5%8A%A0%E5%B7%A5%E3%81%8C%E6%B3%A8%E7%9B%AE%E3%81%95%E3%82%8C%E3%82%8B%0A%E3%83%BB%E3%83%9A%E3%83%83%E3%83%88%E3%81%AE%E6%B1%9A%E3%82%8C%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%AF%E3%82%AC%E3%83%A9%E3%82%B9%E8%A3%BD%E3%83%91%E3%83%83%E3%83%89%E3%81%AA%E3%81%A9%E3%82%82%E9%81%B8%E6%8A%9E%E8%82%A2%E3%81%AB%E6%8C%99%E3%81%8C%E3%82%8B%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1820161.html",
+    "created_at": "2026-12-23T02:04:37.011360+00:00"
+  },
+  {
+    "id": "ocn_1820175",
+    "subreddit": "MouseReview",
+    "source": "Overclock.net (Mice)",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Need help with research",
+    "selftext_en": "I'm doing some research on how mice work (everything from specs and hardware to its software) and I was wondering if you guys had any good sources I could look to for information. My issue is that most sites I can find are either outdated/unreliable or they only go over very surface level stuff.\nhttps://tl.net/forum/tech-support/333648-an-overview-of-mouse-technology\nI've been reading off of this thing, and so far its pretty good but to be honest some of the...\nNeed help with research",
+    "image_urls": [],
+    "score": 3,
+    "num_comments": 3,
+    "permalink": "https://www.overclock.net/threads/need-help-with-research.1820175/",
+    "comments": [
+      "[+1] Not sure of too many bots that will link to another forum. So I'll bite.\nWhat do you want to learn about mice?\nIf you want the least malware like mouse, I like corsair , especially their newer offerings that don't require iCue for operation and are configured through a web portal. No software needed to control lighting or other crap.\nRazer for instance installs bloatware the moment you plug them in if Windows doesn't have driver downloads disabled. I don't like this, not one bit. Other mice are getting this way as well.\nDPI is a sales tactic. You can't game very well at much over 1200-1600 dpi. So these 30,000 DPI mice out there are selling you snake oil if pitched as a benefit to gaming. It won't provide you any benefit unless you are doing some high end autocad or drawing that requires some sort of very high zoom kind of work in some application.\nRefresh rate, or htz, is also useless over 1k, and on some CPUs can be a detriment at 1k and beyond that level. 500-1k is the sweet spot.",
+      "[+1] Like laser mice? Iirc it was quite complex.\nThinking about it with the advantage of seeing the development (because I am old) My memory is it’s more or less a measurement tool. It takes advantage of the slight mottling of any surface and the limit of the speed of an human arm, and effectively takes pictures with every poll, then compares them to see how much the thing moved. With a sufficiently clean and clear surface or a low enough polling rate they don’t work. Early laser mice needed special mouse pads With lines on them. Microsoft had an early one that was a trackball that had very precisely spaced dots all over the ball. I think they still sell it. It worked rather well. That minimum level has dropped well below that of basically any surface though so they will work on just about anything. As to why a laser is used I don’t remember. It’s probably terribly clever.",
+      "[+1] You'll be better off asking this question in xbabtech.com discord. Owner is an old ocn user (qsxcv) who's knowledgeable about this topic.\nMouse reviews by pzogel on techpowerup also have some explanation to what is being tested and why.\nYou won't get any answers here, this forum subsection is very dead."
+    ],
+    "comment_tree": [
+      {
+        "id": "ocn_p29613147",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Not sure of too many bots that will link to another forum. So I'll bite.\nWhat do you want to learn about mice?\nIf you want the least malware like mouse, I like corsair , especially their newer offerings that don't require iCue for operation and are configured through a web portal. No software needed to control lighting or other crap.\nRazer for instance installs bloatware the moment you plug them in if Windows doesn't have driver downloads disabled. I don't like this, not one bit. Other mice are getting this way as well.\nDPI is a sales tactic. You can't game very well at much over 1200-1600 dpi. So these 30,000 DPI mice out there are selling you snake oil if pitched as a benefit to gaming. It won't provide you any benefit unless you are doing some high end autocad or drawing that requires some sort of very high zoom kind of work in some application.\nRefresh rate, or htz, is also useless over 1k, and on some CPUs can be a detriment at 1k and beyond that level. 500-1k is the sweet spot.\nProfessional gamers typically game with DPI at 1000-1600. With most landing at 1200 it seems. Most also game at 1000htz, but again, if you have an older CPU , it can be taxing at those levels. 500htz will be indistinguishable from 1000htz if you don't have the most modern hardware. Even 500htz is a lot. If you are gaming on a monitor at 120-240 fps like a lot of folks, 500htz is refreshing at twice your monitor refresh rate if you are at 240htz/FPS.\nStill, some folks think their hand-eye coordination is better than military jet pilots who the military have registered as being capable of 200fps. That's with a lot of life and death training. We don't actually see in FPS either, but still, it's a fact that a normal person will typically come in at around 90fps.\nSo, your mouse likely doesn't need to be capable of reactions 10x faster than you can process.\nMice with extra buttons can be a great tool. Mapping grenades to a button on the mouse in a first person shooter, or some other function that typically might be a difficult to reach key on your keyboard is awesome. Don't get sucked into mice with extra buttons on both sides, you won't use them. If right-handed, seek mice with buttons on the left side. Mice with buttons on both sides are typically for left-handed users.\nI have three Corsair mice. The M75, Nightsword V2, and Harpoon V2. Unless you need a StreamDeck, the Harpoon V2 is nice with one caveat. I don't like how the button on the left side closest to the front of the mouse is so far away. If you have larger hands like I do, you will not be able to reach the further one as your thumb will be positioned too far back accounting for longer fingers. My least favorite is the M75. I have an odd couch based setup and my keyboard and mouse sit on a platform. The M75 has magnetic side button things. I have dropped my mouse on occasion and as soon as it hits the floor, all four of these buttons explode off the mouse into the far reaches of the galaxy. Only after mounting extensive space exploration expeditions are they able to be found again.\nWeight also matters. Lightweight mice are easy to move and proven to increase your ability to react if you care about performance in first persone shooter games for instance. So stay away from metal mice. They are a gimmick as well. Mice are resilient in plastic, and your researchable battery inside will die before you break your mouse. All three of the mice I mentioned above are very lightweight.\nIf you care to really know the details of what DPI and htz means, if you can convince me you're not a bot, I might provide more. But until then, this is what most people want to know.",
+        "body_ja": "別のフォーラムへのリンクを貼るボットはあまり見かけないし、答えてみるか。\nマウスについて何を知りたいんだ？\nもしマルウェアみたいなソフトが入っていないマウスが欲しいなら、俺はCorsairが気に入っている。特にiCueを常駐させる必要がなく、Webブラウザ経由で設定できる最近のモデルは良い。ライティング等の無駄な機能のためにソフトを入れる必要がないからな。\n例えばRazerなんかは、Windowsのドライバ自動ダウンロードを無効にしていないと、PCに挿した瞬間にブロートウェアを勝手にインストールしてくる。あれは本当に大嫌いだ。他社も追随してきているがな。\nDPIなんてのは単なる販売戦略だ。実際問題、1200〜1600DPIを大きく超えたらまともにゲームなんてプレイできない。だから世間で宣伝されている30,000DPIマウスなんてのは、ゲーム用として売るなら単なるインチキ商品だよ。ハイエンドなAutoCADとか、アプリ内で極端にズームするような作図作業でもしない限り何のメリットもない。\nリフレッシュレート（Hz / ポーリングレート）も1000Hzを超えたら無駄だし、一部のCPUでは1000Hz以上になるとパフォーマンスに悪影響が出る。500〜1000Hzがスイートスポットだ。\nプロゲーマーのDPIはだいたい1000〜1600で、1200前後に落ち着くことが多いようだ。ポーリングレートも大半は1000Hzだが、古いCPUを使っているなら負荷が重すぎる場合がある。最新のハードウェアを持っていないなら、500Hzと1000Hzの違いなんて見分けがつかないはずだ。500Hzでも十分すぎる。多くの人が使っている120〜240fpsのモニターでプレイしているなら、500Hzは240Hz/FPSのモニター更新レートの2倍以上の頻度でデータを更新していることになる。\n軍の訓練を受けたジェット機のパイロットが200fps相当を認識できると記録されているのを見て、自分の動体視力や手眼協調がそれ以上だと思い込んでいる奴もいるが、彼らは命懸けの猛訓練を受けているんだ。そもそも人間はFPS単位で物を見ているわけではないが、普通の人間はおよそ90fps程度が限界というのが現実だ。\n要するに、脳が処理できる速度の10倍も速く反応するマウスなんて必要ないってことだ。\n追加ボタンのあるマウスは素晴らしいツールになり得る。FPSでグレネードをマウスのボタンに割り当てたり、キーボードでは押しにくいキーの機能を割り当てたりするのは最高だ。ただ、左右両側にボタンがあるマウスに手を出すのはやめた方がいい、まず使わないから。右利きなら左側にだけボタンがあるマウスを探すべきだ。両側にボタンがあるのは大抵左利き用の設計だからな。\n俺はCorsairのマウスを3つ持っている。M75、Nightsword V2、Harpoon V2だ。Stream Deck機能が必要ないならHarpoon V2は良いが、一つだけ不満がある。左側のサイドボタンのうち、前方にあるボタンが遠すぎるんだ。俺のように手が大きいと、指の長さに合わせて親指が後ろ側に位置するため、前側のボタンに指が届かない。一番気に入らないのはM75だ。俺はソファーに座ってキーボードとマウスを台の上に置く変わった環境なんだが、M75はサイドボタンがマグネット式になっている。たまにマウスを落とすと、床に激突した瞬間に4つのボタン全部が銀河の彼方まで吹き飛んでいく。大がかりな宇宙探査隊を派遣してようやく見つかるレベルだ。\n重量も重要だ。軽量マウスは動かしやすく、FPSのようなゲームでの反応速度を高めることが証明されている。だから金属製のマウスには近寄るな。あんなものはただのギミックだ。プラスチック製でもマウスは十分頑丈だし、マウスが壊れる前に内蔵の充電池が寿命を迎える。さっき挙げた3つのマウスはどれも非常に軽い。\nもしDPIやHzの本当の技術的詳細を知りたいなら、お前がボットじゃないと納得させてくれたらもっと詳しく教えるよ。だが今のところは、大半の人が知りたいのはこういう内容のはずだ。"
+      },
+      {
+        "id": "ocn_p29613251",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Like laser mice? Iirc it was quite complex.\nThinking about it with the advantage of seeing the development (because I am old) My memory is it’s more or less a measurement tool. It takes advantage of the slight mottling of any surface and the limit of the speed of an human arm, and effectively takes pictures with every poll, then compares them to see how much the thing moved. With a sufficiently clean and clear surface or a low enough polling rate they don’t work. Early laser mice needed special mouse pads With lines on them. Microsoft had an early one that was a trackball that had very precisely spaced dots all over the ball. I think they still sell it. It worked rather well. That minimum level has dropped well below that of basically any surface though so they will work on just about anything. As to why a laser is used I don’t remember. It’s probably terribly clever.\nThe goal at the end of the exercise is to produce an X and Y coordinate That follows your direction. Multiple methods were used. There were early ones that used electric charge. They were quite precise. They had a little window in the front with two wires embedded at right angles to make sort of a crosshair. They were mostly used to trace blueprints. They only worked on a special table. There were also the ball ones that used two rheostats. They wer much cheaper but less precise. Laser mice beat the snot out of them eventually. At first they were really expensive and kind of a PITA.\nThis is directly off the top of my head (or directly out of my ass as some would put it) so some of it is likely wrong.\nThis is the kind of thing Wikipedia is pretty good for. You’re looking at many pieces and parts so there will probably be many articles.",
+        "body_ja": "レーザーマウスみたいな仕組みのことか？ 確かかなり複雑だったはずだ。\n（年寄りだから）技術の発展をリアルタイムで見てきた記憶をたどると、マウスは要するに一種の測定器なんだよ。どんな表面にもあるわずかな凹凸や模様、そして人間の腕の動く速度限界を利用して、ポーリングごとに写真を撮り、それを比較してどれだけ移動したかを計算している。表面が完全に綺麗で透明すぎたり、ポーリングレートが低すぎたりすると動作しない。初期のレーザーマウスは線が引かれた専用のマウスパッドが必要だった。マイクロソフトの初期製品には、ボール全体に精密なドットが配置されたトラックボールがあったのを覚えている。あれは今でも売っているんじゃないかな、かなり良く動いたよ。今ではその最低動作要件が劇的に下がったから、どんな表面でもほぼ動くようになった。なぜレーザー光が使われるのかは忘れてしまったが、おそらくとんでもなく賢い理由があるんだろう。\n最終的な目標は、動かした方向に追従するX座標とY座標を出力することだ。これまで様々な方式が使われてきた。初期には電荷を利用したものがあって、かなり高精度だった。前方に小さな窓があって、2本のワイヤーが直角に埋め込まれて十字線のようになっていたんだ。主に設計図をトレースするために使われていて、専用のテーブルの上でしか動かなかった。2つの可変抵抗器を使ったボール式マウスもあったな。安価だったが精度は低かった。最終的にはレーザー式がそれらを完全に駆逐した。出始めの頃は高価でかなり扱いにくい代物だったがね。\nこれは全部俺の曖昧な記憶（人によっては適当なデタラメと言うかもしれないが）から話しているから、間違っている部分もあるはずだ。\nこの手の話ならWikipediaがかなり役に立つぞ。多くの部品や要素が組み合わさっているから、たくさんの記事が見つかるはずだ。"
+      },
+      {
+        "id": "ocn_p29613273",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "You'll be better off asking this question in xbabtech.com discord. Owner is an old ocn user (qsxcv) who's knowledgeable about this topic.\nMouse reviews by pzogel on techpowerup also have some explanation to what is being tested and why.\nYou won't get any answers here, this forum subsection is very dead.",
+        "body_ja": "その質問なら、xbabtech.comのDiscordで聞いた方がいい。オーナーはこのトピックに詳しい昔のOCNユーザー（qsxcv氏）だからな。\nあと、TechPowerUpにあるpzogel氏のマウスレビューも、何を測定していてそれがなぜ重要なのかを解説しているからおすすめだ。\nここで質問しても答えは得られないぞ、このサブフォーラムは完全に過疎っているからな。"
+      }
+    ],
+    "title_ja": "マウスの内部構造・仕組みを学べる情報源は？海外フォーラムの推薦ソース",
+    "hook_ja": "マウスのハードウェア仕様やセンサーの仕組みを詳しく調べたいスレ主に対し、Overclock.netの住人が情報源を提示。過剰なDPIやポーリングレートの現実、過去のセンサー技術の歴史、そして詳細な技術レビューを読めるサイトが共有されています。",
+    "op_post_ja": "マウスの仕組み（スペックやハードウェアからソフトウェアに至るまで全て）について調べているのですが、参考になる良い情報源をご存じないでしょうか。困っているのは、見つかるサイトのほとんどが情報が古いか信頼性が低いか、あるいは極めて表面的な内容しか扱っていないことです。\nhttps://tl.net/forum/tech-support/333648-an-overview-of-mouse-technology\nこれまではこのページを読んでいて、今のところかなり良い内容ではあるのですが、正直なところ一部の内容が……\n調査への協力を求めています。",
+    "consensus_points": [
+      "現在のOverclock.netのマウス板は過疎化しているため、元OCNの技術者（qsxcv）が運営するコミュニティやTechPowerUpのレビュー（pzogel氏執筆）を参照するのが最も確実。",
+      "実用面ではDPIは1200〜1600程度で十分であり、極端な高DPI（30,000等）はマーケティング戦略に過ぎない。",
+      "ポーリングレートも1000Hz（500〜1000Hz）が堅実なスイートスポットであり、過度な数値はCPU負荷を増大させるリスクがある。"
+    ],
+    "detailed_analysis_ja": "マウスの技術的探求において、かつてOverclock.net（OCN）は「センサーの挙動解析」「スムージングの有無」「マイクロコントローラ（MCU）の入力遅延」などを徹底的に検証するマニアの集結地でした。しかし近年は主要なコミュニティがDiscordや各種テック系メディアへ移行しています。本スレッドでは、本格的なマウスの仕組みを学ぶための現実的なルートと、長年蓄積された知見が語られています。\n\n【1. 信頼できる技術情報源の変遷】\nスレ主が提示したTeam Liquidのフォーラム記事（2012年）は、光学式・レーザー式センサーの動作原理を包括的に解説した名著として知られています。しかし、PixArt社製センサー（PAW3395やPAW3950など）の進化や無線技術、Motion Sync（モーションシンク）などの最新仕様には対応していません。コメント欄で紹介されているTechPowerUpの「pzogel」氏によるレビューは、現在最も信頼性の高い公開データの一つです。オシロスコープを用いたクリック遅延測定や、x-yプロットによる追従性・スムージングの有無などを詳細に可視化しており、マウスの挙動を深く理解する上で必読とされています。また、元OCNの伝説的ユーザーqsxcv氏が関わるコミュニティも、ファームウェアレベルの技術的議論を求める層にとって重要な拠点です。\n\n【2. 実用的なDPIとポーリングレートの考察】\nコメント内では、近年の過熱するスペック競争（30,000超のDPIや8000Hzポーリングレート）に対する冷静な指摘がなされています。センサーのネイティブ解像度を超えた超高DPIは、微細な手振れやセンサーノイズを拾いやすくなるため、競技シーンでも800〜1600DPI前後が主流です。また、高ポーリングレートはPCのCPU処理負荷を大きく引き上げるため、マシンスペックが追いついていない環境ではフレームレートの低下やスタッター（カクつき）の原因になります。500Hz〜1000Hzが最も安定した動作を提供する基準点であるという指摘は、現代のゲーミング環境においても非常に実用的な助言といえます。",
+    "devices": [
+      {
+        "name": "Corsair Harpoon RGB Wireless",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "軽量でソフトウェア不要のWeb設定に対応する扱いやすさがある一方、手の大きさによっては前方のサイドボタンに指が届きにくい点が指摘されている。"
+      },
+      {
+        "name": "Corsair M75",
+        "category": "mouse",
+        "sentiment": "negative",
+        "comment_ja": "マグネット着脱式のサイドボタンを採用しているが、落下時の衝撃でボタンパーツが激しく飛散してしまう構造が不評を買っている。"
+      },
+      {
+        "name": "Corsair Nightsword RGB",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "追加ボタンを多数備えたエルゴノミクス形状のマウスとして所有リストに挙げられている。"
+      }
+    ],
+    "x_main_post": "マウスの仕組みを学ぶならTechPowerUpのpzogel氏レビューが鉄板\n\n・DPIは1200〜1600前後で実用上は十分\n・過度な高ポーリングはCPU負荷の原因に\n・過疎化したOCNより専門Discordが推奨",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "マウスのセンサーや仕組みを詳しく勉強したいのだ！",
+        "caption": "マウスの仕組みを知りたい"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "海外ではTechPowerUpのレビューを読むのが一番おすすめだよ！",
+        "caption": "専門レビューが最強"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "普通のカタログスペックじゃダメなのだ？",
+        "caption": "カタログじゃダメ？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "3万DPIとかは単なる宣伝で、実際は1600DPIで十分だからなんだよね。",
+        "caption": "過剰なDPIは不要"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "遅延や波形を検証しているpzogel氏の記事が一番詳しいって話だよ！",
+        "caption": "波形や遅延を徹底検証"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "数値の罠に惑わされない本物の情報が必要なのだ！",
+        "caption": "本質を見極めたい"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただフォーラム自体は過疎ってるから専門Discordも覗いてみてね！",
+        "caption": "コミュニティ選びも重要"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "ocn_p29613147",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "別のフォーラムへのリンクを貼るボットはあまり見かけないし、答えてみるか。\nマウスについて何を知りたいんだ？\nもしマルウェアみたいなソフトが入っていないマウスが欲しいなら、俺はCorsairが気に入っている。特にiCueを常駐させる必要がなく、Webブラウザ経由で設定できる最近のモデルは良い。ライティング等の無駄な機能のためにソフトを入れる必要がないからな。\n例えばRazerなんかは、Windowsのドライバ自動ダウンロードを無効にしていないと、PCに挿した瞬間にブロートウェアを勝手にインストールしてくる。あれは本当に大嫌いだ。他社も追随してきているがな。\nDPIなんてのは単なる販売戦略だ。実際問題、1200〜1600DPIを大きく超えたらまともにゲームなんてプレイできない。だから世間で宣伝されている30,000DPIマウスなんてのは、ゲーム用として売るなら単なるインチキ商品だよ。ハイエンドなAutoCADとか、アプリ内で極端にズームするような作図作業でもしない限り何のメリットもない。\nリフレッシュレート（Hz / ポーリングレート）も1000Hzを超えたら無駄だし、一部のCPUでは1000Hz以上になるとパフォーマンスに悪影響が出る。500〜1000Hzがスイートスポットだ。\nプロゲーマーのDPIはだいたい1000〜1600で、1200前後に落ち着くことが多いようだ。ポーリングレートも大半は1000Hzだが、古いCPUを使っているなら負荷が重すぎる場合がある。最新のハードウェアを持っていないなら、500Hzと1000Hzの違いなんて見分けがつかないはずだ。500Hzでも十分すぎる。多くの人が使っている120〜240fpsのモニターでプレイしているなら、500Hzは240Hz/FPSのモニター更新レートの2倍以上の頻度でデータを更新していることになる。\n軍の訓練を受けたジェット機のパイロットが200fps相当を認識できると記録されているのを見て、自分の動体視力や手眼協調がそれ以上だと思い込んでいる奴もいるが、彼らは命懸けの猛訓練を受けているんだ。そもそも人間はFPS単位で物を見ているわけではないが、普通の人間はおよそ90fps程度が限界というのが現実だ。\n要するに、脳が処理できる速度の10倍も速く反応するマウスなんて必要ないってことだ。\n追加ボタンのあるマウスは素晴らしいツールになり得る。FPSでグレネードをマウスのボタンに割り当てたり、キーボードでは押しにくいキーの機能を割り当てたりするのは最高だ。ただ、左右両側にボタンがあるマウスに手を出すのはやめた方がいい、まず使わないから。右利きなら左側にだけボタンがあるマウスを探すべきだ。両側にボタンがあるのは大抵左利き用の設計だからな。\n俺はCorsairのマウスを3つ持っている。M75、Nightsword V2、Harpoon V2だ。Stream Deck機能が必要ないならHarpoon V2は良いが、一つだけ不満がある。左側のサイドボタンのうち、前方にあるボタンが遠すぎるんだ。俺のように手が大きいと、指の長さに合わせて親指が後ろ側に位置するため、前側のボタンに指が届かない。一番気に入らないのはM75だ。俺はソファーに座ってキーボードとマウスを台の上に置く変わった環境なんだが、M75はサイドボタンがマグネット式になっている。たまにマウスを落とすと、床に激突した瞬間に4つのボタン全部が銀河の彼方まで吹き飛んでいく。大がかりな宇宙探査隊を派遣してようやく見つかるレベルだ。\n重量も重要だ。軽量マウスは動かしやすく、FPSのようなゲームでの反応速度を高めることが証明されている。だから金属製のマウスには近寄るな。あんなものはただのギミックだ。プラスチック製でもマウスは十分頑丈だし、マウスが壊れる前に内蔵の充電池が寿命を迎える。さっき挙げた3つのマウスはどれも非常に軽い。\nもしDPIやHzの本当の技術的詳細を知りたいなら、お前がボットじゃないと納得させてくれたらもっと詳しく教えるよ。だが今のところは、大半の人が知りたいのはこういう内容のはずだ。"
+      },
+      {
+        "id": "ocn_p29613251",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "レーザーマウスみたいな仕組みのことか？ 確かかなり複雑だったはずだ。\n（年寄りだから）技術の発展をリアルタイムで見てきた記憶をたどると、マウスは要するに一種の測定器なんだよ。どんな表面にもあるわずかな凹凸や模様、そして人間の腕の動く速度限界を利用して、ポーリングごとに写真を撮り、それを比較してどれだけ移動したかを計算している。表面が完全に綺麗で透明すぎたり、ポーリングレートが低すぎたりすると動作しない。初期のレーザーマウスは線が引かれた専用のマウスパッドが必要だった。マイクロソフトの初期製品には、ボール全体に精密なドットが配置されたトラックボールがあったのを覚えている。あれは今でも売っているんじゃないかな、かなり良く動いたよ。今ではその最低動作要件が劇的に下がったから、どんな表面でもほぼ動くようになった。なぜレーザー光が使われるのかは忘れてしまったが、おそらくとんでもなく賢い理由があるんだろう。\n最終的な目標は、動かした方向に追従するX座標とY座標を出力することだ。これまで様々な方式が使われてきた。初期には電荷を利用したものがあって、かなり高精度だった。前方に小さな窓があって、2本のワイヤーが直角に埋め込まれて十字線のようになっていたんだ。主に設計図をトレースするために使われていて、専用のテーブルの上でしか動かなかった。2つの可変抵抗器を使ったボール式マウスもあったな。安価だったが精度は低かった。最終的にはレーザー式がそれらを完全に駆逐した。出始めの頃は高価でかなり扱いにくい代物だったがね。\nこれは全部俺の曖昧な記憶（人によっては適当なデタラメと言うかもしれないが）から話しているから、間違っている部分もあるはずだ。\nこの手の話ならWikipediaがかなり役に立つぞ。多くの部品や要素が組み合わさっているから、たくさんの記事が見つかるはずだ。"
+      },
+      {
+        "id": "ocn_p29613273",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "その質問なら、xbabtech.comのDiscordで聞いた方がいい。オーナーはこのトピックに詳しい昔のOCNユーザー（qsxcv氏）だからな。\nあと、TechPowerUpにあるpzogel氏のマウスレビューも、何を測定していてそれがなぜ重要なのかを解説しているからおすすめだ。\nここで質問しても答えは得られないぞ、このサブフォーラムは完全に過疎っているからな。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/ocn_1820175.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF%E3%82%92%E5%AD%A6%E3%81%B6%E3%81%AA%E3%82%89TechPowerUp%E3%81%AEpzogel%E6%B0%8F%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%8C%E9%89%84%E6%9D%BF%0A%0A%E3%83%BBDPI%E3%81%AF1200%E3%80%9C1600%E5%89%8D%E5%BE%8C%E3%81%A7%E5%AE%9F%E7%94%A8%E4%B8%8A%E3%81%AF%E5%8D%81%E5%88%86%0A%E3%83%BB%E9%81%8E%E5%BA%A6%E3%81%AA%E9%AB%98%E3%83%9D%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%81%AFCPU%E8%B2%A0%E8%8D%B7%E3%81%AE%E5%8E%9F%E5%9B%A0%E3%81%AB%0A%E3%83%BB%E9%81%8E%E7%96%8E%E5%8C%96%E3%81%97%E3%81%9FOCN%E3%82%88%E3%82%8A%E5%B0%82%E9%96%80Discord%E3%81%8C%E6%8E%A8%E5%A5%A8%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1820175.html",
+    "created_at": "2026-12-23T02:06:41.030553+00:00"
+  },
+  {
+    "id": "ocn_1819917",
+    "subreddit": "MouseReview",
+    "source": "Overclock.net (Mice)",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Since when do we need a cooling fan inside a $180 mouse?",
+    "selftext_en": "Noctua x Feinmann F01 Gaming Mouse | Noctua NF-A4x10 5V PWM Fan, XS-2 42K Sensor\nNoctua x Feinmann F01 is a 73g wireless gaming mouse with XS-2 (42,000 DPI) and 8K polling, a built-in Noctua 40mm fan and a right-hand ergonomic shape.\nwww.pulsar.gg\nNoctua send me a promo this morning on this gadget\nsince when do we have a mouse circuit board hot enough that requires a fan?",
+    "image_urls": [],
+    "score": 23,
+    "num_comments": 23,
+    "permalink": "https://www.overclock.net/threads/since-when-do-we-need-a-cooling-fan-inside-a-180-mouse.1819917/",
+    "comments": [
+      "[+1] The fan isn't for cooling the mouse.",
+      "[+1] Helps sweaty hand people",
+      "[+1] A better question: since when do we need a $180 mouse? anything over $25 seems to see diminishing returns. They normally stop around $40. Some people want to spend more though. For those there has to be something “a mouse that makes noise?! Must be mo betta!” I’ll stick with the $25 one myself. Of course I don’t get sweaty hands. “Gamers will buy anything” has become a meme.",
+      "[+1] so this is what happens to me: the above is my review on this mouse called K-snake. I bought this mouse 2 mth. ago, use it for 5 days. As my review shows, some times when the button bounces back up, it makes a screeching sound. Now I use mouse since 1980's, this is the 1st mouse that as the left button bounces back up, it makes a screeching sound. It didn't do that on day 1. But it starts to do it on day 4. It's a $31 mouse (on sale)\nSo I refund it and got a 2nd mouse, this time a mouse that shows battery indicator from the video on the advertising:\nhttps://www.aliexpress.com/item/1005010313032877.html\nexcept what was shown on the video is not what I get. The battery indicator never shows as per the video. You have to either wait for the mouse to go idle, or you have to press 2 buttons to see the status, but that's not what the video shows. So the video is a fake. I paid $41 and just refund it\nIn the end, I am getting a Gravastar mouse, also on sale at $83, as I want the benefit of BOTH of the above: a transparent mouse as well as a RGB glowing ball. And as a coincidence Gravastar just release that new pink model that has both features.",
+      "[+1] Noctua had it's time, but i feel now they are just milking a cow",
+      "[+1] Yes and no. They are milking the cow. The cow has known decent milk though. You can get stuff as good for less. You can get stuff almost as good for a lot less. You got to do the research and take a bit of risk though. You don’t want to do the work you pay more. It used to be a no brainer. It no longer is, but if you want it to be you can always pay for the privilege .\nEventually someone will come up with something that changes this. Then THEY will be the new Noctua , and will likely follow the same flight path over time. This has happened with countless other things countless times before. Kirby vacuums come to mind.\nNoctua ’s path started in the 90’s when they bought rights to the now out of patent FDB bearing. They weren’t the only ones. Silenx did it too. Silenx was even more expensive though. They were the old Noctua . A lot of people try and a whole lot of people claim they have. I haven’t seen it actually happen yet. It’s still good milk. It’s just not necessarily better milk. Who knows how long that will last though.",
+      "[+1] My inner sweat lord appreciates that fan. Don't have the mouse. Probably won't get the mouse. But the thought of a gentle breeze blowing on the palm of my hand sounds insanely nice.",
+      "[+1] This Fienmann mouse is just the first one to include a Noctua fan , but it's not remotely the first mouse with a fan inside to cool the palm. There are several other cheaper alternatives, like the Marsback Zephyr Pro .\nProbably easier to find a mouse you like, then mod it, if you're into the idea.",
+      "[+1] Maybe a keyboard fan in in the making somewhere for those with frantic fingers.",
+      "[+1] Been done. Blew air between the keys.",
+      "[+1] I have and use a Logitech G900 USB/Bat mouse since 2014. What more could one ask for in a mouse? It now goes for about $91 on Amazon and I forget what I paid for it back then but it was around that.",
+      "[+1] https://www.trustpilot.com/review/www.logitech.com\nlogitech in our IT industry, is the worst brand w/ the worst customer service, they don't honor warranty. I have a dead mouse in 1 yr., on a 3 yr. warranty product, they just keep stalling. The above is a world wide review",
+      "[+1] Overpriced or not, my mouse has condensation building within a minute of my hand being over it. My hands radiate so much heat, I would love this... Buying don't think I'd love it more than $180 worth of anything else when I can just have a floor fan point at me"
+    ],
+    "comment_tree": [
+      {
+        "id": "ocn_p29601301",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "The fan isn't for cooling the mouse.",
+        "body_ja": "そのファンはマウス本体を冷やすためのものじゃないよ。"
+      },
+      {
+        "id": "ocn_p29601302",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Helps sweaty hand people",
+        "body_ja": "手汗をかく人向けのお助け機能だよ。"
+      },
+      {
+        "id": "ocn_p29601318",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "A better question: since when do we need a $180 mouse? anything over $25 seems to see diminishing returns. They normally stop around $40. Some people want to spend more though. For those there has to be something “a mouse that makes noise?! Must be mo betta!” I’ll stick with the $25 one myself. Of course I don’t get sweaty hands. “Gamers will buy anything” has become a meme.",
+        "body_ja": "もっと根本的な疑問として、いつから僕たちに180ドルのマウスが必要になったんだ？ 25ドルを超えるあたりから収益逓減（コスパの頭打ち）が見え始めて、だいたい40ドル前後で打ち止めになるだろ。でももっとお金を使いたい人たちもいる。そういう人向けには『音が鳴るマウスだって？！ 絶対こっちの方が良いに違いない！』みたいなギミックが必要になるわけだ。僕は25ドルのマウスを使い続けるよ。もちろん僕自身は手汗をかかないタイプだけど。『ゲーマーは何でも買う』ってもはやミーム化してるよな。"
+      },
+      {
+        "id": "ocn_p29601536",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "so this is what happens to me: the above is my review on this mouse called K-snake. I bought this mouse 2 mth. ago, use it for 5 days. As my review shows, some times when the button bounces back up, it makes a screeching sound. Now I use mouse since 1980's, this is the 1st mouse that as the left button bounces back up, it makes a screeching sound. It didn't do that on day 1. But it starts to do it on day 4. It's a $31 mouse (on sale)\nSo I refund it and got a 2nd mouse, this time a mouse that shows battery indicator from the video on the advertising:\nhttps://www.aliexpress.com/item/1005010313032877.html\nexcept what was shown on the video is not what I get. The battery indicator never shows as per the video. You have to either wait for the mouse to go idle, or you have to press 2 buttons to see the status, but that's not what the video shows. So the video is a fake. I paid $41 and just refund it\nIn the end, I am getting a Gravastar mouse, also on sale at $83, as I want the benefit of BOTH of the above: a transparent mouse as well as a RGB glowing ball. And as a coincidence Gravastar just release that new pink model that has both features.\nI still need a series of wire + wireless mouse like the above for my clients. The so called Tri mode mouse w/ battery indicator. If you know any, let me know",
+        "body_ja": "実は僕にこんなことがあってね。上記はK-snakeというマウスについての僕のレビューなんだ。2ヶ月前にセールで31ドルで買って5日間使った。レビューに書いた通り、ボタンが跳ね返るときにキーキーと軋むような音がすることがあるんだ。僕は1980年代からマウスを使っているけど、左ボタンの跳ね返りでキーキー音が鳴るマウスなんてこれが初めてだよ。1日目はそんなことなかったのに、4日目から鳴り始めたんだ。\nだから返金して2台目のマウスを買った。今度は動画広告でバッテリーインジケーターが表示されていたマウスだ。\nhttps://www.aliexpress.com/item/1005010313032877.html\nところが動画で見せられていたものと実物が全く違った。動画のようにバッテリーインジケーターが表示されることは一度もない。マウスがアイドル状態になるのを待つか、ボタンを2つ同時押ししないとステータスが確認できないんだ。動画の仕様とは違うから、あの動画はフェイクだった。41ドル払ったけどこれも返金したよ。\n結局、これら2つのメリット、つまり透明シェルとRGBに光るボールの両方が欲しくて、セールで83ドルになっていたGravastarのマウスを買うことにした。偶然にもGravastarがその両方の機能を備えた新しいピンクのモデルを出したところだったんだ。\nクライアント用にも、上記のような有線＋無線のマウスシリーズがまだ必要なんだよね。バッテリー残量表示が付いた、いわゆるトライモード（3系統接続）マウスだ。もしおすすめを知っていたら教えてほしい。"
+      },
+      {
+        "id": "ocn_p29601323",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Noctua had it's time, but i feel now they are just milking a cow",
+        "body_ja": "Noctuaの全盛期は過ぎ去ったよ。今の彼らはただの搾取モードに入っているように感じるね。"
+      },
+      {
+        "id": "ocn_p29601327",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Yes and no. They are milking the cow. The cow has known decent milk though. You can get stuff as good for less. You can get stuff almost as good for a lot less. You got to do the research and take a bit of risk though. You don’t want to do the work you pay more. It used to be a no brainer. It no longer is, but if you want it to be you can always pay for the privilege .\nEventually someone will come up with something that changes this. Then THEY will be the new Noctua , and will likely follow the same flight path over time. This has happened with countless other things countless times before. Kirby vacuums come to mind.\nNoctua ’s path started in the 90’s when they bought rights to the now out of patent FDB bearing. They weren’t the only ones. Silenx did it too. Silenx was even more expensive though. They were the old Noctua . A lot of people try and a whole lot of people claim they have. I haven’t seen it actually happen yet. It’s still good milk. It’s just not necessarily better milk. Who knows how long that will last though.",
+        "body_ja": "半分合っていて半分違うね。確かに彼らは甘い汁を吸っている。ただ、その元となる製品自体は確かな品質を持っているんだ。同じくらい良いものがもっと安く手に入るし、ほぼ同等のものなら大幅に安く買える。ただし、自分でしっかり調べて多少のリスクを背負う必要があるけどね。調べる手間を惜しむなら余計にお金を払うことになる。昔は迷わず選べばいい鉄板だった。今はもうそうじゃないけど、手軽さを求めるならその特権に対価を払うこともできる。\nいずれ誰かが状況を変えるような画期的な製品を出すだろう。その時、彼らが『新たなNoctua』になり、時間が経てば同じような道を辿るはずだ。数え切れないほどの分野で何度も繰り返されてきたことだよ。カービーの掃除機が良い例だね。\nNoctuaの歴史は90年代、特許切れになったFDBベアリングの権利を買い取ったことから始まった。彼らだけじゃなくSilenxも同じことをした。Silenxはさらに高価だったけどね。彼らこそが昔のNoctuaだった。多くの企業が挑戦し、多くの人が超えたと主張してきたけど、実際に超えた製品を僕はまだ見たことがない。今でも良い製品であることには変わりないよ。必ずしも『他より圧倒的に良い』とは言えなくなっただけでね。それもいつまで続くかは誰にも分からないが。"
+      },
+      {
+        "id": "ocn_p29601429",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "My inner sweat lord appreciates that fan. Don't have the mouse. Probably won't get the mouse. But the thought of a gentle breeze blowing on the palm of my hand sounds insanely nice.",
+        "body_ja": "僕の中の手汗ガチ勢な部分がそのファンを大絶賛してるよ。マウス自体は持ってないし、多分買うこともないだろうけど。でも手のひらに優しいそよ風が吹き抜けるのを想像するだけで、信じられないくらい気持ちよさそうだ。"
+      },
+      {
+        "id": "ocn_p29601453",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "This Fienmann mouse is just the first one to include a Noctua fan , but it's not remotely the first mouse with a fan inside to cool the palm. There are several other cheaper alternatives, like the Marsback Zephyr Pro .\nProbably easier to find a mouse you like, then mod it, if you're into the idea.",
+        "body_ja": "このFeinmannのマウスはNoctua製ファンを組み込んだ最初のモデルというだけで、手のひらを冷やすファンを内蔵したマウスとしては決して初めてじゃないよ。Marsback Zephyr Proみたいにもっと安価な選択肢がいくつかある。\nもしそのアイデアに惹かれるなら、自分が気に入ったマウスを見つけて自分で改造する方が手っ取り早いかもしれないね。"
+      },
+      {
+        "id": "ocn_p29601469",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Maybe a keyboard fan in in the making somewhere for those with frantic fingers.",
+        "body_ja": "激しく指を動かす人向けに、どこかでキーボード用のファンも開発されているかもしれないな。"
+      },
+      {
+        "id": "ocn_p29601498",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Been done. Blew air between the keys.",
+        "body_ja": "それもう作られたことあるよ。キーの隙間から風が吹き出すやつ。"
+      },
+      {
+        "id": "ocn_p29601685",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I have and use a Logitech G900 USB/Bat mouse since 2014. What more could one ask for in a mouse? It now goes for about $91 on Amazon and I forget what I paid for it back then but it was around that.",
+        "body_ja": "僕は2014年からLogicool G900をUSB/バッテリーで使っているよ。マウスにこれ以上何を求める必要があるんだい？ 今はAmazonで91ドルくらいで買えるし、当時はいくら払ったか忘れたけど同じくらいの価格だったはずだ。"
+      },
+      {
+        "id": "ocn_p29601727",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "https://www.trustpilot.com/review/www.logitech.com\nlogitech in our IT industry, is the worst brand w/ the worst customer service, they don't honor warranty. I have a dead mouse in 1 yr., on a 3 yr. warranty product, they just keep stalling. The above is a world wide review",
+        "body_ja": "https://www.trustpilot.com/review/www.logitech.com\n僕たちのIT業界では、Logicoolはカスタマーサービスが最悪で保証を履行しない最低のブランドだよ。3年保証の製品なのに1年で故障して、ずっと引き延ばし対応をされている。上記のリンクは世界中のレビューだ。"
+      },
+      {
+        "id": "ocn_p29601981",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Overpriced or not, my mouse has condensation building within a minute of my hand being over it. My hands radiate so much heat, I would love this... Buying don't think I'd love it more than $180 worth of anything else when I can just have a floor fan point at me",
+        "body_ja": "価格が高すぎるかどうかは別として、僕のマウスは手をかざして1分もしないうちに結露ができるレベルなんだ。手から熱がすごく放射されるから、この機能自体は喉から手が出るほど欲しい……。ただ、床置きの扇風機を自分に向ければ済む話だし、180ドル分の価値があるとは思えないな。"
+      }
+    ],
+    "title_ja": "180ドルのマウスに冷却ファンは必要か？Noctuaコラボモデルを巡る議論",
+    "hook_ja": "Noctua製ファンを内蔵した180ドルのゲーミングマウスが登場し、マウス内部の発熱冷却ではなく手汗対策という用途に注目が集まっています。一方で価格設定への疑問や過去の類似ギミックとの比較など、賛否両論の議論が交わされています。",
+    "op_post_ja": "Noctua x Feinmann F01 ゲーミングマウス | Noctua NF-A4x10 5V PWMファン、XS-2 42Kセンサー搭載\nNoctua x Feinmann F01は、XS-2（42,000 DPI）センサー、8Kポーリングレート、内蔵されたNoctua製40mmファン、そして右手用エルゴノミクス形状を備えた73gのワイヤレスゲーミングマウスです。\nwww.pulsar.gg\n今朝、Noctuaからこのガジェットのプロモーションが届いたのですが……\nいつからマウスの基盤はファンが必要なほど熱を持つようになったのでしょうか？",
+    "consensus_points": [
+      "内蔵ファンの目的はマウス基盤の冷却ではなく、ゲームプレイ中の手汗（掌の冷却）対策である",
+      "ファン内蔵マウス自体はMarsback Zephyr Proなど過去にも存在しており新奇性はないが、静音性と品質で定評のあるNoctua製ファンを採用した点が特徴である",
+      "180ドルという価格設定はニッチな付加価値に対して高額すぎると捉える層が多く、卓上扇風機や安価な代替手段で十分という意見が根強い"
+    ],
+    "detailed_analysis_ja": "本スレッドは、空冷パーツ大手のNoctuaと新興ブランドFeinmannのコラボレーションによって発表されたゲーミングマウス「Noctua x Feinmann F01」を巡るディスカッションです。\n\n【1. ファン内蔵の真の目的と過去の系譜】\nスレ主は「いつからマウス基盤を冷やす必要が出たのか」と疑問を投げかけましたが、コミュニティの指摘通り、このファンの主目的はPCBの冷却ではなく「手汗の抑制（パーム冷却）」です。競技FPSなどの緊迫した状況では手掌の汗によりグリップ力が著しく低下するため、手汗対策は長年の課題とされてきました。過去にも「Marsback Zephyr Pro」やThermaltakeの「Black Element Cyclone」など、小型ファンを搭載したモデルは存在していましたが、ファンの振動がセンサー精度やエイムに悪影響を与える点、ノイズ、重量増といったデメリットから主流にはなり得ませんでした。\n\n【2. Noctuaブランドと180ドルという価格への評価】\n今回のモデルは高品質かつ静音性に定評のあるNoctuaの40mmファン「NF-A4x10」を組み込み、73gという比較的軽量なシェルと42,000 DPI・8Kポーリングという最新スペックを備えています。しかし、180ドルというハイエンド帯の価格設定に対し、フォーラム内では「Noctuaブランドにあぐらをかいた価格釣り上げではないか」「マウスとしての費用対効果は40ドル程度で頭打ちになる」といった冷ややかな意見も見られます。一方で、強度の手汗に悩むユーザーからは「手のひらに微風が当たる快適さは魅力的」と評価されており、卓上ファンやエアコンの風を当てる既存の対策と比較衡量されています。\n\n【3. 低価格中華マウスの品質問題と保証対応】\nスレ主自身の体験として、格安マウス（K-snakeやAliExpressの製品）におけるスイッチの異音やバッテリー残量表示の詐欺的な仕様への不満が語られており、安価な製品には相応のリスクが伴う現実も示されています。また、大手メーカーであるLogicoolのサポート対応に対する批判も飛び出すなど、価格、ビルドクオリティ、アフターサービスのバランスについての多角的な視点が示されたスレッドとなっています。",
+    "devices": [
+      {
+        "name": "Noctua x Feinmann F01",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "Noctua製の40mm静音ファンを内蔵した右手用エルゴ形状のワイヤレスマウス。手汗を冷やすギミックや8K対応などのスペックは評価される一方、180ドルという価格設定には賛否が分かれている。"
+      },
+      {
+        "name": "Marsback Zephyr Pro",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "内部に冷却ファンを内蔵したパーム冷却マウスの先駆けとして、安価な代替案の一例に挙げられている。"
+      },
+      {
+        "name": "Logicool G900",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "長年愛用されている高耐久・高機能なワイヤレスマウスとして引き合いに出されている。"
+      }
+    ],
+    "x_main_post": "180ドルのマウスにNoctua製ファンが内蔵された理由とは？\n\n・ファンは基盤ではなく「手汗」を冷やすための設計\n・過去にも類似品はあるが振動やノイズの懸念あり\n・手汗勢には魅力的ながら卓上扇風機で十分との冷静な声も",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "180ドルのマウスにNoctuaのファンが入ってるのだ！？",
+        "caption": "ファン内蔵マウス？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "実は基盤冷却じゃなくて、手汗対策の風を送るためなんだよ！",
+        "caption": "目的は手汗対策！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "手汗対策なのだ？基盤が熱いわけじゃないのだ？",
+        "caption": "なぜ冷やす？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "マウスは発熱しないから、手のひらを涼しく保つ機能なんだよね。",
+        "caption": "手のひらにそよ風"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "過去にもMarsbackとか類似品があったけどニッチなんだよね。",
+        "caption": "過去にもあったギミック"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "手汗が酷い人には最高の神デバイスに見えるのだ！",
+        "caption": "手汗勢の救世主？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ180ドル出すなら卓上扇風機を当てれば十分って意見も多いよ！",
+        "caption": "扇風機でよくない？"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "ocn_p29601301",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "そのファンはマウス本体を冷やすためのものじゃないよ。"
+      },
+      {
+        "id": "ocn_p29601302",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "手汗をかく人向けのお助け機能だよ。"
+      },
+      {
+        "id": "ocn_p29601318",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "もっと根本的な疑問として、いつから僕たちに180ドルのマウスが必要になったんだ？ 25ドルを超えるあたりから収益逓減（コスパの頭打ち）が見え始めて、だいたい40ドル前後で打ち止めになるだろ。でももっとお金を使いたい人たちもいる。そういう人向けには『音が鳴るマウスだって？！ 絶対こっちの方が良いに違いない！』みたいなギミックが必要になるわけだ。僕は25ドルのマウスを使い続けるよ。もちろん僕自身は手汗をかかないタイプだけど。『ゲーマーは何でも買う』ってもはやミーム化してるよな。"
+      },
+      {
+        "id": "ocn_p29601536",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "実は僕にこんなことがあってね。上記はK-snakeというマウスについての僕のレビューなんだ。2ヶ月前にセールで31ドルで買って5日間使った。レビューに書いた通り、ボタンが跳ね返るときにキーキーと軋むような音がすることがあるんだ。僕は1980年代からマウスを使っているけど、左ボタンの跳ね返りでキーキー音が鳴るマウスなんてこれが初めてだよ。1日目はそんなことなかったのに、4日目から鳴り始めたんだ。\nだから返金して2台目のマウスを買った。今度は動画広告でバッテリーインジケーターが表示されていたマウスだ。\nhttps://www.aliexpress.com/item/1005010313032877.html\nところが動画で見せられていたものと実物が全く違った。動画のようにバッテリーインジケーターが表示されることは一度もない。マウスがアイドル状態になるのを待つか、ボタンを2つ同時押ししないとステータスが確認できないんだ。動画の仕様とは違うから、あの動画はフェイクだった。41ドル払ったけどこれも返金したよ。\n結局、これら2つのメリット、つまり透明シェルとRGBに光るボールの両方が欲しくて、セールで83ドルになっていたGravastarのマウスを買うことにした。偶然にもGravastarがその両方の機能を備えた新しいピンクのモデルを出したところだったんだ。\nクライアント用にも、上記のような有線＋無線のマウスシリーズがまだ必要なんだよね。バッテリー残量表示が付いた、いわゆるトライモード（3系統接続）マウスだ。もしおすすめを知っていたら教えてほしい。"
+      },
+      {
+        "id": "ocn_p29601323",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Noctuaの全盛期は過ぎ去ったよ。今の彼らはただの搾取モードに入っているように感じるね。"
+      },
+      {
+        "id": "ocn_p29601327",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "半分合っていて半分違うね。確かに彼らは甘い汁を吸っている。ただ、その元となる製品自体は確かな品質を持っているんだ。同じくらい良いものがもっと安く手に入るし、ほぼ同等のものなら大幅に安く買える。ただし、自分でしっかり調べて多少のリスクを背負う必要があるけどね。調べる手間を惜しむなら余計にお金を払うことになる。昔は迷わず選べばいい鉄板だった。今はもうそうじゃないけど、手軽さを求めるならその特権に対価を払うこともできる。\nいずれ誰かが状況を変えるような画期的な製品を出すだろう。その時、彼らが『新たなNoctua』になり、時間が経てば同じような道を辿るはずだ。数え切れないほどの分野で何度も繰り返されてきたことだよ。カービーの掃除機が良い例だね。\nNoctuaの歴史は90年代、特許切れになったFDBベアリングの権利を買い取ったことから始まった。彼らだけじゃなくSilenxも同じことをした。Silenxはさらに高価だったけどね。彼らこそが昔のNoctuaだった。多くの企業が挑戦し、多くの人が超えたと主張してきたけど、実際に超えた製品を僕はまだ見たことがない。今でも良い製品であることには変わりないよ。必ずしも『他より圧倒的に良い』とは言えなくなっただけでね。それもいつまで続くかは誰にも分からないが。"
+      },
+      {
+        "id": "ocn_p29601429",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "僕の中の手汗ガチ勢な部分がそのファンを大絶賛してるよ。マウス自体は持ってないし、多分買うこともないだろうけど。でも手のひらに優しいそよ風が吹き抜けるのを想像するだけで、信じられないくらい気持ちよさそうだ。"
+      },
+      {
+        "id": "ocn_p29601453",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "このFeinmannのマウスはNoctua製ファンを組み込んだ最初のモデルというだけで、手のひらを冷やすファンを内蔵したマウスとしては決して初めてじゃないよ。Marsback Zephyr Proみたいにもっと安価な選択肢がいくつかある。\nもしそのアイデアに惹かれるなら、自分が気に入ったマウスを見つけて自分で改造する方が手っ取り早いかもしれないね。"
+      },
+      {
+        "id": "ocn_p29601469",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "激しく指を動かす人向けに、どこかでキーボード用のファンも開発されているかもしれないな。"
+      },
+      {
+        "id": "ocn_p29601498",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "それもう作られたことあるよ。キーの隙間から風が吹き出すやつ。"
+      },
+      {
+        "id": "ocn_p29601685",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "僕は2014年からLogicool G900をUSB/バッテリーで使っているよ。マウスにこれ以上何を求める必要があるんだい？ 今はAmazonで91ドルくらいで買えるし、当時はいくら払ったか忘れたけど同じくらいの価格だったはずだ。"
+      },
+      {
+        "id": "ocn_p29601727",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "https://www.trustpilot.com/review/www.logitech.com\n僕たちのIT業界では、Logicoolはカスタマーサービスが最悪で保証を履行しない最低のブランドだよ。3年保証の製品なのに1年で故障して、ずっと引き延ばし対応をされている。上記のリンクは世界中のレビューだ。"
+      },
+      {
+        "id": "ocn_p29601981",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "価格が高すぎるかどうかは別として、僕のマウスは手をかざして1分もしないうちに結露ができるレベルなんだ。手から熱がすごく放射されるから、この機能自体は喉から手が出るほど欲しい……。ただ、床置きの扇風機を自分に向ければ済む話だし、180ドル分の価値があるとは思えないな。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/ocn_1819917.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=180%E3%83%89%E3%83%AB%E3%81%AE%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%ABNoctua%E8%A3%BD%E3%83%95%E3%82%A1%E3%83%B3%E3%81%8C%E5%86%85%E8%94%B5%E3%81%95%E3%82%8C%E3%81%9F%E7%90%86%E7%94%B1%E3%81%A8%E3%81%AF%EF%BC%9F%0A%0A%E3%83%BB%E3%83%95%E3%82%A1%E3%83%B3%E3%81%AF%E5%9F%BA%E7%9B%A4%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E3%80%8C%E6%89%8B%E6%B1%97%E3%80%8D%E3%82%92%E5%86%B7%E3%82%84%E3%81%99%E3%81%9F%E3%82%81%E3%81%AE%E8%A8%AD%E8%A8%88%0A%E3%83%BB%E9%81%8E%E5%8E%BB%E3%81%AB%E3%82%82%E9%A1%9E%E4%BC%BC%E5%93%81%E3%81%AF%E3%81%82%E3%82%8B%E3%81%8C%E6%8C%AF%E5%8B%95%E3%82%84%E3%83%8E%E3%82%A4%E3%82%BA%E3%81%AE%E6%87%B8%E5%BF%B5%E3%81%82%E3%82%8A%0A%E3%83%BB%E6%89%8B%E6%B1%97%E5%8B%A2%E3%81%AB%E3%81%AF%E9%AD%85%E5%8A%9B%E7%9A%84%E3%81%AA%E3%81%8C%E3%82%89%E5%8D%93%E4%B8%8A%E6%89%87%E9%A2%A8%E6%A9%9F%E3%81%A7%E5%8D%81%E5%88%86%E3%81%A8%E3%81%AE%E5%86%B7%E9%9D%99%E3%81%AA%E5%A3%B0%E3%82%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1819917.html",
+    "created_at": "2026-12-23T02:09:13.628296+00:00"
+  },
+  {
+    "id": "bb_14302",
+    "subreddit": "FPSAimTrainer",
+    "source": "Blur Busters Forums",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "I solved my problem finally",
+    "selftext_en": "I changed my 12700K to 14700K\nAnd the motherboard Z690 MSI Unify on Z790 ASUS E GAMING\nDDR 5 Kingston Fury 6000 MHz did not change\nIt seems that the problem was in memory compatibility and processor\n2 weeks passed. The flight is excellent, without delay. Gameplay in games very fast\nI hope that I will never return to this forum again.\nThanks to everyone\nGood luck!",
+    "image_urls": [],
+    "score": 9,
+    "num_comments": 9,
+    "permalink": "https://forums.blurbusters.com/viewtopic.php?t=14302",
+    "comments": [
+      "[+1] Soon it will be am am am wait for Vasya’s grandmother with lard and a not smooth picture",
+      "[+1] I noticed that the new Asus has the ASUS Vanguard technology. Is this the solution?\n\"ROG engineers modernized the design with advanced signal-coupling technology and premium surface-mount components, which, add protection from power spikes and keep the (Gigabit) Ethernet signal cleaner, reducing the chance of errors. These are normally corrected by error checking mechanisms, but this requires CPU time that could be devoted to your game!\"",
+      "[+1] Is it still fixed bro? And what gpu?",
+      "[+1] Is it still fixed bro? And what gpu?\nHi!\nNo problems\nASUS ROG RTX 3080 OC",
+      "[+1] Is it still fixed bro? And what gpu?\n+ I replaced my ASUS TUF Gaming VG27AQZ 165 HZ monitor on LG Ultragear 27GS95QE-B\nMega smooth gameplay!",
+      "[+1] Is it still fixed bro? And what gpu?\n+ I replaced my ASUS TUF Gaming VG27AQZ 165 HZ monitor on LG Ultragear 27GS95QE-B\nMega smooth gameplay!\nStill fixed? Can you post all your hardware setup? With pc case, monitors and peripherals?",
+      "[+1] The problem returned a week later. I’ve already built a new, top-tier PC. For me, this problem is unsolvable...",
+      "[+1] bro u opened monitor audio topic recently",
+      "[+1] This topic needs to be closed."
+    ],
+    "comment_tree": [
+      {
+        "id": "bb_p112560",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Soon it will be am am am wait for Vasya’s grandmother with lard and a not smooth picture",
+        "body_ja": "すぐにまた「あーあーあー」ってなって、ラードを持ったヴァーシャのおばあちゃんが登場して、画面がカクつき始めるのを待つことになるよ。"
+      },
+      {
+        "id": "bb_p112564",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I noticed that the new Asus has the ASUS Vanguard technology. Is this the solution?\n\"ROG engineers modernized the design with advanced signal-coupling technology and premium surface-mount components, which, add protection from power spikes and keep the (Gigabit) Ethernet signal cleaner, reducing the chance of errors. These are normally corrected by error checking mechanisms, but this requires CPU time that could be devoted to your game!\"",
+        "body_ja": "新しいAsusにはASUS Vanguardテクノロジーが搭載されていることに気づいたんだけど、これが解決策なのかな？\n「ROGのエンジニアは、高度なシグナルカプリング技術とプレミアムな表面実装部品により設計を刷新し、パワー スパイクからの保護を追加して（Gigabit）Ethernet信号をよりクリーンに保ち、エラーの発生確率を低減しました。これらは通常エラーチェック機構によって修正されますが、それには本来ゲームに割り当てられるべきCPU時間を消費してしまいます！」"
+      },
+      {
+        "id": "bb_p112686",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Is it still fixed bro? And what gpu?",
+        "body_ja": "兄弟、今でも直ったままかい？あとGPUは何を使ってる？"
+      },
+      {
+        "id": "bb_p113761",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Is it still fixed bro? And what gpu?\nHi!\nNo problems\nASUS ROG RTX 3080 OC",
+        "body_ja": "（返信）やあ！\n全く問題ないよ。\nGPUはASUS ROG RTX 3080 OCを使ってる。"
+      },
+      {
+        "id": "bb_p113762",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Is it still fixed bro? And what gpu?\n+ I replaced my ASUS TUF Gaming VG27AQZ 165 HZ monitor on LG Ultragear 27GS95QE-B\nMega smooth gameplay!",
+        "body_ja": "（返信）それに加えて、モニターもASUS TUF Gaming VG27AQZ 165HzからLG Ultragear 27GS95QE-Bに買い替えたんだ。\nめちゃくちゃヌルヌルでスムーズなゲームプレイになったよ！"
+      },
+      {
+        "id": "bb_p114584",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Is it still fixed bro? And what gpu?\n+ I replaced my ASUS TUF Gaming VG27AQZ 165 HZ monitor on LG Ultragear 27GS95QE-B\nMega smooth gameplay!\nStill fixed? Can you post all your hardware setup? With pc case, monitors and peripherals?",
+        "body_ja": "（返信）まだ直った状態を維持できてる？PCケースやモニター、周辺機器も含めて、君のハードウェア環境を全部投稿してもらえるかな？"
+      },
+      {
+        "id": "bb_p129553",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "The problem returned a week later. I’ve already built a new, top-tier PC. For me, this problem is unsolvable...",
+        "body_ja": "1週間後に問題が再発してしまった。すでに新品のハイエンドPCを新調して組み上げたよ。自分にとって、この問題は解決不能だ..."
+      },
+      {
+        "id": "bb_p129555",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "bro u opened monitor audio topic recently",
+        "body_ja": "兄弟、最近モニターのオーディオに関するトピックも立ててたよね。"
+      },
+      {
+        "id": "bb_p129557",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "This topic needs to be closed.",
+        "body_ja": "このトピックは閉じる必要があるね。"
+      }
+    ],
+    "title_ja": "【入力遅延・スタッター解消劇】CPUとマザーボード刷新で解決かと思いきや……最終的に原因不明で問題が再発した悲劇",
+    "hook_ja": "12700Kから14700Kへ、マザーボードも交換して入力遅延とスタッターが完璧に解消されたと報告したスレ主。しかし、ハイエンドPCを丸ごと新調したにもかかわらず、わずか1週間で不快な遅延が再発するという悲痛な結末を迎えました。",
+    "op_post_ja": "Core i7-12700Kから14700Kに変更しました。\nマザーボードもMSI Z690 UnifyからASUS Z790 ROG STRIX E-GAMINGに換えました。\nDDR5メモリのKingston Fury 6000MHzはそのまま使っています。\nどうやら問題はメモリの相性とプロセッサーにあったようです。\n2週間が経過しましたが、経過はすこぶる良好で遅延もありません。ゲームプレイの応答性も非常に高速です。\nもう二度とこのフォーラムに戻ってこなくて済むことを願っています。\n皆さんありがとうございました。\n幸運を！",
+    "consensus_points": [
+      "CPUやマザーボードを最新型に交換した直後はプラシーボや一時的な環境リセット効果で改善したように見えることがある",
+      "Blur Busters等の海外掲示板で議論される謎のマウス遅延や画面のカクつき（Desync / Input Delay）はPC構成を全てハイエンドに刷新しても根本解決しない場合がある",
+      "モニターの変更（IPSからOLEDへ）やネットワーク周りの構成変更も一時的な対症療法にとどまるケースが存在する"
+    ],
+    "detailed_analysis_ja": "競技シーンにおいて、マウス操作の追従性や画面表示の円滑さは勝利に直結する要素です。Blur Bustersフォーラムでは、スペック上は十分なハイエンドPCを組んでいるにもかかわらず、微細な入力遅延（Input Lag）や画面のスムースさが損なわれる「Desync現象」に悩むユーザーが数多く存在します。\n\n【1. パーツ交換と一時的改善の罠】\nスレ主は12700KおよびZ690マザーボードから、14700KおよびZ790マザーボードへと刷新し、当初は「遅延が完全に消え去った」と報告しました。しかし、ゲーマーの間でよく知られているように、OSの再インストールやパーツ交換直後はキャッシュのクリアや設定のリセットにより、一時的にシステム動作が軽快になることがあります。本スレッドでも、最終的に1週間ほどで「遅延が再発した」との報告がなされ、パーツ単位の不具合ではなく環境全体または原因特定が困難な別の要素（電力環境やドライバレベルの不都合など）が絡んでいる可能性が浮き彫りとなりました。\n\n【2. モニター環境とOLEDへの移行】\nスレ主は途中でモニターをASUS TUF VG27AQZ（165Hz IPS）から、応答速度に優れるLG 27GS95QE-B（240Hz OLED）へ換装し、異次元のスムースさを得たと述べています。TrackingやClickingにおいてディスプレイの応答速度とリフレッシュレートはエイム精度に大きな影響を与えますが、PC本体側のシステム遅延が根底にある場合、表示デバイスの高性能化だけでは完全に問題を払拭できない点が興味深いデータとなっています。\n\n【3. マザーボードの機能とLANノイズの議論】\nコメント欄ではASUSマザーボードに搭載されたLANポートのノイズ対策機能（ASUS Vanguard）がCPU負荷を減らし遅延低減に寄与しているのではないかという推測も出されました。オンラインゲーム（VALORANT等）におけるパケット処理とCPU割り込みの関係は非常に繊細ですが、最終的な結論としてはハイエンドPCを丸ごと新規ビルドしても解決に至らず、過度なパーツ交換のスパイラルに陥る危険性が示唆されています。",
+    "devices": [],
+    "x_main_post": "マウス遅延や画面のカクつきはCPU刷新で治る？\n海外勢が14700KとZ790マザー、240Hz OLEDに交換も「1週間で遅延が再発」と絶望報告。\n\n・パーツ新調直後は一時的に改善\n・ハイエンド機でも根本解決せず\n・過度な構成変更に注意",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "操作の遅延やカクつきってCPU換えれば直るのだ？",
+        "caption": "遅延はCPU交換で直る？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "14700Kと最新マザーに換えて一時は爆速になった海外の検証があるよ！",
+        "caption": "パーツ刷新で一時解決！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "おお！やっぱりパーツの相性が原因だったのだ？",
+        "caption": "やっぱり相性問題？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "モニターもOLEDに新調してヌルヌルになったって喜んでたんだよね。",
+        "caption": "OLEDモニターも導入"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "でもね、1週間後にはまた謎の遅延が再発して不解決に終わっちゃったの。",
+        "caption": "わずか1週間で再発…"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "PC丸ごと買い替えても直らないなんて恐怖なのだ……",
+        "caption": "ハイエンドでも直らない"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "パーツ交換直後の快適さはリセット効果の可能性もあるから注意してね！",
+        "caption": "一時的な改善に注意"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "bb_p112560",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "すぐにまた「あーあーあー」ってなって、ラードを持ったヴァーシャのおばあちゃんが登場して、画面がカクつき始めるのを待つことになるよ。"
+      },
+      {
+        "id": "bb_p112564",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "新しいAsusにはASUS Vanguardテクノロジーが搭載されていることに気づいたんだけど、これが解決策なのかな？\n「ROGのエンジニアは、高度なシグナルカプリング技術とプレミアムな表面実装部品により設計を刷新し、パワー スパイクからの保護を追加して（Gigabit）Ethernet信号をよりクリーンに保ち、エラーの発生確率を低減しました。これらは通常エラーチェック機構によって修正されますが、それには本来ゲームに割り当てられるべきCPU時間を消費してしまいます！」"
+      },
+      {
+        "id": "bb_p112686",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "兄弟、今でも直ったままかい？あとGPUは何を使ってる？"
+      },
+      {
+        "id": "bb_p113761",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "（返信）やあ！\n全く問題ないよ。\nGPUはASUS ROG RTX 3080 OCを使ってる。"
+      },
+      {
+        "id": "bb_p113762",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "（返信）それに加えて、モニターもASUS TUF Gaming VG27AQZ 165HzからLG Ultragear 27GS95QE-Bに買い替えたんだ。\nめちゃくちゃヌルヌルでスムーズなゲームプレイになったよ！"
+      },
+      {
+        "id": "bb_p114584",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "（返信）まだ直った状態を維持できてる？PCケースやモニター、周辺機器も含めて、君のハードウェア環境を全部投稿してもらえるかな？"
+      },
+      {
+        "id": "bb_p129553",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "1週間後に問題が再発してしまった。すでに新品のハイエンドPCを新調して組み上げたよ。自分にとって、この問題は解決不能だ..."
+      },
+      {
+        "id": "bb_p129555",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "兄弟、最近モニターのオーディオに関するトピックも立ててたよね。"
+      },
+      {
+        "id": "bb_p129557",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "このトピックは閉じる必要があるね。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/bb_14302.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E3%83%9E%E3%82%A6%E3%82%B9%E9%81%85%E5%BB%B6%E3%82%84%E7%94%BB%E9%9D%A2%E3%81%AE%E3%82%AB%E3%82%AF%E3%81%A4%E3%81%8D%E3%81%AFCPU%E5%88%B7%E6%96%B0%E3%81%A7%E6%B2%BB%E3%82%8B%EF%BC%9F%0A%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%8C14700K%E3%81%A8Z790%E3%83%9E%E3%82%B6%E3%83%BC%E3%80%81240Hz%20OLED%E3%81%AB%E4%BA%A4%E6%8F%9B%E3%82%82%E3%80%8C1%E9%80%B1%E9%96%93%E3%81%A7%E9%81%85%E5%BB%B6%E3%81%8C%E5%86%8D%E7%99%BA%E3%80%8D%E3%81%A8%E7%B5%B6%E6%9C%9B%E5%A0%B1%E5%91%8A%E3%80%82%0A%0A%E3%83%BB%E3%83%91%E3%83%BC%E3%83%84%E6%96%B0%E8%AA%BF%E7%9B%B4%E5%BE%8C%E3%81%AF%E4%B8%80%E6%99%82%E7%9A%84%E3%81%AB%E6%94%B9%E5%96%84%0A%E3%83%BB%E3%83%8F%E3%82%A4%E3%82%A8%E3%83%B3%E3%83%89%E6%A9%9F%E3%81%A7%E3%82%82%E6%A0%B9%E6%9C%AC%E8%A7%A3%E6%B1%BA%E3%81%9B%E3%81%9A%0A%E3%83%BB%E9%81%8E%E5%BA%A6%E3%81%AA%E6%A7%8B%E6%88%90%E5%A4%89%E6%9B%B4%E3%81%AB%E6%B3%A8%E6%84%8F%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_14302.html",
+    "created_at": "2026-12-23T02:10:06.028016+00:00"
+  },
+  {
+    "id": "bb_15461",
+    "subreddit": "FPSAimTrainer",
+    "source": "Blur Busters Forums",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Has anyone found a fix to desync in games? (Behind the server feeling)",
+    "selftext_en": "You've got the general concept right, but the issue is happening further down the line if at all, specifically after the junction point (where the all connections connects to olt).So in general PON or XGS-PON is really good at this time.\nI wouldn’t call GPON or XGSPON \"good\" after working for years on the field. How can you call this fiber technology good when it is shared with 32 or 64 other customers? They moved from Docsis because it was said \"this is a shared tech between customers; bad bad bad\" then ISP chose to implement Fiber PON, which is what? You guessed it a shared fiber technology LMAO.\nLet me give you an example why IMO shared PON is bad : there is a technology called called Dynamic Bandwidth Allocation (DBA). Essentially it is an algorithm in the OLT (ISP side) which grant upstream slots based on reported queue status.\nSimply said: the more data you upload, the more the OLT grant your ONT based slots time.\nIt is like if a teacher will give more attention to the kid that talks a lot in class and less attention to the quiet one (the ONT that does not upload a lot).\nSo essentially the more you abuse the upload, the more the OLT gives you \"priority\" meaning upstream slots...\nLet's get two things very clear. First, a 'behind the server' feeling or high buffering is almost always caused by downstream issues, not upstream. Hit registration depends on both: upstream sends your action, and downstream brings the server's confirmation back so your client can display the kill mark.\nAs for OLT time slots: I've been down that road. There were days I'd use hping3 to send over 3,000 pps to my ISP's first hop IP just to lower my standard deviation (sending it tagged as CS0 while keeping my game packets tagged as EF with a shaper at my WAN so game packets wouldn't get queued). The idea was to claim more OLT upstream time slots. But did it actually make a difference in-game? None, unless your upstream is already very jittery. Any jitter value below half the server's tick rate is considered very good.\nNow regarding shared bandwidth: GPON speeds are 2.4 Gbps download and 1.25 Gbps upload. Assuming a max plan speed of 1 Gbps down and 500 Mbps up (depending on the provider), it takes only two and a half users maxing out their connections at the same time to fully saturate the node. Theoretically, it's possible, but practically, upload saturation is extremely rare. In an extreme case where two or three users download a 50GB game simultaneously, the saturation only lasts about 6 minutes (assuming their hardware can even write at those speeds). In a general case, a 4K Netflix stream takes 25 Mbps max, meaning it would take 50 simultaneous 4K streams to max out GPON download. So why do some connections feel worse during peak hours? It's almost always on the download side, but it's typically driven by routing and peering issues rather than local node congestion.\nXGS-PON (10 Gbps) is a completely different story in practice, it's almost impossible to saturate. Almost no consumer devices except PCs or servers can even pull 2 Gbps, and even if they do, it's only for a minute or two. You can download 100GB in under 4 minutes, and nobody has the storage setup to download continuously at that rate indefinitely.\nWhile I'm not ruling out GPON download saturation in extreme edge cases, upload saturation is exceptionally rare. The bottleneck is almost always after the OLT, in ISP routing and peering. I used to think GPON and XGS-PON were bad for gaming, but they really aren't for today's demands. GPON might show its age sooner, but XGS-PON will easily be great for at least the next 10 years.\nYou can take a look at this study on gpon saturation from a isp provider moderator. use translation, though it doesnt fit every variable but it gives your good clarity on this context.\nhttps://lafibre.info/gpon/le-gpon-ne-sa ... -la-preuve\nAlso Remeber every player uses the same pon tech.\nyou wrote all that to contradict yourself right at the end with the link?\nI have translated most of it and in one of the first post they literally say :\n\"Data rates aren't throttled; they're all at full speed. (As a reminder, GPON supports up to 2.5 Gbps, so there's still PLENTY of capacity left.) On the other hand... the uplink really highlights congestion issues if the ISP daisy-chains multiple OLTs from different municipalities one after another (which we don't do here). On this one alone, there’s a peak of 1.4 Gbps (well, it is the first OLT, so it’s practically full). And at that point, it has nothing to do with GPON, 10G-EPON, DOCSIS/cable, etc. If the upstream can’t keep up… \"\nyou say the issue is downstream, not upstream while this person highlights that every consumer still has full speed in downstream however this is not the case with the upstream which is already saturated...\nI think you didn't really read it fully, If you read through page 2 you will see that op said the graph is from olt which means Inbound ( Internet traffic to the OLT, therefore downstream ). anything from surface level will be misleading so you have to dig deeper to really understand it",
+    "image_urls": [],
+    "score": 14,
+    "num_comments": 14,
+    "permalink": "https://forums.blurbusters.com/viewtopic.php?t=15461",
+    "comments": [
+      "[+1] Let's get two things very clear. First, a 'behind the server' feeling or high buffering is almost always caused by downstream issues, not upstream. Hit registration depends on both: upstream sends your action, and downstream brings the server's confirmation back so your client can display the kill mark.\nAs for OLT time slots: I've been down that road. There were days I'd use hping3 to send over 3,000 pps to my ISP's first hop IP just to lower my standard deviation (sending it tagged as CS0 while keeping my game packets tagged as EF with a shaper at my WAN so game packets wouldn't get queued). The idea was to claim more OLT upstream time slots. But did it actually make a difference in-game? None, unless your upstream is already very jittery. Any jitter value below half the server's tick rate is considered very good.",
+      "[+1] you wrote all that to contradict yourself right at the end with the link?\nI have translated most of it and in one of the first post they literally say :\n\"Data rates aren't throttled; they're all at full speed. (As a reminder, GPON supports up to 2.5 Gbps, so there's still PLENTY of capacity left.) On the other hand... the uplink really highlights congestion issues if the ISP daisy-chains multiple OLTs from different municipalities one after another (which we don't do here). On this one alone, there’s a peak of 1.4 Gbps (well, it is the first OLT, so it’s practically full). And at that point, it has nothing to do with GPON, 10G-EPON, DOCSIS/cable, etc. If the upstream can’t keep up… \"\nyou say the issue is downstream, not upstream while this person highlights that every consumer still has full speed in downstream however this is not the case with the upstream which is already saturated...\nI think you didn't really read it fully, If you read through page 2 you will see that op said the graph is from olt which means Inbound ( Internet traffic to the OLT, therefore downstream ). anything from surface level will be misleading so you have to dig deeper to really understand it",
+      "[+1] You don't even understand how the graph you shared works lmao... Do you understand that this graph is not a continuous monitoring software?\nIt works like this : Each 5 min it takes a snapshot of the of DL and UP value at the OLT.\nSo essentially let's say that you sit in a McDonald's and your job is to count the consumers but you have to close your eyes for a 5 minutes period, then open them briefly to quickly count the consumers, write it down on a paper then close your eyes again for 5 min, rinse and repeat. this is what this graph is representing... it is a misrepresentation of reality.\nIn between each 5 minutes periods where your eyes were closed there will be numerous consumers that went in and out but you will be missing them due to having your eyes closed.\nIf you show this kind of data to ISP admins, they will laugh it all off in your face. the person who shared this data on the link you provided just wanted to brag or appear cool on a forum but trust me deep down he knows this graph is valueless",
+      "[+1] You don't even understand how the graph you shared works lmao... Do you understand that this graph is not a continuous monitoring software?\nIt works like this : Each 5 min it takes a snapshot of the of DL and UP value at the OLT.\nSo essentially let's say that you sit in a McDonald's and your job is to count the consumers but you have to close your eyes for a 5 minutes period, then open them briefly to quickly count the consumers, write it down on a paper then close your eyes again for 5 min, rinse and repeat. this is what this graph is representing... it is a misrepresentation of reality.\nIn between each 5 minutes periods where your eyes were closed there will be numerous consumers that went in and out but you will be missing them due to having your eyes closed.\nIf you show this kind of data to ISP admins, they will laugh it all off in your face. the person who shared this data on the link you provided just wanted to brag or appear cool on a forum but trust me deep down he knows this graph is valueless",
+      "[+1] I personally think\nit's isp problem & the physical network itself. the same happens to me on cs go / cs 2 (driving me crazy for years i did every possible tests) & it's almost the same on every fps game (valorant apex cod etc) cod is less noticeable but still (depending on UDP packet). During late night it hits well when there is low neighbour & global internet usage .\ninternet can be dogshit depending in the area you are , and the infrastructure quality. With fiber GPON the initial signal connection coming in your neighbourhood is divided & shared with 64 to 128 people. It can depends on the nodes and routes that your isp does too.\nI live in an island & i see some people having good hit register in other towns when i can't hit anything. and sometimes they can't when i can. but my town is the biggest town with a lot of buildings no matter what is the area so most of the time hit register is awful. and ofc many games we all can't hit properly. nodes are very limited on an island. i tested it in a full building area , it was way more awful no matter what isp i had than in a light residential area.",
+      "[+1] yes, my lte network is so much better than my xgs-pon(jitter<1ms)",
+      "[+1] YES. what people don’t realise is that nowadays most ISPs use asymmetric routing. Said otherwise; they do not use the same path for traffic going out (outbound) as for traffic coming back in (inbound).\nYou as a consumer only have a visual of the outbound traffic (your classic winMTR) but you have no visual on the inbound path, only your ISP has.\nLet me give you an example : My current ISP is using Tier 1 routing for Inbound traffic but not for the outbound (they use their own tier 3 with lots of IP transits)\nThe result?\nInbound from Kiev to Brussels : 5 hops\nOutbound from Brussels to Kiev : 16 hops\nmy packets needs to travel 16 routers before reaching their destination in Kiev while for the packets coming in from Kiev? only 5 hops.\nSecond example:\nInbound from Istanbul to Brussels : 7 hops\nOutbound from Brussels to Istanbul : 19 hops\nAgain my packets needs to travel 19 routers before reaching Istanbul, while a turkish guy from Istanbul only needs 7 hops to reach me.\nIn my opinion this kind of routing discrepancy is what is heavily linked to create the out of sync feeling in online gaming.",
+      "[+1] And why i have same problem? Im from germany playing on german faceit servers with 4 ping. Winmtr has maximum 5 hops inbound i dont know how to look? Whats my problem then xD",
+      "[+1] holy shit, do a least a little bit of effort to read my guy... YOU CAN NOT KNOW YOUR INBOUND ROUTING PATH, what you see in winMTR is the OUTBOUND PATH.\nyou guys have serious reading comprehension, no wonder why all the users that helped a lot in the past quit this forum...\nAlso let's not talk about Germany, Austria and Poland, all three are notoriously known for their routing issues. Germany used to buy IP transit from the US cuz it was cheaper for them btw.",
+      "[+1] Then if ISP is problem, whats solution?",
+      "[+1] You can find a place with less congestion , i have the idea to rent some airbnb in small towns with lot of houses to do the test . For me the real hope will come from the sky , starlink & amazon leo if they keep improving.\nStarlink improved a lot lately for my island we don't have disconnects anymore and the ping is between 36 to 50 and they are about to use their new satellites generation with less ping in 6 months -1 year !\nbtw where do you live? Me Reunion island",
+      "[+1] You can find a place with less congestion , i have the idea to rent some airbnb in small towns with lot of houses to do the test . For me the real hope will come from the sky , starlink & amazon leo if they keep improving.\nStarlink improved a lot lately for my island we don't have disconnects anymore and the ping is between 36 to 50 and they are about to use their new satellites generation with less ping in 6 months 1 yeah !\nbtw where do you live? Me Reunion island\nSpain.",
+      "[+1] blah blah blah",
+      "[+1] Hey, did deleting those emails really fix your lag? Is it still 100% fixed, or did it come back, even if not as bad?"
+    ],
+    "comment_tree": [
+      {
+        "id": "bb_p126694",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Let's get two things very clear. First, a 'behind the server' feeling or high buffering is almost always caused by downstream issues, not upstream. Hit registration depends on both: upstream sends your action, and downstream brings the server's confirmation back so your client can display the kill mark.\nAs for OLT time slots: I've been down that road. There were days I'd use hping3 to send over 3,000 pps to my ISP's first hop IP just to lower my standard deviation (sending it tagged as CS0 while keeping my game packets tagged as EF with a shaper at my WAN so game packets wouldn't get queued). The idea was to claim more OLT upstream time slots. But did it actually make a difference in-game? None, unless your upstream is already very jittery. Any jitter value below half the server's tick rate is considered very good.\nNow regarding shared bandwidth: GPON speeds are 2.4 Gbps download and 1.25 Gbps upload. Assuming a max plan speed of 1 Gbps down and 500 Mbps up (depending on the provider), it takes only two and a half users maxing out their connections at the same time to fully saturate the node. Theoretically, it's possible, but practically, upload saturation is extremely rare. In an extreme case where two or three users download a 50GB game simultaneously, the saturation only lasts about 6 minutes (assuming their hardware can even write at those speeds). In a general case, a 4K Netflix stream takes 25 Mbps max, meaning it would take 50 simultaneous 4K streams to max out GPON download. So why do some connections feel worse during peak hours? It's almost always on the download side, but it's typically driven by routing and peering issues rather than local node congestion.\nXGS-PON (10 Gbps) is a completely different story in practice, it's almost impossible to saturate. Almost no consumer devices except PCs or servers can even pull 2 Gbps, and even if they do, it's only for a minute or two. You can download 100GB in under 4 minutes, and nobody has the storage setup to download continuously at that rate indefinitely.\nWhile I'm not ruling out GPON download saturation in extreme edge cases, upload saturation is exceptionally rare. The bottleneck is almost always after the OLT, in ISP routing and peering. I used to think GPON and XGS-PON were bad for gaming, but they really aren't for today's demands. GPON might show its age sooner, but XGS-PON will easily be great for at least the next 10 years.\nYou can take a look at this study on gpon saturation from a isp provider moderator. use translation, though it doesnt fit every variable but it gives your good clarity on this context.\nhttps://lafibre.info/gpon/le-gpon-ne-sa ... -la-preuve\nAlso Remeber every player uses the same pon tech.\nyou wrote all that to contradict yourself right at the end with the link?\nI have translated most of it and in one of the first post they literally say :\n\"Data rates aren't throttled; they're all at full speed. (As a reminder, GPON supports up to 2.5 Gbps, so there's still PLENTY of capacity left.) On the other hand... the uplink really highlights congestion issues if the ISP daisy-chains multiple OLTs from different municipalities one after another (which we don't do here). On this one alone, there’s a peak of 1.4 Gbps (well, it is the first OLT, so it’s practically full). And at that point, it has nothing to do with GPON, 10G-EPON, DOCSIS/cable, etc. If the upstream can’t keep up… \"\nyou say the issue is downstream, not upstream while this person highlights that every consumer still has full speed in downstream however this is not the case with the upstream which is already saturated...\nI think you didn't really read it fully, If you read through page 2 you will see that op said the graph is from olt which means Inbound ( Internet traffic to the OLT, therefore downstream ). anything from surface level will be misleading so you have to dig deeper to really understand it",
+        "body_ja": "2つのことを非常に明確にしておきましょう。第一に、「サーバーの裏判定」感や高いバッファリングは、ほぼ確実に下り（ダウンストリーム）の問題であり、上り（アップストリーム）ではありません。ヒット登録は両方に依存します。上りがあなたの操作を送信し、下りがサーバーからの確認を持ち帰ることでクライアントがキルマークを表示できるのです。\nOLTタイムスロットについては、私も以前試したことがあります。標準偏差を下げるために、hping3を使ってISPのファーストホップIPへ3,000 pps以上を送信していた時期がありました（ゲームパケットはWANのシェーパーでEFタグを維持してキューに並ばないようにしつつ、hping3側をCS0タグで送信）。目的はOLTの上りタイムスロットをより多く獲得するためです。しかし、ゲーム内で実際に違いが出たでしょうか？上りが既にひどくジッターを起こしている場合を除いて、全く効果はありませんでした。サーバーのティックレートの半分以下のジッター値であれば、非常に良好とみなされます。\n次に共有帯域幅についてですが、GPONの速度は下り2.4 Gbps、上り1.25 Gbpsです。プロバイダの最大プランが下り1 Gbps/上り500 Mbpsと仮定すると、ノードを完全に飽和させるには同時に2.5人が回線を使い切るだけで済みます。理論上は可能ですが、実用上、上りの飽和は非常に稀です。2〜3人のユーザーが同時に50GBのゲームをダウンロードする極端なケースでも、飽和状態はせいぜい約6分間しか続きません（彼らのハードウェアがその速度で書き込める前提ですが）。一般的な例として、4KのNetflixストリーミングは最大25 Mbpsしか使わないため、GPONの下りを使い切るには50台の同時4Kストリーミングが必要です。ではなぜピーク時に接続が悪く感じる人がいるのでしょうか？それはほぼ常に下り側ですが、ローカルノードの混雑ではなく、ルーティングやピアリングの問題によって引き起こされるのが一般的です。\nXGS-PON（10 Gbps）は実践においては完全に別次元で、飽和させることはほぼ不可能です。PCやサーバーを除けば、2 Gbpsすら引き出せる消費者向けデバイスはほとんど存在しませんし、できたとしても1〜2分程度です。4分未満で100GBをダウンロードできますが、その速度で無制限にダウンロードし続けられるストレージ構成を持っている人はいません。\n極端なケースでのGPON下りの飽和を否定するわけではありませんが、上りの飽和は例外的に稀です。ボトルネックはほぼ常にOLTの先、つまりISPのルーティングとピアリングにあります。私も以前はGPONやXGS-PONがゲームに悪いと思っていましたが、現在の要求水準からすれば全くそんなことはありません。GPONは近いうちに古さを露呈するかもしれませんが、XGS-PONなら少なくとも今後10年間は余裕で素晴らしいパフォーマンスを発揮するでしょう。\nISPプロバイダのモデレーターによるGPON飽和に関するこの調査を見てみてください。翻訳を使って読んでほしいのですが、全ての変数に対応しているわけではないものの、この文脈における優れた透明性が得られます。\nhttps://lafibre.info/gpon/le-gpon-ne-sature-pas-en-pratique-la-preuve\nまた、すべてのプレーヤーが同じPON技術を使用していることも覚えておいてください。\nせっかく長文を書いたのに、最後のリンクで自分自身と矛盾していませんか？\n翻訳して最初の投稿あたりを読んだのですが、文字通りこう書かれています：\n「データレートは制限されておらず、全員がフルスピードです。（念のため、GPONは最大2.5 Gbpsをサポートしているため、容量にはまだ十分な余裕があります。）一方で… ISPが異なる自治体の複数のOLTを次々と数珠繋ぎに配置している場合、アップリンクは混雑問題を顕著に表します（ここではやっていませんが）。これだけでも、ピーク時には1.4 Gbpsに達します（最初のOLTなので、実質的にほぼ満杯です）。その時点では、GPON、10G-EPON、DOCSIS/ケーブルなどは関係ありません。上りが追いつかない場合…」\nあなたは問題が上りではなく下りにあると言っていますが、この人物はすべての消費者が下りではまだフルスピードを出せているものの、上りは既に飽和している状況について言及しています…\n最後までしっかり読んでいないようですね。2ページ目を読めば、スレ主がグラフはOLTからのもの、つまりインバウンド（OLTへのインターネットトラフィック、すなわち下り）であると述べていることがわかります。表面的な理解は誤解を招くため、本当に理解するには深く掘り下げる必要があります。"
+      },
+      {
+        "id": "bb_p126714",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "you wrote all that to contradict yourself right at the end with the link?\nI have translated most of it and in one of the first post they literally say :\n\"Data rates aren't throttled; they're all at full speed. (As a reminder, GPON supports up to 2.5 Gbps, so there's still PLENTY of capacity left.) On the other hand... the uplink really highlights congestion issues if the ISP daisy-chains multiple OLTs from different municipalities one after another (which we don't do here). On this one alone, there’s a peak of 1.4 Gbps (well, it is the first OLT, so it’s practically full). And at that point, it has nothing to do with GPON, 10G-EPON, DOCSIS/cable, etc. If the upstream can’t keep up… \"\nyou say the issue is downstream, not upstream while this person highlights that every consumer still has full speed in downstream however this is not the case with the upstream which is already saturated...\nI think you didn't really read it fully, If you read through page 2 you will see that op said the graph is from olt which means Inbound ( Internet traffic to the OLT, therefore downstream ). anything from surface level will be misleading so you have to dig deeper to really understand it\ncan't take any of this seriously after looking closer those graphs are reporting 145.63Mbps of Maximum Outbound traffic over 24h for 64 fiber clients, that is like what?\n2mb/s per client? SERIOUSLY? Also those graphs have no value, if you are an insider, you would know that ISP have extremely advanced monitoring softwares. All the advanced softwares i am talking about are always under NDA and if someone shared any data about those publicly, you can be sure that you would be fired asap.\nSo yeah those valueless graph are just being shared on a forum to brag while misrepresenting reality.\nFirst of all your way of seeing it as 2mb/s per client is wrong. Your logic is everyone uploading 2mb/s at sametime. it is never gonna happen. We are talking about upload. can you share your 24h upload monitoring? lets see even if you hit peek of 100mb for a whole min. Even if you are uploading a 5gb file it would take 50sec at 100mb speed. if you still disagree feel free to prove your point with any evidence from olt side.",
+        "body_ja": "せっかく長文を書いたのに、最後のリンクで自分自身と矛盾していませんか？\n翻訳して最初の投稿あたりを読んだのですが、文字通りこう書かれています：\n「データレートは制限されておらず、全員がフルスピードです。（念のため、GPONは最大2.5 Gbpsをサポートしているため、容量にはまだ十分な余裕があります。）一方で… ISPが異なる自治体の複数のOLTを次々と数珠繋ぎに配置している場合、アップリンクは混雑問題を顕著に表します（ここではやっていませんが）。これだけでも、ピーク時には1.4 Gbpsに達します（最初のOLTなので、実質的にほぼ満杯です）。その時点では、GPON、10G-EPON、DOCSIS/ケーブルなどは関係ありません。上りが追いつかない場合…」\nあなたは問題が上りではなく下りにあると言っていますが、この人物はすべての消費者が下りではまだフルスピードを出せているものの、上りは既に飽和している状況について言及しています…\n最後までしっかり読んでいないようですね。2ページ目を読めば、スレ主がグラフはOLTからのもの、つまりインバウンド（OLTへのインターネットトラフィック、すなわち下り）であると述べていることがわかります。表面的な理解は誤解を招くため、本当に理解するには深く掘り下げる必要があります。\n拡大してよく見たら、こんなものを真に受けることはできませんね。これらのグラフは、64世帯の光回線クライアントに対して24時間で最大145.63Mbpsのアウトバウンドトラフィックを報告しています。これって一体どれくらいですか？\nクライアントあたり2mb/sですか？本気ですか？それに、これらのグラフには何の価値もありません。もし業界の人間なら、ISPが極めて高度な監視ソフトウェアを持っていることを知っているはずです。私が言っているそうした高度なソフトウェアは常に秘密保持契約（NDA）下にあるため、誰かがそうしたデータを公に共有した場合、即座に解雇されることは間違いありません。\nですから、そうした価値のないグラフはフォーラムで現実を偽って自慢するために共有されているだけです。\nまず第一に、クライアントあたり2mb/sという捉え方自体が間違っています。全員が同時に2mb/sをアップロードしているというロジックですよね。そんなことは絶対に起こりません。私たちが話しているのはアップロードです。あなたの24時間アップロード監視データを共有できますか？丸1分間100mbのピークに達するかどうか見せてください。5gbのファイルをアップロードしている場合でも、100mbの速度なら50秒かかります。それでも承服できないなら、OLT側の証拠を示して自説を証明してみてください。"
+      },
+      {
+        "id": "bb_p126721",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "You don't even understand how the graph you shared works lmao... Do you understand that this graph is not a continuous monitoring software?\nIt works like this : Each 5 min it takes a snapshot of the of DL and UP value at the OLT.\nSo essentially let's say that you sit in a McDonald's and your job is to count the consumers but you have to close your eyes for a 5 minutes period, then open them briefly to quickly count the consumers, write it down on a paper then close your eyes again for 5 min, rinse and repeat. this is what this graph is representing... it is a misrepresentation of reality.\nIn between each 5 minutes periods where your eyes were closed there will be numerous consumers that went in and out but you will be missing them due to having your eyes closed.\nIf you show this kind of data to ISP admins, they will laugh it all off in your face. the person who shared this data on the link you provided just wanted to brag or appear cool on a forum but trust me deep down he knows this graph is valueless\nDo you understand that ISP monitoring softwares are under NDA and nobody would share sensible data on a public forum? If you think this graph you shared is one of those thing, oh boy you are clueless",
+        "body_ja": "自分が共有したグラフがどう機能しているのか理解すらしていませんね笑… このグラフが継続的な監視ソフトウェアではないことが分かっていますか？\n以下のように機能します：5分ごとにOLTでのDLとUPの値をスナップショットとして撮影します。\n例えるなら、マクドナルドに座っていて客を数えるのがあなたの仕事だが、5分間は目を閉じ、一瞬だけ目を開けて急いで客を数え、紙に書き留めてからまた5分間目を閉じる、これを繰り返すようなものです。このグラフが表しているのはそういうことです… 現実を正しく表していません。\n目を閉じている5分間の合間に多数の客が出入りしたとしても、目を閉じているためそれらを見落とすことになります。\nこの手のデータをISPの管理者に提示すれば、鼻で笑われるでしょう。提供されたリンクでこのデータを共有した人物は、フォーラムで自慢したり格好つけたりしたかっただけでしょうが、心の底ではこのグラフが無価値であることを知っているはずです。\nISPの監視ソフトウェアはNDA（秘密保持契約）下にあり、公開フォーラムで機密データを共有する人などいないと理解していますか？共有したグラフがそうしたものだと思っているなら、本当に世間知らずですね。"
+      },
+      {
+        "id": "bb_p126761",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "You don't even understand how the graph you shared works lmao... Do you understand that this graph is not a continuous monitoring software?\nIt works like this : Each 5 min it takes a snapshot of the of DL and UP value at the OLT.\nSo essentially let's say that you sit in a McDonald's and your job is to count the consumers but you have to close your eyes for a 5 minutes period, then open them briefly to quickly count the consumers, write it down on a paper then close your eyes again for 5 min, rinse and repeat. this is what this graph is representing... it is a misrepresentation of reality.\nIn between each 5 minutes periods where your eyes were closed there will be numerous consumers that went in and out but you will be missing them due to having your eyes closed.\nIf you show this kind of data to ISP admins, they will laugh it all off in your face. the person who shared this data on the link you provided just wanted to brag or appear cool on a forum but trust me deep down he knows this graph is valueless\nDo you understand that ISP monitoring softwares are under NDA and nobody would share sensible data on a public forum? If you think this graph you shared is one of those thing, oh boy you are clueless\nWell its people like you who cant prove anything with evidence brag about knowing too much. yes,it is taken in 5 min interval and by your logic you are saying it exactly saturates between that 5min always? Stop covering your logic behind saying monitoring will be under NDA. Prove it with data. This place is to discuss and if you disagree with someone prove it with data or a study. being sarcastic doesn't make you right but an disrespect to everyone taking time to read it. what a waste of time",
+        "body_ja": "自分が共有したグラフがどう機能しているのか理解すらしていませんね笑… このグラフが継続的な監視ソフトウェアではないことが分かっていますか？\n以下のように機能します：5分ごとにOLTでのDLとUPの値をスナップショットとして撮影します。\n例えるなら、マクドナルドに座っていて客を数えるのがあなたの仕事だが、5分間は目を閉じ、一瞬だけ目を開けて急いで客を数え、紙に書き留めてからまた5分間目を閉じる、これを繰り返すようなものです。このグラフが表しているのはそういうことです… 現実を正しく表していません。\n目を閉じている5分間の合間に多数の客が出入りしたとしても、目を閉じているためそれらを見落とすことになります。\nこの手のデータをISPの管理者に提示すれば、鼻で笑われるでしょう。提供されたリンクでこのデータを共有した人物は、フォーラムで自慢したり格好つけたりしたかっただけでしょうが、心の底ではこのグラフが無価値であることを知っているはずです。\nISPの監視ソフトウェアはNDA（秘密保持契約）下にあり、公開フォーラムで機密データを共有する人などいないと理解していますか？共有したグラフがそうしたものだと思っているなら、本当に世間知らずですね。\n証拠で何も証明できないあなたのような人ほど、知り尽くしているかのように自慢するんですよね。ええ、5分間隔で取得されていますが、あなたのロジックで言えば、その5分間の間で常に正確に飽和しているとでも言うのですか？監視ツールがNDA下にあるという理由の裏に自分の論理を隠すのはやめなさい。データで証明してください。ここは議論する場所であり、誰かと意見が異なるならデータや調査で証明すべきです。皮肉を言っても正しくなるわけではなく、時間を割いて読んでいる全員に対する不敬でしかありません。時間の無駄です。"
+      },
+      {
+        "id": "bb_p126762",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I personally think\nit's isp problem & the physical network itself. the same happens to me on cs go / cs 2 (driving me crazy for years i did every possible tests) & it's almost the same on every fps game (valorant apex cod etc) cod is less noticeable but still (depending on UDP packet). During late night it hits well when there is low neighbour & global internet usage .\ninternet can be dogshit depending in the area you are , and the infrastructure quality. With fiber GPON the initial signal connection coming in your neighbourhood is divided & shared with 64 to 128 people. It can depends on the nodes and routes that your isp does too.\nI live in an island & i see some people having good hit register in other towns when i can't hit anything. and sometimes they can't when i can. but my town is the biggest town with a lot of buildings no matter what is the area so most of the time hit register is awful. and ofc many games we all can't hit properly. nodes are very limited on an island. i tested it in a full building area , it was way more awful no matter what isp i had than in a light residential area.\nthe nightmare hitreg peak is often during holidays , week end or at the night's beginning when everyone are on their phone & tv at home. I noticed that when there is a irl event that makes most of people going out , the hit reg becomes really good.\nI think the more you are surrounded by residential buildings , the more you'll suffer from this problem.\ntested 4 isp , fiber 4g 5g . even starlink. starlink suffers from the same problem for my region (depends on africa , and there a a lot of africans on very few global bandwidth).\nOn this website you can find many Isp bandwidth including starlink ! https://www.peeringdb.com/\nOn the website you'll see that bandwidth depends on the destination & route. as for example for my isp we have 10gb to singapour , 100gb to south africa , 10gb to france and 2gb internal island network.\nThe way they deal with bandwidth usage must create a distortion on udp packets.\ntested emi theories , electricity , many different computers , differents places\nconclusion it's isp",
+        "body_ja": "個人的には、ISPの問題および物理的なネットワーク自体が原因だと思います。CS:GO / CS2でも同じことが起きており（何年も私を悩ませており、可能なテストはすべてやりました）、ほぼすべてのFPSゲーム（VALORANT、Apex Legends、CoDなど）でほぼ同じです。CoDは比較的目立ちにくいですが、それでも発生します（UDPパケットに依存）。深夜、近所や全体のインターネット使用量が少ない時間帯には判定が非常によく通ります。\n住んでいる地域やインフラの質によって、インターネットは最悪になり得ます。GPON光回線では、近隣に入ってくる最初の信号接続が64〜128人に分割・共有されます。ISPが行うノードやルートにも依存します。\n私は離島に住んでいますが、他の街の人が良好なヒット登録を得ている時に、自分は何も当たらないという現象を目にします。そして時には、彼らが当たらない時に自分が当たることもあります。しかし、私の街はエリアに関わらずビルが多く最大の街であるため、大半の時間帯でヒット登録は最悪です。そして当然、多くのゲームで全員が適切に弾を当てられなくなります。離島ではノードが非常に限られています。ビルが密集したエリアでテストしましたが、どのISPであっても、小規模な住宅街より遥かに最悪でした。\n悪夢のようなヒット登録のピークは、休日や週末、あるいは誰もが家でスマホやTVを見始める夜の始まりによく発生します。現実のイベントでほとんどの人が外出している時には、ヒット登録が非常に良好になることに気づきました。\n住宅街の建物に囲まれているほど、この問題に悩まされることになると思います。\n4つのISP、光回線、4G、5G、さらにはStarlinkまでテストしました。Starlinkも私の地域では同じ問題に苦しんでいます（アフリカに依存しており、非常に少ない全体帯域幅に多数のアフリカ人が集中しているため）。\nこのウェブサイトではStarlinkを含む多くのISP帯域幅を確認できます！ https://www.peeringdb.com/\nウェブサイトを見れば、帯域幅が目的地やルートに依存していることがわかります。例えば私のISPの場合、シンガポールへ10Gb、南アフリカへ100Gb、フランスへ10Gb、島内ネットワークは2Gbとなっています。\n帯域幅の使用量の取り扱い方が、UDPパケットに歪みを生じさせているに違いありません。\nEMI理論、電気環境、多数の異なるPC、異なる場所をテストしました。\n結論として、原因はISPです。"
+      },
+      {
+        "id": "bb_p126769",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "yes, my lte network is so much better than my xgs-pon(jitter<1ms)",
+        "body_ja": "ええ、私のLTEネットワークは、XGS-PON（ジッター1ms未満）よりも遥かに快適です。"
+      },
+      {
+        "id": "bb_p126770",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "YES. what people don’t realise is that nowadays most ISPs use asymmetric routing. Said otherwise; they do not use the same path for traffic going out (outbound) as for traffic coming back in (inbound).\nYou as a consumer only have a visual of the outbound traffic (your classic winMTR) but you have no visual on the inbound path, only your ISP has.\nLet me give you an example : My current ISP is using Tier 1 routing for Inbound traffic but not for the outbound (they use their own tier 3 with lots of IP transits)\nThe result?\nInbound from Kiev to Brussels : 5 hops\nOutbound from Brussels to Kiev : 16 hops\nmy packets needs to travel 16 routers before reaching their destination in Kiev while for the packets coming in from Kiev? only 5 hops.\nSecond example:\nInbound from Istanbul to Brussels : 7 hops\nOutbound from Brussels to Istanbul : 19 hops\nAgain my packets needs to travel 19 routers before reaching Istanbul, while a turkish guy from Istanbul only needs 7 hops to reach me.\nIn my opinion this kind of routing discrepancy is what is heavily linked to create the out of sync feeling in online gaming.\nWhere did i say that it always saturate in-between the 5 min snapshot interval? Never said that. All i said is that it is a false representation of reality and nobody in the industry take that kind of graph seriously because internally, ISPs have much more advanced CONTINUOUS monitoring softwares.\nOnce again the graph that you shared previously is the equivalent of pinging A SINGLE TIME an IP address each 5 minutes instead of using a better granularity like pinging each couple of seconds for example.",
+        "body_ja": "その通りです。人々が気づいていないのは、近頃のほとんどのISPが非対称ルーティングを使用しているということです。言い換えれば、出ていくトラフィック（アウトバウンド）と戻ってくるトラフィック（インバウンド）で同じ経路を使用しないということです。\n消費者であるあなたが見ることができるのは、アウトバウンドトラフィック（通常のWinMTR）のみであり、インバウンドの経路を見ることはできず、ISPしか把握していません。\n例をあげましょう：私の現在のISPは、インバウンドトラフィックにはTier 1ルーティングを使用していますが、アウトバウンドには使用していません（多くのIPトランジットを持つ独自のTier 3を使用）。\nその結果は？\nキエフからブリュッセルへのインバウンド：5ホップ\nブリュッセルからキエフへのアウトバウンド：16ホップ\n私のパケットがキエフの目的地に到達するには16台のルーターを経由する必要がありますが、キエフから入ってくるパケットは？たったの5ホップです。\n2つ目の例：\nイスタンブールからブリュッセルへのインバウンド：7ホップ\nブリュッセルからイスタンブールへのアウトバウンド：19ホップ\n繰り返しになりますが、私のパケットがイスタンブールに到達するには19台のルーターを経由する必要がありますが、イスタンブールのトルコ人はたった7ホップで私に到達できます。\n私の考えでは、この種のルーティングのズレこそが、オンラインゲームにおける同期ズレ感を生み出すことに深く結びついているのです。\n5分間のスナップショット間隔の間で常に飽和していると私がどこで言いましたか？一度も言っていません。私が言ったのは、それが現実の誤った表現であり、業界の誰一人としてその手のグラフを真に受けていないということです。内部的にISPははるかに高度な「継続的」監視ソフトウェアを持っているからです。\n繰り返しになりますが、あなたが以前共有したグラフは、例えば数秒ごとにピンを送信するといった優れた粒度を使用する代わりに、5分ごとに単一のIPアドレスに1回だけピンを打っているのと同等です。"
+      },
+      {
+        "id": "bb_p126773",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "And why i have same problem? Im from germany playing on german faceit servers with 4 ping. Winmtr has maximum 5 hops inbound i dont know how to look? Whats my problem then xD",
+        "body_ja": "じゃあ、なぜ私も同じ問題を抱えているんでしょうか？ドイツ出身で、Ping 4のドイツFaceitサーバーでプレイしています。WinMTRのインバウンドは最大5ホップですが、どうやって確認すればいいかわかりません。じゃあ私の問題は何なんですか笑"
+      },
+      {
+        "id": "bb_p126777",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "holy shit, do a least a little bit of effort to read my guy... YOU CAN NOT KNOW YOUR INBOUND ROUTING PATH, what you see in winMTR is the OUTBOUND PATH.\nyou guys have serious reading comprehension, no wonder why all the users that helped a lot in the past quit this forum...\nAlso let's not talk about Germany, Austria and Poland, all three are notoriously known for their routing issues. Germany used to buy IP transit from the US cuz it was cheaper for them btw.",
+        "body_ja": "勘弁してくださいよ、少しは読んで理解する努力をしてください… インバウンドのルーティング経路を知ることは不可能です。WinMTRで見えているのは「アウトバウンド経路」です。\nみんな読解力に深刻な問題がありますね。過去に大いに貢献してくれたユーザーたちが皆このフォーラムを去っていった理由がよく分かります…\nあと、ドイツ、オーストリア、ポーランドについては触れないでおきましょう。この3ヶ国はルーティングの問題で悪名高いですから。ちなみにドイツは以前、安かったという理由でアメリカからIPトランジットを購入していたほどです。"
+      },
+      {
+        "id": "bb_p126786",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Then if ISP is problem, whats solution?",
+        "body_ja": "じゃあISPが問題なら、解決策は何なんですか？"
+      },
+      {
+        "id": "bb_p126788",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "You can find a place with less congestion , i have the idea to rent some airbnb in small towns with lot of houses to do the test . For me the real hope will come from the sky , starlink & amazon leo if they keep improving.\nStarlink improved a lot lately for my island we don't have disconnects anymore and the ping is between 36 to 50 and they are about to use their new satellites generation with less ping in 6 months -1 year !\nbtw where do you live? Me Reunion island",
+        "body_ja": "混雑の少ない場所を探すことです。テストするために、家がたくさんある小さな町のAirbnbを借りようかと考えています。私にとって本当の希望は空からやってきます。StarlinkやAmazon LEOが改善を続ければの話ですが。\nStarlinkは最近私の島で大幅に改善され、切断もなくなりPingは36から50の間です。あと6ヶ月から1年で、さらにPingが低い新世代の衛星を使用し始める予定です！\nところでどこにお住まいですか？私はレユニオン島です。"
+      },
+      {
+        "id": "bb_p126790",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "You can find a place with less congestion , i have the idea to rent some airbnb in small towns with lot of houses to do the test . For me the real hope will come from the sky , starlink & amazon leo if they keep improving.\nStarlink improved a lot lately for my island we don't have disconnects anymore and the ping is between 36 to 50 and they are about to use their new satellites generation with less ping in 6 months 1 yeah !\nbtw where do you live? Me Reunion island\nSpain.",
+        "body_ja": "スペインです。"
+      },
+      {
+        "id": "bb_p126871",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "blah blah blah",
+        "body_ja": "blah blah blah"
+      },
+      {
+        "id": "bb_p129545",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Hey, did deleting those emails really fix your lag? Is it still 100% fixed, or did it come back, even if not as bad?",
+        "body_ja": "ねえ、それらのメールを削除したことで本当にラグは直ったの？今でも100%直ったまま？それとも、そこまで酷くはないにしても再発した？"
+      }
+    ],
+    "title_ja": "オンラインゲームの「サーバー遅延・ヒット登録ズレ（Desync）」の原因はPON光回線かISPルーティングか",
+    "hook_ja": "ゲーム内で「サーバーの裏判定（Desync）」や弾の当たり判定の遅れを感じる現象について、GPON/XGS-PONの共有回線帯域が原因なのか、それともプロバイダ（ISP）のルーティングや非対称通信が原因なのかを巡り徹底議論されています。実測データや監視ツールの精度を巡る海外ユーザーたちの激しい議論を解説します。",
+    "op_post_ja": "あなたの基本的な概念は合っていますが、問題はジャンクションポイント（すべての接続がOLTに繋がる場所）よりもさらに下流で発生しています。そのため、全般的にPONやXGS-PONは現時点では非常に優れています。\n現場で何年も働いてきた身としては、GPONやXGS-PONを「良い」とは口が裂けても言えません。32〜64世帯で共有されている光技術のどこが良いのでしょうか？「顧客間で共有されている技術だからダメだ」と言われてDOCSISから乗り換えたのに、ISPが選んだPONファルターは結局何でしたか？ご想像通り、また共有型の光技術ですよ笑。\n共有型PONが良くないと思う例をあげましょう。「Dynamic Bandwidth Allocation (DBA)」という技術があります。これはOLT（ISP側）にあるアルゴリズムで、報告されたキューのステータスに基づいて上りスロットを割り当てるものです。\n簡単に言えば、アップロードするデータ量が多いほど、OLTはより多くのスロット時間をONTに割り当てます。\n授業でよく発言する子には先生が注目し、おとなしい子（アップロードをあまりしないONT）には注目しないようなものです。\nつまり基本的には、アップロードを乱用するほど、OLTは「優先権」すなわち上りスロットを多く与えるわけです…\nここで2つのことを非常に明確にしておきましょう。第一に、「サーバーの裏判定（Desync）」感や高いバッファリングは、ほぼ確実に下り（ダウンストリーム）の問題であり、上り（アップストリーム）ではありません。ヒット登録は両方に依存します。上りがあなたの操作を送信し、下りがサーバーからの確認を持ち帰ることでクライアントがキルマークを表示できるのです。\nOLTタイムスロットについては、私も以前試したことがあります。標準偏差を下げるために、hping3を使ってISPのファーストホップIPへ3,000 pps以上を送信していた時期がありました（ゲームパケットはWANのシェーパーでEFタグを維持してキューに並ばないようにしつつ、hping3側をCS0タグで送信）。目的はOLTの上りタイムスロットをより多く獲得するためです。しかし、ゲーム内で実際に違いが出たでしょうか？上りが既にひどくジッターを起こしている場合を除いて、全く効果はありませんでした。サーバーのティックレートの半分以下のジッター値であれば、非常に良好とみなされます。\n次に共有帯域幅についてですが、GPONの速度は下り2.4 Gbps、上り1.25 Gbpsです。プロバイダの最大プランが下り1 Gbps/上り500 Mbpsと仮定すると、ノードを完全に飽和させるには同時に2.5人が回線を使い切るだけで済みます。理論上は可能ですが、実用上、上りの飽和は非常に稀です。2〜3人のユーザーが同時に50GBのゲームをダウンロードする極端なケースでも、飽和状態はせいぜい約6分間しか続きません（彼らのハードウェアがその速度で書き込める前提ですが）。一般的な例として、4KのNetflixストリーミングは最大25 Mbpsしか使わないため、GPONの下りを使い切るには50台の同時4Kストリーミングが必要です。ではなぜピーク時に接続が悪く感じる人がいるのでしょうか？それはほぼ常に下り側ですが、ローカルノードの混雑ではなく、ルーティングやピアリングの問題によって引き起こされるのが一般的です。\nXGS-PON（10 Gbps）は実践においては完全に別次元で、飽和させることはほぼ不可能です。PCやサーバーを除けば、2 Gbpsすら引き出せる消費者向けデバイスはほとんど存在しませんし、できたとしても1〜2分程度です。4分未満で100GBをダウンロードできますが、その速度で無制限にダウンロードし続けられるストレージ構成を持っている人はいません。\n極端なケースでのGPON下りの飽和を否定するわけではありませんが、上りの飽和は例外的に稀です。ボトルネックはほぼ常にOLTの先、つまりISPのルーティングとピアリングにあります。私も以前はGPONやXGS-PONがゲームに悪いと思っていましたが、現在の要求水準からすれば全くそんなことはありません。GPONは近いうちに古さを露呈するかもしれませんが、XGS-PONなら少なくとも今後10年間は余裕で素晴らしいパフォーマンスを発揮するでしょう。\nISPプロバイダのモデレーターによるGPON飽和に関するこの調査を見てみてください。翻訳を使って読んでほしいのですが、全ての変数に対応しているわけではないものの、この文脈における優れた透明性が得られます。\nhttps://lafibre.info/gpon/le-gpon-ne-sature-pas-en-pratique-la-preuve\nまた、すべてのプレーヤーが同じPON技術を使用していることも覚えておいてください。\nせっかく長文を書いたのに、最後のリンクで自分自身と矛盾していませんか？\n翻訳して最初の投稿あたりを読んだのですが、文字通りこう書かれています：\n「データレートは制限されておらず、全員がフルスピードです。（念のため、GPONは最大2.5 Gbpsをサポートしているため、容量にはまだ十分な余裕があります。）一方で… ISPが異なる自治体の複数のOLTを次々と数珠繋ぎに配置している場合、アップリンクは混雑問題を顕著に表します（ここではやっていませんが）。これだけでも、ピーク時には1.4 Gbpsに達します（最初のOLTなので、実質的にほぼ満杯です）。その時点では、GPON、10G-EPON、DOCSIS/ケーブルなどは関係ありません。上りが追いつかない場合…」\nあなたは問題が上りではなく下りにあると言っていますが、この人物はすべての消費者が下りではまだフルスピードを出せているものの、上りは既に飽和している状況について言及しています…\n最後までしっかり読んでいないようですね。2ページ目を読めば、スレ主がグラフはOLTからのもの、つまりインバウンド（OLTへのインターネットトラフィック、すなわち下り）であると述べていることがわかります。表面的な理解は誤解を招くため、本当に理解するには深く掘り下げる必要があります。",
+    "consensus_points": [
+      "ゲーム内の「サーバーの裏判定（Desync）」やヒット登録不良は、近所のノード混雑よりもISPのルーティング（ピアリング）や非対称ルーティング（行きと帰りの経路の違い）が原因である可能性が高い。",
+      "光回線のGPON/XGS-PONにおける帯域共有問題は、理論上は発生し得るが、現実のプレイ感悪化の直接原因としてはルーティング遅延が支配的である。",
+      "一般的なMTR（WinMTR等）で確認できるのは自分のPCから出ていく「アウトバウンド（上り経路）」のみであり、サーバーから手元へ戻ってくる「インバウンド（下り経路）」を個人が測定・可視化することは困難である。"
+    ],
+    "detailed_analysis_ja": "オンラインゲーム、特に高フレームレートかつシビアな判定が要求されるFPS（VALORANT、CS2、Apex Legends等）において、相手に弾が当たらない、障害物の影に入ったのに倒される（「Desync」や「Behind the server」と呼ばれる現象）という悩みは世界中のプレイヤーを悩ませています。\n\n【1. PON技術と帯域共有のリアル】\n光回線のインフラにおいて、1本の光ファイバーを分岐して複数世帯で共有するGPON（下り2.4Gbps/上り1.25Gbps）や、次世代のXGS-PON（上下10Gbps）が広く普及しています。スレッド内では「近隣住民が回線を使い切ることでパケット遅延が起きるのではないか」という懸念が示されていますが、ネットワークに詳しいユーザーからは、単なる近所の帯域圧迫（ローカルノードの混雑）がヒット判定のズレを引き起こすケースは極めて稀であると指摘されています。\n\n【2. 非対称ルーティング（Asymmetric Routing）の罠】\n最も大きな議論の焦点となっているのが、ISP内部およびプロバイダ間における「非対称ルーティング」です。データパケットが自分のPCからゲームサーバーへ向かうルート（アウトバウンド）と、ゲームサーバーから自分のPCへ戻ってくるルート（インバウンド）は、必ずしも同じ経路を通りません。ユーザーがWinMTRなどのツールで測定できるのはアウトバウンドのホップ数（経路）のみであり、インバウンド側で多くのルーターを経由して遅延やパケットゆらぎ（Jitter）が発生していても、ユーザー側からそれを可視化することは不可能です。\n\n【3. 地域・インフラ依存の問題と解決策】\n離島や地方、あるいは特定のプロバイダ（ドイツやスペイン等の事例が挙げられています）では、プロバイダが所有するピアリング帯域の不足により特定時間帯（休日や夜間）にパケットの歪みが発生しやすくなります。これに対する実質的な解決策としては、プロバイダの変更、よりルーティング経路の空いている地域への引っ越し、あるいは次世代Starlinkなどの低軌道衛星通信への期待などが語られています。",
+    "devices": [],
+    "x_main_post": "ゲームで相手に弾が当たらない「Desync現象」の原因は光回線の帯域共有ではなくISPのルーティング！海外掲示板で論争激化。\n・MTRで見えるのは送信経路（上り）のみ\n・帰りの下り経路の非対称ルーティングが判定遅延を生む\n・混雑時間帯の回線ブレもプロバイダのピアリング不足が本質",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "壁裏で倒されるDesyncの原因って何なのだ？",
+        "caption": "壁裏死の原因は？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "近所の光回線の混雑じゃなくてプロバイダのルーティングなんだよ！",
+        "caption": "原因はルーティング！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "えっ、近所がネットを使ってるからじゃないのだ？",
+        "caption": "近所の混雑じゃない？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "パケットが行く道と帰る道が違う非対称ルーティングが問題なんだよね",
+        "caption": "行きと帰りのルートが違う"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "自分から出す上り経路は見えても、返ってくる下りは見えないんだよ！",
+        "caption": "下り経路は見えない！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "自分のMTRツールだけじゃ分からない罠があるのだ…！",
+        "caption": "MTRの落とし穴"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "プロバイダを変えるか混雑の少ない地域にいくしかないんだよね！",
+        "caption": "対策はプロバイダ変更"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "bb_p126694",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "2つのことを非常に明確にしておきましょう。第一に、「サーバーの裏判定」感や高いバッファリングは、ほぼ確実に下り（ダウンストリーム）の問題であり、上り（アップストリーム）ではありません。ヒット登録は両方に依存します。上りがあなたの操作を送信し、下りがサーバーからの確認を持ち帰ることでクライアントがキルマークを表示できるのです。\nOLTタイムスロットについては、私も以前試したことがあります。標準偏差を下げるために、hping3を使ってISPのファーストホップIPへ3,000 pps以上を送信していた時期がありました（ゲームパケットはWANのシェーパーでEFタグを維持してキューに並ばないようにしつつ、hping3側をCS0タグで送信）。目的はOLTの上りタイムスロットをより多く獲得するためです。しかし、ゲーム内で実際に違いが出たでしょうか？上りが既にひどくジッターを起こしている場合を除いて、全く効果はありませんでした。サーバーのティックレートの半分以下のジッター値であれば、非常に良好とみなされます。\n次に共有帯域幅についてですが、GPONの速度は下り2.4 Gbps、上り1.25 Gbpsです。プロバイダの最大プランが下り1 Gbps/上り500 Mbpsと仮定すると、ノードを完全に飽和させるには同時に2.5人が回線を使い切るだけで済みます。理論上は可能ですが、実用上、上りの飽和は非常に稀です。2〜3人のユーザーが同時に50GBのゲームをダウンロードする極端なケースでも、飽和状態はせいぜい約6分間しか続きません（彼らのハードウェアがその速度で書き込める前提ですが）。一般的な例として、4KのNetflixストリーミングは最大25 Mbpsしか使わないため、GPONの下りを使い切るには50台の同時4Kストリーミングが必要です。ではなぜピーク時に接続が悪く感じる人がいるのでしょうか？それはほぼ常に下り側ですが、ローカルノードの混雑ではなく、ルーティングやピアリングの問題によって引き起こされるのが一般的です。\nXGS-PON（10 Gbps）は実践においては完全に別次元で、飽和させることはほぼ不可能です。PCやサーバーを除けば、2 Gbpsすら引き出せる消費者向けデバイスはほとんど存在しませんし、できたとしても1〜2分程度です。4分未満で100GBをダウンロードできますが、その速度で無制限にダウンロードし続けられるストレージ構成を持っている人はいません。\n極端なケースでのGPON下りの飽和を否定するわけではありませんが、上りの飽和は例外的に稀です。ボトルネックはほぼ常にOLTの先、つまりISPのルーティングとピアリングにあります。私も以前はGPONやXGS-PONがゲームに悪いと思っていましたが、現在の要求水準からすれば全くそんなことはありません。GPONは近いうちに古さを露呈するかもしれませんが、XGS-PONなら少なくとも今後10年間は余裕で素晴らしいパフォーマンスを発揮するでしょう。\nISPプロバイダのモデレーターによるGPON飽和に関するこの調査を見てみてください。翻訳を使って読んでほしいのですが、全ての変数に対応しているわけではないものの、この文脈における優れた透明性が得られます。\nhttps://lafibre.info/gpon/le-gpon-ne-sature-pas-en-pratique-la-preuve\nまた、すべてのプレーヤーが同じPON技術を使用していることも覚えておいてください。\nせっかく長文を書いたのに、最後のリンクで自分自身と矛盾していませんか？\n翻訳して最初の投稿あたりを読んだのですが、文字通りこう書かれています：\n「データレートは制限されておらず、全員がフルスピードです。（念のため、GPONは最大2.5 Gbpsをサポートしているため、容量にはまだ十分な余裕があります。）一方で… ISPが異なる自治体の複数のOLTを次々と数珠繋ぎに配置している場合、アップリンクは混雑問題を顕著に表します（ここではやっていませんが）。これだけでも、ピーク時には1.4 Gbpsに達します（最初のOLTなので、実質的にほぼ満杯です）。その時点では、GPON、10G-EPON、DOCSIS/ケーブルなどは関係ありません。上りが追いつかない場合…」\nあなたは問題が上りではなく下りにあると言っていますが、この人物はすべての消費者が下りではまだフルスピードを出せているものの、上りは既に飽和している状況について言及しています…\n最後までしっかり読んでいないようですね。2ページ目を読めば、スレ主がグラフはOLTからのもの、つまりインバウンド（OLTへのインターネットトラフィック、すなわち下り）であると述べていることがわかります。表面的な理解は誤解を招くため、本当に理解するには深く掘り下げる必要があります。"
+      },
+      {
+        "id": "bb_p126714",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "せっかく長文を書いたのに、最後のリンクで自分自身と矛盾していませんか？\n翻訳して最初の投稿あたりを読んだのですが、文字通りこう書かれています：\n「データレートは制限されておらず、全員がフルスピードです。（念のため、GPONは最大2.5 Gbpsをサポートしているため、容量にはまだ十分な余裕があります。）一方で… ISPが異なる自治体の複数のOLTを次々と数珠繋ぎに配置している場合、アップリンクは混雑問題を顕著に表します（ここではやっていませんが）。これだけでも、ピーク時には1.4 Gbpsに達します（最初のOLTなので、実質的にほぼ満杯です）。その時点では、GPON、10G-EPON、DOCSIS/ケーブルなどは関係ありません。上りが追いつかない場合…」\nあなたは問題が上りではなく下りにあると言っていますが、この人物はすべての消費者が下りではまだフルスピードを出せているものの、上りは既に飽和している状況について言及しています…\n最後までしっかり読んでいないようですね。2ページ目を読めば、スレ主がグラフはOLTからのもの、つまりインバウンド（OLTへのインターネットトラフィック、すなわち下り）であると述べていることがわかります。表面的な理解は誤解を招くため、本当に理解するには深く掘り下げる必要があります。\n拡大してよく見たら、こんなものを真に受けることはできませんね。これらのグラフは、64世帯の光回線クライアントに対して24時間で最大145.63Mbpsのアウトバウンドトラフィックを報告しています。これって一体どれくらいですか？\nクライアントあたり2mb/sですか？本気ですか？それに、これらのグラフには何の価値もありません。もし業界の人間なら、ISPが極めて高度な監視ソフトウェアを持っていることを知っているはずです。私が言っているそうした高度なソフトウェアは常に秘密保持契約（NDA）下にあるため、誰かがそうしたデータを公に共有した場合、即座に解雇されることは間違いありません。\nですから、そうした価値のないグラフはフォーラムで現実を偽って自慢するために共有されているだけです。\nまず第一に、クライアントあたり2mb/sという捉え方自体が間違っています。全員が同時に2mb/sをアップロードしているというロジックですよね。そんなことは絶対に起こりません。私たちが話しているのはアップロードです。あなたの24時間アップロード監視データを共有できますか？丸1分間100mbのピークに達するかどうか見せてください。5gbのファイルをアップロードしている場合でも、100mbの速度なら50秒かかります。それでも承服できないなら、OLT側の証拠を示して自説を証明してみてください。"
+      },
+      {
+        "id": "bb_p126721",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "自分が共有したグラフがどう機能しているのか理解すらしていませんね笑… このグラフが継続的な監視ソフトウェアではないことが分かっていますか？\n以下のように機能します：5分ごとにOLTでのDLとUPの値をスナップショットとして撮影します。\n例えるなら、マクドナルドに座っていて客を数えるのがあなたの仕事だが、5分間は目を閉じ、一瞬だけ目を開けて急いで客を数え、紙に書き留めてからまた5分間目を閉じる、これを繰り返すようなものです。このグラフが表しているのはそういうことです… 現実を正しく表していません。\n目を閉じている5分間の合間に多数の客が出入りしたとしても、目を閉じているためそれらを見落とすことになります。\nこの手のデータをISPの管理者に提示すれば、鼻で笑われるでしょう。提供されたリンクでこのデータを共有した人物は、フォーラムで自慢したり格好つけたりしたかっただけでしょうが、心の底ではこのグラフが無価値であることを知っているはずです。\nISPの監視ソフトウェアはNDA（秘密保持契約）下にあり、公開フォーラムで機密データを共有する人などいないと理解していますか？共有したグラフがそうしたものだと思っているなら、本当に世間知らずですね。"
+      },
+      {
+        "id": "bb_p126761",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "自分が共有したグラフがどう機能しているのか理解すらしていませんね笑… このグラフが継続的な監視ソフトウェアではないことが分かっていますか？\n以下のように機能します：5分ごとにOLTでのDLとUPの値をスナップショットとして撮影します。\n例えるなら、マクドナルドに座っていて客を数えるのがあなたの仕事だが、5分間は目を閉じ、一瞬だけ目を開けて急いで客を数え、紙に書き留めてからまた5分間目を閉じる、これを繰り返すようなものです。このグラフが表しているのはそういうことです… 現実を正しく表していません。\n目を閉じている5分間の合間に多数の客が出入りしたとしても、目を閉じているためそれらを見落とすことになります。\nこの手のデータをISPの管理者に提示すれば、鼻で笑われるでしょう。提供されたリンクでこのデータを共有した人物は、フォーラムで自慢したり格好つけたりしたかっただけでしょうが、心の底ではこのグラフが無価値であることを知っているはずです。\nISPの監視ソフトウェアはNDA（秘密保持契約）下にあり、公開フォーラムで機密データを共有する人などいないと理解していますか？共有したグラフがそうしたものだと思っているなら、本当に世間知らずですね。\n証拠で何も証明できないあなたのような人ほど、知り尽くしているかのように自慢するんですよね。ええ、5分間隔で取得されていますが、あなたのロジックで言えば、その5分間の間で常に正確に飽和しているとでも言うのですか？監視ツールがNDA下にあるという理由の裏に自分の論理を隠すのはやめなさい。データで証明してください。ここは議論する場所であり、誰かと意見が異なるならデータや調査で証明すべきです。皮肉を言っても正しくなるわけではなく、時間を割いて読んでいる全員に対する不敬でしかありません。時間の無駄です。"
+      },
+      {
+        "id": "bb_p126762",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "個人的には、ISPの問題および物理的なネットワーク自体が原因だと思います。CS:GO / CS2でも同じことが起きており（何年も私を悩ませており、可能なテストはすべてやりました）、ほぼすべてのFPSゲーム（VALORANT、Apex Legends、CoDなど）でほぼ同じです。CoDは比較的目立ちにくいですが、それでも発生します（UDPパケットに依存）。深夜、近所や全体のインターネット使用量が少ない時間帯には判定が非常によく通ります。\n住んでいる地域やインフラの質によって、インターネットは最悪になり得ます。GPON光回線では、近隣に入ってくる最初の信号接続が64〜128人に分割・共有されます。ISPが行うノードやルートにも依存します。\n私は離島に住んでいますが、他の街の人が良好なヒット登録を得ている時に、自分は何も当たらないという現象を目にします。そして時には、彼らが当たらない時に自分が当たることもあります。しかし、私の街はエリアに関わらずビルが多く最大の街であるため、大半の時間帯でヒット登録は最悪です。そして当然、多くのゲームで全員が適切に弾を当てられなくなります。離島ではノードが非常に限られています。ビルが密集したエリアでテストしましたが、どのISPであっても、小規模な住宅街より遥かに最悪でした。\n悪夢のようなヒット登録のピークは、休日や週末、あるいは誰もが家でスマホやTVを見始める夜の始まりによく発生します。現実のイベントでほとんどの人が外出している時には、ヒット登録が非常に良好になることに気づきました。\n住宅街の建物に囲まれているほど、この問題に悩まされることになると思います。\n4つのISP、光回線、4G、5G、さらにはStarlinkまでテストしました。Starlinkも私の地域では同じ問題に苦しんでいます（アフリカに依存しており、非常に少ない全体帯域幅に多数のアフリカ人が集中しているため）。\nこのウェブサイトではStarlinkを含む多くのISP帯域幅を確認できます！ https://www.peeringdb.com/\nウェブサイトを見れば、帯域幅が目的地やルートに依存していることがわかります。例えば私のISPの場合、シンガポールへ10Gb、南アフリカへ100Gb、フランスへ10Gb、島内ネットワークは2Gbとなっています。\n帯域幅の使用量の取り扱い方が、UDPパケットに歪みを生じさせているに違いありません。\nEMI理論、電気環境、多数の異なるPC、異なる場所をテストしました。\n結論として、原因はISPです。"
+      },
+      {
+        "id": "bb_p126769",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ええ、私のLTEネットワークは、XGS-PON（ジッター1ms未満）よりも遥かに快適です。"
+      },
+      {
+        "id": "bb_p126770",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "その通りです。人々が気づいていないのは、近頃のほとんどのISPが非対称ルーティングを使用しているということです。言い換えれば、出ていくトラフィック（アウトバウンド）と戻ってくるトラフィック（インバウンド）で同じ経路を使用しないということです。\n消費者であるあなたが見ることができるのは、アウトバウンドトラフィック（通常のWinMTR）のみであり、インバウンドの経路を見ることはできず、ISPしか把握していません。\n例をあげましょう：私の現在のISPは、インバウンドトラフィックにはTier 1ルーティングを使用していますが、アウトバウンドには使用していません（多くのIPトランジットを持つ独自のTier 3を使用）。\nその結果は？\nキエフからブリュッセルへのインバウンド：5ホップ\nブリュッセルからキエフへのアウトバウンド：16ホップ\n私のパケットがキエフの目的地に到達するには16台のルーターを経由する必要がありますが、キエフから入ってくるパケットは？たったの5ホップです。\n2つ目の例：\nイスタンブールからブリュッセルへのインバウンド：7ホップ\nブリュッセルからイスタンブールへのアウトバウンド：19ホップ\n繰り返しになりますが、私のパケットがイスタンブールに到達するには19台のルーターを経由する必要がありますが、イスタンブールのトルコ人はたった7ホップで私に到達できます。\n私の考えでは、この種のルーティングのズレこそが、オンラインゲームにおける同期ズレ感を生み出すことに深く結びついているのです。\n5分間のスナップショット間隔の間で常に飽和していると私がどこで言いましたか？一度も言っていません。私が言ったのは、それが現実の誤った表現であり、業界の誰一人としてその手のグラフを真に受けていないということです。内部的にISPははるかに高度な「継続的」監視ソフトウェアを持っているからです。\n繰り返しになりますが、あなたが以前共有したグラフは、例えば数秒ごとにピンを送信するといった優れた粒度を使用する代わりに、5分ごとに単一のIPアドレスに1回だけピンを打っているのと同等です。"
+      },
+      {
+        "id": "bb_p126773",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "じゃあ、なぜ私も同じ問題を抱えているんでしょうか？ドイツ出身で、Ping 4のドイツFaceitサーバーでプレイしています。WinMTRのインバウンドは最大5ホップですが、どうやって確認すればいいかわかりません。じゃあ私の問題は何なんですか笑"
+      },
+      {
+        "id": "bb_p126777",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "勘弁してくださいよ、少しは読んで理解する努力をしてください… インバウンドのルーティング経路を知ることは不可能です。WinMTRで見えているのは「アウトバウンド経路」です。\nみんな読解力に深刻な問題がありますね。過去に大いに貢献してくれたユーザーたちが皆このフォーラムを去っていった理由がよく分かります…\nあと、ドイツ、オーストリア、ポーランドについては触れないでおきましょう。この3ヶ国はルーティングの問題で悪名高いですから。ちなみにドイツは以前、安かったという理由でアメリカからIPトランジットを購入していたほどです。"
+      },
+      {
+        "id": "bb_p126786",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "じゃあISPが問題なら、解決策は何なんですか？"
+      },
+      {
+        "id": "bb_p126788",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "混雑の少ない場所を探すことです。テストするために、家がたくさんある小さな町のAirbnbを借りようかと考えています。私にとって本当の希望は空からやってきます。StarlinkやAmazon LEOが改善を続ければの話ですが。\nStarlinkは最近私の島で大幅に改善され、切断もなくなりPingは36から50の間です。あと6ヶ月から1年で、さらにPingが低い新世代の衛星を使用し始める予定です！\nところでどこにお住まいですか？私はレユニオン島です。"
+      },
+      {
+        "id": "bb_p126790",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "スペインです。"
+      },
+      {
+        "id": "bb_p126871",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "blah blah blah"
+      },
+      {
+        "id": "bb_p129545",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ねえ、それらのメールを削除したことで本当にラグは直ったの？今でも100%直ったまま？それとも、そこまで酷くはないにしても再発した？"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/bb_15461.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%A7%E7%9B%B8%E6%89%8B%E3%81%AB%E5%BC%BE%E3%81%8C%E5%BD%93%E3%81%9F%E3%82%89%E3%81%AA%E3%81%84%E3%80%8CDesync%E7%8F%BE%E8%B1%A1%E3%80%8D%E3%81%AE%E5%8E%9F%E5%9B%A0%E3%81%AF%E5%85%89%E5%9B%9E%E7%B7%9A%E3%81%AE%E5%B8%AF%E5%9F%9F%E5%85%B1%E6%9C%89%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8FISP%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%EF%BC%81%E6%B5%B7%E5%A4%96%E6%8E%B2%E7%A4%BA%E6%9D%BF%E3%81%A7%E8%AB%96%E4%BA%89%E6%BF%80%E5%8C%96%E3%80%82%0A%E3%83%BBMTR%E3%81%A7%E8%A6%8B%E3%81%88%E3%82%8B%E3%81%AE%E3%81%AF%E9%80%81%E4%BF%A1%E7%B5%8C%E8%B7%AF%EF%BC%88%E4%B8%8A%E3%82%8A%EF%BC%89%E3%81%AE%E3%81%BF%0A%E3%83%BB%E5%B8%B0%E3%82%8A%E3%81%AE%E4%B8%8B%E3%82%8A%E7%B5%8C%E8%B7%AF%E3%81%AE%E9%9D%9E%E5%AF%BE%E7%A7%B0%E3%83%AB%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%8C%E5%88%A4%E5%AE%9A%E9%81%85%E5%BB%B6%E3%82%92%E7%94%9F%E3%82%80%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_15461.html",
+    "created_at": "2026-12-23T02:15:45.303548+00:00"
   }
 ]

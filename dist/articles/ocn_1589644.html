@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>【過酷な検証】USBのマウスポーリングレートを無理やり2000Hz〜4000Hzへ超絶オーバークロックした結果 | エイム沼の海外ログ</title>
+  <meta name="description" content="海外のPCハードウェア掲示板にて、ドライバーレベルでUSBポーリングレートを2000Hz〜4000Hz以上へ強制引き上げする極限改造ソフトが投下されました。WMO（Microsoft Wheel Mouse Optical）などの伝説の名機が4000Hzで動作した一方、最新のゲーミングマウスがファームウェア…">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GVJ6WP67D7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GVJ6WP67D7');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
+      var itemName = a.dataset.itemName || '';
+      if (!itemName) {
+        var card = a.closest('.gear-row, .rank-row, .device-summary-box, .device-index-row');
+        var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hero-name, .device-index-name') : null;
+        itemName = nameEl ? nameEl.textContent.trim() : '';
+      }
+      gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
+    });
+  </script>
+  <link rel="canonical" href="https://aimswamp.com/articles/ocn_1589644.html">
+  <link rel="alternate" type="application/atom+xml" title="エイム沼の海外ログ Atom Feed" href="https://aimswamp.com/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="【過酷な検証】USBのマウスポーリングレートを無理やり2000Hz〜4000Hzへ超絶オーバークロックした結果 | エイム沼の海外ログ">
+  <meta property="og:description" content="海外のPCハードウェア掲示板にて、ドライバーレベルでUSBポーリングレートを2000Hz〜4000Hz以上へ強制引き上げする極限改造ソフトが投下されました。WMO（Microsoft Wheel Mouse Optical）などの伝説の名機が4000Hzで動作した一方、最新のゲーミングマウスがファームウェア…">
+  <meta property="og:url" content="https://aimswamp.com/articles/ocn_1589644.html">
+  <meta property="og:image" content="https://aimswamp.com/ogp/ogp-mouse.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.com/ogp/ogp-mouse.png">
+  <meta name="twitter:site" content="@aimswamp">
+  <meta name="twitter:title" content="【過酷な検証】USBのマウスポーリングレートを無理やり2000Hz〜4000Hzへ超絶オーバークロックした結果 | エイム沼の海外ログ">
+  <meta name="twitter:description" content="海外のPCハードウェア掲示板にて、ドライバーレベルでUSBポーリングレートを2000Hz〜4000Hz以上へ強制引き上げする極限改造ソフトが投下されました。WMO（Microsoft Wheel Mouse Optical）などの伝説の名機が4000Hzで動作した一方、最新のゲーミングマウスがファームウェア…">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "【過酷な検証】USBのマウスポーリングレートを無理やり2000Hz〜4000Hzへ超絶オーバークロックした結果", "text": "【前置き】\nクロックダウン（レートの引き下げ）すらできない環境であれば、確実にオーバークロックも不可能です！\n「レートを下げることはできるが、上げることはできない」という魔法の呪文を添えずに、ここでオーバークロックの助けを求める質問はしないでください。\nそして確実に結果を得るためには、新しいデバイスをテストする前に、お使いのシステムが下記に挙げる「テスト・動作確認済みデバイス」のいずれかを使ってこの種のオーバークロックを行える仕様になっているか確認しておくのがベストです。\n\n【元の投稿】\nテスター募集！\n1ヶ月前、私はUSBオーバークロック用ソフトウェアを以下の環境で動くよう改造しました……\n「USB mouse hard overclocking (2000 Hz+)」", "description": "海外のPCハードウェア掲示板にて、ドライバーレベルでUSBポーリングレートを2000Hz〜4000Hz以上へ強制引き上げする極限改造ソフトが投下されました。WMO（Microsoft Wheel Mouse Optical）などの伝説の名機が4000Hzで動作した一方、最新のゲーミングマウスがファームウェア…", "inLanguage": "ja", "url": "https://aimswamp.com/articles/ocn_1589644.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.com/articles/ocn_1589644.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "datePublished": "2026-12-22T16:24:56.275906+00:00", "dateModified": "2026-12-22T16:24:56.275906+00:00", "commentCount": 26, "articleSection": "マウス", "image": "https://aimswamp.com/ogp/ogp-mouse.png", "comment": [{"@type": "Comment", "text": "いいね。Win10のセーフモードだとポーリングレートが少し安定するんだよね。後で試してみるかも。", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/ocn_1589644.html"}, "datePublished": "2026-12-22T16:24:56.275906+00:00"}, {"@type": "Comment", "text": "テストモードだとゲームが起動しないな", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/ocn_1589644.html"}, "datePublished": "2026-12-22T16:24:56.275906+00:00"}, {"@type": "Comment", "text": "興味深いね。後で試してみるよ。\n編集: クロックダウンしかできなかった、たぶん何かやり方を間違えてるんだと思う。", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/ocn_1589644.html"}, "datePublished": "2026-12-22T16:24:56.275906+00:00"}, {"@type": "Comment", "text": "引用：\n引用：\nWindows 8/8.1/10のUSBXHCI.SYSコード内にあるこの機能って、他の（3.0）コントローラーのドライバーでも見つけられるのかな？\nなるほど、少なくともバッファの充填速度やモーションバーストの読み取り速度の意味で、内部的にどのマウスが一番速く動作するのか判明させられそうだね。", "author": {"@type": "Person", "name": "海外ユーザー4", "url": "https://aimswamp.com/articles/ocn_1589644.html"}, "datePublished": "2026-12-22T16:24:56.275906+00:00"}, {"@type": "Comment", "text": "1000MHzと4000MHzでどんな違いを感じ取れるの？ゲーム用なのか、それとも他のパフォーマンスのためなのかな？\nG7-L01のTapatalkから送信", "author": {"@type": "Person", "name": "海外ユーザー5", "url": "https://aimswamp.com/articles/ocn_1589644.html"}, "datePublished": "2026-12-22T16:24:56.275906+00:00"}, {"@type": "Comment", "text": "編集: MHzじゃなくてヘルツ（Hz）でした、すみません。\nG7-L01のTapatalkから送信", "author": {"@type": "Person", "name": "海外ユーザー5", "url": "https://aimswamp.com/articles/ocn_1589644.html"}, "datePublished": "2026-12-22T16:24:56.275906+00:00"}, {"@type": "Comment", "text": "ひとつは、わずかな入力遅延の短縮だね。マウスボタンのクリックのような単発イベントでは、USBポーリングによって最大で1ポーリング周期分の遅延が加わる。つまり1kHzなら最大1msだけど、4kHzならたった0.25msになり、平均して750 / 2 = 375us入力が速くなる。繰り返しになるが、極めてわずかな差だ。\nさらに、通常の表面トラッキングで得られる連続的なデータフローがより滑らかに見えるようになる。1000usごとではなく250usごとに更新されることで、カーソル移動やゲーム内の視点回転のカクつきが減る。また、デジタルのサンプルレートの論理に従えば、ポーリングレートが低いと一種の直線補正（Polling Misnomerを参照）が発生するため、ポーリングレートが高いほど物理的なトラッキング軌跡をより正確に再現できるとも主張できる。しかしオーディオなどとは異なり、マウス操作における定常運動の「中間点」の再現精度はほとんど無意味だ。本当に重要なのは移動の最終到達点だけであり、それはどのポーリングレートでも変わらない。描画作業などをするときには視覚的な修正効果が邪魔に感じるかもしれな", "author": {"@type": "Person", "name": "海外ユーザー4", "url": "https://aimswamp.com/articles/ocn_1589644.html"}, "datePublished": "2026-12-22T16:24:56.275906+00:00"}, {"@type": "Comment", "text": "ありがとう。\n自分はCorsair M65を1000Hzで使ってるから、研究目的で2000Hzに届くか試してみるよ。\nもう一つ質問なんだけど、これって簡単に元に戻せる？\nG7-L01のTapatalkから送信", "author": {"@type": "Person", "name": "海外ユーザー5", "url": "https://aimswamp.com/articles/ocn_1589644.html"}, "datePublished": "2026-12-22T16:24:56.275906+00:00"}, {"@type": "Comment", "text": "うん。GUIがあるから、ポーリングレートを元に戻すのは数クリックで終わるよ。完全に元に戻すには、hidusbfフィルタードライバーをアンインストールして（HIDUSBFU.infを右クリックして「インストール」を押す）、テストモードを無効化するだけだ。", "author": {"@type": "Person", "name": "海外ユーザー4", "url": "https://aimswamp.com/articles/ocn_1589644.html"}, "datePublished": "2026-12-22T16:24:56.275906+00:00"}, {"@type": "Comment", "text": "引用：\nもちろんハードウェアコントローラーの機能ですが、現時点ではマイクロソフト純正ドライバーでしか動作しません。理由は、Windows 7 + USB 3.0コントローラーでロースピードデバイスのオーバークロックが機能しないのと同じで、世界中にあるすべてのOEMドライバーをリバースエンジニアリングすることはできないからです。\nそうですね、（ドライバーを介さず）ホストコントローラーを直接プログラミングすることは可能ですが、その作業量は巨大すぎます。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1589644.html"}, "datePublished": "2026-12-22T16:24:56.275906+00:00"}], "keywords": "Logicool G303, Logicool G402, Logicool G502, Logicool G100s", "isBasedOn": "https://www.overclock.net/threads/usb-mouse-hard-overclocking-2000-hz.1589644/"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.com/"}, {"@type": "ListItem", "position": 2, "name": "マウス", "item": "https://aimswamp.com/index.html?sub=MouseReview"}, {"@type": "ListItem", "position": 3, "name": "【過酷な検証】USBのマウスポーリングレートを無理やり2000Hz〜4000Hzへ超絶オーバークロックした結果", "item": "https://aimswamp.com/articles/ocn_1589644.html"}]}]</script>
+  <link rel="stylesheet" href="../style.css?v=a3cdbdc8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=optional" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">スレッド一覧</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a>
+            <span class="meta-sep">/</span>
+            <span>コメント 26件</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">【過酷な検証】USBのマウスポーリングレートを無理やり2000Hz〜4000Hzへ超絶オーバークロックした結果</h1>
+          <p class="thread-source-line">
+            元スレッド: <a href="https://www.overclock.net/threads/usb-mouse-hard-overclocking-2000-hz.1589644/" target="_blank" rel="noopener">USB mouse hard overclocking (2000 Hz+)</a>
+          </p>
+        </header>
+
+        <section class="consensus-sheet">
+          <p class="consensus-hook">海外のPCハードウェア掲示板にて、ドライバーレベルでUSBポーリングレートを2000Hz〜4000Hz以上へ強制引き上げする極限改造ソフトが投下されました。WMO（Microsoft Wheel Mouse Optical）などの伝説の名機が4000Hzで動作した一方、最新のゲーミングマウスがファームウェア制限で弾かれるといった興味深い検証結果が相次いでいます。</p>
+          <div class="consensus-head">スレッドの要点</div>
+          <ul class="consensus-list"><li>ドライバーを改造することでUSB 3.0 (xHCI) 環境下にて2000Hzや4000Hzでのデータリクエストは可能になる</li><li>4000Hz等の超ハイポーリングレートで実際に動作するかどうかは、マウス内部のMCUやファームウェアの制限に依存する</li><li>LogicoolのG303やG502等の主要マウスはファームウェア側で1ms単位に処理が制限されており、現状では1000Hzを超えられない</li></ul>
+        </section>
+        <section class="gear-section gear-section-mobile-top">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neg">注意点あり</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/logicool-g303.html">Logicool G303</a></h3>
+              <p class="gear-desc">ドライバーレベルで2000Hz〜4000Hzを要求しても、ファームウェア側の制限により1000Hzを超えた動作が不可能であることが検証されました。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/logicool-g303.html">海外評判まとめ（4スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G303" href="https://www.amazon.co.jp/s?k=Logicool+G303&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G303" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G303%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neg">注意点あり</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Logicool%20G402">Logicool G402</a></h3>
+              <p class="gear-desc">内部処理のインターバルが1ms（1000Hz）単位に量子化されており、オーバークロック要求に応答できません。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G402" href="https://www.amazon.co.jp/s?k=Logicool+G402&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G402" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G402%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neg">注意点あり</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/logicool-g502.html">Logicool G502</a></h3>
+              <p class="gear-desc">ファームウェアのハードコード制限により、1000Hzを超えるハイポーリングレート動作には非対応と評価されました。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/logicool-g502.html">海外評判まとめ（8スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G502" href="https://www.amazon.co.jp/s?k=Logicool+G502&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G502" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G502%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neg">注意点あり</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Logicool%20G100s">Logicool G100s</a></h3>
+              <p class="gear-desc">オシロスコープを用いた検証にて、ファームウェア側に2msごとの応答制限があり、実質500Hz程度に制限されていることが確認されました。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G100s" href="https://www.amazon.co.jp/s?k=Logicool+G100s&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G100s" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G100s%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="thread-log-section">
+          <div class="section-header">
+            <h2 class="section-title">コメント（26件）</h2>
+          </div>
+          <div class="rc-op-post" id="op-post"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span></div><div class="rc-body">【前置き】<br>クロックダウン（レートの引き下げ）すらできない環境であれば、確実にオーバークロックも不可能です！<br>「レートを下げることはできるが、上げることはできない」という魔法の呪文を添えずに、ここでオーバークロックの助けを求める質問はしないでください。<br>そして確実に結果を得るためには、新しいデバイスをテストする前に、お使いのシステムが下記に挙げる「テスト・動作確認済みデバイス」のいずれかを使ってこの種のオーバークロックを行える仕様になっているか確認しておくのがベストです。<br><br>【元の投稿】<br>テスター募集！<br>1ヶ月前、私はUSBオーバークロック用ソフトウェアを以下の環境で動くよう改造しました……<br>「USB mouse hard overclocking (2000 Hz+)」</div></div>
+<div class="rc-tree">
+<div class="rc-node" id="c-ocn_p24847093"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">いいね。Win10のセーフモードだとポーリングレートが少し安定するんだよね。後で試してみるかも。</div></div></div>
+<div class="rc-node" id="c-ocn_p28701489"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">テストモードだとゲームが起動しないな</div></div></div>
+<div class="rc-node" id="c-ocn_p24847101"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">興味深いね。後で試してみるよ。<br>編集: クロックダウンしかできなかった、たぶん何かやり方を間違えてるんだと思う。</div></div></div>
+<div class="rc-node" id="c-ocn_p24847328"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー4</span><span class="rc-score">+1 pts</span></div><div class="rc-body">引用：<br>引用：<br>Windows 8/8.1/10のUSBXHCI.SYSコード内にあるこの機能って、他の（3.0）コントローラーのドライバーでも見つけられるのかな？<br>なるほど、少なくともバッファの充填速度やモーションバーストの読み取り速度の意味で、内部的にどのマウスが一番速く動作するのか判明させられそうだね。</div></div></div>
+<div class="rc-node" id="c-ocn_p24847348"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー5</span><span class="rc-score">+1 pts</span></div><div class="rc-body">1000MHzと4000MHzでどんな違いを感じ取れるの？ゲーム用なのか、それとも他のパフォーマンスのためなのかな？<br>G7-L01のTapatalkから送信</div></div></div>
+<div class="rc-node" id="c-ocn_p24847356"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー5</span><span class="rc-score">+1 pts</span></div><div class="rc-body">編集: MHzじゃなくてヘルツ（Hz）でした、すみません。<br>G7-L01のTapatalkから送信</div></div></div>
+<div class="rc-node" id="c-ocn_p24847466"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー4</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ひとつは、わずかな入力遅延の短縮だね。マウスボタンのクリックのような単発イベントでは、USBポーリングによって最大で1ポーリング周期分の遅延が加わる。つまり1kHzなら最大1msだけど、4kHzならたった0.25msになり、平均して750 / 2 = 375us入力が速くなる。繰り返しになるが、極めてわずかな差だ。<br>さらに、通常の表面トラッキングで得られる連続的なデータフローがより滑らかに見えるようになる。1000usごとではなく250usごとに更新されることで、カーソル移動やゲーム内の視点回転のカクつきが減る。また、デジタルのサンプルレートの論理に従えば、ポーリングレートが低いと一種の直線補正（Polling Misnomerを参照）が発生するため、ポーリングレートが高いほど物理的なトラッキング軌跡をより正確に再現できるとも主張できる。しかしオーディオなどとは異なり、マウス操作における定常運動の「中間点」の再現精度はほとんど無意味だ。本当に重要なのは移動の最終到達点だけであり、それはどのポーリングレートでも変わらない。描画作業などをするときには視覚的な修正効果が邪魔に感じるかもしれないが、その場合は単にマウスをよりゆっくり動かせば回避できる。それに、1kHzでもすでに「軌道再現」としては十分に正確だ。少なくとも、絵を描く人が1ms単位のスケールで意識して手を動かしているとは思えない。<br>裏を返せば、毎秒4k以上のUSB割り込みでCPUを溢れさせると、CPU負荷が増加し、ポーリングの安定性・精度が低下する（USB Polling Precisionを参照）。これは基本的にマウスのカクつきを意味し、主にゲーム内で顕著に現れる。<br>1kHzで十分すぎるし、これ以上は本当に必要ない。これは単なる興味深い実験と遊びにすぎない。ホストとマウス間のほぼ瞬間的なアイソクロナス通信は将来的に価値があるかもしれないが、そのためにはCPUから独立した入力処理を行う専用のリアルタイムインターフェースと、USB規格を遥かに超えるレート（つまり個々のフレーム相関ステップごと、毎秒6000〜12000回？）でデータを送信することを内部的にサポートするマウスが必要になるだろう。</div></div></div>
+<div class="rc-node" id="c-ocn_p24847483"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー5</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ありがとう。<br>自分はCorsair M65を1000Hzで使ってるから、研究目的で2000Hzに届くか試してみるよ。<br>もう一つ質問なんだけど、これって簡単に元に戻せる？<br>G7-L01のTapatalkから送信</div></div></div>
+<div class="rc-node" id="c-ocn_p24847503"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー4</span><span class="rc-score">+1 pts</span></div><div class="rc-body">うん。GUIがあるから、ポーリングレートを元に戻すのは数クリックで終わるよ。完全に元に戻すには、hidusbfフィルタードライバーをアンインストールして（HIDUSBFU.infを右クリックして「インストール」を押す）、テストモードを無効化するだけだ。</div></div></div>
+<div class="rc-node" id="c-ocn_p24847533"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">引用：<br>もちろんハードウェアコントローラーの機能ですが、現時点ではマイクロソフト純正ドライバーでしか動作しません。理由は、Windows 7 + USB 3.0コントローラーでロースピードデバイスのオーバークロックが機能しないのと同じで、世界中にあるすべてのOEMドライバーをリバースエンジニアリングすることはできないからです。<br>そうですね、（ドライバーを介さず）ホストコントローラーを直接プログラミングすることは可能ですが、その作業量は巨大すぎます。</div></div></div>
+<div class="rc-node" id="c-ocn_p24847549"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー6</span><span class="rc-score">+1 pts</span></div><div class="rc-body">みんなPS/2接続のキーボードやマウスを用意しておいた方がいいと思う。自分みたいに万が一おかしくなった時のためにね。</div></div></div>
+<div class="rc-node" id="c-ocn_p24847785"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー7</span><span class="rc-score">+1 pts</span></div><div class="rc-body">NMO 4Kを使ってる。<br>64の設定を使っても、32の設定と何も変わりなさそうに見える。<br>Dimr<br>32: Mouserate 現在のレートのチェックを外した状態:</div></div></div>
+<div class="rc-node" id="c-ocn_p24847841"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">大勝利だ！！！<br><blockquote class="rc-quote">64の設定を使っても、32の設定と何も変わりなさそうに見える。</blockquote>それは正常な挙動です。コントローラーが問い合わせた時にデバイス側がデータを送信する準備ができていなければ、コントローラーは単にそのポーリングを棄却します。<br>追記: 8000Hzバージョンも冗談ではありませんよ。<br>追記2: 以下の添付ファイルが最初の投稿用のコンテンツになります。</div></div></div>
+<div class="rc-node" id="c-ocn_p24848135"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー7</span><span class="rc-score">+1 pts</span></div><div class="rc-body">うちのマザーボードだと3400Hzあたりが限界のポーリングレートみたいだ。</div></div></div>
+<div class="rc-node" id="c-ocn_p24848271"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー8</span><span class="rc-score">+1 pts</span></div><div class="rc-body">500Hzと1000Hzの間のHzを設定できるドライバーを作ることは可能ですか？ほとんどの人は500Hz以上を出せても、安定して1000Hzを出せません。つまり、600、700、800、900など、その間の選択肢です。</div></div></div>
+<div class="rc-node" id="c-ocn_p24848329"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">引用：<br>私の知る限り、不可能です。<br>追記: 無駄な長文引用は、エネルギー、ストレージ容量、そして他人の時間の無駄遣いです。</div></div></div>
+<div class="rc-node" id="c-ocn_p24849154"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー9</span><span class="rc-score">+1 pts</span></div><div class="rc-body">テスト環境:<br>Windows Server 2016 TP 4<br>マウス:<br>Logicool G303<br>結果:<br>1000Hz<br>31Hz（＝2000Hz）<br>62Hz（＝4000Hz）<br>というわけで、何か変化は起きているようです。念のためLogicoolゲーミングソフトウェアは無効化してアンインストールしてあります。<br>usbxhci.sysはWindows 10のものと同じに見えます。<br>あと、「Process Parent」にチェックを入れた時だけHzを変更できました。参考になれば幸いです。</div></div></div>
+<div class="rc-node" id="c-ocn_p24849206"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー10</span><span class="rc-score">+1 pts</span></div><div class="rc-body">自分のG303だとポーリングレートを下げることしかできないな。USB 2と3の両方のポートを試したけど、ドライバーで選択した値以上にポーリングレートを上げることはできない。</div></div></div>
+<div class="rc-node" id="c-ocn_p24849248"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー9</span><span class="rc-score">+1 pts</span></div><div class="rc-body">基本的には上の人と同じで、私もそうなっています。1Hz程度の変化はあり、毎回ほぼ確実に再現できます。<br>なので、G303自体が制限要因になっていて、私たちがどうにかできる問題ではないのだと思います。<br>編集: あくまでピーク値の話です。それ以外は1kHzで安定しています。</div></div></div>
+<div class="rc-node" id="c-ocn_p24849270"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー11</span><span class="rc-score">+1 pts</span></div><div class="rc-body">なにっ<br>数日前にこれについて調べてたんだよ<br>自分が思うに：こう考えてた：<br>125usのUSBマイクロフレームを活用するには、USBがHi-Speedモードになっている必要がある。<br>そして、そんなのに対応したMCUを積んだマウスなんて存在しないと思うんだけど。<br>引用：<br>Mousetesterのインターバルプロットの方がずっと分かりやすいと思う。</div></div></div>
+<div class="rc-node" id="c-ocn_p24849487"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー11</span><span class="rc-score">+1 pts</span></div><div class="rc-body">うそだろおいおいおい<br>W M O<br>M<br>O<br>編集：<br>MLT04は4000Hzで安定して動作する。でもDPIが400だから、マウスをかなり速く動かし続ける必要があるね。<br>編集2：<br>オシロスコープでUSBデータピンを見てみた。<br>確かに4000Hzのポーリングが機能している。<br>ただ、マウスがすべてのポーリングに応答するかどうかはファームウェア次第だ。<br>例えばG100s:<br>http://i.imgur.com/Xeoj28u.png<br>ファームウェア側に2msごとにしか応答しない制限があるため、実質「500Hz」のまま動いている。</div></div></div>
+<div class="rc-node" id="c-ocn_p24849597"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー11</span><span class="rc-score">+1 pts</span></div><div class="rc-body">自作Teensy+G100s: 1000Hzに制限されてる<br>((( 後で理由を解明してみる。<br>まず、他の手持ちのマウスを見てみよう<br>G302: 1000Hzに制限されてる。うん、Process Parentも確認したし、125Hzへのクロックダウンは機能する。（意図的ではないにせよ）ファームウェアで制限されているっぽい<br>G303: 同上<br>G402: 同上<br>G502重量級: 同上<br>Logicoolのインターバルは常に1ms単位に量子化されてる: http://i.imgur.com/JkQmzOI.png 。たぶんファームウェア内に1msごとに実行される処理がハードコードされているため。<br>Finalmouse @ 4000Hzポーリング: http://i.imgur.com/jEUNbI9.png<br>Finalmouse @ 2000Hzポーリング: http://i.imgur.com/5FxMCT9.png<br>Torq X5: 1000Hzに制限されているが、Logicoolの新しいマウスとは違ってインターバルがミリ秒単位に量子化されていない: http://i.imgur.com/Jjj2tgs.png<br>くそっ、Torq X5のクリック感最高だな。<br>Kinzu v1: 惜しい。2000Hz: http://i.imgur.com/tMh8MkG.png 4000Hz: http://i.imgur.com/my4sF7I.png<br>引用：<br>必ずしもそうとは限らないよ。<br>例えば、自分のPCではジッターは1msでも2msポーリングでも変わらない。<br>でも、Hzを表示するプログラム（DIMR, Mouserate, MouseMovementRecorderなど）だと、<br>高いポーリングレートほどジッターが大きく見えるようになる。これは1/xという関数の非線形性による錯覚だ。<br>例えば15usのジッターがある場合、1msポーリングだとMouseMovementRecorderは1015から985の間の数値を表示する。しかし全く同じジッター量でも2msポーリングだと496から504の表示になる。<br>それに、この種のジッターはUSB通信のタイミング自体に影響されないため、マウスから出てくるデータには全く影響しない。オシロスコープで確認したけど、USBタイミングのジッターはナノ秒のオーダーだった。省電力機能などがオンになっていてMousetesterのプロットが酷く見える自分のノートPCでさえね。</div></div></div>
+<div class="rc-node" id="c-ocn_p24849655"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー12</span><span class="rc-score">+1 pts</span></div><div class="rc-body">4000HzでPaten/Fatal1ty 1010が実際に999Hzに達するかどうか（普段1000Hz設定でも333Hzで止まる）検証できたら面白そう。どうやら自分はやり方を間違えてたみたいで、31に設定したら本当に31Hzになっちゃった。まあいいや。また今度試すかも。</div></div></div>
+<div class="rc-node" id="c-ocn_p24849657"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー11</span><span class="rc-score">+1 pts</span></div><div class="rc-body">BIOSでxHCIが有効になっているか確認してね。<br>デバイスマネージャーはこんな感じに見えるはず。<br>http://i.imgur.com/wbm0WyX.png<br>ああー、メインドライブにWin10を入れたくなって困るな。</div></div></div>
+<div class="rc-node" id="c-ocn_p24849807"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">引用：<br>純粋なHIDデバイスではなく、複合デバイスになっていますね。ですが違いはありません。<br>31(62)Hzを選択したときにデバイスが31(62)Hz以上を示すなら、期待通りに設定できており、正しいドライバーが適用されています。<br>引用：<br>2000Hz以上になっていれば、どんなレートテストプログラムでも確認できるはずです。<br>引用：<br>ハードウェアでの実証、素晴らしい！<br>引用：<br>というわけで、先ほど言った通り、数時間後に8000Hzテストバージョンを用意しなければなりませんね。<br>引用：<br>うおー！</div></div></div>
+<div class="rc-node" id="c-ocn_p24849844"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー4</span><span class="rc-score">+1 pts</span></div><div class="rc-body">引用：<br>アイドル時は多かれ少なかれ同じかもしれませんが、音楽を再生したり他の負荷の大きいプログラムを開いた状態にしてみてください、変化するはずです。<br>引用：<br>それは確かですが、自明のことでもあります。マウスは常に同じ処理を行っており、ホストコントローラーもこれらのタイミングを念頭に置いて作られていて独自の内部クロック（マイクロフレームタイミング）を持っているため、マウスとホスト間のハードウェアUSB通信は非常に堅牢であるはずです。つまり、ハードウェア的なジッターは存在しません。タイミングの乱れは、CPUがタイムリーに入力を処理/アドレス指定しないことから発生し、それを適切に行うCPUの能力は、当然受ける処理の量（入力の量を含む）に依存します。<br>それと：またしてもWMOの勝利？これでWindows 10を入れる気にはならないぞ。これでWindows 10を入れる気にはならないぞ。これでWindows 10を入れる気には……賭けてもいいが8kHzすら動きそうだ。<br>引用：<br>そうそう、これはポーリングレートが高いことのちょっとした利点として前回の投稿で言い忘れていたことだね。CPIが低くポーリングレートが高いほど、毎回の入力で最大ポーリング遅延が発生する前により速くマウスを動かすことができる。基本的にカウントイベント発生率 &lt; ポーリングレートである限り、すべてのカウントは単一のレポートとなり、常に最大のポーリング間隔がかかるのではなく、ゼロから最大の間の遅延で済む。<br>400cpi @ 1kHz: 1000 / 400 = 2.5インチ/s (6.35cm/s)<br>400cpi @ 4kHz: 4000 / 400 = 10インチ/s (25.4cm/s)</div></div></div>
+</div>
+        </section>
+
+        <section class="analysis-section">
+          <div class="section-header">
+            <h2 class="section-title">ひとことノート</h2>
+          </div>
+          <div class="analysis-prose">
+            <h3 class="analysis-subhead">1. USBポーリングレートのオーバークロックの仕組みと歴史</h3>
+<p class="analysis-para">従来のマウスオーバークロック（hidusbfなど）は、Windows標準のUSB 1.1 / 2.0ポートのポーリングレート（基本125Hz）を500Hzや1000Hzに引き上げる手法として広く知られていました。しかし、USB 3.0（xHCIコントローラー）環境やWindows 8.1 / 10以降では、カーネルのセキュリティやドライバー仕様（<code>usbxhci.sys</code>）が変更されたため、従来の手法では1000Hz以上の壁を超えることが極めて困難でした。本スレッドは、<code>usbxhci.sys</code>等のフィルタードライバーを直接改造し、OS側から2000Hz（31Hz表示）〜4000Hz（62Hz表示）のマイクロフレーム要求を強制発行させるという極めてハードコアな実験です。</p>
+<h3 class="analysis-subhead">2. マウスのMCU・ファームウェアによる「1000Hzの壁」</h3>
+<p class="analysis-para">OS側からどれだけ超高速にデータ取得のリクエスト（In-Token）を送信しても、マウス側のMCU（マイコン）や内部ファームウェアがそれに応答できるかが最大の障壁となります。検証結果によると、当時のLogicool製品（Logicool G303、Logicool G402、Logicool G502等）はファームウェア内部の処理周期が1ms（1000Hz）に固定・量子化されており、OSから2000Hzや4000Hzで叩かれても2回に1回しか新しいデータを返さない仕様になっていました。一方で、伝説的な光学センサー「MLT04」を搭載したMicrosoft Wheel Mouse Optical（WMO）のような古いマウスは、ファームウェアによる制限が無く、オスシロスコープによる物理波形解析でも実際に4000Hzでの応答が確認されるという衝撃的な現象が報告されました。</p>
+<h3 class="analysis-subhead">3. 高ポーリングレートのメリットとCPU負荷トレードオフ</h3>
+<p class="analysis-para">理論上、1000Hz（1ms間隔）から4000Hz（0.25ms間隔）に引き上げると、入力遅延は平均して0.375ms短縮され、画面上のカーソル移動やカメラ回転の追従性がスムーズになります。特にローセンシプレイヤーが高速でマウスを振る際、入力データがコマ落ちせずに忠実に伝達される利点があります。ただし、1秒間に4000回以上の割り込み処理（Interrupt）を強いるため、CPUの割り込み負荷（CPU Load）が著しく増大し、ゲームプレイ時のフレームタイムの乱れやカクつき（Stutter）の原因にもなり得ることが懸念されています。</p>
+          </div>
+        </section>
+
+        <nav class="related-section" aria-label="その他のスレッド">
+          <div class="section-header">
+            <h2 class="section-title">他のスレッド</h2>
+            <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
+          </div>
+          <ul class="related-list">
+            <li class="related-item"><a class="related-link" href="ocn_1793910.html">新PC移行後にマウスの感度が速く、コントロールしづらく感じる現象の謎</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 30件</div></li><li class="related-item"><a class="related-link" href="ocn_1588408.html">Logicool G100sのTeensyカスタムファームウェア改造：応答速度短縮とセンサー限界調整</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 25件</div></li><li class="related-item"><a class="related-link" href="1yizm8o.html">Endgame Gear EL1の3D形状比較レビュー｜EC2やDAV4より細長い新エルゴ</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 8件</div></li><li class="related-item"><a class="related-link" href="1y0n0ya.html">40ユーロ前後の予算でおすすめのゲーミングマウスは？写真編集と軽めのゲーム向け選択肢</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 14件</div></li><li class="related-item"><a class="related-link" href="1xx8w3n.html">破格セールでマウス2台持ちへ！重厚マウス派が最新軽量ワイヤレスに感動したワケ</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 8件</div></li>
+          </ul>
+        </nav>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
+        </form>
+
+        <section class="gear-section gear-section-has-items">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neg">注意点あり</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/logicool-g303.html">Logicool G303</a></h3>
+              <p class="gear-desc">ドライバーレベルで2000Hz〜4000Hzを要求しても、ファームウェア側の制限により1000Hzを超えた動作が不可能であることが検証されました。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/logicool-g303.html">海外評判まとめ（4スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G303" href="https://www.amazon.co.jp/s?k=Logicool+G303&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G303" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G303%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neg">注意点あり</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Logicool%20G402">Logicool G402</a></h3>
+              <p class="gear-desc">内部処理のインターバルが1ms（1000Hz）単位に量子化されており、オーバークロック要求に応答できません。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G402" href="https://www.amazon.co.jp/s?k=Logicool+G402&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G402" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G402%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neg">注意点あり</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/logicool-g502.html">Logicool G502</a></h3>
+              <p class="gear-desc">ファームウェアのハードコード制限により、1000Hzを超えるハイポーリングレート動作には非対応と評価されました。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/logicool-g502.html">海外評判まとめ（8スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G502" href="https://www.amazon.co.jp/s?k=Logicool+G502&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G502" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G502%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neg">注意点あり</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Logicool%20G100s">Logicool G100s</a></h3>
+              <p class="gear-desc">オシロスコープを用いた検証にて、ファームウェア側に2msごとの応答制限があり、実質500Hz程度に制限されていることが確認されました。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G100s" href="https://www.amazon.co.jp/s?k=Logicool+G100s&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G100s" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G100s%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="x-account-section"><div class="section-header"><h2 class="section-title">X (Twitter)</h2></div><div class="x-account-box"><a class="x-account-link" href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp ↗</a></div></section>
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
+        <div>UPDATED: 2026.12.23 · 528 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
+        <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {
+      const u = window.location.href;
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }
+    function copyPageUrl(btn) {
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+  </script>
+</body>
+</html>

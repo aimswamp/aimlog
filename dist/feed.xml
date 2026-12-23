@@ -5,10 +5,50 @@
   <id>https://aimswamp.com/</id>
   <link href="https://aimswamp.com/" rel="alternate" type="text/html"/>
   <link href="https://aimswamp.com/feed.xml" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-22T03:21:22Z</updated>
+  <updated>2026-12-22T16:26:33Z</updated>
   <author>
     <name>エイム沼の海外ログ</name>
   </author>
+  <entry>
+    <title>15年続くPCの入力遅延・同期ズレ問題の泥沼と、不毛な議論の総括</title>
+    <id>https://aimswamp.com/articles/bb_15937.html</id>
+    <link href="https://aimswamp.com/articles/bb_15937.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-22T16:26:33Z</updated>
+    <category term="AIM練習・理論"/>
+    <summary type="text">長年議論されてきたPCの入力遅延や同期ズレ問題に対し、無数の気休め的微調整やプラシーボが溢れ返る現状をスレ主が痛烈に批判。根本的な解決に至らない泥沼の背景と、コミュニティの構造的な問題について議論が交わされています。</summary>
+  </entry>
+  <entry>
+    <title>入力遅延の正体は電気ではなくWindowsのモニター音声出力だった？</title>
+    <id>https://aimswamp.com/articles/bb_15945.html</id>
+    <link href="https://aimswamp.com/articles/bb_15945.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-22T16:25:36Z</updated>
+    <category term="AIM練習・理論"/>
+    <summary type="text">原因不明のマウス操作の重さや入力遅延について、電気環境ではなくWindowsのモニター音声処理が原因ではないかという検証が議論されています。実際にDisplayPort経由の音声出力を切り替えることで、マウスの応答性が劇的に改善したという報告が挙がっています。</summary>
+  </entry>
+  <entry>
+    <title>新PC移行後にマウスの感度が速く、コントロールしづらく感じる現象の謎</title>
+    <id>https://aimswamp.com/articles/ocn_1793910.html</id>
+    <link href="https://aimswamp.com/articles/ocn_1793910.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-22T16:25:26Z</updated>
+    <category term="マウス"/>
+    <summary type="text">新しいPCに移行した際、設定は同じなのにマウスが異常に速く滑るように感じ、エイムの精度が落ちる現象に悩むユーザーが続出しています。マウスアクセラレーションがオフであっても発生するこの難解な問題について、海外フォーラムでの議論を徹底解説します。</summary>
+  </entry>
+  <entry>
+    <title>【過酷な検証】USBのマウスポーリングレートを無理やり2000Hz〜4000Hzへ超絶オーバークロックした結果</title>
+    <id>https://aimswamp.com/articles/ocn_1589644.html</id>
+    <link href="https://aimswamp.com/articles/ocn_1589644.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-22T16:24:56Z</updated>
+    <category term="マウス"/>
+    <summary type="text">海外のPCハードウェア掲示板にて、ドライバーレベルでUSBポーリングレートを2000Hz〜4000Hz以上へ強制引き上げする極限改造ソフトが投下されました。WMO（Microsoft Wheel Mouse Optical）などの伝説の名機が4000Hzで動作した一方、最新のゲーミングマウスがファームウェア制限で弾かれるといった興味深い検証結果が相次いでいます。</summary>
+  </entry>
+  <entry>
+    <title>Logicool G100sのTeensyカスタムファームウェア改造：応答速度短縮とセンサー限界調整</title>
+    <id>https://aimswamp.com/articles/ocn_1588408.html</id>
+    <link href="https://aimswamp.com/articles/ocn_1588408.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-22T16:22:28Z</updated>
+    <category term="マウス"/>
+    <summary type="text">Overclock.netの改造コミュニティにて、Teensyマイクロコントローラを用いてLogicool G100sのファームウェアを自作するプロジェクトが公開されました。1000Hzポーリングレートの実現やボタン応答速度の劇的な改善、フレームレート制御による追従速度向上が検証されています。</summary>
+  </entry>
   <entry>
     <title>時間経過で悪化するマウスの重みと入力遅延はポータブル電源でも直らない？</title>
     <id>https://aimswamp.com/articles/bb_15942.html</id>
@@ -4197,9 +4237,9 @@
     <title>デバイス別・海外評判まとめ一覧 | エイム沼の海外ログ</title>
     <id>https://aimswamp.com/devices/</id>
     <link href="https://aimswamp.com/devices/" rel="alternate" type="text/html"/>
-    <updated>2026-12-22T03:21:22Z</updated>
+    <updated>2026-12-22T16:26:33Z</updated>
     <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで複数回議論されたゲーミングマウス・マウスパッド・ソール全111機種の評判まとめ一覧。</summary>
+    <summary type="text">海外Redditで複数回議論されたゲーミングマウス・マウスパッド・ソール全112機種の評判まとめ一覧。</summary>
   </entry>
   <entry>
     <title>Logicool G PRO X SUPERLIGHT 2 の海外評判・レビューまとめ</title>
@@ -4386,6 +4426,14 @@
     <summary type="text">海外Redditで8件のスレッドに登場した VXE R1 Pro の評価・比較まとめ。</summary>
   </entry>
   <entry>
+    <title>Logicool G502 の海外評判・レビューまとめ</title>
+    <id>https://aimswamp.com/devices/logicool-g502.html</id>
+    <link href="https://aimswamp.com/devices/logicool-g502.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="デバイスまとめ"/>
+    <summary type="text">海外Redditで8件のスレッドに登場した Logicool G502 の評価・比較まとめ。</summary>
+  </entry>
+  <entry>
     <title>Endgame Gear OP1 8K V2 の海外評判・レビューまとめ</title>
     <id>https://aimswamp.com/devices/endgame-gear-op1-8k-v2.html</id>
     <link href="https://aimswamp.com/devices/endgame-gear-op1-8k-v2.html" rel="alternate" type="text/html"/>
@@ -4416,14 +4464,6 @@
     <updated>2026-12-19T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで7件のスレッドに登場した ARTISAN 疾風乙 の評価・比較まとめ。</summary>
-  </entry>
-  <entry>
-    <title>Logicool G502 の海外評判・レビューまとめ</title>
-    <id>https://aimswamp.com/devices/logicool-g502.html</id>
-    <link href="https://aimswamp.com/devices/logicool-g502.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで7件のスレッドに登場した Logicool G502 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>Hitscan Hyperlight X の海外評判・レビューまとめ</title>
@@ -4712,6 +4752,14 @@
     <updated>2026-12-19T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで4件のスレッドに登場した ARTISAN キ83 の評価・比較まとめ。</summary>
+  </entry>
+  <entry>
+    <title>Logicool G303 の海外評判・レビューまとめ</title>
+    <id>https://aimswamp.com/devices/logicool-g303.html</id>
+    <link href="https://aimswamp.com/devices/logicool-g303.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="デバイスまとめ"/>
+    <summary type="text">海外Redditで4件のスレッドに登場した Logicool G303 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>ZOWIE U2 の海外評判・レビューまとめ</title>

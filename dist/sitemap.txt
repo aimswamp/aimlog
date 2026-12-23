@@ -24,11 +24,11 @@ https://aimswamp.com/devices/artisan-hien.html
 https://aimswamp.com/devices/logicool-g305.html
 https://aimswamp.com/devices/x-raypad-obsidian-skates.html
 https://aimswamp.com/devices/vxe-r1-pro.html
+https://aimswamp.com/devices/logicool-g502.html
 https://aimswamp.com/devices/endgame-gear-op1-8k-v2.html
 https://aimswamp.com/devices/atk-f1-ultimate.html
 https://aimswamp.com/devices/atk-f1.html
 https://aimswamp.com/devices/artisan-hayate-otsu.html
-https://aimswamp.com/devices/logicool-g502.html
 https://aimswamp.com/devices/hitscan-hyperlight-x.html
 https://aimswamp.com/devices/razer-orochi-v2.html
 https://aimswamp.com/devices/lamzu-thorn.html
@@ -65,6 +65,7 @@ https://aimswamp.com/devices/elite5-noctis.html
 https://aimswamp.com/devices/e5-noctis.html
 https://aimswamp.com/devices/atk-f1-v3.html
 https://aimswamp.com/devices/artisan-key-83.html
+https://aimswamp.com/devices/logicool-g303.html
 https://aimswamp.com/devices/zowie-u2.html
 https://aimswamp.com/devices/razer-strider.html
 https://aimswamp.com/devices/razer-deathadder-v4-pro.html
@@ -112,6 +113,11 @@ https://aimswamp.com/devices/artisan-key-83-soft.html
 https://aimswamp.com/devices/zaopin-z1-pro.html
 https://aimswamp.com/devices/endgame-gear-xm2-8k.html
 https://aimswamp.com/devices/endgame-gear-op1we.html
+https://aimswamp.com/articles/bb_15937.html
+https://aimswamp.com/articles/bb_15945.html
+https://aimswamp.com/articles/ocn_1793910.html
+https://aimswamp.com/articles/ocn_1589644.html
+https://aimswamp.com/articles/ocn_1588408.html
 https://aimswamp.com/articles/bb_15942.html
 https://aimswamp.com/articles/bb_15801.html
 https://aimswamp.com/articles/ocn_1800758.html

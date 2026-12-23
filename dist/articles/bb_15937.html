@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>15年続くPCの入力遅延・同期ズレ問題の泥沼と、不毛な議論の総括 | エイム沼の海外ログ</title>
+  <meta name="description" content="長年議論されてきたPCの入力遅延や同期ズレ問題に対し、無数の気休め的微調整やプラシーボが溢れ返る現状をスレ主が痛烈に批判。根本的な解決に至らない泥沼の背景と、コミュニティの構造的な問題について議論が交わされています。 長年語られている入力遅延や同期ズレの改善策の多くは一時的な効果やプラシーボであり、根本的な…">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GVJ6WP67D7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GVJ6WP67D7');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
+      var itemName = a.dataset.itemName || '';
+      if (!itemName) {
+        var card = a.closest('.gear-row, .rank-row, .device-summary-box, .device-index-row');
+        var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hero-name, .device-index-name') : null;
+        itemName = nameEl ? nameEl.textContent.trim() : '';
+      }
+      gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
+    });
+  </script>
+  <link rel="canonical" href="https://aimswamp.com/articles/bb_15937.html">
+  <link rel="alternate" type="application/atom+xml" title="エイム沼の海外ログ Atom Feed" href="https://aimswamp.com/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="15年続くPCの入力遅延・同期ズレ問題の泥沼と、不毛な議論の総括 | エイム沼の海外ログ">
+  <meta property="og:description" content="長年議論されてきたPCの入力遅延や同期ズレ問題に対し、無数の気休め的微調整やプラシーボが溢れ返る現状をスレ主が痛烈に批判。根本的な解決に至らない泥沼の背景と、コミュニティの構造的な問題について議論が交わされています。 長年語られている入力遅延や同期ズレの改善策の多くは一時的な効果やプラシーボであり、根本的な…">
+  <meta property="og:url" content="https://aimswamp.com/articles/bb_15937.html">
+  <meta property="og:image" content="https://aimswamp.com/ogp/ogp-aim.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.com/ogp/ogp-aim.png">
+  <meta name="twitter:site" content="@aimswamp">
+  <meta name="twitter:title" content="15年続くPCの入力遅延・同期ズレ問題の泥沼と、不毛な議論の総括 | エイム沼の海外ログ">
+  <meta name="twitter:description" content="長年議論されてきたPCの入力遅延や同期ズレ問題に対し、無数の気休め的微調整やプラシーボが溢れ返る現状をスレ主が痛烈に批判。根本的な解決に至らない泥沼の背景と、コミュニティの構造的な問題について議論が交わされています。 長年語られている入力遅延や同期ズレの改善策の多くは一時的な効果やプラシーボであり、根本的な…">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "15年続くPCの入力遅延・同期ズレ問題の泥沼と、不毛な議論の総括", "text": "みんな、現状どうにもなってないし、これからも改善しない――このフォーラムのガキどもの修正方法なんて一つも機能しやしない！ここで提案される調整も一切効果なしだ！数千ものディスカッション！100万件以上のコメントがあって、何が見える？「効くには効くけど怪しい」「しばらくすると問題が再発する」ってやつばかりだ！投稿者たちは途中で逃げ出すか、「一部の人には効くが、他の人には効かない！」って責任逃れするんだ！そんなの嘘だ――ただの運任せにすぎないんだよ！みんな、世界中のゲーマーは普通にプレイするためにWindowsの設定を変えたり、山ほどの調整を適用したりなんかしない――ただログインしてプレイしてるだけだ！彼らには理想的な環境がある。お前らにはないがね。もしSimplaを見れば、彼も同じ問題を抱えていたようだが、どうやら彼にとっては解決したみたいだな。ここ15年で行われてきたことすべてを分析してみろ――何も解決してないじゃないか！過去15年間で、あるパターンに気づいたんだ！1年半ほど眠っていたPCパーツなら何でもいい、それをPCに挿してみれば改善が見られる――それどころか、新年を待って1年放置されていたクリスマス用の電飾を繋ぐだけでも改善が見られるくらいだ！だが、巨大な「しかし」がある！しばらくすると、すべてが元の状態に戻っちまうんだ！入力遅延に関するスレッドも！電気系統のセットアップに関するスレッドも！誰も何一つ成し遂げていない！解決策の開発を諦めたやつもいる！220Vグリッドの遅延をなくすという触れ込みの箱を売りつけて金を巻き上げようとする詐欺師もいる（嘘っぱちだ）！誰の役にも立たない無用な調整の数々をまき散らしている連中もここでふんぞり返っている！そして極めつきは、CPUスレッドを分配する独自ソフトを販売しているBaydonのDiscordチャンネルだ――そう、あれも確かに効果はあるが、長続きしない。せいぜいゲーム半分くらいの時間だ！何よりも失望しているのは、13歳や14歳のガキどもが我が物顔で暴れるのを放置しているフォーラムの管理体制だ！連中はクソも理解しちゃいない！2足す2いくらか計算できるはずなのに、できない――一部の調整がすべてを解決してくれると本気で信じ込んでいるんだ！ボス、もしこれを読んでるなら、ガキどもを排除する対策をとってくれ――ただバンするだけで、人々はこのフォーラムに群がるようになるだろう。「RAMをヘアドライヤーで温めて調教しろ」みたいな、頭のイカれたナンセンスもここで読んだ。メモリのトレーニングが温度に依存せず、BIOSのマイクロコードやマザーボードの内蔵センサーに依存していることすら分かっていないのは明白だ――温度センサーすらないRAMモジュールもあるというのにね！なんとナンセンスなことか！このフォーラム、特にこのスレッドとそのすべてのサブトピックに書かれていることのすべては、胡散臭いか危険かのどちらかだ！山ほどのナンセンスを吐き散らす著者たちのことなど言いたくもないが、彼らが何を書いたかプロフィールを調べれば、いかに才能がないかが分かるはずだ！頭を使え！\n頭の回らないガキども、クラウドで働くところから始めてみろよ！まずは問題の特定からだ――あいつが電気物理学や、BIOSのマイクロコード、Windows全般の仕組みについて山ほど解説してくれるさ。\nささやかなボーナスだ：amnezia wg――具体的にはwgだ――コンフィギュレーターを探せ！現在、ロシア国内では断続的に動作している！マッチメイキングの試合をプレイしてみな、キル数が増えていることに気づくはずだ。ISP（インターネット回線業者）の経路から、より単純な別の経路にルーティングが変更されるからだ！複雑なノードを経由しない！試してみな！FACEITでは動かない、マッチメイキング（MM）でのみ機能する！\n皆さん、良いお年を！", "description": "長年議論されてきたPCの入力遅延や同期ズレ問題に対し、無数の気休め的微調整やプラシーボが溢れ返る現状をスレ主が痛烈に批判。根本的な解決に至らない泥沼の背景と、コミュニティの構造的な問題について議論が交わされています。 長年語られている入力遅延や同期ズレの改善策の多くは一時的な効果やプラシーボであり、根本的な…", "inLanguage": "ja", "url": "https://aimswamp.com/articles/bb_15937.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.com/articles/bb_15937.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "datePublished": "2026-12-22T16:26:33.392948+00:00", "dateModified": "2026-12-22T16:26:33.392948+00:00", "commentCount": 12, "articleSection": "AIM練習・理論", "image": "https://aimswamp.com/ogp/ogp-aim.png", "comment": [{"@type": "Comment", "text": "ロシア人が投稿して調査していることがほとんどだって気づいたよ。そりゃあ希望なんてほとんど持てないわけだ、ハハ。", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/bb_15937.html"}, "datePublished": "2026-12-22T16:26:33.392948+00:00"}, {"@type": "Comment", "text": "スレ主の言うことに同意する。\n昔からの古参プレイヤーと、この問題に最近気づいた新参者との間には、大きな理解のギャップがある。\n修正を約束したり「何が原因か100%分かっている」と言ったりする代わりに、もっと多くの観察を行って記述すべきだ。", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/bb_15937.html"}, "datePublished": "2026-12-22T16:26:33.392948+00:00"}, {"@type": "Comment", "text": "このフォーラムで言及されている調整の中には、実際に機能するものもあると言いたい。だが最終的には、自分の問題がどこから来ているのかを理解し、それをピンポイントで狙う適切な調整を使用するかどうかは自分次第だ。\n入力遅延の問題は、その核心においてCPUの問題だ。CPUの負荷を減らせば、ゲームを処理するためのCPU時間をより多く確保できる（低性能なCPUを使っている場合、タイムリーに負荷を処理しきれないため、入力遅延を直すことはできない）。多くの調整や設定は、さまざまな方法でその負荷に影響を与える。いくつか以下で解説しよう。また、たった1つの調整だけで問題が「直る」わけではない。いくつかの調整や設定の組み合わせによって、入力遅延が「軽減」されるのだ。入力遅延がなくなることは決してなく、いかにゲームプレイへの影響を「減らす」かなのだ。", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/bb_15937.html"}, "datePublished": "2026-12-22T16:26:33.392948+00:00"}, {"@type": "Comment", "text": "^（同意の意）\nこのフォーラムには2種類の人間がいる。1）問題は経験したものの、それをうまく説明するための技術的知識を持たない一般ゲーマー。2）何も経験していないのに、テクニカルな講義で暗記した単語を言い散らかしてマウントを取りたがり、すべてを説明できた気でいる頭だけのガキ共。\nこれが機能する唯一の方法は、こうした頭の固い連中が一部の「イカれた」意見に耳を傾け、それを分かりやすい言葉で言い返すことだ。私が手本を見せよう――リビングルームのテレビをつけると、対戦相手や自分のマウス感度がスローダウンする。ゲームの色彩が鮮やかになり、テクスチャーがシャープになる。走るのが速くなり、入力もヒット判定も瞬間的になる。なんだこれ、なんでプロになるためにテレビをつけなきゃいけないんだ？", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/bb_15937.html"}, "datePublished": "2026-12-22T16:26:33.392948+00:00"}, {"@type": "Comment", "text": "カクつき（スタッター）の問題を抱えている人がいたら、GitHubにある「Stutters Guard」と「Zerohook」の2つのアプリをチェックしてみるといいと付け加えておくよ。", "author": {"@type": "Person", "name": "海外ユーザー4", "url": "https://aimswamp.com/articles/bb_15937.html"}, "datePublished": "2026-12-22T16:26:33.392948+00:00"}, {"@type": "Comment", "text": "それは明らかに配線の問題（ニュートラルバランスの崩れ？）だな。アイロン、オーブン、IHコンロなどでも同じ現象が起きる。負荷の抵抗が大きいほどPCの調子が良くなるんだ。ただ、君にとってそれがテレビなのは奇妙だけどね。大抵はもっと強力で抵抗の大きいものなんだが……。さあ、もっと情報を提供してもらおうか。一戸建てかアパートか、建物の築年数はどれくらいか、TN-S、TN-C-S、あるいは基本的なTN-Cのどれか、単相か2相か3相システムか、といった具合にな。", "author": {"@type": "Person", "name": "海外ユーザー5", "url": "https://aimswamp.com/articles/bb_15937.html"}, "datePublished": "2026-12-22T16:26:33.392948+00:00"}, {"@type": "Comment", "text": "最初からこの問題に関するこのフォーラムを総括してやろう――口ばかりで証拠が一切ない。\n何か（自分にとって）効果があることを他人に示す最善にして唯一の方法は、完全に無双して（どのゲームでもいい）、ハゲ認定（hackusations）、キック、BAN、あるいはごく稀に賞賛（笑）を受けるところの録画を見せることだ。\nだが、そんなことはめったに起きない。\nこの同期ズレ（desync）の歴史全体を通じて学べることの一つは、他人がすでに共感できる内容でなければ、何かを書いて人々に考えさせることはできないということだ。だからベストシナリオとしては、自分と似たような経験をした誰かを見つけることくらいだ。\n「お前らは全員慢性的な泣き虫だ。いつでもゲームを同期させてその動画を投稿できるぞ」なんて威張るタフな奴は一人も見たことがない。だから口を慎んで、同期されたゲームのプレイ動画を投稿しなよ。", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/bb_15937.html"}, "datePublished": "2026-12-22T16:26:33.392948+00:00"}, {"@type": "Comment", "text": "ウクライナ人、アメリカ人、中国人、あるいは他のどの国の人間による進展も、実際には全く見かけていないけどね！！それとも君は単なるロシア嫌い（Russophobe）なのか？賢い御仁？理由を教えてくれよ！もしかして、15年間問題が何なのか気づいてすらいないだけなんじゃないのか！", "author": {"@type": "Person", "name": "海外ユーザー6", "url": "https://aimswamp.com/articles/bb_15937.html"}, "datePublished": "2026-12-22T16:26:33.392948+00:00"}, {"@type": "Comment", "text": "加熱要素に関しては、実際に効果がある――数分間だけな！\n以前PCハードウェアについて書いたことがある！もし4枚のRAMモジュールを持っているなら、2枚を外して1週間放置し、それから差し戻してみろ――効果が実感できるはずだ！テレビやその他の電子機器についても同様だが、気になったのは、そのテレビはいつもコンセントに繋がったままなのか？もしそうなら、それがどうやってPCの役に立つのか本当に興味深いね。", "author": {"@type": "Person", "name": "海外ユーザー6", "url": "https://aimswamp.com/articles/bb_15937.html"}, "datePublished": "2026-12-22T16:26:33.392948+00:00"}, {"@type": "Comment", "text": "問題は、ここ15年の間に多くの人が原因究明を諦めてしまったことだ。もしかしたらClaudeのAIが1週間で核心に迫り、この15年の歴史に終止符を打つかもしれない――あり得ることだ――だが、NVIDIAやAMDのドライバーの内部に何があるのかを調べるために、低レベルドライバを掘り下げようと考えた人はまだ誰もいない。もしかしたら、それが原因の全体像を描き出すか、少なくとも問題についての新しいアイデアのきっかけになるかもしれない。しかしそのためには、星の巡り合わせが必要だ――13歳から15歳の低脳なガキではなく、問題を把握し、システムの仕組みを理解し、実際に脳みそを持っている有能な人間が必要なのだ。", "author": {"@type": "Person", "name": "海外ユーザー6", "url": "https://aimswamp.com/articles/bb_15937.html"}, "datePublished": "2026-12-22T16:26:33.392948+00:00"}], "isBasedOn": "https://forums.blurbusters.com/viewtopic.php?t=15937"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.com/"}, {"@type": "ListItem", "position": 2, "name": "AIM練習・理論", "item": "https://aimswamp.com/index.html?sub=FPSAimTrainer"}, {"@type": "ListItem", "position": 3, "name": "15年続くPCの入力遅延・同期ズレ問題の泥沼と、不毛な議論の総括", "item": "https://aimswamp.com/articles/bb_15937.html"}]}]</script>
+  <link rel="stylesheet" href="../style.css?v=a3cdbdc8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=optional" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">スレッド一覧</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a>
+            <span class="meta-sep">/</span>
+            <span>コメント 12件</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">15年続くPCの入力遅延・同期ズレ問題の泥沼と、不毛な議論の総括</h1>
+          <p class="thread-source-line">
+            元スレッド: <a href="https://forums.blurbusters.com/viewtopic.php?t=15937" target="_blank" rel="noopener">LET&#x27;S WRAP UP THE YEAR FOR 2026!</a>
+          </p>
+        </header>
+
+        <section class="consensus-sheet">
+          <p class="consensus-hook">長年議論されてきたPCの入力遅延や同期ズレ問題に対し、無数の気休め的微調整やプラシーボが溢れ返る現状をスレ主が痛烈に批判。根本的な解決に至らない泥沼の背景と、コミュニティの構造的な問題について議論が交わされています。</p>
+          <div class="consensus-head">スレッドの要点</div>
+          <ul class="consensus-list"><li>長年語られている入力遅延や同期ズレの改善策の多くは一時的な効果やプラシーボであり、根本的な解決になっていない</li><li>CPUの負荷軽減（不要な機能の無効化やBIOS設定の最適化など）は入力遅延の軽減に寄与するが、単一の調整だけで全てを解決することはできない</li><li>コミュニティには技術的な実態を理解せず不確かな情報を拡散する層と、実体験に基づく検証を行う層が混在している</li></ul>
+        </section>
+
+        <section class="thread-log-section">
+          <div class="section-header">
+            <h2 class="section-title">コメント（12件）</h2>
+          </div>
+          <div class="rc-op-post" id="op-post"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span></div><div class="rc-body">みんな、現状どうにもなってないし、これからも改善しない――このフォーラムのガキどもの修正方法なんて一つも機能しやしない！ここで提案される調整も一切効果なしだ！数千ものディスカッション！100万件以上のコメントがあって、何が見える？「効くには効くけど怪しい」「しばらくすると問題が再発する」ってやつばかりだ！投稿者たちは途中で逃げ出すか、「一部の人には効くが、他の人には効かない！」って責任逃れするんだ！そんなの嘘だ――ただの運任せにすぎないんだよ！みんな、世界中のゲーマーは普通にプレイするためにWindowsの設定を変えたり、山ほどの調整を適用したりなんかしない――ただログインしてプレイしてるだけだ！彼らには理想的な環境がある。お前らにはないがね。もしSimplaを見れば、彼も同じ問題を抱えていたようだが、どうやら彼にとっては解決したみたいだな。ここ15年で行われてきたことすべてを分析してみろ――何も解決してないじゃないか！過去15年間で、あるパターンに気づいたんだ！1年半ほど眠っていたPCパーツなら何でもいい、それをPCに挿してみれば改善が見られる――それどころか、新年を待って1年放置されていたクリスマス用の電飾を繋ぐだけでも改善が見られるくらいだ！だが、巨大な「しかし」がある！しばらくすると、すべてが元の状態に戻っちまうんだ！入力遅延に関するスレッドも！電気系統のセットアップに関するスレッドも！誰も何一つ成し遂げていない！解決策の開発を諦めたやつもいる！220Vグリッドの遅延をなくすという触れ込みの箱を売りつけて金を巻き上げようとする詐欺師もいる（嘘っぱちだ）！誰の役にも立たない無用な調整の数々をまき散らしている連中もここでふんぞり返っている！そして極めつきは、CPUスレッドを分配する独自ソフトを販売しているBaydonのDiscordチャンネルだ――そう、あれも確かに効果はあるが、長続きしない。せいぜいゲーム半分くらいの時間だ！何よりも失望しているのは、13歳や14歳のガキどもが我が物顔で暴れるのを放置しているフォーラムの管理体制だ！連中はクソも理解しちゃいない！2足す2いくらか計算できるはずなのに、できない――一部の調整がすべてを解決してくれると本気で信じ込んでいるんだ！ボス、もしこれを読んでるなら、ガキどもを排除する対策をとってくれ――ただバンするだけで、人々はこのフォーラムに群がるようになるだろう。「RAMをヘアドライヤーで温めて調教しろ」みたいな、頭のイカれたナンセンスもここで読んだ。メモリのトレーニングが温度に依存せず、BIOSのマイクロコードやマザーボードの内蔵センサーに依存していることすら分かっていないのは明白だ――温度センサーすらないRAMモジュールもあるというのにね！なんとナンセンスなことか！このフォーラム、特にこのスレッドとそのすべてのサブトピックに書かれていることのすべては、胡散臭いか危険かのどちらかだ！山ほどのナンセンスを吐き散らす著者たちのことなど言いたくもないが、彼らが何を書いたかプロフィールを調べれば、いかに才能がないかが分かるはずだ！頭を使え！<br>頭の回らないガキども、クラウドで働くところから始めてみろよ！まずは問題の特定からだ――あいつが電気物理学や、BIOSのマイクロコード、Windows全般の仕組みについて山ほど解説してくれるさ。<br>ささやかなボーナスだ：amnezia wg――具体的にはwgだ――コンフィギュレーターを探せ！現在、ロシア国内では断続的に動作している！マッチメイキングの試合をプレイしてみな、キル数が増えていることに気づくはずだ。ISP（インターネット回線業者）の経路から、より単純な別の経路にルーティングが変更されるからだ！複雑なノードを経由しない！試してみな！FACEITでは動かない、マッチメイキング（MM）でのみ機能する！<br>皆さん、良いお年を！</div></div>
+<div class="rc-tree">
+<div class="rc-node" id="c-bb_p129453"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ロシア人が投稿して調査していることがほとんどだって気づいたよ。そりゃあ希望なんてほとんど持てないわけだ、ハハ。</div></div></div>
+<div class="rc-node" id="c-bb_p129454"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">スレ主の言うことに同意する。<br>昔からの古参プレイヤーと、この問題に最近気づいた新参者との間には、大きな理解のギャップがある。<br>修正を約束したり「何が原因か100%分かっている」と言ったりする代わりに、もっと多くの観察を行って記述すべきだ。</div></div></div>
+<div class="rc-node" id="c-bb_p129466"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">このフォーラムで言及されている調整の中には、実際に機能するものもあると言いたい。だが最終的には、自分の問題がどこから来ているのかを理解し、それをピンポイントで狙う適切な調整を使用するかどうかは自分次第だ。<br>入力遅延の問題は、その核心においてCPUの問題だ。CPUの負荷を減らせば、ゲームを処理するためのCPU時間をより多く確保できる（低性能なCPUを使っている場合、タイムリーに負荷を処理しきれないため、入力遅延を直すことはできない）。多くの調整や設定は、さまざまな方法でその負荷に影響を与える。いくつか以下で解説しよう。また、たった1つの調整だけで問題が「直る」わけではない。いくつかの調整や設定の組み合わせによって、入力遅延が「軽減」されるのだ。入力遅延がなくなることは決してなく、いかにゲームプレイへの影響を「減らす」かなのだ。<br>正しく設定されていないBIOSは問題になり得る。BIOSで使っていないハードウェア機能をオフにすれば、CPUが処理しなければならない割り込みを減らせる。例えば、使っていないオンボードオーディオなどだ。他にもSVMモード（仮想化／コア分離）やimmoがある。これらはCPUが実行するあらゆる処理に追加の翻訳レイヤーを挟むため、かなりの入力遅延を追加してしまう。しかしVALORANTのようなゲームでは、アンチチートのためにこれがオンであることが必須であり、アンチチート自体はゲームを起動していなくても、プレイする他のゲームに遅延を追加してしまうのだ。<br>レジストリの設定もある。MSIモードの調整は、GPUとの通信をより直接的かつ非共有にし、GPUからの割り込みの優先度を設定するものだ。それがどうやって入力遅延を軽減するかは明白だろう。レジストリには「Win32PrioritySeperation」もあり、これによってCPUが作業の優先順位をどうつけるか、低優先度の作業と高優先度の作業の間でどれくらいの頻度でコンテキストスイッチを行うかを変更できる。この設定も、自分のセットアップに合った正しいものを選べば、遅延に大きな影響を与える。私にとっては「十進数 41 / 十六進数 0x29」がそれだ。<br>次にタイマー解像度の調整がある。ゲームをするときは自作の小さなアプリで0.500msに設定している（Windowsの初期値は1msだ）。これはCPUが負荷を処理するためにどれくらいの頻度で目を覚ますかを制御するものだ。CPUが余計な理由で「より多くの」仕事をするようになると勘違いしている人がいるが、それは完全に間違いだ。例えば、CPUが1msで10個のタスクを処理するとしよう。もしCPUの目覚める間隔が0.500msになれば、1msで20個のタスクを処理できるようになる。つまり、より速く負荷を処理しているのであり、ある意味では同じ時間内でより多くの仕事をこなしているが、同時に処理も高速化しているのだ。また、すべてのタスクが完了するのにフルで1ms必要なわけではないため、新しい作業のために古いスケジュールキューもはるかに素早くクリアされる。<br>次に8kHzポーリングレートのマウスだが、CPUはそれほど高速には目を覚まさないため、それらすべての割り込みを処理することができない。やっていることといえば、ゲームを中断させる割り込みでCPUを過負荷にし、遅延の問題を悪化させているだけだ。2kHzで十分であり、0.500msのタイマー解像度の起床ペースとも一致するため、CPUに過負荷をかけたりレポートを量子化したりすることもない。<br>他にもたくさんあるが、ここで終わりにしておこう。多くの人は、調整が何をしているのかも、本当の問題が何なのかも理解していないのに、ただ適用してしまい、結果的に入力遅延を悪化させている。その一方で、入力遅延の深すぎるラビットホールに入り込み、存在もしない入力遅延との関連性を見出そうとする人たちもいる。例えば、マウスの加速やドリフトの問題だ。これはマウスがマウスに加えたわずかな回転を正しく検知できず、移動として登録してしまうからだ。回転を追跡するには2つのセンサーが必要になる。つまり、Windowsには存在すらない問題に対して修正を作った人が2人いるわけだ。その文脈において君の言う通りで、ここにはあちこちに問題があると主張して奇妙な修正を施しているが実際には何も効果がない、そんな投稿があふれている。だからその点についてはその通りだ。このフォーラムは今やそうした投稿で埋め尽くされてしまっており、悲しいことだ。<br>問題を解決して良い休日を楽しんでくれ。これがここでの最後の投稿になる可能性が高い。NT GG GLHF.</div></div></div>
+<div class="rc-node" id="c-bb_p129469"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">^（同意の意）<br>このフォーラムには2種類の人間がいる。1）問題は経験したものの、それをうまく説明するための技術的知識を持たない一般ゲーマー。2）何も経験していないのに、テクニカルな講義で暗記した単語を言い散らかしてマウントを取りたがり、すべてを説明できた気でいる頭だけのガキ共。<br>これが機能する唯一の方法は、こうした頭の固い連中が一部の「イカれた」意見に耳を傾け、それを分かりやすい言葉で言い返すことだ。私が手本を見せよう――リビングルームのテレビをつけると、対戦相手や自分のマウス感度がスローダウンする。ゲームの色彩が鮮やかになり、テクスチャーがシャープになる。走るのが速くなり、入力もヒット判定も瞬間的になる。なんだこれ、なんでプロになるためにテレビをつけなきゃいけないんだ？</div></div></div>
+<div class="rc-node" id="c-bb_p129471"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー4</span><span class="rc-score">+1 pts</span></div><div class="rc-body">カクつき（スタッター）の問題を抱えている人がいたら、GitHubにある「Stutters Guard」と「Zerohook」の2つのアプリをチェックしてみるといいと付け加えておくよ。</div></div></div>
+<div class="rc-node" id="c-bb_p129472"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー5</span><span class="rc-score">+1 pts</span></div><div class="rc-body">それは明らかに配線の問題（ニュートラルバランスの崩れ？）だな。アイロン、オーブン、IHコンロなどでも同じ現象が起きる。負荷の抵抗が大きいほどPCの調子が良くなるんだ。ただ、君にとってそれがテレビなのは奇妙だけどね。大抵はもっと強力で抵抗の大きいものなんだが……。さあ、もっと情報を提供してもらおうか。一戸建てかアパートか、建物の築年数はどれくらいか、TN-S、TN-C-S、あるいは基本的なTN-Cのどれか、単相か2相か3相システムか、といった具合にな。</div></div></div>
+<div class="rc-node" id="c-bb_p129474"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">最初からこの問題に関するこのフォーラムを総括してやろう――口ばかりで証拠が一切ない。<br>何か（自分にとって）効果があることを他人に示す最善にして唯一の方法は、完全に無双して（どのゲームでもいい）、ハゲ認定（hackusations）、キック、BAN、あるいはごく稀に賞賛（笑）を受けるところの録画を見せることだ。<br>だが、そんなことはめったに起きない。<br>この同期ズレ（desync）の歴史全体を通じて学べることの一つは、他人がすでに共感できる内容でなければ、何かを書いて人々に考えさせることはできないということだ。だからベストシナリオとしては、自分と似たような経験をした誰かを見つけることくらいだ。<br>「お前らは全員慢性的な泣き虫だ。いつでもゲームを同期させてその動画を投稿できるぞ」なんて威張るタフな奴は一人も見たことがない。だから口を慎んで、同期されたゲームのプレイ動画を投稿しなよ。</div></div></div>
+<div class="rc-node" id="c-bb_p129478"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー6</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ウクライナ人、アメリカ人、中国人、あるいは他のどの国の人間による進展も、実際には全く見かけていないけどね！！それとも君は単なるロシア嫌い（Russophobe）なのか？賢い御仁？理由を教えてくれよ！もしかして、15年間問題が何なのか気づいてすらいないだけなんじゃないのか！</div></div></div>
+<div class="rc-node" id="c-bb_p129479"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー6</span><span class="rc-score">+1 pts</span></div><div class="rc-body">加熱要素に関しては、実際に効果がある――数分間だけな！<br>以前PCハードウェアについて書いたことがある！もし4枚のRAMモジュールを持っているなら、2枚を外して1週間放置し、それから差し戻してみろ――効果が実感できるはずだ！テレビやその他の電子機器についても同様だが、気になったのは、そのテレビはいつもコンセントに繋がったままなのか？もしそうなら、それがどうやってPCの役に立つのか本当に興味深いね。</div></div></div>
+<div class="rc-node" id="c-bb_p129480"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー6</span><span class="rc-score">+1 pts</span></div><div class="rc-body">問題は、ここ15年の間に多くの人が原因究明を諦めてしまったことだ。もしかしたらClaudeのAIが1週間で核心に迫り、この15年の歴史に終止符を打つかもしれない――あり得ることだ――だが、NVIDIAやAMDのドライバーの内部に何があるのかを調べるために、低レベルドライバを掘り下げようと考えた人はまだ誰もいない。もしかしたら、それが原因の全体像を描き出すか、少なくとも問題についての新しいアイデアのきっかけになるかもしれない。しかしそのためには、星の巡り合わせが必要だ――13歳から15歳の低脳なガキではなく、問題を把握し、システムの仕組みを理解し、実際に脳みそを持っている有能な人間が必要なのだ。</div></div></div>
+<div class="rc-node" id="c-bb_p129488"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー6</span><span class="rc-score">+1 pts</span></div><div class="rc-body">私に関する限り、CIS（独立国家共同体）出身の彼の言うことは完全に正しい！<br>ロシア語（Russlan）が分かる人なら理解できるはずだ！何についての話か分かっているだろうが、もしロシア語を話せないなら、字幕を読むかニューラルネットワークを使って動画を翻訳してくれ。</div></div></div>
+<div class="rc-node" id="c-bb_p129567"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">みんなの記憶をリフレッシュし、何よりも初心者にこれらを読んでもらうためにこの機会を利用させてもらうよ。<br>https://web.archive.org/web/20170520205 ... 1721&amp;pp=40<br>https://github.com/ValveSoftware/halfli ... -249436648<br>これらは2009年と2013年のものだ。ちなみに、2009年のトピックには、すでに何年もの間その問題を抱えていると言っている人たちがいる。計算は誰でもできるだろう。<br>だが、何百ページ、何千もの投稿があるこの2つのトピックを要約してやろう：ゲームがスムーズに動かない。人々が解決策を提示し、検証を行い、一部の解決策は（一時的に）一部のプレイヤーに効果があり、全てプラシーボだと言う人たちがいて、おしまいだ。<br>オーディオ関連やモニターといった一部の修正は、長年にわたって際立っている。それでも、結局のところそれは常に一時的なものに過ぎない。<br>https://ibb.co/mxwvxp6<br>https://ibb.co/KxTZ2Sb1</div></div></div>
+</div>
+        </section>
+
+        <section class="analysis-section">
+          <div class="section-header">
+            <h2 class="section-title">ひとことノート</h2>
+          </div>
+          <div class="analysis-prose">
+            <h3 class="analysis-subhead">1. 15年続く入力遅延・同期ズレ論争の背景</h3>
+<p class="analysis-para">PCゲーム黎明期から存在する「入力遅延」「ゲーム内の同期ズレ（Desync）」問題は、Blur Busters Forumsをはじめとするテクニカルコミュニティで長年議論の的となってきました。スレ主が指摘するように、レジストリの改変、タイマー解像度の変更、電源・電気系統の改善、果てはハードウェアの物理的調整に至るまで、無数の「神アプ微調整（Tweak）」が提唱されては消えていきました。しかし、その多くは一時的なプラシーボ効果に留まるか、根本的なシステムボトルネック（CPUの処理能力や割り込み処理の限界など）を解決するものではないという点が、長年コミュニティで繰り返されている共通のジレンマとなっています。</p>
+<h3 class="analysis-subhead">2. CPU割り込み処理とハードウェア最適化の現実</h3>
+<p class="analysis-para">技術的な知見を持つユーザーからのコメントでは、入力遅延の本質はCPUの処理能力と割り込み（Interrupt）の管理にあると分析されています。オンボードオーディオの無効化や仮想化機能（SVM Mode）のオフ、MSIモードの適用、適切な「Win32PrioritySeparation」の設定などは、CPUの負荷を軽減しゲーム処理へのリソース配分を最適化するアプローチとして機能します。一方で、8kHzといった超高ポーリングレートのマウスは、かえってCPUに過剰な割り込みを発生させ、フレームレートや動作の安定性を損なう原因になり得ると指摘されており、ハードウェアのスペックに見合った適切な設定（2kHzなど）を選ぶ重要性が示されています。</p>
+<h3 class="analysis-subhead">3. 電気系統・ハードウェアにまつわる迷信とプラシーボ</h3>
+<p class="analysis-para">フォーラム内では「電熱線や家電製品、さらにはRAMを温める」といった極端な物理的アプローチやオカルトじみた対策がたびたび話題に上ります。これらは電源の負荷バランスやプラシーボ、あるいは一時的な熱膨張・接触不良の偶然の改善に起因するものであり、普遍的な再現性はありません。こうした不確かな情報や検証不足の「調整」が氾濫している現状が、コミュニティの疲弊や新参者の混乱を招いていると批判されています。</p>
+<h3 class="analysis-subhead">4. コミュニティの分断と検証の難しさ</h3>
+<p class="analysis-para">本スレッドの議論は、技術的背景を深く理解せず表面的に情報を鵜呑みにする層と、地道な検証や低レベルドライバの解析を行おうとする層の分断を浮き彫りにしています。真に有効な改善策の提示が極めて困難である理由は、ユーザーごとの環境（ハードウェア構成、OSの状態、回線環境など）が千差万別であり、他者にとっての特効薬が別の環境では全く効果を発揮しない、あるいは悪影響を及ぼすためです。</p>
+          </div>
+        </section>
+
+        <nav class="related-section" aria-label="その他のスレッド">
+          <div class="section-header">
+            <h2 class="section-title">他のスレッド</h2>
+            <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
+          </div>
+          <ul class="related-list">
+            <li class="related-item"><a class="related-link" href="bb_15945.html">入力遅延の正体は電気ではなくWindowsのモニター音声出力だった？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 5件</div></li><li class="related-item"><a class="related-link" href="bb_15942.html">時間経過で悪化するマウスの重みと入力遅延はポータブル電源でも直らない？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 5件</div></li><li class="related-item"><a class="related-link" href="bb_15801.html">電源ノイズと入力遅延：自作LiFePO4バッテリー給電とUSB端子の影響</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 14件</div></li><li class="related-item"><a class="related-link" href="1ym4cg5.html">Switchingシナリオでキル数を伸ばすコツ：精密な初弾フリックとキル確認の重要性</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 27件</div></li><li class="related-item"><a class="related-link" href="1ym4nbi.html">FPS初心者だけどエイムトレーナーで伸び悩んでいます。自分はFPSを辞めるべき？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 30件</div></li>
+          </ul>
+        </nav>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
+        </form>
+
+        <section class="gear-section">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          <p class="analysis-para">このスレッドでは特定製品の指定はありません（エイム技術・設定中心の議論）。</p>
+        </section>
+
+        <section class="x-account-section"><div class="section-header"><h2 class="section-title">X (Twitter)</h2></div><div class="x-account-box"><a class="x-account-link" href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp ↗</a></div></section>
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview</div>
+        <div>UPDATED: 2026.12.23 · 528 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
+        <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {
+      const u = window.location.href;
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }
+    function copyPageUrl(btn) {
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+  </script>
+</body>
+</html>
