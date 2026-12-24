@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Func MS-3のボタン無反応トラブルをファームウェア1.1cとソフト1.26で復旧した事例 | エイム沼の海外ログ</title>
+  <meta name="description" content="Func MS-3（Revision 1）にSettings Software 1.28をインストールしたところ、全ボタンが反応しなくなる不具合が発生。メーカーサイトからファイルが消える中、生き残っていたファームウェア1.1cとソフト1.26の直リンクが共有され、無事に復旧したスレッドです。 Setting…">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GVJ6WP67D7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GVJ6WP67D7');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
+      var itemName = a.dataset.itemName || '';
+      if (!itemName) {
+        var card = a.closest('.gear-row, .rank-row, .device-summary-box, .device-index-row');
+        var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hero-name, .device-index-name') : null;
+        itemName = nameEl ? nameEl.textContent.trim() : '';
+      }
+      gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
+    });
+  </script>
+  <link rel="canonical" href="https://aimswamp.com/articles/ocn_1583032.html">
+  <link rel="alternate" type="application/atom+xml" title="エイム沼の海外ログ Atom Feed" href="https://aimswamp.com/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="Func MS-3のボタン無反応トラブルをファームウェア1.1cとソフト1.26で復旧した事例 | エイム沼の海外ログ">
+  <meta property="og:description" content="Func MS-3（Revision 1）にSettings Software 1.28をインストールしたところ、全ボタンが反応しなくなる不具合が発生。メーカーサイトからファイルが消える中、生き残っていたファームウェア1.1cとソフト1.26の直リンクが共有され、無事に復旧したスレッドです。 Setting…">
+  <meta property="og:url" content="https://aimswamp.com/articles/ocn_1583032.html">
+  <meta property="og:image" content="https://aimswamp.com/ogp/ogp-mouse.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.com/ogp/ogp-mouse.png">
+  <meta name="twitter:site" content="@aimswamp">
+  <meta name="twitter:title" content="Func MS-3のボタン無反応トラブルをファームウェア1.1cとソフト1.26で復旧した事例 | エイム沼の海外ログ">
+  <meta name="twitter:description" content="Func MS-3（Revision 1）にSettings Software 1.28をインストールしたところ、全ボタンが反応しなくなる不具合が発生。メーカーサイトからファイルが消える中、生き残っていたファームウェア1.1cとソフト1.26の直リンクが共有され、無事に復旧したスレッドです。 Setting…">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "Func MS-3のボタン無反応トラブルをファームウェア1.1cとソフト1.26で復旧した事例", "text": "Func MS-3（Revision 1）マウス用の、タイトルに記載したファームウェアを必要としています。ソフトウェア1.28をインストールしたところ、どのマウスボタンを押しても反応しなくなってしまいました。Funcのサポートは助けてくれる気がなさそうです。", "description": "Func MS-3（Revision 1）にSettings Software 1.28をインストールしたところ、全ボタンが反応しなくなる不具合が発生。メーカーサイトからファイルが消える中、生き残っていたファームウェア1.1cとソフト1.26の直リンクが共有され、無事に復旧したスレッドです。 Setting…", "inLanguage": "ja", "url": "https://aimswamp.com/articles/ocn_1583032.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.com/articles/ocn_1583032.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "datePublished": "2026-12-23T16:07:43.672528+00:00", "dateModified": "2026-12-23T16:07:43.672528+00:00", "commentCount": 11, "articleSection": "マウス", "image": "https://aimswamp.com/ogp/ogp-mouse.png", "comment": [{"@type": "Comment", "text": "CDに付属していた古いソフトウェアを使ってみては？R1とR2向けのファームウェアは1.12と1.1cだけだったはずですよ。", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/ocn_1583032.html"}, "datePublished": "2026-12-23T16:07:43.672528+00:00"}, {"@type": "Comment", "text": "1.28のソフトウェアのせいで、マウスのオンボードメモリが一時的に壊れた状態になっています。Funcのソフトウェアが入っていない別のPCでも試しましたが、やはりマウスボタンが反応しません。同じ症状に遭った人が、マウスのファームウェアを更新して解決したという報告を読みました。\nただ、Funcのウェブサイトからすべて削除されているため、ファームウェアを一切入手できないのです。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1583032.html"}, "datePublished": "2026-12-23T16:07:43.672528+00:00"}, {"@type": "Comment", "text": "そもそも彼らのウェブサイトにファームウェアが載っていたことはなかったと思いますよ。あったのはソフトウェアパッケージだけです。R1でこういった問題が起きているという報告は私もたくさん見かけました。", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/ocn_1583032.html"}, "datePublished": "2026-12-23T16:07:43.672528+00:00"}, {"@type": "Comment", "text": "よく分かりませんが、私はこの人が報告していた内容を参考にしているだけです：\n引用：\n引用：\nhttp://linustechtips.com/main/topic/95869-func-ms-3-gaming-mouse-problems-no-buttons-work/\nそれとこれも\n引用：", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1583032.html"}, "datePublished": "2026-12-23T16:07:43.672528+00:00"}, {"@type": "Comment", "text": "おそらく、このリンクに私の問題を解決するファームウェアが置かれていたようです。リンク切れを見る方法はありますか？\nhttps://support.func.net/support/solutions/articles/4000002798-func-ms-3-ms-3-settings-software-1-26-installation", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1583032.html"}, "datePublished": "2026-12-23T16:07:43.672528+00:00"}, {"@type": "Comment", "text": "Func_MS-3_Firmware_1.1c_B39C.bin (16 KB) = https://support.func.net/helpdesk/attachments/4000420496\nFunc_MS-3_Settings_Software_1_26.exe = https://support.func.net/helpdesk/attachments/4001799992\nこれらのリンクはまだ生きています。\n引用：\nあはは、なんというブランドだ。\nとにかく、私にできるのはこれが精一杯です。今後はここの会社以外のマウスを選ぶことをおすすめします。", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/ocn_1583032.html"}, "datePublished": "2026-12-23T16:07:43.672528+00:00"}, {"@type": "Comment", "text": "引用：\nうわーマジか、本当にありがとう、キスしたいくらい感謝してるよ。動くようになった！1.1CファームウェアがV1.28と互換性があるか分からないので、V1.28はアンインストールした。また振り出しに戻る可能性もあるから、今はV1.26のままにしておくよ。もうFuncの製品を買う心配はしなくていいな、確か倒産して買収されたからウェブページのほとんどのコンテンツが消されたんだと思う。改めて本当にありがとう、あなたは奇跡の人だ。\nもし同じ問題に遭ってこのスレッドを見つけた人のために、そしてそのリンクが切れていた場合に備えて、自分のDropboxにアップロードしておいたよ。\nhttps://www.dropbox.com/sh/szlryhq3vgmhqr5/AADSrWfg8bvbYdDSIBQTosaVa?dl=0", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1583032.html"}, "datePublished": "2026-12-23T16:07:43.672528+00:00"}, {"@type": "Comment", "text": "6年経った今、あなたが先見の明を持ってDropboxにファイルをアップロードしておいてくれたおかげで本当に助かりました。倉庫から古くて愛着のあるFunc MS-3を見つけて、ずっとソフトウェアを探し回っていたんです。\nありがとうございます！", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/ocn_1583032.html"}, "datePublished": "2026-12-23T16:07:43.672528+00:00"}, {"@type": "Comment", "text": "ありがとう！", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/ocn_1583032.html"}, "datePublished": "2026-12-23T16:07:43.672528+00:00"}, {"@type": "Comment", "text": "こんにちは\nもしFunc 3マウスを売りたいと考えている方がいたら、購入したいです。\nPMを送ってください\nよろしくお願いします", "author": {"@type": "Person", "name": "海外ユーザー4", "url": "https://aimswamp.com/articles/ocn_1583032.html"}, "datePublished": "2026-12-23T16:07:43.672528+00:00"}], "keywords": "Func MS-3", "isBasedOn": "https://www.overclock.net/threads/does-anyone-have-the-firmware-required-to-enable-func-ms-3-compatibility-with-settings-software-1-28.1583032/"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.com/"}, {"@type": "ListItem", "position": 2, "name": "マウス", "item": "https://aimswamp.com/index.html?sub=MouseReview"}, {"@type": "ListItem", "position": 3, "name": "Func MS-3のボタン無反応トラブルをファームウェア1.1cとソフト1.26で復旧した事例", "item": "https://aimswamp.com/articles/ocn_1583032.html"}]}]</script>
+  <link rel="stylesheet" href="../style.css?v=a3cdbdc8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=optional" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">スレッド一覧</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a>
+            <span class="meta-sep">/</span>
+            <span>コメント 11件</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">Func MS-3のボタン無反応トラブルをファームウェア1.1cとソフト1.26で復旧した事例</h1>
+          <p class="thread-source-line">
+            元スレッド: <a href="https://www.overclock.net/threads/does-anyone-have-the-firmware-required-to-enable-func-ms-3-compatibility-with-settings-software-1-28.1583032/" target="_blank" rel="noopener">Does anyone have the firmware required to enable FUNC MS-3 compatibility with Settings Software 1.28?</a>
+          </p>
+        </header>
+
+        <section class="consensus-sheet">
+          <p class="consensus-hook">Func MS-3（Revision 1）にSettings Software 1.28をインストールしたところ、全ボタンが反応しなくなる不具合が発生。メーカーサイトからファイルが消える中、生き残っていたファームウェア1.1cとソフト1.26の直リンクが共有され、無事に復旧したスレッドです。</p>
+          <div class="consensus-head">スレッドの要点</div>
+          <ul class="consensus-list"><li>Settings Software 1.28をFunc MS-3（R1）に導入すると、オンボードメモリが破損したようにボタンが一切反応しなくなる不具合が報告されている。</li><li>ファームウェア「1.1c（B39C.bin）」と旧ソフトウェア「1.26」を導入することで正常に復旧できる。</li><li>Funcはすでに倒産・買収されており公式ページのコンテンツが消えているため、スレ主がDropboxへバックアップをアップロードし、6年後のユーザーにも役立った。</li></ul>
+        </section>
+        <section class="gear-section gear-section-mobile-top">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Func%20MS-3">Func MS-3</a></h3>
+              <p class="gear-desc">Settings Software 1.28を適用するとボタンが反応しなくなる不具合が報告されているが、ファームウェア1.1cとソフト1.26で復旧可能。6年後に倉庫から出して使うユーザーがいるなど根強い愛着も持たれている。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Func MS-3" href="https://www.amazon.co.jp/s?k=Func+MS-3&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Func MS-3" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FFunc%2520MS-3%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="thread-log-section">
+          <div class="section-header">
+            <h2 class="section-title">コメント（11件）</h2>
+          </div>
+          <div class="rc-op-post" id="op-post"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span></div><div class="rc-body">Func MS-3（Revision 1）マウス用の、タイトルに記載したファームウェアを必要としています。ソフトウェア1.28をインストールしたところ、どのマウスボタンを押しても反応しなくなってしまいました。Funcのサポートは助けてくれる気がなさそうです。</div></div>
+<div class="rc-tree">
+<div class="rc-node" id="c-ocn_p24673296"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">CDに付属していた古いソフトウェアを使ってみては？R1とR2向けのファームウェアは1.12と1.1cだけだったはずですよ。</div></div></div>
+<div class="rc-node" id="c-ocn_p24673369"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">1.28のソフトウェアのせいで、マウスのオンボードメモリが一時的に壊れた状態になっています。Funcのソフトウェアが入っていない別のPCでも試しましたが、やはりマウスボタンが反応しません。同じ症状に遭った人が、マウスのファームウェアを更新して解決したという報告を読みました。<br>ただ、Funcのウェブサイトからすべて削除されているため、ファームウェアを一切入手できないのです。</div></div></div>
+<div class="rc-node" id="c-ocn_p24673378"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">そもそも彼らのウェブサイトにファームウェアが載っていたことはなかったと思いますよ。あったのはソフトウェアパッケージだけです。R1でこういった問題が起きているという報告は私もたくさん見かけました。</div></div></div>
+<div class="rc-node" id="c-ocn_p24673414"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">よく分かりませんが、私はこの人が報告していた内容を参考にしているだけです：<br>引用：<br>引用：<br>http://linustechtips.com/main/topic/95869-func-ms-3-gaming-mouse-problems-no-buttons-work/<br>それとこれも<br>引用：</div></div></div>
+<div class="rc-node" id="c-ocn_p24674693"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">おそらく、このリンクに私の問題を解決するファームウェアが置かれていたようです。リンク切れを見る方法はありますか？<br>https://support.func.net/support/solutions/articles/4000002798-func-ms-3-ms-3-settings-software-1-26-installation</div></div></div>
+<div class="rc-node" id="c-ocn_p24675764"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">Func_MS-3_Firmware_1.1c_B39C.bin (16 KB) = https://support.func.net/helpdesk/attachments/4000420496<br>Func_MS-3_Settings_Software_1_26.exe = https://support.func.net/helpdesk/attachments/4001799992<br>これらのリンクはまだ生きています。<br>引用：<br>あはは、なんというブランドだ。<br>とにかく、私にできるのはこれが精一杯です。今後はここの会社以外のマウスを選ぶことをおすすめします。</div></div></div>
+<div class="rc-node" id="c-ocn_p24676146"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">引用：<br>うわーマジか、本当にありがとう、キスしたいくらい感謝してるよ。動くようになった！1.1CファームウェアがV1.28と互換性があるか分からないので、V1.28はアンインストールした。また振り出しに戻る可能性もあるから、今はV1.26のままにしておくよ。もうFuncの製品を買う心配はしなくていいな、確か倒産して買収されたからウェブページのほとんどのコンテンツが消されたんだと思う。改めて本当にありがとう、あなたは奇跡の人だ。<br>もし同じ問題に遭ってこのスレッドを見つけた人のために、そしてそのリンクが切れていた場合に備えて、自分のDropboxにアップロードしておいたよ。<br>https://www.dropbox.com/sh/szlryhq3vgmhqr5/AADSrWfg8bvbYdDSIBQTosaVa?dl=0</div></div></div>
+<div class="rc-node" id="c-ocn_p28902927"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">6年経った今、あなたが先見の明を持ってDropboxにファイルをアップロードしておいてくれたおかげで本当に助かりました。倉庫から古くて愛着のあるFunc MS-3を見つけて、ずっとソフトウェアを探し回っていたんです。<br>ありがとうございます！</div></div></div>
+<div class="rc-node" id="c-ocn_p28418794"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ありがとう！</div></div></div>
+<div class="rc-node" id="c-ocn_p29170736"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー4</span><span class="rc-score">+1 pts</span></div><div class="rc-body">こんにちは<br>もしFunc 3マウスを売りたいと考えている方がいたら、購入したいです。<br>PMを送ってください<br>よろしくお願いします</div></div></div>
+<div class="rc-node" id="c-ocn_p29600010"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー5</span><span class="rc-score">+1 pts</span></div><div class="rc-body">もし今でも生きているリンクを探している人がいたら、私が持っていますよ。ただ、ここに投稿できないみたいですが</div></div></div>
+</div>
+        </section>
+
+        <section class="analysis-section">
+          <div class="section-header">
+            <h2 class="section-title">ひとことノート</h2>
+          </div>
+          <div class="analysis-prose">
+            <h3 class="analysis-subhead">1. 不具合の概要と原因</h3>
+<p class="analysis-para">Func MS-3（Revision 1）に対して、設定ソフトウェアのバージョン1.28を適用すると、マウス側のオンボードメモリが正常に機能しなくなり、別のPCに繋いでもボタンが一切反応しなくなる事例が発生しています。メーカーのサポートページも閉鎖・削除が進んでおり、公式から通常の導線でファームウェアを入手することが困難な状態でした。</p>
+<h3 class="analysis-subhead">2. 復旧方法とファイルの入手</h3>
+<p class="analysis-para">スレッド内では、有志のユーザーがサポートサイトの生き残っていた添付ファイル直リンク（ファームウェア <code>Func_MS-3_Firmware_1.1c_B39C.bin</code> およびソフトウェア <code>Func_MS-3_Settings_Software_1_26.exe</code>）を発掘して共有しました。スレ主はV1.28をアンインストールした上でこれらを適用し、無事にマウスを復旧させています。</p>
+<h3 class="analysis-subhead">3. バックアップの重要性と長期的な反響</h3>
+<p class="analysis-para">Funcは倒産・買収によって公式サイトの資料が失われたため、スレ主は同じ問題で困る人のために自身のDropboxへファイルをアップロードしました。その結果、6年後になっても「倉庫から見つけた古いFunc MS-3を動かすために非常に助かった」という感謝のコメントが寄せられるなど、アーカイブとしての価値が高いスレッドとなっています。</p>
+          </div>
+        </section>
+
+        <nav class="related-section" aria-label="その他のスレッド">
+          <div class="section-header">
+            <h2 class="section-title">他のスレッド</h2>
+            <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
+          </div>
+          <ul class="related-list">
+            <li class="related-item"><a class="related-link" href="ocn_1713090.html">マウスのクリック荷重を極限まで軽くする方法とスイッチ改造の現実</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 15件</div></li><li class="related-item"><a class="related-link" href="ocn_1819891.html">MCHOSE A7 V2 Ultra+でポーリングレートが上がらない問題の原因と検証結果</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 4件</div></li><li class="related-item"><a class="related-link" href="ocn_1819917.html">180ドルのマウスに冷却ファンは必要か？Noctuaコラボモデルを巡る議論</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 13件</div></li><li class="related-item"><a class="related-link" href="ocn_1820175.html">マウスの内部構造・仕組みを学べる情報源は？海外フォーラムの推薦ソース</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 3件</div></li><li class="related-item"><a class="related-link" href="ocn_1793910.html">新PC移行後にマウスの感度が速く、コントロールしづらく感じる現象の謎</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 30件</div></li>
+          </ul>
+        </nav>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
+        </form>
+
+        <section class="gear-section gear-section-has-items">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Func%20MS-3">Func MS-3</a></h3>
+              <p class="gear-desc">Settings Software 1.28を適用するとボタンが反応しなくなる不具合が報告されているが、ファームウェア1.1cとソフト1.26で復旧可能。6年後に倉庫から出して使うユーザーがいるなど根強い愛着も持たれている。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Func MS-3" href="https://www.amazon.co.jp/s?k=Func+MS-3&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Func MS-3" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FFunc%2520MS-3%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="x-account-section"><div class="section-header"><h2 class="section-title">X (Twitter)</h2></div><div class="x-account-box"><a class="x-account-link" href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp ↗</a></div></section>
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview / Overclock.net / Blur Busters</div>
+        <div>UPDATED: 2026.12.24 · 538 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
+        <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {
+      const u = window.location.href;
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }
+    function copyPageUrl(btn) {
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ゲーム操作が重く遅くなる謎の現象はモニタのコンセント抜差しで一時改善？電磁波や静電気の影響か | エイム沼の海外ログ</title>
+  <meta name="description" content="プレイ時間経過に伴いエイムの精度低下や入力遅延が生じ、モニタの電源コードを抜差しすると一時的に直る現象について Blur Busters で議論されています。電力環境や静電気、オーディオデバイス干渉など多角的なアプローチが検討されています。 モニタの物理的な電源遮断（放電）によって一時的に入力遅延や映像の濁…">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GVJ6WP67D7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GVJ6WP67D7');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
+      var itemName = a.dataset.itemName || '';
+      if (!itemName) {
+        var card = a.closest('.gear-row, .rank-row, .device-summary-box, .device-index-row');
+        var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hero-name, .device-index-name') : null;
+        itemName = nameEl ? nameEl.textContent.trim() : '';
+      }
+      gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
+    });
+  </script>
+  <link rel="canonical" href="https://aimswamp.com/articles/bb_15943.html">
+  <link rel="alternate" type="application/atom+xml" title="エイム沼の海外ログ Atom Feed" href="https://aimswamp.com/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="ゲーム操作が重く遅くなる謎の現象はモニタのコンセント抜差しで一時改善？電磁波や静電気の影響か | エイム沼の海外ログ">
+  <meta property="og:description" content="プレイ時間経過に伴いエイムの精度低下や入力遅延が生じ、モニタの電源コードを抜差しすると一時的に直る現象について Blur Busters で議論されています。電力環境や静電気、オーディオデバイス干渉など多角的なアプローチが検討されています。 モニタの物理的な電源遮断（放電）によって一時的に入力遅延や映像の濁…">
+  <meta property="og:url" content="https://aimswamp.com/articles/bb_15943.html">
+  <meta property="og:image" content="https://aimswamp.com/ogp/ogp-aim.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.com/ogp/ogp-aim.png">
+  <meta name="twitter:site" content="@aimswamp">
+  <meta name="twitter:title" content="ゲーム操作が重く遅くなる謎の現象はモニタのコンセント抜差しで一時改善？電磁波や静電気の影響か | エイム沼の海外ログ">
+  <meta name="twitter:description" content="プレイ時間経過に伴いエイムの精度低下や入力遅延が生じ、モニタの電源コードを抜差しすると一時的に直る現象について Blur Busters で議論されています。電力環境や静電気、オーディオデバイス干渉など多角的なアプローチが検討されています。 モニタの物理的な電源遮断（放電）によって一時的に入力遅延や映像の濁…">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "ゲーム操作が重く遅くなる謎の現象はモニタのコンセント抜差しで一時改善？電磁波や静電気の影響か", "text": "皆さん、こんにちは。\n長文になってしまい申し訳ありませんが、情報が少なすぎるよりは詳しい方が良いと思い投稿しました。\n\n長期間『Call of Duty』で発生している奇妙な問題に悩まされており、万策尽きたためここで誰かのアドバイスを頂ければと思っています。掲示板内で類似の症状を訴える過去スレッドをいくつか見かけましたが、どれも解決には至っていませんでした。色々とテストを行ったため長文になりますがご容赦ください。\n\n症状が悪化すると、ゲーム全体がスローモーションのように遅く感じられます。操作キャラクターやスライディングの挙動が重くなり、エイムはグニャグニャとした感触で精度を失い、カメラ回転も重くなります。敵の反応がこちらより速く感じられ、弾の着弾判定（ヒット登録）も登録されなくなります。奇妙なのは、マウス自体の操作遅延ではなく、ゲーム側が一歩遅れているように感じられる点です。他人に設定を隠して変更してもらうブラインドテストを3回行いましたが、3回とも症状の有無を正確に言い当てられたため、思い込みではありません。\n\nフレームレートの問題ではありません。4Kで約240 FPS、1440pで270 FPS、1080pで310 FPSを出力できています。PresentMon、GPUクロック、HWiNFOによる温度、パケットロスも記録しましたが、ゲームプレイが劣悪な状態であっても数値上はすべて正常でクリーンです。\n\nボットマッチは開始時点では動作が軽く、マルチプレイヤーに入ると急速に悪化するのが通例です。しかし、PCを起動してからデスクトップ画面のまま40〜50分放置した後にゲームを起動した場合など、ボットマッチの時点ですでに悪化していることも多々あります。\n\n唯一の解決策（それも一時的なものに過ぎませんが）は、使用しているモニタの電源コードを15〜20秒ほど抜くことです。抜差しを行うと直ちにゲームの応答性が良好に戻りますが、同一マッチ内であっても再び悪化します。\n\n視覚的な変化もあります。電源コードを抜差しした直後は、解像度が上がったかのように映像が非常に鮮明になり、素早い視点移動でも輪郭が非常にくっきりと見えます。しかし重さが戻るにつれて解像感が失われ、視点移動時に画面端に奇妙な残像・ブレ（ボケ）が発生し、最終的には画面全体に広がります。なお、ゲーム内および設定ファイルのモーションブルー（Motion Blur）はオフにしています。\n\n【効果がなかった対処法】\n・モニタの電源ボタンでのオフ/オン\n・DisplayPortケーブルの抜差し（5秒ほど改善するがすぐ悪化）\n・同一グラフィックボードに接続したサブモニタの取り外し\n・Win + Ctrl + Shift + B によるグラフィックドライバーリセット\n・デバイスマネージャーや pnputil での操作\n・モニタの電源を切らずにPC本体のみ再起動\n\nこの症状は、LG 32GS95UV（OLED 4K 240Hz）、LG C2 TV（4K 120Hz、DSCなし）、AOC 1080p 165Hz（DSCなし）の3種類のディスプレイすべてで発生します。G-Sync/VRR、HDR、HAGS（ハードウェアアクセラレータによるGPUスケジュール）はすべてオフです。\n\n深夜帯になると明らかに動作が軽くなり、良い状態が複数マッチ持続します。回線環境、電力網、あるいは別の要素が原因なのか判断がつきません。『MW2』や『BO6』で発症し、『MW3』では正常でした。『BO7』は当初悪質でしたが長期間良好な状態が続き、現在の『MW4』で再び再発しています。この間に別の市へ引っ越しも行いました。\n\n【個別に試した項目（いずれも改善せず）】\n・ブレーカー単位で家中の全エアコンを停止\n・モニタを別の部屋（別系統のブレーカー）のコンセントに接続\n・PCとモニタをプロバイダー（ISP）の自社ビルに持ち込み、サーバー直結の専用回線でテスト（動作は改善したものの時間経過で悪化）\n・長年にわたり3種類の電源ユニット、3台のPC構成（すべてNVIDIA）で検証\n・HDMIおよびDisplayPortの新品ケーブル交換、DDUによるドライバークリーンインストール（現在は621.14）\n・解像度変更（4K、1440p、1080p）\n・Windows 11のレジストリ調整、および2種類の有料最適化ツールの使用\n・電気工事士によるメーターおよび分電盤の接地（アース）工事（中性線と接地間は現在0V近く）\n\n【現在のPC構成】\n・GPU: RTX 5080\n・CPU: Ryzen 7 9800X3D\n・マザーボード: MSI X870 Tomahawk\n・メモリ: G.Skill 2x16 GB DDR5-6000 CL26 (EXPO)\n・電源: Thermaltake Toughpower GT 1200W\n・OS: Windows 11 IoT Enterprise LTSC 24H2\n\nどのようなヒントでも構いませんので知恵をお貸しください。ケーブルの脱着やPC再起動では直らず、なぜモニタの電源コード完全遮断（完全放電）でのみ直るのでしょうか？ また、なぜ深夜帯になると極めて良好に動作するのでしょうか？\n類似の経験や解決策をご存じの方がいらっしゃいましたら、どんなに奇抜な内容でも構いませんので教えていただけると幸いです。\nご覧いただきありがとうございました。", "description": "プレイ時間経過に伴いエイムの精度低下や入力遅延が生じ、モニタの電源コードを抜差しすると一時的に直る現象について Blur Busters で議論されています。電力環境や静電気、オーディオデバイス干渉など多角的なアプローチが検討されています。 モニタの物理的な電源遮断（放電）によって一時的に入力遅延や映像の濁…", "inLanguage": "ja", "url": "https://aimswamp.com/articles/bb_15943.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.com/articles/bb_15943.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "datePublished": "2026-12-23T16:10:23.284609+00:00", "dateModified": "2026-12-23T16:10:23.284609+00:00", "commentCount": 10, "articleSection": "AIM練習・理論", "image": "https://aimswamp.com/ogp/ogp-aim.png", "comment": [{"@type": "Comment", "text": "Low Latency Mode（低遅延モード）の設定は何を使っていますか？Reflexが効いていないか確認してみてください。視界の端がボケると言っていたので気になりました。", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/bb_15943.html"}, "datePublished": "2026-12-23T16:10:23.284609+00:00"}, {"@type": "Comment", "text": "別の家やマンションに引っ越してみる必要がありますね。ただ、それでもこの問題を解決できる確率は低いですが。", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/bb_15943.html"}, "datePublished": "2026-12-23T16:10:23.284609+00:00"}, {"@type": "Comment", "text": "モニタの音声出力を有効にした場合と無効にした場合で、挙動がどう変わるか試してみていただけますか？", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/bb_15943.html"}, "datePublished": "2026-12-23T16:10:23.284609+00:00"}, {"@type": "Comment", "text": "やあ！今はオフに設定しています。それがこれまで試した中で一番マシな組み合わせだったからです。有効にしていると、マッチが進むにつれて、あるいは数マッチ遊んだ後に操作感が悪化していくように感じます。最後に使ってからしばらく経つので、もう一度試して確認してみますね。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/bb_15943.html"}, "datePublished": "2026-12-23T16:10:23.284609+00:00"}, {"@type": "Comment", "text": "やあ！過去6年間で6回引越しをしていて、別の街に引っ越したこともあれば、同じ街の別の家に移ったこともあります。その全期間の中でゲームが快適に動いていたのは『MW3』の時期だけでした。奇妙なのは、全く同じ家で『MW2』をプレイしていた時は問題が発生していたことです。一体何が原因だと思いますか？", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/bb_15943.html"}, "datePublished": "2026-12-23T16:10:23.284609+00:00"}, {"@type": "Comment", "text": "（返信元: bb_p129558）\nやあ！現在は Sound Blaster AE-9 というサウンドカードを使っています。サウンドカードを外してマザーボードのオンボードオーディオを使ったり、検証中にヘッドホンをモニタの端子に直接挿してプレイしたこともあります。モニタの設定メニューを確認して、音声を完全にオフにする項目があるか見てみます。その検証はまだ試していなかったと思います。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/bb_15943.html"}, "datePublished": "2026-12-23T16:10:23.284609+00:00"}, {"@type": "Comment", "text": "これは誰も解決できていない根深い問題ですから、時間を無駄にしない方がいいですよ。私もまったく同じ症状を抱えていて、解決のために大金を費やしましたが成果はありませんでした。「解決策」と謳われるものはすべて嘘か、ごく短時間しか効果がないものばかりでした。この有名配信者の動画を見てみてください。彼も2ヶ月以上この問題に悩まされ、その後理由もわからず自然に消え去りました。動画の最初の2つのクリップでは発色が狂い弾が当たっていないのに対し、後半のクリップでは発色が改善しヒット登録が明らかに良くなっているのが分かります。配信中にどうやって直したのか訊いたら、Windowsをクリーンインストールしただけと言われました（正直、彼らチューバーは真の解決法を隠すために嘘をついている気がしますが）。https://youtu.be/g1hpFaWu6J8?si=s9WGhuL8MgVuQHRJ", "author": {"@type": "Person", "name": "海外ユーザー4", "url": "https://aimswamp.com/articles/bb_15943.html"}, "datePublished": "2026-12-23T16:10:23.284609+00:00"}, {"@type": "Comment", "text": "（返信元: bb_p129572）\nやあ！誰ひとり原因を知らないなんてこと、あるわけがないですよね。同じ症状を報告している人は見かけましたが、確固たる解決策は見つかりませんでした。いや、無数の「解決法」自体は見かけましたが、私に効果があったものは一つもありませんでした。思いつく限りのことはやり尽くしましたし、普通なら思いつかないようなことまで試しました（笑）。正直、プレイする意欲すら失いかけています。その配信者はどのバージョンのWindowsを入れたか言っていましたか？ 本当に自己中心的な人がいて困りますね。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/bb_15943.html"}, "datePublished": "2026-12-23T16:10:23.284609+00:00"}, {"@type": "Comment", "text": "この問題は明らかに身体や個人に起因する何かです。この掲示板がその方向性で検討を始めるきっかけになればと思います。私が話をしたFACEIT Elo 3,000〜4,000台の半プロ選手たちも、ブートキャンプやオフライン大会の現場でさえ同じ遅延を感じたと口を揃えて言っています。ある選手はLAN大会でmolodoy選手と対戦した際、相手は何ともなさそうなのに自分だけ同じ現象が起きていたと言っていました。実力のあるプレイヤーたちが全く同じ症状を証言しているのです。静電気や人体が発するエネルギーの影響かもしれません。実際、AIM BOOTZの練習中にマウスやキーボードから完全に手を離し、30秒ほど放置してから触ると、短時間（30秒間ほど）だけ入力遅延が消え、そこから徐々に悪化していく現象が起きます。IT企業のオフィスでモニタの表示をカットさせていたIKEA製椅子の静電気に関する記事もあります。https://www.tomshardware.com/news/ikea-chair-shuts-down-monitors-it-company。また、私が試して丸一日デシンクが完全に消え、比較的安定", "author": {"@type": "Person", "name": "海外ユーザー5", "url": "https://aimswamp.com/articles/bb_15943.html"}, "datePublished": "2026-12-23T16:10:23.284609+00:00"}, {"@type": "Comment", "text": "（返信元: bb_p129578）\nやあ！もうここまで来たら、この世のどんな奇想天外な理由であっても驚きません。自分たちの制御や理解を超えた変数が存在する可能性はあると思っています。ただ、自分が呪われた不運な人間だとは思い込まずにいたいです。皆生きているだけで恵まれていますが、私自身がその「恵まれていない側の人間」だとは思っていません。なぜなら、過去に長期間ゲームが極めて快適に動作していた時期があったからです。本文にも書いた通り、去年の『BO7』は最高に快適で、極めて厳しいSBMM環境下でもKD 2.6を出せました。2024年の『MW3』の時も絶好調でした。もちろん年間12ヶ月のうち3ヶ月ほどは理由不明で悪化する時期もありましたが、突然悪くなり、突然直るのです。だから自分が呪われた手を持っているとは思いません（笑）。紹介してくれた椅子の静電気の記事は本当に恐ろしいですね。環境の中にそんな罠があるとは想像もつきません。だからどんな突拍子もない意見でも排除すべきではないですね。また、この症状に直面しているのはごく一部の人々だけだと感じています。あるいは、大勢が発症しているものの気づける感度", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/bb_15943.html"}, "datePublished": "2026-12-23T16:10:23.284609+00:00"}], "isBasedOn": "https://forums.blurbusters.com/viewtopic.php?t=15943"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.com/"}, {"@type": "ListItem", "position": 2, "name": "AIM練習・理論", "item": "https://aimswamp.com/index.html?sub=FPSAimTrainer"}, {"@type": "ListItem", "position": 3, "name": "ゲーム操作が重く遅くなる謎の現象はモニタのコンセント抜差しで一時改善？電磁波や静電気の影響か", "item": "https://aimswamp.com/articles/bb_15943.html"}]}]</script>
+  <link rel="stylesheet" href="../style.css?v=a3cdbdc8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=optional" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">スレッド一覧</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a>
+            <span class="meta-sep">/</span>
+            <span>コメント 10件</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">ゲーム操作が重く遅くなる謎の現象はモニタのコンセント抜差しで一時改善？電磁波や静電気の影響か</h1>
+          <p class="thread-source-line">
+            元スレッド: <a href="https://forums.blurbusters.com/viewtopic.php?t=15943" target="_blank" rel="noopener">Game feels slow and heavy over time, only unplugging the monitor&#x27;s power fixes it</a>
+          </p>
+        </header>
+
+        <section class="consensus-sheet">
+          <p class="consensus-hook">プレイ時間経過に伴いエイムの精度低下や入力遅延が生じ、モニタの電源コードを抜差しすると一時的に直る現象について Blur Busters で議論されています。電力環境や静電気、オーディオデバイス干渉など多角的なアプローチが検討されています。</p>
+          <div class="consensus-head">スレッドの要点</div>
+          <ul class="consensus-list"><li>モニタの物理的な電源遮断（放電）によって一時的に入力遅延や映像の濁りがリセットされる現象が存在する</li><li>静電気の帯電や、マザーボード・モニタのオーディオ機能（オーディオデバイス干渉）がシステム内部の同期ズレを誘発する可能性が指摘されている</li><li>PCパーツや設置環境の変更によって一時的に症状が和らぐ「一時的リセット効果」が報告されているが、根本解決には至らないケースが多い</li></ul>
+        </section>
+
+        <section class="thread-log-section">
+          <div class="section-header">
+            <h2 class="section-title">コメント（10件）</h2>
+          </div>
+          <div class="rc-op-post" id="op-post"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span></div><div class="rc-body">皆さん、こんにちは。<br>長文になってしまい申し訳ありませんが、情報が少なすぎるよりは詳しい方が良いと思い投稿しました。<br><br>長期間『Call of Duty』で発生している奇妙な問題に悩まされており、万策尽きたためここで誰かのアドバイスを頂ければと思っています。掲示板内で類似の症状を訴える過去スレッドをいくつか見かけましたが、どれも解決には至っていませんでした。色々とテストを行ったため長文になりますがご容赦ください。<br><br>症状が悪化すると、ゲーム全体がスローモーションのように遅く感じられます。操作キャラクターやスライディングの挙動が重くなり、エイムはグニャグニャとした感触で精度を失い、カメラ回転も重くなります。敵の反応がこちらより速く感じられ、弾の着弾判定（ヒット登録）も登録されなくなります。奇妙なのは、マウス自体の操作遅延ではなく、ゲーム側が一歩遅れているように感じられる点です。他人に設定を隠して変更してもらうブラインドテストを3回行いましたが、3回とも症状の有無を正確に言い当てられたため、思い込みではありません。<br><br>フレームレートの問題ではありません。4Kで約240 FPS、1440pで270 FPS、1080pで310 FPSを出力できています。PresentMon、GPUクロック、HWiNFOによる温度、パケットロスも記録しましたが、ゲームプレイが劣悪な状態であっても数値上はすべて正常でクリーンです。<br><br>ボットマッチは開始時点では動作が軽く、マルチプレイヤーに入ると急速に悪化するのが通例です。しかし、PCを起動してからデスクトップ画面のまま40〜50分放置した後にゲームを起動した場合など、ボットマッチの時点ですでに悪化していることも多々あります。<br><br>唯一の解決策（それも一時的なものに過ぎませんが）は、使用しているモニタの電源コードを15〜20秒ほど抜くことです。抜差しを行うと直ちにゲームの応答性が良好に戻りますが、同一マッチ内であっても再び悪化します。<br><br>視覚的な変化もあります。電源コードを抜差しした直後は、解像度が上がったかのように映像が非常に鮮明になり、素早い視点移動でも輪郭が非常にくっきりと見えます。しかし重さが戻るにつれて解像感が失われ、視点移動時に画面端に奇妙な残像・ブレ（ボケ）が発生し、最終的には画面全体に広がります。なお、ゲーム内および設定ファイルのモーションブルー（Motion Blur）はオフにしています。<br><br>【効果がなかった対処法】<br>・モニタの電源ボタンでのオフ/オン<br>・DisplayPortケーブルの抜差し（5秒ほど改善するがすぐ悪化）<br>・同一グラフィックボードに接続したサブモニタの取り外し<br>・Win + Ctrl + Shift + B によるグラフィックドライバーリセット<br>・デバイスマネージャーや pnputil での操作<br>・モニタの電源を切らずにPC本体のみ再起動<br><br>この症状は、LG 32GS95UV（OLED 4K 240Hz）、LG C2 TV（4K 120Hz、DSCなし）、AOC 1080p 165Hz（DSCなし）の3種類のディスプレイすべてで発生します。G-Sync/VRR、HDR、HAGS（ハードウェアアクセラレータによるGPUスケジュール）はすべてオフです。<br><br>深夜帯になると明らかに動作が軽くなり、良い状態が複数マッチ持続します。回線環境、電力網、あるいは別の要素が原因なのか判断がつきません。『MW2』や『BO6』で発症し、『MW3』では正常でした。『BO7』は当初悪質でしたが長期間良好な状態が続き、現在の『MW4』で再び再発しています。この間に別の市へ引っ越しも行いました。<br><br>【個別に試した項目（いずれも改善せず）】<br>・ブレーカー単位で家中の全エアコンを停止<br>・モニタを別の部屋（別系統のブレーカー）のコンセントに接続<br>・PCとモニタをプロバイダー（ISP）の自社ビルに持ち込み、サーバー直結の専用回線でテスト（動作は改善したものの時間経過で悪化）<br>・長年にわたり3種類の電源ユニット、3台のPC構成（すべてNVIDIA）で検証<br>・HDMIおよびDisplayPortの新品ケーブル交換、DDUによるドライバークリーンインストール（現在は621.14）<br>・解像度変更（4K、1440p、1080p）<br>・Windows 11のレジストリ調整、および2種類の有料最適化ツールの使用<br>・電気工事士によるメーターおよび分電盤の接地（アース）工事（中性線と接地間は現在0V近く）<br><br>【現在のPC構成】<br>・GPU: RTX 5080<br>・CPU: Ryzen 7 9800X3D<br>・マザーボード: MSI X870 Tomahawk<br>・メモリ: G.Skill 2x16 GB DDR5-6000 CL26 (EXPO)<br>・電源: Thermaltake Toughpower GT 1200W<br>・OS: Windows 11 IoT Enterprise LTSC 24H2<br><br>どのようなヒントでも構いませんので知恵をお貸しください。ケーブルの脱着やPC再起動では直らず、なぜモニタの電源コード完全遮断（完全放電）でのみ直るのでしょうか？ また、なぜ深夜帯になると極めて良好に動作するのでしょうか？<br>類似の経験や解決策をご存じの方がいらっしゃいましたら、どんなに奇抜な内容でも構いませんので教えていただけると幸いです。<br>ご覧いただきありがとうございました。</div></div>
+<div class="rc-tree">
+<div class="rc-node" id="c-bb_p129550"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">Low Latency Mode（低遅延モード）の設定は何を使っていますか？Reflexが効いていないか確認してみてください。視界の端がボケると言っていたので気になりました。</div></div></div>
+<div class="rc-node" id="c-bb_p129551"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">別の家やマンションに引っ越してみる必要がありますね。ただ、それでもこの問題を解決できる確率は低いですが。</div></div></div>
+<div class="rc-node" id="c-bb_p129558"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">モニタの音声出力を有効にした場合と無効にした場合で、挙動がどう変わるか試してみていただけますか？</div></div></div>
+<div class="rc-node" id="c-bb_p129562"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">やあ！今はオフに設定しています。それがこれまで試した中で一番マシな組み合わせだったからです。有効にしていると、マッチが進むにつれて、あるいは数マッチ遊んだ後に操作感が悪化していくように感じます。最後に使ってからしばらく経つので、もう一度試して確認してみますね。</div></div></div>
+<div class="rc-node" id="c-bb_p129564"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">やあ！過去6年間で6回引越しをしていて、別の街に引っ越したこともあれば、同じ街の別の家に移ったこともあります。その全期間の中でゲームが快適に動いていたのは『MW3』の時期だけでした。奇妙なのは、全く同じ家で『MW2』をプレイしていた時は問題が発生していたことです。一体何が原因だと思いますか？</div></div></div>
+<div class="rc-node" id="c-bb_p129565"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">（返信元: bb_p129558）<br>やあ！現在は Sound Blaster AE-9 というサウンドカードを使っています。サウンドカードを外してマザーボードのオンボードオーディオを使ったり、検証中にヘッドホンをモニタの端子に直接挿してプレイしたこともあります。モニタの設定メニューを確認して、音声を完全にオフにする項目があるか見てみます。その検証はまだ試していなかったと思います。</div></div></div>
+<div class="rc-node" id="c-bb_p129572"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー4</span><span class="rc-score">+1 pts</span></div><div class="rc-body">これは誰も解決できていない根深い問題ですから、時間を無駄にしない方がいいですよ。私もまったく同じ症状を抱えていて、解決のために大金を費やしましたが成果はありませんでした。「解決策」と謳われるものはすべて嘘か、ごく短時間しか効果がないものばかりでした。この有名配信者の動画を見てみてください。彼も2ヶ月以上この問題に悩まされ、その後理由もわからず自然に消え去りました。動画の最初の2つのクリップでは発色が狂い弾が当たっていないのに対し、後半のクリップでは発色が改善しヒット登録が明らかに良くなっているのが分かります。配信中にどうやって直したのか訊いたら、Windowsをクリーンインストールしただけと言われました（正直、彼らチューバーは真の解決法を隠すために嘘をついている気がしますが）。https://youtu.be/g1hpFaWu6J8?si=s9WGhuL8MgVuQHRJ</div></div></div>
+<div class="rc-node" id="c-bb_p129577"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">（返信元: bb_p129572）<br>やあ！誰ひとり原因を知らないなんてこと、あるわけがないですよね。同じ症状を報告している人は見かけましたが、確固たる解決策は見つかりませんでした。いや、無数の「解決法」自体は見かけましたが、私に効果があったものは一つもありませんでした。思いつく限りのことはやり尽くしましたし、普通なら思いつかないようなことまで試しました（笑）。正直、プレイする意欲すら失いかけています。その配信者はどのバージョンのWindowsを入れたか言っていましたか？ 本当に自己中心的な人がいて困りますね。</div></div></div>
+<div class="rc-node" id="c-bb_p129578"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー5</span><span class="rc-score">+1 pts</span></div><div class="rc-body">この問題は明らかに身体や個人に起因する何かです。この掲示板がその方向性で検討を始めるきっかけになればと思います。私が話をしたFACEIT Elo 3,000〜4,000台の半プロ選手たちも、ブートキャンプやオフライン大会の現場でさえ同じ遅延を感じたと口を揃えて言っています。ある選手はLAN大会でmolodoy選手と対戦した際、相手は何ともなさそうなのに自分だけ同じ現象が起きていたと言っていました。実力のあるプレイヤーたちが全く同じ症状を証言しているのです。静電気や人体が発するエネルギーの影響かもしれません。実際、AIM BOOTZの練習中にマウスやキーボードから完全に手を離し、30秒ほど放置してから触ると、短時間（30秒間ほど）だけ入力遅延が消え、そこから徐々に悪化していく現象が起きます。IT企業のオフィスでモニタの表示をカットさせていたIKEA製椅子の静電気に関する記事もあります。https://www.tomshardware.com/news/ikea-chair-shuts-down-monitors-it-company。また、私が試して丸一日デシンクが完全に消え、比較的安定した方法として、マザーボードから全オーディオデバイスを取り外し無効化してデスマッチ等をプレイする方法がありました。数日経つと悪化し戻るかもしれませんが、複数の要素が重なってこの劣化を引き起こしているはずです。解決の鍵は、「なぜランダムな対処法が一時的にシステムを『リフレッシュ』させるのか」を突き止めることです。マウスの新規購入、マウスパッドの交換、新PCの構築、Windowsの再インストールなど、あらゆる変更が一時的なエネルギーのリフレッシュを生み出しているのです。</div></div></div>
+<div class="rc-node" id="c-bb_p129579"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">（返信元: bb_p129578）<br>やあ！もうここまで来たら、この世のどんな奇想天外な理由であっても驚きません。自分たちの制御や理解を超えた変数が存在する可能性はあると思っています。ただ、自分が呪われた不運な人間だとは思い込まずにいたいです。皆生きているだけで恵まれていますが、私自身がその「恵まれていない側の人間」だとは思っていません。なぜなら、過去に長期間ゲームが極めて快適に動作していた時期があったからです。本文にも書いた通り、去年の『BO7』は最高に快適で、極めて厳しいSBMM環境下でもKD 2.6を出せました。2024年の『MW3』の時も絶好調でした。もちろん年間12ヶ月のうち3ヶ月ほどは理由不明で悪化する時期もありましたが、突然悪くなり、突然直るのです。だから自分が呪われた手を持っているとは思いません（笑）。紹介してくれた椅子の静電気の記事は本当に恐ろしいですね。環境の中にそんな罠があるとは想像もつきません。だからどんな突拍子もない意見でも排除すべきではないですね。また、この症状に直面しているのはごく一部の人々だけだと感じています。あるいは、大勢が発症しているものの気づける感度を持っているのが一部だけ、という説もありますよね。問題に直面していても鈍感で気づかず、単に回線のせいにしている人も多いはずです。絶対に解決策はあると信じています。原因が環境の複合要素なのか自分自身にあるのかは分かりませんが、解決策が存在しないなんて信じたくありません。掲示板で他人に効果があった方法が自分には効かないのを見ると、異なる原因が非常によく似た症状を引き起こしているのだと感じます。</div></div></div>
+</div>
+        </section>
+
+        <section class="analysis-section">
+          <div class="section-header">
+            <h2 class="section-title">ひとことノート</h2>
+          </div>
+          <div class="analysis-prose">
+            <p class="analysis-para">海外の競技FPSコミュニティやディスプレイ検証フォーラムにおいて、「フレームレートは高く維持されているにもかかわらず、プレイ時間の経過とともに操作感が重くなり、着弾判定（Hit Registration）や視認性が悪化する」という謎のインプットラグ悪化現象は長年議論の対象となっています。</p>
+<h3 class="analysis-subhead">1. モニタの主電源遮断による改善のメカニズム</h3>
+<p class="analysis-para">本スレッドで最も注目されているのは、DisplayPortケーブルの抜差しやOSの再起動では変化がないものの、「モニタの電源コードを物理的に抜いて完全放電させる」と一時的に鮮明さと応答性が復元する点です。液晶やOLEDパネル内部のスケーラー基板や内部バッファ、あるいは内部回路に帯電した静電気・電荷が、映像同期（Display Port Configuration Dataなど）に微小なズレを生じさせている可能性が考察されています。特定のゲーミング椅子（IKEAのMarkus等）が立着席時に強力な静電気を発生させ、モニタの表示を遮断させた事例（Tom&#x27;s Hardware掲載）のように、環境由来の帯電が影響を与えるケースが実証されています。</p>
+<h3 class="analysis-subhead">2. オーディオドライバおよびハードウェア干渉</h3>
+<p class="analysis-para">コメント欄では、マザーボード上のオンボードオーディオやサウンドカード（Sound Blaster等）を無効化することで、システムのDPC Latency（Deferred Procedure Call遅延）や割り込み処理の競合が解消され、一時的にデシンク（同期ズレ）が消滅したという体験談が挙がっています。Windowsにおける音響デバイスとグラフィックドライバー間の競合は、FPSゲームにおける内部フレーム処理の遅延要因になり得ることが知られています。</p>
+<h3 class="analysis-subhead">3. 人体帯電説や時間帯による電力・回線密度の影響</h3>
+<p class="analysis-para">スレッド内では、プロゲーマー層（FACEIT高Elo層）でも大会環境やブートキャンプで同様の遅延を感じるプレイヤーが存在することが語られています。深夜帯に動作が改善する理由としては、地域電力網のノイズ減少（インバーター家電の使用停止による高調波ノイズ低下）や、ISP側のノード混雑緩和によるパケット到達精度の向上が考えられますが、現時点では「単一のパーツ交換では根治せず、複数の環境要素が複合して発生している」という見方が有力です。</p>
+          </div>
+        </section>
+
+        <nav class="related-section" aria-label="その他のスレッド">
+          <div class="section-header">
+            <h2 class="section-title">他のスレッド</h2>
+            <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
+          </div>
+          <ul class="related-list">
+            <li class="related-item"><a class="related-link" href="bb_15940.html">入力遅延とデシンクの原因は静電気？海外フォーラムでの主張と厳しい反論</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 7件</div></li><li class="related-item"><a class="related-link" href="ocn_1713090.html">マウスのクリック荷重を極限まで軽くする方法とスイッチ改造の現実</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 15件</div></li><li class="related-item"><a class="related-link" href="bb_15461.html">オンラインゲームの「サーバー遅延・ヒット登録ズレ（Desync）」の原因はPON光回線かISPルーティングか</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 14件</div></li><li class="related-item"><a class="related-link" href="bb_14302.html">【入力遅延・スタッター解消劇】CPUとマザーボード刷新で解決かと思いきや……最終的に原因不明で問題が再発した悲劇</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 9件</div></li><li class="related-item"><a class="related-link" href="bb_15937.html">15年続くPCの入力遅延・同期ズレ問題の泥沼と、不毛な議論の総括</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 12件</div></li>
+          </ul>
+        </nav>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
+        </form>
+
+        <section class="gear-section">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          <p class="analysis-para">このスレッドでは特定製品の指定はありません（エイム技術・設定中心の議論）。</p>
+        </section>
+
+        <section class="x-account-section"><div class="section-header"><h2 class="section-title">X (Twitter)</h2></div><div class="x-account-box"><a class="x-account-link" href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp ↗</a></div></section>
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview / Overclock.net / Blur Busters</div>
+        <div>UPDATED: 2026.12.24 · 538 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
+        <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {
+      const u = window.location.href;
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }
+    function copyPageUrl(btn) {
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+  </script>
+</body>
+</html>

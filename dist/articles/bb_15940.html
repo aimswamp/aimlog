@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>入力遅延とデシンクの原因は静電気？海外フォーラムでの主張と厳しい反論 | エイム沼の海外ログ</title>
+  <meta name="description" content="入力遅延やデシンクの真因を「静電気」だと主張するスレ主に対し、海外フォーラムの住民から懐疑的なツッコミが相次ぐ議論。USB 2.0ポートの活用や湿度の捉え方など、PC環境における入力遅延論争の実態を追います。 静電気は一時的な放電現象であり、24時間PCに悪影響を与え続ける入力遅延の原因にはなり得ないという…">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GVJ6WP67D7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GVJ6WP67D7');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
+      var itemName = a.dataset.itemName || '';
+      if (!itemName) {
+        var card = a.closest('.gear-row, .rank-row, .device-summary-box, .device-index-row');
+        var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hero-name, .device-index-name') : null;
+        itemName = nameEl ? nameEl.textContent.trim() : '';
+      }
+      gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
+    });
+  </script>
+  <link rel="canonical" href="https://aimswamp.com/articles/bb_15940.html">
+  <link rel="alternate" type="application/atom+xml" title="エイム沼の海外ログ Atom Feed" href="https://aimswamp.com/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="入力遅延とデシンクの原因は静電気？海外フォーラムでの主張と厳しい反論 | エイム沼の海外ログ">
+  <meta property="og:description" content="入力遅延やデシンクの真因を「静電気」だと主張するスレ主に対し、海外フォーラムの住民から懐疑的なツッコミが相次ぐ議論。USB 2.0ポートの活用や湿度の捉え方など、PC環境における入力遅延論争の実態を追います。 静電気は一時的な放電現象であり、24時間PCに悪影響を与え続ける入力遅延の原因にはなり得ないという…">
+  <meta property="og:url" content="https://aimswamp.com/articles/bb_15940.html">
+  <meta property="og:image" content="https://aimswamp.com/ogp/ogp-aim.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.com/ogp/ogp-aim.png">
+  <meta name="twitter:site" content="@aimswamp">
+  <meta name="twitter:title" content="入力遅延とデシンクの原因は静電気？海外フォーラムでの主張と厳しい反論 | エイム沼の海外ログ">
+  <meta name="twitter:description" content="入力遅延やデシンクの真因を「静電気」だと主張するスレ主に対し、海外フォーラムの住民から懐疑的なツッコミが相次ぐ議論。USB 2.0ポートの活用や湿度の捉え方など、PC環境における入力遅延論争の実態を追います。 静電気は一時的な放電現象であり、24時間PCに悪影響を与え続ける入力遅延の原因にはなり得ないという…">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "入力遅延とデシンクの原因は静電気？海外フォーラムでの主張と厳しい反論", "text": "みんな、また俺だよ。\nここ数年の間に、俺は自分自身の経験からデシンク（同期ズレ）や入力遅延の問題について多くのことを学んだ。\n昔からこの話題に懐疑的だったわけじゃないんだけど、時が経つにつれて——自分や他の人の経験を通して——それは誤解だったと気づいたんだ。\n最終的に、俺は技術的な問題をすべて解決した！\nでも、昼夜を問わず発生する問題は未だに取り除けていない。\nそして俺の場合、この問題の原因は「静電気」なんだ。\nこの問題に対処するために加湿器を使ってみたけど、効果はなかった。この問題にはいろいろな解決策があるのは知っているけど、そこには一定のニュアンス（微妙な違い）が関わってくるんだ。\nhttps://attackshark.com/blogs/knowledge ... jitter-fix", "description": "入力遅延やデシンクの真因を「静電気」だと主張するスレ主に対し、海外フォーラムの住民から懐疑的なツッコミが相次ぐ議論。USB 2.0ポートの活用や湿度の捉え方など、PC環境における入力遅延論争の実態を追います。 静電気は一時的な放電現象であり、24時間PCに悪影響を与え続ける入力遅延の原因にはなり得ないという…", "inLanguage": "ja", "url": "https://aimswamp.com/articles/bb_15940.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.com/articles/bb_15940.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "datePublished": "2026-12-23T16:10:41.548133+00:00", "dateModified": "2026-12-23T16:10:41.548133+00:00", "commentCount": 7, "articleSection": "AIM練習・理論", "image": "https://aimswamp.com/ogp/ogp-aim.png", "comment": [{"@type": "Comment", "text": "俺の知る限り、こいつはすでにセキュアブートか何かよくわからないソフトウェアの調整で入力遅延を直したはずなんだけどな（笑）", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/bb_15940.html"}, "datePublished": "2026-12-23T16:10:41.548133+00:00"}, {"@type": "Comment", "text": "デシンクと入力遅延の問題に対する1つ目の解決策は、BIOSとWindowsを設定することだ。\nマウスとキーボードを特別なUSBポートに接続する。\n2つ目の解決策は、静電気を除去することだ。\n（静電気の影響を減らす回避策があり、その方法はすべてのデバイスを有線モードで使用することだ。）\n1つ目の解決策が実行されていなければ2つ目の解決策は機能しないし、その逆もまた然りだ。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/bb_15940.html"}, "datePublished": "2026-12-23T16:10:41.548133+00:00"}, {"@type": "Comment", "text": "「特別なポート」なんてものは存在しない。最適なパフォーマンスを得るには標準的な黒いUSB 2.0ポートを使う必要があるし、問題の原因も静電気ではない。その絶え間ないデタラメと戯言はよそでやってくれ。静電気は文字通りただの一時的な放電であって、24時間365日PCに影響を与え続けるようなものではない。だから仮に静電気が問題だったとしても、5秒間続いて元に戻るはずだ。", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/bb_15940.html"}, "datePublished": "2026-12-23T16:10:41.548133+00:00"}, {"@type": "Comment", "text": "乾燥した気候における静電気の蓄積：布製マウスパッド上でのセンサージッターを解決する", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/bb_15940.html"}, "datePublished": "2026-12-23T16:10:41.548133+00:00"}, {"@type": "Comment", "text": "静電気から保護するには40〜50%の湿度レベルを維持するだけで十分だろうか？\n40%という数字だけでは保護は保証されない。重要なのは相対湿度ではなく絶対湿度——つまり空気1立方メートルあたりの水分量（グラム数）だ。25℃で40%の場合、空気中には9.2 g/m³の水分が含まれているが、15℃で同じ40%の場合、わずか5.1 g/m³しか含まれていない。これはほぼ半分だ。\nしたがって、低温下では相対湿度が60%であっても望ましい効果が得られない可能性がある。温度と湿度の組み合わせに注目する必要がある。空気が暖かいほど、電荷を分散させるために利用できる水蒸気が多くなるんだ。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/bb_15940.html"}, "datePublished": "2026-12-23T16:10:41.548133+00:00"}, {"@type": "Comment", "text": "＞乾燥した気候における静電気の蓄積：布製マウスパッド上でのセンサージッターを解決する\nそれは単に企業が「遅延のない」マウスやマウスパッドを君に売りつけようとしているだけだ。なぜそんなデタラメを信じるんだ？attackshark.com（笑）、実に信頼できるウェブサイトだな。", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/bb_15940.html"}, "datePublished": "2026-12-23T16:10:41.548133+00:00"}, {"@type": "Comment", "text": "＞乾燥した気候における静電気の蓄積：布製マウスパッド上でのセンサージッターを解決する\n俺は非常に高温多湿な環境に住んでいるが何の助けにもならないし、除湿機を使ってもダメだ。", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/bb_15940.html"}, "datePublished": "2026-12-23T16:10:41.548133+00:00"}], "isBasedOn": "https://forums.blurbusters.com/viewtopic.php?t=15940"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.com/"}, {"@type": "ListItem", "position": 2, "name": "AIM練習・理論", "item": "https://aimswamp.com/index.html?sub=FPSAimTrainer"}, {"@type": "ListItem", "position": 3, "name": "入力遅延とデシンクの原因は静電気？海外フォーラムでの主張と厳しい反論", "item": "https://aimswamp.com/articles/bb_15940.html"}]}]</script>
+  <link rel="stylesheet" href="../style.css?v=a3cdbdc8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=optional" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">スレッド一覧</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a>
+            <span class="meta-sep">/</span>
+            <span>コメント 7件</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">入力遅延とデシンクの原因は静電気？海外フォーラムでの主張と厳しい反論</h1>
+          <p class="thread-source-line">
+            元スレッド: <a href="https://forums.blurbusters.com/viewtopic.php?t=15940" target="_blank" rel="noopener">causes of input lag, desync.</a>
+          </p>
+        </header>
+
+        <section class="consensus-sheet">
+          <p class="consensus-hook">入力遅延やデシンクの真因を「静電気」だと主張するスレ主に対し、海外フォーラムの住民から懐疑的なツッコミが相次ぐ議論。USB 2.0ポートの活用や湿度の捉え方など、PC環境における入力遅延論争の実態を追います。</p>
+          <div class="consensus-head">スレッドの要点</div>
+          <ul class="consensus-list"><li>静電気は一時的な放電現象であり、24時間PCに悪影響を与え続ける入力遅延の原因にはなり得ないという反論が強い。</li><li>マウスやキーボードは「特別なポート」ではなく、標準的な黒いUSB 2.0ポートに接続するのが最適とされている。</li><li>静電気対策やセンサーのジッター改善を謳うメーカーのブログ記事は、自社製品を売るための宣伝に過ぎないという懐疑的な見方が多い。</li></ul>
+        </section>
+
+        <section class="thread-log-section">
+          <div class="section-header">
+            <h2 class="section-title">コメント（7件）</h2>
+          </div>
+          <div class="rc-op-post" id="op-post"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span></div><div class="rc-body">みんな、また俺だよ。<br>ここ数年の間に、俺は自分自身の経験からデシンク（同期ズレ）や入力遅延の問題について多くのことを学んだ。<br>昔からこの話題に懐疑的だったわけじゃないんだけど、時が経つにつれて——自分や他の人の経験を通して——それは誤解だったと気づいたんだ。<br>最終的に、俺は技術的な問題をすべて解決した！<br>でも、昼夜を問わず発生する問題は未だに取り除けていない。<br>そして俺の場合、この問題の原因は「静電気」なんだ。<br>この問題に対処するために加湿器を使ってみたけど、効果はなかった。この問題にはいろいろな解決策があるのは知っているけど、そこには一定のニュアンス（微妙な違い）が関わってくるんだ。<br>https://attackshark.com/blogs/knowledge ... jitter-fix</div></div>
+<div class="rc-tree">
+<div class="rc-node" id="c-bb_p129489"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">俺の知る限り、こいつはすでにセキュアブートか何かよくわからないソフトウェアの調整で入力遅延を直したはずなんだけどな（笑）</div></div></div>
+<div class="rc-node" id="c-bb_p129493"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">デシンクと入力遅延の問題に対する1つ目の解決策は、BIOSとWindowsを設定することだ。<br>マウスとキーボードを特別なUSBポートに接続する。<br>2つ目の解決策は、静電気を除去することだ。<br>（静電気の影響を減らす回避策があり、その方法はすべてのデバイスを有線モードで使用することだ。）<br>1つ目の解決策が実行されていなければ2つ目の解決策は機能しないし、その逆もまた然りだ。</div></div></div>
+<div class="rc-node" id="c-bb_p129499"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">「特別なポート」なんてものは存在しない。最適なパフォーマンスを得るには標準的な黒いUSB 2.0ポートを使う必要があるし、問題の原因も静電気ではない。その絶え間ないデタラメと戯言はよそでやってくれ。静電気は文字通りただの一時的な放電であって、24時間365日PCに影響を与え続けるようなものではない。だから仮に静電気が問題だったとしても、5秒間続いて元に戻るはずだ。</div></div></div>
+<div class="rc-node" id="c-bb_p129543"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">乾燥した気候における静電気の蓄積：布製マウスパッド上でのセンサージッターを解決する</div></div></div>
+<div class="rc-node" id="c-bb_p129544"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">静電気から保護するには40〜50%の湿度レベルを維持するだけで十分だろうか？<br>40%という数字だけでは保護は保証されない。重要なのは相対湿度ではなく絶対湿度——つまり空気1立方メートルあたりの水分量（グラム数）だ。25℃で40%の場合、空気中には9.2 g/m³の水分が含まれているが、15℃で同じ40%の場合、わずか5.1 g/m³しか含まれていない。これはほぼ半分だ。<br>したがって、低温下では相対湿度が60%であっても望ましい効果が得られない可能性がある。温度と湿度の組み合わせに注目する必要がある。空気が暖かいほど、電荷を分散させるために利用できる水蒸気が多くなるんだ。</div></div></div>
+<div class="rc-node" id="c-bb_p129549"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">＞乾燥した気候における静電気の蓄積：布製マウスパッド上でのセンサージッターを解決する<br>それは単に企業が「遅延のない」マウスやマウスパッドを君に売りつけようとしているだけだ。なぜそんなデタラメを信じるんだ？attackshark.com（笑）、実に信頼できるウェブサイトだな。</div></div></div>
+<div class="rc-node" id="c-bb_p129559"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">＞乾燥した気候における静電気の蓄積：布製マウスパッド上でのセンサージッターを解決する<br>俺は非常に高温多湿な環境に住んでいるが何の助けにもならないし、除湿機を使ってもダメだ。</div></div></div>
+</div>
+        </section>
+
+        <section class="analysis-section">
+          <div class="section-header">
+            <h2 class="section-title">ひとことノート</h2>
+          </div>
+          <div class="analysis-prose">
+            <h3 class="analysis-subhead">1. 議論の背景：入力遅延と「静電気原因説」</h3>
+<p class="analysis-para">Blur Busters Forumsなどの海外ハードウェア・遅延検証コミュニティでは、原因不明の入力遅延（インプットラグ）やゲームの同期ズレ（デシンク）について日夜議論が交わされています。今回のスレッドでは、スレ主が「技術的な問題はすべて解決したが、昼夜を問わず発生する問題の原因は静電気である」と主張し、加湿器を使っても改善しなかったと述べています。さらに、BIOSやWindowsの設定、特別なUSBポートへの接続、そしてすべてのデバイスを有線モードで使用することによる静電気の排除が解決策だと語っています。</p>
+<h3 class="analysis-subhead">2. 「特別なUSBポート」とUSB 2.0の定説</h3>
+<p class="analysis-para">スレ主の「マウスやキーボードを特別なUSBポートに接続する」という主張に対し、他のユーザーからは「特別なポートなど存在しない。最適なパフォーマンスを得るには標準的な黒いUSB 2.0ポートを使うべきだ」と明確に否定されています。実際に競技シーンや遅延を気にするユーザーの間では、チップセット経由ではなくCPU直結やシンプルな構成のUSB 2.0ポートが安定性やポーリングレートの観点から好まれる傾向があります。また、静電気原因説に対しても「静電気は文字通り一瞬の放電であり、24時間365日PCに影響を与え続けるようなものではない。仮に問題が起きたとしても5秒で元に戻るはずだ」と手厳しい批判が寄せられています。</p>
+<h3 class="analysis-subhead">3. 絶対湿度とマーケティングへの懐疑論</h3>
+<p class="analysis-para">スレ主は静電気対策として相対湿度（40〜50%）ではなく「絶対湿度（空気1立方メートルあたりの水分量）」が重要であり、気温が低いと相対湿度60%でも十分な効果が得られないと解説しています。しかし、これに対して「非常に高温多湿な環境に住んでいるが改善しないし、除湿機を使ってもダメだ」という実体験に基づく反論も出ています。さらに、スレ主が根拠として貼ったAttack Sharkのブログ記事（乾燥した気候での静電気蓄積と布製マウスパッド上のセンサージッター解決法）についても、「遅延のないマウスやマウスパッドを売りたい企業が書いた宣伝文句をなぜ信じるのか」と、メーカー発の情報を鵜呑みにすることへの強い懐疑論で締めくくられています。</p>
+          </div>
+        </section>
+
+        <nav class="related-section" aria-label="その他のスレッド">
+          <div class="section-header">
+            <h2 class="section-title">他のスレッド</h2>
+            <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
+          </div>
+          <ul class="related-list">
+            <li class="related-item"><a class="related-link" href="bb_15943.html">ゲーム操作が重く遅くなる謎の現象はモニタのコンセント抜差しで一時改善？電磁波や静電気の影響か</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 10件</div></li><li class="related-item"><a class="related-link" href="bb_15461.html">オンラインゲームの「サーバー遅延・ヒット登録ズレ（Desync）」の原因はPON光回線かISPルーティングか</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 14件</div></li><li class="related-item"><a class="related-link" href="bb_14302.html">【入力遅延・スタッター解消劇】CPUとマザーボード刷新で解決かと思いきや……最終的に原因不明で問題が再発した悲劇</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 9件</div></li><li class="related-item"><a class="related-link" href="bb_15937.html">15年続くPCの入力遅延・同期ズレ問題の泥沼と、不毛な議論の総括</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 12件</div></li><li class="related-item"><a class="related-link" href="bb_15945.html">入力遅延の正体は電気ではなくWindowsのモニター音声出力だった？</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 5件</div></li>
+          </ul>
+        </nav>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
+        </form>
+
+        <section class="gear-section">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          <p class="analysis-para">このスレッドでは特定製品の指定はありません（エイム技術・設定中心の議論）。</p>
+        </section>
+
+        <section class="x-account-section"><div class="section-header"><h2 class="section-title">X (Twitter)</h2></div><div class="x-account-box"><a class="x-account-link" href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp ↗</a></div></section>
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview / Overclock.net / Blur Busters</div>
+        <div>UPDATED: 2026.12.24 · 538 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
+        <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {
+      const u = window.location.href;
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }
+    function copyPageUrl(btn) {
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+  </script>
+</body>
+</html>

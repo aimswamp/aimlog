@@ -5,10 +5,50 @@
   <id>https://aimswamp.com/</id>
   <link href="https://aimswamp.com/" rel="alternate" type="text/html"/>
   <link href="https://aimswamp.com/feed.xml" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-23T02:15:45Z</updated>
+  <updated>2026-12-23T16:10:41Z</updated>
   <author>
     <name>エイム沼の海外ログ</name>
   </author>
+  <entry>
+    <title>入力遅延とデシンクの原因は静電気？海外フォーラムでの主張と厳しい反論</title>
+    <id>https://aimswamp.com/articles/bb_15940.html</id>
+    <link href="https://aimswamp.com/articles/bb_15940.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-23T16:10:41Z</updated>
+    <category term="AIM練習・理論"/>
+    <summary type="text">入力遅延やデシンクの真因を「静電気」だと主張するスレ主に対し、海外フォーラムの住民から懐疑的なツッコミが相次ぐ議論。USB 2.0ポートの活用や湿度の捉え方など、PC環境における入力遅延論争の実態を追います。</summary>
+  </entry>
+  <entry>
+    <title>ゲーム操作が重く遅くなる謎の現象はモニタのコンセント抜差しで一時改善？電磁波や静電気の影響か</title>
+    <id>https://aimswamp.com/articles/bb_15943.html</id>
+    <link href="https://aimswamp.com/articles/bb_15943.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-23T16:10:23Z</updated>
+    <category term="AIM練習・理論"/>
+    <summary type="text">プレイ時間経過に伴いエイムの精度低下や入力遅延が生じ、モニタの電源コードを抜差しすると一時的に直る現象について Blur Busters で議論されています。電力環境や静電気、オーディオデバイス干渉など多角的なアプローチが検討されています。</summary>
+  </entry>
+  <entry>
+    <title>マウスのクリック荷重を極限まで軽くする方法とスイッチ改造の現実</title>
+    <id>https://aimswamp.com/articles/ocn_1713090.html</id>
+    <link href="https://aimswamp.com/articles/ocn_1713090.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-23T16:08:23Z</updated>
+    <category term="マウス"/>
+    <summary type="text">市販マウスの硬いクリック感を改善し、指の負担を減らすためのスイッチ交換や内部改造について海外フォーラムで議論されています。</summary>
+  </entry>
+  <entry>
+    <title>Func MS-3のボタン無反応トラブルをファームウェア1.1cとソフト1.26で復旧した事例</title>
+    <id>https://aimswamp.com/articles/ocn_1583032.html</id>
+    <link href="https://aimswamp.com/articles/ocn_1583032.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-23T16:07:43Z</updated>
+    <category term="マウス"/>
+    <summary type="text">Func MS-3（Revision 1）にSettings Software 1.28をインストールしたところ、全ボタンが反応しなくなる不具合が発生。メーカーサイトからファイルが消える中、生き残っていたファームウェア1.1cとソフト1.26の直リンクが共有され、無事に復旧したスレッドです。</summary>
+  </entry>
+  <entry>
+    <title>MCHOSE A7 V2 Ultra+でポーリングレートが上がらない問題の原因と検証結果</title>
+    <id>https://aimswamp.com/articles/ocn_1819891.html</id>
+    <link href="https://aimswamp.com/articles/ocn_1819891.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-23T16:07:22Z</updated>
+    <category term="マウス"/>
+    <summary type="text">MCHOSE A7 V2 Ultra+において、ポーリングレートを1000Hz以上に設定しても実効値が大きく下回る症状が報告されています。各種設定の調整や有線接続、DPI変更を行っても期待通りの数値が出ない原因についてOverclock.netで議論されています。</summary>
+  </entry>
   <entry>
     <title>オンラインゲームの「サーバー遅延・ヒット登録ズレ（Desync）」の原因はPON光回線かISPルーティングか</title>
     <id>https://aimswamp.com/articles/bb_15461.html</id>
@@ -4277,7 +4317,7 @@
     <title>デバイス別・海外評判まとめ一覧 | エイム沼の海外ログ</title>
     <id>https://aimswamp.com/devices/</id>
     <link href="https://aimswamp.com/devices/" rel="alternate" type="text/html"/>
-    <updated>2026-12-23T02:15:45Z</updated>
+    <updated>2026-12-23T16:10:41Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで複数回議論されたゲーミングマウス・マウスパッド・ソール全112機種の評判まとめ一覧。</summary>
   </entry>
