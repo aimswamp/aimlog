@@ -187608,5 +187608,1908 @@
     "article_url": "https://aimswamp.com/articles/bb_15940.html",
     "x_intent_url": "https://x.com/intent/tweet?text=%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%80%8C%E5%85%A5%E5%8A%9B%E9%81%85%E5%BB%B6%E3%81%AE%E5%8E%9F%E5%9B%A0%E3%81%AF%E9%9D%99%E9%9B%BB%E6%B0%97%E3%80%8D%E3%81%AB%E5%AF%BE%E3%81%97%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0%E6%B0%91%E3%81%8C%E7%B7%8F%E3%83%84%E3%83%83%E3%82%B3%E3%83%9F%0A%E3%83%BB%E9%9D%99%E9%9B%BB%E6%B0%97%E3%81%AF%E4%B8%80%E7%9E%AC%E3%81%AE%E6%94%BE%E9%9B%BB%E3%81%A724%E6%99%82%E9%96%93PC%E3%81%AB%E5%BD%B1%E9%9F%BF%E3%81%97%E3%81%AA%E3%81%84%0A%E3%83%BB%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AF%E7%89%B9%E5%88%A5%E3%81%AA%E3%83%9D%E3%83%BC%E3%83%88%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E9%BB%92%E3%81%84USB%202.0%E3%81%8C%E6%9C%80%E9%81%A9%0A%E3%83%BB%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%AE%E9%9D%99%E9%9B%BB%E6%B0%97%E5%AF%BE%E7%AD%96%E8%A8%98%E4%BA%8B%E3%81%AF%E3%81%9F%E3%81%A0%E3%81%AE%E5%AE%A3%E4%BC%9D%E6%96%87%E5%8F%A5%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_15940.html",
     "created_at": "2026-12-23T16:10:41.548133+00:00"
+  },
+  {
+    "id": "ocn_1821637",
+    "subreddit": "MouseReview",
+    "source": "Overclock.net (Mice)",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "9950X3D/9070XT/Win 10 Input Latency Reduction Guide?",
+    "selftext_en": "I know this topic is done to death, but does anyone have a link to a quick checklist of all the things I could be doing to improve latency on my new build? I figured why not, since I just got some new parts and reinstalled the OS. I'm looking to get the best performance out of my Vaxee 8K wireless, and I would be willing to mess around in the BIOS, do light overclocking, sacrifice some fps for games if need be, etc.\nThings I've already done:\nFresh, activated, Windows 10 install...\n9950X3D/9070XT/Win 10 Input Latency Reduction Guide?",
+    "image_urls": [],
+    "score": 3,
+    "num_comments": 3,
+    "permalink": "https://www.overclock.net/threads/9950x3d-9070xt-win-10-input-latency-reduction-guide.1821637/",
+    "comments": [
+      "[+1] yea buy intel sorry I couldn't resist",
+      "[+1] Good list already, but one thing on it actually works against you on the 9950X3D : the Ultimate Performance power plan.\nThe dual-CCD X3D chips rely on AMD's driver parking the non-cache CCD when a game is running, so the game lands on the V-Cache cores. AMD's own setup guidance is Balanced power plan, Game Mode on, and Xbox Game Bar installed and up to date, since that's how Windows flags the game. With Ultimate Performance the parking often doesn't happen, and games can bounce between CCDs. That's worse for frametimes than any latency tweak gains you. Easy way to check: start a game and look at Task Manager or HWiNFO . Half the cores should show as parked.\nFor the Vaxee 8K:\nPlug the receiver into a rear USB port directly on the board, not a hub or the front panel, and use the extension cable so it's close to the mouse.\n8000Hz costs real CPU time in some games. If you see stutter or frametime spikes, 4000Hz is basically identical in feel.\nOn the GPU side: Anti-Lag 2 in games that support it, FreeSync on, and an FPS cap a few frames under your refresh rate. Then leave it. Past that point the gains get really small.",
+      "[+1] Hey, thanks for the heads up! Does that mean I shouldn't be changing the default Balanced plan settings then, too?\nI usually turn off USB selective suspend, link state power management, hard disk always on, and turn the minimum processor state up to 100%"
+    ],
+    "comment_tree": [
+      {
+        "id": "ocn_p29662655",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "yea buy intel sorry I couldn't resist",
+        "body_ja": "うん、Intelを買いましょう。ごめん、耐えきれなくて言っちゃった。"
+      },
+      {
+        "id": "ocn_p29662683",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Good list already, but one thing on it actually works against you on the 9950X3D : the Ultimate Performance power plan.\nThe dual-CCD X3D chips rely on AMD's driver parking the non-cache CCD when a game is running, so the game lands on the V-Cache cores. AMD's own setup guidance is Balanced power plan, Game Mode on, and Xbox Game Bar installed and up to date, since that's how Windows flags the game. With Ultimate Performance the parking often doesn't happen, and games can bounce between CCDs. That's worse for frametimes than any latency tweak gains you. Easy way to check: start a game and look at Task Manager or HWiNFO . Half the cores should show as parked.\nFor the Vaxee 8K:\nPlug the receiver into a rear USB port directly on the board, not a hub or the front panel, and use the extension cable so it's close to the mouse.\n8000Hz costs real CPU time in some games. If you see stutter or frametime spikes, 4000Hz is basically identical in feel.\nOn the GPU side: Anti-Lag 2 in games that support it, FreeSync on, and an FPS cap a few frames under your refresh rate. Then leave it. Past that point the gains get really small.",
+        "body_ja": "すでに良いリストができてるね。でもそのうちの1つ、9950X3Dにおいて「究極のパフォーマンス」電源プランは実は裏目に出るんだ。\nデュアルCCDのX3Dチップは、ゲーム実行時にV-CacheのないほうのCCDをAMDのドライバーが駐車（Parked）状態にして、ゲームがちゃんとV-Cache搭載コア上で動くように依存している。AMD公式の推奨構成は「バランス」電源プラン、ゲームモードON、そしてWindowsがゲームを正しく認識できるようにXbox Game Barをインストールして最新に保つことなんだ。「究極のパフォーマンス」にするとこの駐車が行われないことが多く、ゲームがCCD間を行ったり来たりしてしまう。これは遅延調整で得られるどんなメリットよりもフレームタイムを悪化させるよ。確認は簡単で、ゲームを起動してタスクマネージャーかHWiNFOを見てみればいい。半分のコアが「駐車中（Parked）」と表示されているはずだ。\n\nVAXEE 8Kについて：\nレシーバーはハブやフロントパネルではなく、マザーボード直結の背面USBポートに直接挿し、延長ケーブルを使ってマウスの近くに置いてね。\nいくつかのゲームでは8000HzはCPUリソースをかなり喰う。もしカクつきやフレームタイムのスパイクが見られるなら、4000Hzでも体感的にはほぼ同じだよ。\nGPU側は、サポートしているゲームならAnti-Lag 2を有効にし、FreeSyncをON、リフレッシュレートより数フレーム下にFPS制限をかける。あとは弄らないこと。それ以上の調整は微々たる効果しかないよ。"
+      },
+      {
+        "id": "ocn_p29662797",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Hey, thanks for the heads up! Does that mean I shouldn't be changing the default Balanced plan settings then, too?\nI usually turn off USB selective suspend, link state power management, hard disk always on, and turn the minimum processor state up to 100%",
+        "body_ja": "やあ、教えてくれてありがとう！ということは、デフォルトの「バランス」プランの設定もいじらない方がいいってことかな？\n普段はUSBの選択的サスペンドをオフにしたり、リンク状態の電力管理をオフにしたり、ハードディスクを常時オンにしたり、プロセッサの最小の状態を100%に引き上げたりしているんだけど。"
+      }
+    ],
+    "title_ja": "AMD 9950X3D環境での入力遅延軽減とVAXEE 8Kの設定最適化ガイド",
+    "hook_ja": "Ryzen 9 9950X3DとVAXEE 8Kマウスを搭載した新構成において、入力遅延を最小化するための設定手順についての議論です。電源プランや8000Hzポーリングレートの注意点など、実用的な設定ノウハウが共有されています。",
+    "op_post_ja": "このトピックが擦られ尽くしているのは百も承知ですが、新しい構成でシステム遅延を改善するためにできることのクイックチェックリストやリンクをお持ちの方はいますか？ 新しいパーツを導入してOSをクリーンインストールしたばかりなので、試してみようと思いました。VAXEE 8K ワイヤレスの最高のパフォーマンスを引き出したいと考えており、必要であればBIOS調整や軽いオーバークロック、一部ゲームでのFPSの犠牲などもいといません。\nすでに実施済みのこと：\nクリーンインストール＆アクティベート済みのWindows 10...",
+    "consensus_points": [
+      "9950X3Dなどの2CCD X3D CPUでは「究極のパフォーマンス」電源プランはコアの駐車（Parked）機能を阻害するため「バランス」設定とゲームモードが推奨される",
+      "VAXEE 8Kなどの高ポーリングレートはドングルをマザーボード直結の背面USBポートに刺し、延長ケーブルでマウスに近づける必要がある",
+      "8000Hzでスタッターやフレームタイムのスパイクが発生する場合は4000Hzへの下げが推奨され、体感差はほぼ皆無とされる"
+    ],
+    "detailed_analysis_ja": "Overclock.netにおける本スレッドでは、最新のハイエンドAMD CPU（Ryzen 9 9950X3D）と8000Hz対応ワイヤレスマウス（VAXEE 8K）を組み合わせた際の、システム遅延短縮とフレームタイム安定化の手法が議論されています。\n\n【1. デュアルCCD X3Dプロセッサと電源プランの罠】\n従来、Windowsの入力遅延削減の手法として「究極のパフォーマンス（Ultimate Performance）」や「高パフォーマンス」電源プランが推奨されてきました。しかし、Ryzen 9 9950X3Dや7950X3DといったデュアルCCD構成の3D V-Cache搭載CPUでは、ゲーム実行時に3D V-Cacheを備える片方のCCDに処理を集中させ、もう片方のCCDをスリープ（駐車/Parked）させる必要があります。電源プランを最高パフォーマンス系に固定すると、このコア駐車機能が正常に作動せず、スレッドが異なるCCD間を頻繁に行き来することでかえってフレームタイムの悪化やマイクロスタッターが発生します。そのため、AMDの公式推奨通り「バランス」プラン＋「ゲームモードON」＋「Xbox Game Bar有効」の組み合わせが最も遅延とフレームタイムの安定性に優れます。\n\n【2. 8000Hz ポーリングレートの最適化】\n8000HzポーリングレートはPCへのCPU負荷が極めて高く、一部のゲームタイトルや設定ではフレームタイムのスパイクを引き起こします。安定したトラッキング性能を得るためには、レシーバーをフロントパネルやUSBハブではなく、マザーボード背面のUSBポートへ直接接続し、付属の延長ケーブルを用いてマウス本体の至近距離に配置することが必須となります。スタッターが生じる場合は、実用上の差が極めて小さい4000Hzへのダウンセッティングが推奨されます。",
+    "devices": [
+      {
+        "name": "VAXEE 8K",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "8000Hz動作時はマザーボード直結の背面ポートへの接続と延長ケーブルの使用が推奨される。負荷が高い場合は4000Hzでの運用が好相性。"
+      }
+    ],
+    "x_main_post": "9950X3DとVAXEE 8K環境での遅延対策は設定の罠に注意！\n・究極のパフォーマンス電源プランはコア駐車を阻害し逆効果、「バランス」が推奨\n・8000Hzはレシーバーを背面ポート直結＆延長 cable必須\n・フレームタイムの乱れがあれば4000Hz運用が安心",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "9950X3Dで入力遅延を最小にしたいのだ！",
+        "caption": "入力遅延を減らしたい！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "最高パフォーマンス電源プランは実はNGなんだよね！",
+        "caption": "最高パフォーマンスはNG？"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "えっ、設定を上げるのが正義じゃないのだ？",
+        "caption": "設定上げるのが正義じゃない？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "2CCD構成はコアの駐車が必要だからバランス設定がベストなんだよ！",
+        "caption": "バランス設定がベスト"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "VAXEE 8Kも直結背面ポート＋延長ケーブルが推奨されてるよ！",
+        "caption": "8Kレシーバーの配置注意"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "スタッターが出るなら4000Hzに下げるのも手なのだ！",
+        "caption": "カクつくなら4000Hzへ"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただGame Bar有効化やAnti-Lag 2の設定も忘れないでね！",
+        "caption": "各種設定の注意点"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "ocn_p29662655",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "うん、Intelを買いましょう。ごめん、耐えきれなくて言っちゃった。"
+      },
+      {
+        "id": "ocn_p29662683",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "すでに良いリストができてるね。でもそのうちの1つ、9950X3Dにおいて「究極のパフォーマンス」電源プランは実は裏目に出るんだ。\nデュアルCCDのX3Dチップは、ゲーム実行時にV-CacheのないほうのCCDをAMDのドライバーが駐車（Parked）状態にして、ゲームがちゃんとV-Cache搭載コア上で動くように依存している。AMD公式の推奨構成は「バランス」電源プラン、ゲームモードON、そしてWindowsがゲームを正しく認識できるようにXbox Game Barをインストールして最新に保つことなんだ。「究極のパフォーマンス」にするとこの駐車が行われないことが多く、ゲームがCCD間を行ったり来たりしてしまう。これは遅延調整で得られるどんなメリットよりもフレームタイムを悪化させるよ。確認は簡単で、ゲームを起動してタスクマネージャーかHWiNFOを見てみればいい。半分のコアが「駐車中（Parked）」と表示されているはずだ。\n\nVAXEE 8Kについて：\nレシーバーはハブやフロントパネルではなく、マザーボード直結の背面USBポートに直接挿し、延長ケーブルを使ってマウスの近くに置いてね。\nいくつかのゲームでは8000HzはCPUリソースをかなり喰う。もしカクつきやフレームタイムのスパイクが見られるなら、4000Hzでも体感的にはほぼ同じだよ。\nGPU側は、サポートしているゲームならAnti-Lag 2を有効にし、FreeSyncをON、リフレッシュレートより数フレーム下にFPS制限をかける。あとは弄らないこと。それ以上の調整は微々たる効果しかないよ。"
+      },
+      {
+        "id": "ocn_p29662797",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "やあ、教えてくれてありがとう！ということは、デフォルトの「バランス」プランの設定もいじらない方がいいってことかな？\n普段はUSBの選択的サスペンドをオフにしたり、リンク状態の電力管理をオフにしたり、ハードディスクを常時オンにしたり、プロセッサの最小の状態を100%に引き上げたりしているんだけど。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/ocn_1821637.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=9950X3D%E3%81%A8VAXEE%208K%E7%92%B0%E5%A2%83%E3%81%A7%E3%81%AE%E9%81%85%E5%BB%B6%E5%AF%BE%E7%AD%96%E3%81%AF%E8%A8%AD%E5%AE%9A%E3%81%AE%E7%BD%A0%E3%81%AB%E6%B3%A8%E6%84%8F%EF%BC%81%0A%E3%83%BB%E7%A9%B6%E6%A5%B5%E3%81%AE%E3%83%91%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%B3%E3%82%B9%E9%9B%BB%E6%BA%90%E3%83%97%E3%83%A9%E3%83%B3%E3%81%AF%E3%82%B3%E3%82%A2%E9%A7%90%E8%BB%8A%E3%82%92%E9%98%BB%E5%AE%B3%E3%81%97%E9%80%86%E5%8A%B9%E6%9E%9C%E3%80%81%E3%80%8C%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9%E3%80%8D%E3%81%8C%E6%8E%A8%E5%A5%A8%0A%E3%83%BB8000Hz%E3%81%AF%E3%83%AC%E3%82%B7%E3%83%BC%E3%83%90%E3%83%BC%E3%82%92%E8%83%8C%E9%9D%A2%E3%83%9D%E3%83%BC%E3%83%88%E7%9B%B4%E7%B5%90%EF%BC%86%E5%BB%B6%E9%95%B7%20cable%E5%BF%85%E9%A0%88%0A%E3%83%BB%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%82%BF%E3%82%A4%E3%83%A0%E3%81%AE%E4%B9%B1%E3%82%8C%E3%81%8C%E3%81%82%E3%82%8C%E3%81%B04000Hz%E9%81%8B%E7%94%A8%E3%81%8C%E5%AE%89%E5%BF%83%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1821637.html",
+    "created_at": "2026-12-24T16:01:57.060098+00:00"
+  },
+  {
+    "id": "ocn_1590569",
+    "subreddit": "MouseReview",
+    "source": "Overclock.net (Mice)",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "MouseTester Software Reloaded",
+    "selftext_en": "MouseTester Software Reloaded\nMicroe made a small software for testing mice under MIT License, but stopped developing it at v1.2. I added many useful features, here it is.\nRequires .NET 4.0 Full. Note that on Windows XP you will need to install this patch , too.\nKey features\nYou can use this to detect / measure the following sensor defects:\ndata path limit...\nMouseTester Software Reloaded",
+    "image_urls": [],
+    "score": 131,
+    "num_comments": 131,
+    "permalink": "https://www.overclock.net/threads/mousetester-software-reloaded.1590569/",
+    "comments": [
+      "[+1] Basic Instructions\nQuote:",
+      "[+1] Plot descriptions\nQuote:",
+      "[+1] Other Notes\nQuote:",
+      "[+1] Changelog\nQuote:\nChanges in v1.3, November 2, 2015\nDual Mouse mode, with built-in support for measuring input lag\nAdded PNG features: fixed size / variable size; transparent / white background\nFrequency vs. Time plot\nChanges in v1.4, January 6, 2016\nRemembers the following user settings, stored in config.ini:\nLines\nStem\nTransparent PNG\nFixed size PNG\nMaximized or not\nNote that it needs write access to config.ini to work properly.\nChanges in v1.5, Feburary 8, 2016\nAdded Sum vs. Time plots, useful for measuring acceleration\nSaves window position, name and CPI of the mice\nHotkey for Log Start / Log Stop\nChanges in v1.5.3, February 11, 2016\nFixed crash that occured when Windows was set to anything but 96 DPI\nUgly bugs fixed that nobody noticed but myself",
+      "[+1] FAQ\nQuote:",
+      "[+1] nice, but it doesn't work here.\nIt always gives me an error when i click on \"plot\".",
+      "[+1] Works for me on Windows 7 .\nAnother thing I noticed: Throughout the logging we can keep plotting the results - we just have to keep hitting \"Plot\". So, isn't continuous plotting, i. e. live-updating the graph, just one step away from that? That would be pretty cool.",
+      "[+1] Quote:\nSame here. Look like problem when .NET 4.6 on system.\np.s. v1.4 and v1.5 have problem, v1.3 - no.",
+      "[+1] Thanks for the contribution!\nSoftware working here on 8.1 x64",
+      "[+1] Feature request: Speedometer.\nA bunch of people here think they move their mouse 4 m/s in game, so the software should allow the user to measure how fast they actually move it during regular use.",
+      "[+1] Quote:\nPlot to xVelocity.",
+      "[+1] Quote:\nThanks for feedback.\nDid you install THIS update?\nWhat operating system are you using?",
+      "[+1] i have .net FW 4.61 installed.",
+      "[+1] Quote:\nThen you should try installing .NET 4.0 Full.",
+      "[+1] looks like i can't install it over 4.61.\nHave you tried it with 4.61?\nShould be compatible with the newest version.",
+      "[+1] works fine @ me. win7 64 bit, FW 4.5.1 installed\nthanks dobragab",
+      "[+1] Quote:\nI can't reproduce the bug, not even on Win10 in VM. Please write what steps you do.",
+      "[+1] How did I miss this completely? Need to look at it when I'm back home.",
+      "[+1] Quote:\nwell, i unpacked - started the .exe - clicked collect - clicked plot - error - started .exe as admin - still error - installed latest .NET - still error - tried to install the .NET you linked - can't install over newer .NET\nthe original mousetester works tho.",
+      "[+1] Quote:\nWin 7 x64. All .NET 4.x: Full 4.0 standalone, and then 4.5x, 4.6x - from Windows Update. Nothing else.\nWin7 x32 - without 4.6 work fine.\nQuote:\nAfter 4.5 and 4.6 installed??? It's bad advice.",
+      "[+1] error log:\nSpoiler: Warning: Spoiler!\nInformationen über das Aufrufen von JIT-Debuggen\nanstelle dieses Dialogfelds finden Sie am Ende dieser Meldung.\n************** Ausnahmetext **************\nSystem.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.\nbei MouseTester.MousePlot.MousePlot_Resize(Object sender, EventArgs e)\nbei System.Windows.Forms.Control.OnResize(EventArgs e)\nbei System.Windows.Forms.Form.OnResize(EventArgs e)\nbei System.Windows.Forms.Control.OnSizeChanged(EventArgs e)\nbei System.Windows.Forms.Control.UpdateBounds(Int32 x, Int32 y, Int32 width, Int32 height, Int32 clientWidth, Int32 clientHeight)\nbei System.Windows.Forms.Control.UpdateBounds(Int32 x, Int32 y, Int32 width, Int32 height)\nbei System.Windows.Forms.Control.SetBoundsCore(Int32 x, Int32 y, Int32 width, Int32 height, BoundsSpecified specified)\nbei System.Windows.Forms.Form.SetBoundsCore(Int32 x, Int32 y, Int32 width, Int32 height, BoundsSpecified specified)\nbei System.Windows.Forms.Control.ScaleControl(SizeF factor, BoundsSpecified specified)\nbei System.Windows.Forms.ScrollableControl.ScaleControl(SizeF factor, BoundsSpecified specified)",
+      "[+1] Nice bugreport, thanks!\nThe NullReferenceException is in MousePlot_Resize function, which is 4 lines long\nI can think of only one possible problem, try if this version helps. Not sure though, really hard to debug if I can't reproduce it.\nPlease try this version, but I'm not sure this will fix it...\nMouseTester_v1.5.1.zip 153k .zip file",
+      "[+1] Quote:\nno, unfortunately still the same.",
+      "[+1] Quote:\nIt always be the same!\npublic MousePlot(MouseLog Mlog, MouseLog Mlog2, Settings settings)\n{\nInitializeComponent(); //implicit call of MousePlot_Resize\nthis.settings = settings;\n......................................\nprivate void MousePlot_Resize(object sender, EventArgs e)\n{\nif (this.WindowState == FormWindowState.Normal)\nsettings.maximized = false; // !!! use of uninitialized object\nelse if (this.WindowState == FormWindowState.Maximized)\nsettings.maximized = true;\n}\ndobragab, simply swap InitializeComponent(); and this.settings = settings; lines",
+      "[+1] Thanks SweetLow, was about to ask u to look at the source\nHope this will fix it\nI tried changing to .NET 4.6.1 on Win10 and Win8.1 x64 too, didn't reproduce the bug. I have no idea why did the ctor call MousePlot_Resize implicitly on ur PC, and not on mine.\nMouseTester_v1.5.2.zip 153k .zip file\n#27\nIndeed. Wrong file, changed attachment."
+    ],
+    "comment_tree": [
+      {
+        "id": "ocn_p24873091",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Basic Instructions\nQuote:",
+        "body_ja": "基本操作手順\n引用:"
+      },
+      {
+        "id": "ocn_p24873092",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Plot descriptions\nQuote:",
+        "body_ja": "グラフの説明\n引用:"
+      },
+      {
+        "id": "ocn_p24873093",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Other Notes\nQuote:",
+        "body_ja": "その他の注意事項\n引用:"
+      },
+      {
+        "id": "ocn_p24873094",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Changelog\nQuote:\nChanges in v1.3, November 2, 2015\nDual Mouse mode, with built-in support for measuring input lag\nAdded PNG features: fixed size / variable size; transparent / white background\nFrequency vs. Time plot\nChanges in v1.4, January 6, 2016\nRemembers the following user settings, stored in config.ini:\nLines\nStem\nTransparent PNG\nFixed size PNG\nMaximized or not\nNote that it needs write access to config.ini to work properly.\nChanges in v1.5, Feburary 8, 2016\nAdded Sum vs. Time plots, useful for measuring acceleration\nSaves window position, name and CPI of the mice\nHotkey for Log Start / Log Stop\nChanges in v1.5.3, February 11, 2016\nFixed crash that occured when Windows was set to anything but 96 DPI\nUgly bugs fixed that nobody noticed but myself",
+        "body_ja": "更新履歴\n引用:\nv1.3での変更点（2015年11月2日）\n・インプットラグ測定機能を内蔵したデュアルマウスモードを追加\n・PNG出力機能を追加：固定サイズ/可変サイズ、背景透過/白背景を選択可能\n・周波数 vs 時間のグラフ（Frequency vs. Time plot）を追加\n\nv1.4での変更点（2016年1月6日）\n・config.iniに以下のユーザー設定を保存するように変更：\n  - 線（Lines）\n  - ステム（Stem）\n  - 透過PNG\n  - 固定サイズPNG\n  - ウィンドウの最大化状態\n※正常に動作させるにはconfig.iniへの書き込み権限が必要です。\n\nv1.5での変更点（2016年2月8日）\n・加速の測定に有用な「Sum vs. Time」グラフを追加\n・ウィンドウ位置、マウスの名前およびCPIの保存機能を追加\n・ログの開始/停止を行うショートカットキーを追加\n\nv1.5.3での変更点（2016年2月11日）\n・WindowsのDPI設定が96 DPI以外に設定されている時に発生していたクラッシュを修正\n・誰も気づいていなかった細かい不具合を修正"
+      },
+      {
+        "id": "ocn_p24873100",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "FAQ\nQuote:",
+        "body_ja": "よくある質問 (FAQ)\n引用:"
+      },
+      {
+        "id": "ocn_p24877834",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "nice, but it doesn't work here.\nIt always gives me an error when i click on \"plot\".",
+        "body_ja": "素晴らしいですね。でも、こちらの環境では動きません。「plot」をクリックすると毎回エラーが出ます。"
+      },
+      {
+        "id": "ocn_p24877892",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Works for me on Windows 7 .\nAnother thing I noticed: Throughout the logging we can keep plotting the results - we just have to keep hitting \"Plot\". So, isn't continuous plotting, i. e. live-updating the graph, just one step away from that? That would be pretty cool.",
+        "body_ja": "Windows 7で無事に動作しました。\nもう一つ気づいたのですが、ログ計測中も「Plot」を押し続ければ結果を再描画し続けられますよね。ということは、グラフのリアルタイム更新（ライブアップデート）機能まであと一歩のところに来ているのではないでしょうか？実装されたらかなり魅力的だと思います。"
+      },
+      {
+        "id": "ocn_p24878095",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nSame here. Look like problem when .NET 4.6 on system.\np.s. v1.4 and v1.5 have problem, v1.3 - no.",
+        "body_ja": "引用:\n私もまったく同じ症状です。システムに.NET 4.6が入っている時の問題のようです。\n追記：v1.4とv1.5で問題が発生し、v1.3では発生しません。"
+      },
+      {
+        "id": "ocn_p24878209",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Thanks for the contribution!\nSoftware working here on 8.1 x64",
+        "body_ja": "開発と共有に感謝します！\nWindows 8.1 x64環境で問題なく動作しています。"
+      },
+      {
+        "id": "ocn_p24878213",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Feature request: Speedometer.\nA bunch of people here think they move their mouse 4 m/s in game, so the software should allow the user to measure how fast they actually move it during regular use.",
+        "body_ja": "機能リクエスト：スピードメーター機能。\nここの掲示板の多くの人が、ゲーム内でマウスを4m/sで動かしていると思い込んでいます。なので、日常的な使用で実際にどれくらいの速度で動かしているかを測定できる機能があると嬉しいです。"
+      },
+      {
+        "id": "ocn_p24878247",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nPlot to xVelocity.",
+        "body_ja": "引用:\nxVelocityのグラフを出力すれば確認できますよ。"
+      },
+      {
+        "id": "ocn_p24879773",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Quote:\nThanks for feedback.\nDid you install THIS update?\nWhat operating system are you using?",
+        "body_ja": "引用:\nフィードバックをありがとうございます。\nこちらのアップデートはインストールされましたか？\nお使いのOSのバージョンは何でしょうか？"
+      },
+      {
+        "id": "ocn_p24879775",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "i have .net FW 4.61 installed.",
+        "body_ja": ".NET FW 4.61がインストールされています。"
+      },
+      {
+        "id": "ocn_p24879780",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Quote:\nThen you should try installing .NET 4.0 Full.",
+        "body_ja": "引用:\nそれなら、.NET 4.0 Fullをインストールしてみてください。"
+      },
+      {
+        "id": "ocn_p24879822",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "looks like i can't install it over 4.61.\nHave you tried it with 4.61?\nShould be compatible with the newest version.",
+        "body_ja": "4.61の上からだとインストールできないようです。\n4.61の環境で試したことはありますか？\n最新バージョンとも互換性があるべきだと思うのですが。"
+      },
+      {
+        "id": "ocn_p24879833",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "works fine @ me. win7 64 bit, FW 4.5.1 installed\nthanks dobragab",
+        "body_ja": "こちらの環境では問題なく動いています。Win7 64bit, FW 4.5.1インストール済みです。\ndobragabさん、ありがとう。"
+      },
+      {
+        "id": "ocn_p24880226",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Quote:\nI can't reproduce the bug, not even on Win10 in VM. Please write what steps you do.",
+        "body_ja": "引用:\n仮想マシンのWin10環境で試してもバグが再現できません。どのような手順で操作したか教えていただけますか？"
+      },
+      {
+        "id": "ocn_p24880244",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "How did I miss this completely? Need to look at it when I'm back home.",
+        "body_ja": "どうしてこれを見落としていたんだろう？家に帰ったら確認してみないと。"
+      },
+      {
+        "id": "ocn_p24880311",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nwell, i unpacked - started the .exe - clicked collect - clicked plot - error - started .exe as admin - still error - installed latest .NET - still error - tried to install the .NET you linked - can't install over newer .NET\nthe original mousetester works tho.",
+        "body_ja": "引用:\n手順としては、解凍 -> .exe起動 -> collectをクリック -> plotをクリック -> エラー発生 -> 管理者権限で.exe起動 -> やっぱりエラー -> 最新の.NETをインストール -> まだエラー -> リンクされていた.NETを入れようとする -> 新しい.NETが入っているので上書きインストール不可、という流れです。\nちなみに元祖MouseTesterは動きます。"
+      },
+      {
+        "id": "ocn_p24880488",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nWin 7 x64. All .NET 4.x: Full 4.0 standalone, and then 4.5x, 4.6x - from Windows Update. Nothing else.\nWin7 x32 - without 4.6 work fine.\nQuote:\nAfter 4.5 and 4.6 installed??? It's bad advice.",
+        "body_ja": "引用:\nWin 7 x64です。すべての.NET 4.x環境（スタンドアロンのFull 4.0を入れてから、Windows Update経由で4.5x、4.6xを入れた状態）です。それ以外は何も入れていません。\nWin7 x32で4.6が入っていない環境だと正常に動きます。\n\n引用:\n4.5や4.6を入れた後にですか？？それは悪い助言ですね。"
+      },
+      {
+        "id": "ocn_p24881086",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "error log:\nSpoiler: Warning: Spoiler!\nInformationen über das Aufrufen von JIT-Debuggen\nanstelle dieses Dialogfelds finden Sie am Ende dieser Meldung.\n************** Ausnahmetext **************\nSystem.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.\nbei MouseTester.MousePlot.MousePlot_Resize(Object sender, EventArgs e)\nbei System.Windows.Forms.Control.OnResize(EventArgs e)\nbei System.Windows.Forms.Form.OnResize(EventArgs e)\nbei System.Windows.Forms.Control.OnSizeChanged(EventArgs e)\nbei System.Windows.Forms.Control.UpdateBounds(Int32 x, Int32 y, Int32 width, Int32 height, Int32 clientWidth, Int32 clientHeight)\nbei System.Windows.Forms.Control.UpdateBounds(Int32 x, Int32 y, Int32 width, Int32 height)\nbei System.Windows.Forms.Control.SetBoundsCore(Int32 x, Int32 y, Int32 width, Int32 height, BoundsSpecified specified)\nbei System.Windows.Forms.Form.SetBoundsCore(Int32 x, Int32 y, Int32 width, Int32 height, BoundsSpecified specified)\nbei System.Windows.Forms.Control.ScaleControl(SizeF factor, BoundsSpecified specified)\nbei System.Windows.Forms.ScrollableControl.ScaleControl(SizeF factor, BoundsSpecified specified)\nbei System.Windows.Forms.Form.ScaleControl(SizeF factor, BoundsSpecified specified)\nbei System.Windows.Forms.Control.ScaleControl(SizeF includedFactor, SizeF excludedFactor, Control requestingControl)\nbei System.Windows.Forms.ContainerControl.Scale(SizeF includedFactor, SizeF excludedFactor, Control requestingControl)\nbei System.Windows.Forms.ContainerControl.PerformAutoScale(Boolean includedBounds, Boolean excludedBounds)\nbei System.Windows.Forms.ContainerControl.PerformNeededAutoScaleOnLayout()\nbei System.Windows.Forms.ContainerControl.OnLayoutResuming(Boolean performLayout)\nbei System.Windows.Forms.Control.ResumeLayout(Boolean performLayout)\nbei MouseTester.MousePlot.InitializeComponent()\nbei MouseTester.MousePlot..ctor(MouseLog Mlog, MouseLog Mlog2, Settings settings)\nbei MouseTester.Form1.buttonPlot_Click(Object sender, EventArgs e)\nbei System.Windows.Forms.Control.OnClick(EventArgs e)\nbei System.Windows.Forms.Button.OnClick(EventArgs e)\nbei System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)\nbei System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)\nbei System.Windows.Forms.Control.WndProc(Message& m)\nbei System.Windows.Forms.ButtonBase.WndProc(Message& m)\nbei System.Windows.Forms.Button.WndProc(Message& m)\nbei System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)\nbei System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)\nbei System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)\n************** Geladene Assemblys **************\nmscorlib\nAssembly-Version: 4.0.0.0.\nWin32-Version: 4.6.1055.0 built by: NETFXREL2.\nCodeBase: file:///C:/Windows/ Microsoft.NET/Framework/v4.0.30319/mscorlib.dll .\nMouseTester\nAssembly-Version: 1.5.0.0.\nWin32-Version: 1.5.0.0.\nCodeBase: file:///C:/Users/XXX/Desktop/MouseTester_v1.5/MouseTester.exe.\nSystem.Windows.Forms\nAssembly-Version: 4.0.0.0.\nWin32-Version: 4.6.1055.0 built by: NETFXREL2.\nCodeBase: file:///C:/WINDOWS/ Microsoft.Net/assembly/GAC_MSIL/System.Windows.Forms/v4.0_4.0.0.0__b77a5c561934e089/System.Windows.Forms.dll .\nSystem\nAssembly-Version: 4.0.0.0.\nWin32-Version: 4.6.1055.0 built by: NETFXREL2.\nCodeBase: file:///C:/WINDOWS/ Microsoft.Net/assembly/GAC_MSIL/System/v4.0_4.0.0.0__b77a5c561934e089/System.dll .\nSystem.Drawing\nAssembly-Version: 4.0.0.0.\nWin32-Version: 4.6.1068.2 built by: NETFXREL3STAGE.\nCodeBase: file:///C:/WINDOWS/ Microsoft.Net/assembly/GAC_MSIL/System.Drawing/v4.0_4.0.0.0__b03f5f7f11d50a3a/System.Drawing.dll .\nSystem.Configuration\nAssembly-Version: 4.0.0.0.\nWin32-Version: 4.6.1055.0 built by: NETFXREL2.\nCodeBase: file:///C:/WINDOWS/ Microsoft.Net/assembly/GAC_MSIL/System.Configuration/v4.0_4.0.0.0__b03f5f7f11d50a3a/System.Configuration.dll .\nSystem.Core\nAssembly-Version: 4.0.0.0.",
+        "body_ja": "エラーログです：\nスポイラー: 警告: スポイラー！\nJIT デバッグの呼び出しに関する詳細情報は、\nこのメッセージの末尾を参照してください。\n\n************** 例外テキスト **************\nSystem.NullReferenceException: オブジェクト参照がオブジェクト インスタンスに設定されていません。\n 場所 MouseTester.MousePlot.MousePlot_Resize(Object sender, EventArgs e)\n 場所 System.Windows.Forms.Control.OnResize(EventArgs e)\n 場所 System.Windows.Forms.Form.OnResize(EventArgs e)\n 場所 System.Windows.Forms.Control.OnSizeChanged(EventArgs e)\n 場所 System.Windows.Forms.Control.UpdateBounds(Int32 x, Int32 y, Int32 width, Int32 height, Int32 clientWidth, Int32 clientHeight)\n 場所 System.Windows.Forms.Control.UpdateBounds(Int32 x, Int32 y, Int32 width, Int32 height)\n 場所 System.Windows.Forms.Control.SetBoundsCore(Int32 x, Int32 y, Int32 width, Int32 height, BoundsSpecified specified)\n 場所 System.Windows.Forms.Form.SetBoundsCore(Int32 x, Int32 y, Int32 width, Int32 height, BoundsSpecified specified)\n 場所 System.Windows.Forms.Control.ScaleControl(SizeF factor, BoundsSpecified specified)\n 場所 System.Windows.Forms.ScrollableControl.ScaleControl(SizeF factor, BoundsSpecified specified)\n 場所 System.Windows.Forms.Form.ScaleControl(SizeF factor, BoundsSpecified specified)\n 場所 System.Windows.Forms.Control.ScaleControl(SizeF includedFactor, SizeF excludedFactor, Control requestingControl)\n 場所 System.Windows.Forms.ContainerControl.Scale(SizeF includedFactor, SizeF excludedFactor, Control requestingControl)\n 場所 System.Windows.Forms.ContainerControl.PerformAutoScale(Boolean includedBounds, Boolean excludedBounds)\n 場所 System.Windows.Forms.ContainerControl.PerformNeededAutoScaleOnLayout()\n 場所 System.Windows.Forms.ContainerControl.OnLayoutResuming(Boolean performLayout)\n 場所 System.Windows.Forms.Control.ResumeLayout(Boolean performLayout)\n 場所 MouseTester.MousePlot.InitializeComponent()\n 場所 MouseTester.MousePlot..ctor(MouseLog Mlog, MouseLog Mlog2, Settings settings)\n 場所 MouseTester.Form1.buttonPlot_Click(Object sender, EventArgs e)\n 場所 System.Windows.Forms.Control.OnClick(EventArgs e)\n 場所 System.Windows.Forms.Button.OnClick(EventArgs e)\n 場所 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)\n 場所 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)\n 場所 System.Windows.Forms.Control.WndProc(Message& m)\n 場所 System.Windows.Forms.ButtonBase.WndProc(Message& m)\n 場所 System.Windows.Forms.Button.WndProc(Message& m)\n 場所 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)\n 場所 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)\n 場所 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)\n\n************** 読み込まれたアセンブリ **************\nmscorlib\n アセンブリ バージョン: 4.0.0.0\n Win32 バージョン: 4.6.1055.0 built by: NETFXREL2\n コードベース: file:///C:/Windows/Microsoft.NET/Framework/v4.0.30319/mscorlib.dll\nMouseTester\n アセンブリ バージョン: 1.5.0.0\n Win32 バージョン: 1.5.0.0\n コードベース: file:///C:/Users/XXX/Desktop/MouseTester_v1.5/MouseTester.exe\nSystem.Windows.Forms\n アセンブリ バージョン: 4.0.0.0\n Win32 バージョン: 4.6.1055.0 built by: NETFXREL2\n コードベース: file:///C:/WINDOWS/Microsoft.Net/assembly/GAC_MSIL/System.Windows.Forms/v4.0_4.0.0.0__b77a5c561934e089/System.Windows.Forms.dll\nSystem\n アセンブリ バージョン: 4.0.0.0\n Win32 バージョン: 4.6.1055.0 built by: NETFXREL2\n コードベース: file:///C:/WINDOWS/Microsoft.Net/assembly/GAC_MSIL/System/v4.0_4.0.0.0__b77a5c561934e089/System.dll\nSystem.Drawing\n アセンブリ バージョン: 4.0.0.0\n Win32 バージョン: 4.6.1068.2 built by: NETFXREL3STAGE\n コードベース: file:///C:/WINDOWS/Microsoft.Net/assembly/GAC_MSIL/System.Drawing/v4.0_4.0.0.0__b03f5f7f11d50a3a/System.Drawing.dll\nSystem.Configuration\n アセンブリ バージョン: 4.0.0.0\n Win32 バージョン: 4.6.1055.0 built by: NETFXREL2\n コードベース: file:///C:/WINDOWS/Microsoft.Net/assembly/GAC_MSIL/System.Configuration/v4.0_4.0.0.0__b03f5f7f11d50a3a/System.Configuration.dll\nSystem.Core\n アセンブリ バージョン: 4.0.0.0"
+      },
+      {
+        "id": "ocn_p24881192",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Nice bugreport, thanks!\nThe NullReferenceException is in MousePlot_Resize function, which is 4 lines long\nI can think of only one possible problem, try if this version helps. Not sure though, really hard to debug if I can't reproduce it.\nPlease try this version, but I'm not sure this will fix it...\nMouseTester_v1.5.1.zip 153k .zip file",
+        "body_ja": "分かりやすいバグ報告をありがとうございます！\nNullReferenceExceptionが発生しているのはわずか4行のMousePlot_Resize関数内ですね。\n考えられる原因は一つしかありません。このバージョンで解決するか試してみてください。自分の環境で再現できないためデバッグが非常に難しいのですが…\nこちらのバージョンを試してみてください。直るかどうかは分かりませんが…"
+      },
+      {
+        "id": "ocn_p24881218",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nno, unfortunately still the same.",
+        "body_ja": "引用:\n残念ながら、相変わらず同じエラーが発生します。"
+      },
+      {
+        "id": "ocn_p24881409",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nIt always be the same!\npublic MousePlot(MouseLog Mlog, MouseLog Mlog2, Settings settings)\n{\nInitializeComponent(); //implicit call of MousePlot_Resize\nthis.settings = settings;\n......................................\nprivate void MousePlot_Resize(object sender, EventArgs e)\n{\nif (this.WindowState == FormWindowState.Normal)\nsettings.maximized = false; // !!! use of uninitialized object\nelse if (this.WindowState == FormWindowState.Maximized)\nsettings.maximized = true;\n}\ndobragab, simply swap InitializeComponent(); and this.settings = settings; lines",
+        "body_ja": "引用:\nそれだと絶対に同じエラーになりますよ！\n\npublic MousePlot(MouseLog Mlog, MouseLog Mlog2, Settings settings)\n{\n    InitializeComponent(); //ここで暗黙的にMousePlot_Resizeが呼ばれる\n    this.settings = settings;\n......................................\nprivate void MousePlot_Resize(object sender, EventArgs e)\n{\n    if (this.WindowState == FormWindowState.Normal)\n        settings.maximized = false; // !!! 未初期化のオブジェクトを参照している\n    else if (this.WindowState == FormWindowState.Maximized)\n        settings.maximized = true;\n}\n\ndobragabさん、単に `InitializeComponent();` と `this.settings = settings;` の行を入れ替えてみてください。"
+      },
+      {
+        "id": "ocn_p24881431",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Thanks SweetLow, was about to ask u to look at the source\nHope this will fix it\nI tried changing to .NET 4.6.1 on Win10 and Win8.1 x64 too, didn't reproduce the bug. I have no idea why did the ctor call MousePlot_Resize implicitly on ur PC, and not on mine.\nMouseTester_v1.5.2.zip 153k .zip file\n#27\nIndeed. Wrong file, changed attachment.",
+        "body_ja": "SweetLowさん、ありがとうございます。ソースコードを見てほしいと頼もうと思っていたところでした。\nこれで修正されることを願っています。\nWin10やWin8.1 x64で.NET 4.6.1に変更して試してみたのですが、バグを再現できませんでした。なぜあなたのPCではコンストラクタが暗黙的にMousePlot_Resizeを呼び出し、私のPCでは呼び出さなかったのかは謎のままですが。\n添付ファイルを差し替えました。"
+      }
+    ],
+    "title_ja": "マウス性能検証ソフト「MouseTester Software Reloaded」の機能拡張と不具合修正スレッド",
+    "hook_ja": "Microe氏によって開発が停止していたオープンソースの「MouseTester」を、有志開発者が大幅リローデッド。インプットラグ測定や加速チェック、各種グラフ出力機能の追加と、特定環境で発生するエラーの修正が行われています。",
+    "op_post_ja": "MouseTester Software Reloaded\n\nMicroe氏がMITライセンス下で開発した小さなマウス測定用ソフトウェアですが、v1.2で開発が停止していました。そこで、役に立つ多くの機能を追加したバージョンをここに公開します。\n\n動作には.NET 4.0 Fullが必要です。Windows XPをご利用の場合は、指定のパッチもインストールする必要がありますのでご注意ください。\n\n主な機能\nこのツールを使用することで、センサーのデータパス限界などの各種不具合を検出・測定することができます…\nMouseTester Software Reloaded",
+    "consensus_points": [
+      "MouseTester Reloadedはデュアルマウスモードによるインプットラグ測定や加速測定（Sum vs Time）などの強力な新機能を搭載している",
+      ".NET Framework 4.6/4.6.1環境において「Plot」を押した際にNullReferenceExceptionエラーでクラッシュする不具合が存在した",
+      "ユーザーSweetLow氏のコード解析により、フォーム初期化時のResizeイベントにおけるオブジェクト未初期化バグが特定され、修正版（v1.5.2以降）で解決した"
+    ],
+    "detailed_analysis_ja": "ゲーミングマウスのセンサー性能や応答性を客観的に数値化・グラフ化するツールとして広く使われている「MouseTester」は、元々Microe氏によって開発されたオープンソースソフトです。しかし、バージョン1.2で更新が止まったため、スレ主（dobragab氏）が機能拡張を施した「MouseTester Software Reloaded」を立ち上げました。\n\n【1. 追加された新機能と検証できる要素】\n本バージョンでは、2台のマウスを同時に接続して入力遅延を比較測定できる「Dual Mouse mode（インプットラグ測定）」、時間経過に伴うカウント累積からセンサーの加速・減速の有無を確認できる「Sum vs. Time plot」、X/Y軸方向の移動速度の変化をグラフ化する「Frequency / Velocity vs. Time plot」など、競技シーンやハードウェアレビューで不可欠な機能が多数追加されました。\n\n【2. .NET Framework 4.6環境におけるクラッシュ問題】\nスレッド内では、Windows 7/8.1/10環境かつ.NET Framework 4.6/4.6.1を導入しているPCで「Plot」ボタンを押すとエラー（System.NullReferenceException）が発生し、グラフが表示されないという報告が相次ぎました。開発者の環境では再現しなかったため一時難航しましたが、有志ユーザーのSweetLow氏がスタックトレースを解読し、コンストラクタ内で `InitializeComponent()` が呼び出された際、暗黙的に発生する `MousePlot_Resize` イベントが未初期化の `settings` オブジェクトを参照していたことが原因であると特定しました。\n\n【3. エイム・センサー検証における意義】\nFPSコミュニティやVoltaicなどのエイム研究において、センサーのポインタ跳び（DPIドロップ）、トラッキングの滑らかさ（Smoothness）、高スピード移動時の追従限界速度、入力遅延の検証は非常に重要な意味を持ちます。本ツールのバグ修正と更新によって、ユーザーは自身のマウスの正確な挙動を再現性高く分析できるようになりました。",
+    "devices": [],
+    "x_main_post": "マウス検証ツール「MouseTester Reloaded」で入力遅延や加速の正確な測定が可能に！\n\n・2台接続でのインプットラグ比較に対応\n・特定.NET環境でのクラッシュ原因と修正法\n・センサー性能の可視化でより精密な検証へ",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "マウスの測定ツールが新しくなったのだ？",
+        "caption": "MouseTesterが進化？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "そうなんだよ！インプットラグ測定や加速チェック機能が追加されたんだよね！",
+        "caption": "新機能が多数追加！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "何が測定できるようになるのだ？",
+        "caption": "具体的に何ができる？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "2台同時に繋いで入力遅延を比較したり、速度やポインタ飛びの確認ができるよ！",
+        "caption": "入力遅延や速度を比較"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "途中で出たエラーも海外有志のコード解析でバグ修正されたんだよね！",
+        "caption": "有志がバグも速攻修正"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "センサー性能を数値で確かめられるのはすごすぎるのだ！",
+        "caption": "数値化で客観的検証！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ最新版のv1.5.2以降を使わないとエラーが出るから注意してね！",
+        "caption": "最新版を使おう！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "ocn_p24873091",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "基本操作手順\n引用:"
+      },
+      {
+        "id": "ocn_p24873092",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "グラフの説明\n引用:"
+      },
+      {
+        "id": "ocn_p24873093",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "その他の注意事項\n引用:"
+      },
+      {
+        "id": "ocn_p24873094",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "更新履歴\n引用:\nv1.3での変更点（2015年11月2日）\n・インプットラグ測定機能を内蔵したデュアルマウスモードを追加\n・PNG出力機能を追加：固定サイズ/可変サイズ、背景透過/白背景を選択可能\n・周波数 vs 時間のグラフ（Frequency vs. Time plot）を追加\n\nv1.4での変更点（2016年1月6日）\n・config.iniに以下のユーザー設定を保存するように変更：\n  - 線（Lines）\n  - ステム（Stem）\n  - 透過PNG\n  - 固定サイズPNG\n  - ウィンドウの最大化状態\n※正常に動作させるにはconfig.iniへの書き込み権限が必要です。\n\nv1.5での変更点（2016年2月8日）\n・加速の測定に有用な「Sum vs. Time」グラフを追加\n・ウィンドウ位置、マウスの名前およびCPIの保存機能を追加\n・ログの開始/停止を行うショートカットキーを追加\n\nv1.5.3での変更点（2016年2月11日）\n・WindowsのDPI設定が96 DPI以外に設定されている時に発生していたクラッシュを修正\n・誰も気づいていなかった細かい不具合を修正"
+      },
+      {
+        "id": "ocn_p24873100",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "よくある質問 (FAQ)\n引用:"
+      },
+      {
+        "id": "ocn_p24877834",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "素晴らしいですね。でも、こちらの環境では動きません。「plot」をクリックすると毎回エラーが出ます。"
+      },
+      {
+        "id": "ocn_p24877892",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Windows 7で無事に動作しました。\nもう一つ気づいたのですが、ログ計測中も「Plot」を押し続ければ結果を再描画し続けられますよね。ということは、グラフのリアルタイム更新（ライブアップデート）機能まであと一歩のところに来ているのではないでしょうか？実装されたらかなり魅力的だと思います。"
+      },
+      {
+        "id": "ocn_p24878095",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "引用:\n私もまったく同じ症状です。システムに.NET 4.6が入っている時の問題のようです。\n追記：v1.4とv1.5で問題が発生し、v1.3では発生しません。"
+      },
+      {
+        "id": "ocn_p24878209",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "開発と共有に感謝します！\nWindows 8.1 x64環境で問題なく動作しています。"
+      },
+      {
+        "id": "ocn_p24878213",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "機能リクエスト：スピードメーター機能。\nここの掲示板の多くの人が、ゲーム内でマウスを4m/sで動かしていると思い込んでいます。なので、日常的な使用で実際にどれくらいの速度で動かしているかを測定できる機能があると嬉しいです。"
+      },
+      {
+        "id": "ocn_p24878247",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "引用:\nxVelocityのグラフを出力すれば確認できますよ。"
+      },
+      {
+        "id": "ocn_p24879773",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "引用:\nフィードバックをありがとうございます。\nこちらのアップデートはインストールされましたか？\nお使いのOSのバージョンは何でしょうか？"
+      },
+      {
+        "id": "ocn_p24879775",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": ".NET FW 4.61がインストールされています。"
+      },
+      {
+        "id": "ocn_p24879780",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "引用:\nそれなら、.NET 4.0 Fullをインストールしてみてください。"
+      },
+      {
+        "id": "ocn_p24879822",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "4.61の上からだとインストールできないようです。\n4.61の環境で試したことはありますか？\n最新バージョンとも互換性があるべきだと思うのですが。"
+      },
+      {
+        "id": "ocn_p24879833",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "こちらの環境では問題なく動いています。Win7 64bit, FW 4.5.1インストール済みです。\ndobragabさん、ありがとう。"
+      },
+      {
+        "id": "ocn_p24880226",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "引用:\n仮想マシンのWin10環境で試してもバグが再現できません。どのような手順で操作したか教えていただけますか？"
+      },
+      {
+        "id": "ocn_p24880244",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "どうしてこれを見落としていたんだろう？家に帰ったら確認してみないと。"
+      },
+      {
+        "id": "ocn_p24880311",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "引用:\n手順としては、解凍 -> .exe起動 -> collectをクリック -> plotをクリック -> エラー発生 -> 管理者権限で.exe起動 -> やっぱりエラー -> 最新の.NETをインストール -> まだエラー -> リンクされていた.NETを入れようとする -> 新しい.NETが入っているので上書きインストール不可、という流れです。\nちなみに元祖MouseTesterは動きます。"
+      },
+      {
+        "id": "ocn_p24880488",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "引用:\nWin 7 x64です。すべての.NET 4.x環境（スタンドアロンのFull 4.0を入れてから、Windows Update経由で4.5x、4.6xを入れた状態）です。それ以外は何も入れていません。\nWin7 x32で4.6が入っていない環境だと正常に動きます。\n\n引用:\n4.5や4.6を入れた後にですか？？それは悪い助言ですね。"
+      },
+      {
+        "id": "ocn_p24881086",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "エラーログです：\nスポイラー: 警告: スポイラー！\nJIT デバッグの呼び出しに関する詳細情報は、\nこのメッセージの末尾を参照してください。\n\n************** 例外テキスト **************\nSystem.NullReferenceException: オブジェクト参照がオブジェクト インスタンスに設定されていません。\n 場所 MouseTester.MousePlot.MousePlot_Resize(Object sender, EventArgs e)\n 場所 System.Windows.Forms.Control.OnResize(EventArgs e)\n 場所 System.Windows.Forms.Form.OnResize(EventArgs e)\n 場所 System.Windows.Forms.Control.OnSizeChanged(EventArgs e)\n 場所 System.Windows.Forms.Control.UpdateBounds(Int32 x, Int32 y, Int32 width, Int32 height, Int32 clientWidth, Int32 clientHeight)\n 場所 System.Windows.Forms.Control.UpdateBounds(Int32 x, Int32 y, Int32 width, Int32 height)\n 場所 System.Windows.Forms.Control.SetBoundsCore(Int32 x, Int32 y, Int32 width, Int32 height, BoundsSpecified specified)\n 場所 System.Windows.Forms.Form.SetBoundsCore(Int32 x, Int32 y, Int32 width, Int32 height, BoundsSpecified specified)\n 場所 System.Windows.Forms.Control.ScaleControl(SizeF factor, BoundsSpecified specified)\n 場所 System.Windows.Forms.ScrollableControl.ScaleControl(SizeF factor, BoundsSpecified specified)\n 場所 System.Windows.Forms.Form.ScaleControl(SizeF factor, BoundsSpecified specified)\n 場所 System.Windows.Forms.Control.ScaleControl(SizeF includedFactor, SizeF excludedFactor, Control requestingControl)\n 場所 System.Windows.Forms.ContainerControl.Scale(SizeF includedFactor, SizeF excludedFactor, Control requestingControl)\n 場所 System.Windows.Forms.ContainerControl.PerformAutoScale(Boolean includedBounds, Boolean excludedBounds)\n 場所 System.Windows.Forms.ContainerControl.PerformNeededAutoScaleOnLayout()\n 場所 System.Windows.Forms.ContainerControl.OnLayoutResuming(Boolean performLayout)\n 場所 System.Windows.Forms.Control.ResumeLayout(Boolean performLayout)\n 場所 MouseTester.MousePlot.InitializeComponent()\n 場所 MouseTester.MousePlot..ctor(MouseLog Mlog, MouseLog Mlog2, Settings settings)\n 場所 MouseTester.Form1.buttonPlot_Click(Object sender, EventArgs e)\n 場所 System.Windows.Forms.Control.OnClick(EventArgs e)\n 場所 System.Windows.Forms.Button.OnClick(EventArgs e)\n 場所 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)\n 場所 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)\n 場所 System.Windows.Forms.Control.WndProc(Message& m)\n 場所 System.Windows.Forms.ButtonBase.WndProc(Message& m)\n 場所 System.Windows.Forms.Button.WndProc(Message& m)\n 場所 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message& m)\n 場所 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)\n 場所 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)\n\n************** 読み込まれたアセンブリ **************\nmscorlib\n アセンブリ バージョン: 4.0.0.0\n Win32 バージョン: 4.6.1055.0 built by: NETFXREL2\n コードベース: file:///C:/Windows/Microsoft.NET/Framework/v4.0.30319/mscorlib.dll\nMouseTester\n アセンブリ バージョン: 1.5.0.0\n Win32 バージョン: 1.5.0.0\n コードベース: file:///C:/Users/XXX/Desktop/MouseTester_v1.5/MouseTester.exe\nSystem.Windows.Forms\n アセンブリ バージョン: 4.0.0.0\n Win32 バージョン: 4.6.1055.0 built by: NETFXREL2\n コードベース: file:///C:/WINDOWS/Microsoft.Net/assembly/GAC_MSIL/System.Windows.Forms/v4.0_4.0.0.0__b77a5c561934e089/System.Windows.Forms.dll\nSystem\n アセンブリ バージョン: 4.0.0.0\n Win32 バージョン: 4.6.1055.0 built by: NETFXREL2\n コードベース: file:///C:/WINDOWS/Microsoft.Net/assembly/GAC_MSIL/System/v4.0_4.0.0.0__b77a5c561934e089/System.dll\nSystem.Drawing\n アセンブリ バージョン: 4.0.0.0\n Win32 バージョン: 4.6.1068.2 built by: NETFXREL3STAGE\n コードベース: file:///C:/WINDOWS/Microsoft.Net/assembly/GAC_MSIL/System.Drawing/v4.0_4.0.0.0__b03f5f7f11d50a3a/System.Drawing.dll\nSystem.Configuration\n アセンブリ バージョン: 4.0.0.0\n Win32 バージョン: 4.6.1055.0 built by: NETFXREL2\n コードベース: file:///C:/WINDOWS/Microsoft.Net/assembly/GAC_MSIL/System.Configuration/v4.0_4.0.0.0__b03f5f7f11d50a3a/System.Configuration.dll\nSystem.Core\n アセンブリ バージョン: 4.0.0.0"
+      },
+      {
+        "id": "ocn_p24881192",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "分かりやすいバグ報告をありがとうございます！\nNullReferenceExceptionが発生しているのはわずか4行のMousePlot_Resize関数内ですね。\n考えられる原因は一つしかありません。このバージョンで解決するか試してみてください。自分の環境で再現できないためデバッグが非常に難しいのですが…\nこちらのバージョンを試してみてください。直るかどうかは分かりませんが…"
+      },
+      {
+        "id": "ocn_p24881218",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "引用:\n残念ながら、相変わらず同じエラーが発生します。"
+      },
+      {
+        "id": "ocn_p24881409",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "引用:\nそれだと絶対に同じエラーになりますよ！\n\npublic MousePlot(MouseLog Mlog, MouseLog Mlog2, Settings settings)\n{\n    InitializeComponent(); //ここで暗黙的にMousePlot_Resizeが呼ばれる\n    this.settings = settings;\n......................................\nprivate void MousePlot_Resize(object sender, EventArgs e)\n{\n    if (this.WindowState == FormWindowState.Normal)\n        settings.maximized = false; // !!! 未初期化のオブジェクトを参照している\n    else if (this.WindowState == FormWindowState.Maximized)\n        settings.maximized = true;\n}\n\ndobragabさん、単に `InitializeComponent();` と `this.settings = settings;` の行を入れ替えてみてください。"
+      },
+      {
+        "id": "ocn_p24881431",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "SweetLowさん、ありがとうございます。ソースコードを見てほしいと頼もうと思っていたところでした。\nこれで修正されることを願っています。\nWin10やWin8.1 x64で.NET 4.6.1に変更して試してみたのですが、バグを再現できませんでした。なぜあなたのPCではコンストラクタが暗黙的にMousePlot_Resizeを呼び出し、私のPCでは呼び出さなかったのかは謎のままですが。\n添付ファイルを差し替えました。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/ocn_1590569.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E3%83%9E%E3%82%A6%E3%82%B9%E6%A4%9C%E8%A8%BC%E3%83%84%E3%83%BC%E3%83%AB%E3%80%8CMouseTester%20Reloaded%E3%80%8D%E3%81%A7%E5%85%A5%E5%8A%9B%E9%81%85%E5%BB%B6%E3%82%84%E5%8A%A0%E9%80%9F%E3%81%AE%E6%AD%A3%E7%A2%BA%E3%81%AA%E6%B8%AC%E5%AE%9A%E3%81%8C%E5%8F%AF%E8%83%BD%E3%81%AB%EF%BC%81%0A%0A%E3%83%BB2%E5%8F%B0%E6%8E%A5%E7%B6%9A%E3%81%A7%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%97%E3%83%83%E3%83%88%E3%83%A9%E3%82%B0%E6%AF%94%E8%BC%83%E3%81%AB%E5%AF%BE%E5%BF%9C%0A%E3%83%BB%E7%89%B9%E5%AE%9A.NET%E7%92%B0%E5%A2%83%E3%81%A7%E3%81%AE%E3%82%AF%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E5%8E%9F%E5%9B%A0%E3%81%A8%E4%BF%AE%E6%AD%A3%E6%B3%95%0A%E3%83%BB%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E6%80%A7%E8%83%BD%E3%81%AE%E5%8F%AF%E8%A6%96%E5%8C%96%E3%81%A7%E3%82%88%E3%82%8A%E7%B2%BE%E5%AF%86%E3%81%AA%E6%A4%9C%E8%A8%BC%E3%81%B8%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1590569.html",
+    "created_at": "2026-12-24T16:03:00.503195+00:00"
+  },
+  {
+    "id": "ocn_1549800",
+    "subreddit": "MouseReview",
+    "source": "Overclock.net (Mice)",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Which mouse grip is the most \"ergonomic\"?",
+    "selftext_en": "I'm a fingertip gripper and avid lol player and after playing for a while I get a pain in my wrist. I've been wondering if swapping to palm grip or sth would be better for my wrist as it should be \"more straight\". However, idk if this is actually the case and I'm also worried I would lose accuracy while playing LoL. What do you guys think?",
+    "image_urls": [],
+    "score": 18,
+    "num_comments": 18,
+    "permalink": "https://www.overclock.net/threads/which-mouse-grip-is-the-most-ergonomic.1549800/",
+    "comments": [
+      "[+1] Well, probably not what you are looking for, but vertical is best from a purely ergonomic standpoint.\nhttp://www.thehumansolution.com/evoluent.html",
+      "[+1] Well, I've seen this before but I doubt it's a good solution for gaming. But out of the \"classical\" grips, which should I be going for?",
+      "[+1] Quote:\nThe one that suits you best. The problem for your wrist is not the grip, but how you angle your mouse. I found that lowering my sens and using my arm for most motions, wrist only for finetuning, made my overall gaming experience a lot more relaxed. I have to use my arm more, but that's not a problem. I do work out regularly though.",
+      "[+1] Like Ino said, more arm movement and less wrist movement. Even though I've never had a problem with my wrist or arms hurting when playing, I definitely noticed my arm is less stressed as a whole. In the past few months I've adopted a grip where I almost never use my wrist, almost like the mousing style that mew has.",
+      "[+1] Quote:\nGood point, if I started lifting or did push ups I doubt this would be much of an issue. But back to the grip. I feel that fingertipping encourages you to move your wrist a lot more than palm.",
+      "[+1] Quote:\nYes, probably. I use a claw-Palm hybrid. Basically a more relaxed claw grip. Fingertip is something I only do for casual browsing or at work, but I can't game with it.",
+      "[+1] Quote:\nThis ^, or palm grip with a ergonomic mouse like the Func MS-3.\nYou should buy a slim wrist brace for carpal tunnel, it's pretty comfortable. Specially if you do a lot violently movements on the mousepad like me\n.",
+      "[+1] Thanks for the advice. However, the mouse you recommended doesn't seem to have top hardware. What do y'all think of the Mionix Naps 7000? It has a similar \"ergonomic\" shape and an optical sensor.",
+      "[+1] Quote:\nI think you need to try out a few different mice until you find the one that you like the most, ergonomics is very subjective.",
+      "[+1] Certainly. I think I'll get the RoG Sica, G303 and Naos as a palm mouse and see which works best for me. Any other mice I should look into?",
+      "[+1] I find any of the IME3.0-like mice to be pretty comfortable to palm grip - you don't necessarily need a super-ergonomic focused shape, as long as the shape encourages an ergonomic grip/usage.\nWhen I had a finger injury I was able to comfortably use the Zowie EC1 while I would get pain when using the G100s.\nSo IME3.0, EC1, CM ALcor, or Rival basically.",
+      "[+1] Quote:\nIts ergonomics is crap when compared to the MS-3.\nIf you're really planning on switching to a palm grip, the Naos isn't a very good palm grip mouse. It is a fingertip grip mouse. You can palm it if your fingers are short. I would say your hand size must not exceed 18 cm.",
+      "[+1] Quote:\nTry to see what happens if you reduce the DPI of the mouse enough that you can't reach everything on the screen in LoL with just the wrist. Try 400 dpi for example (and 1:1 and no acceleration in the Windows desktop settings of course).",
+      "[+1] Well, which other optical options are there? The Rival?",
+      "[+1] I'm using palm-grip and use my mouse alot with fingertips only.. I own Rival and Zowie EC1 and both are fine for me. Don't have very big hand tho.\nI think Rival has a bit better ergonimic shape for me than EC1 but love my zowie anyway.",
+      "[+1] get deltahub carpio. to force you aiming with your whole arm instead of your wrist, there also cheap clone of them selling in ali/ amazon for like $8-10 and it does it job done (pick the one with skates so it can glide and follow your arm nicely)",
+      "[+1] Try this one;\nhttps://www.pccasegear.com/products/69520/razer-pro-click-v2-wireless-productivity-mouse\nHas really good onboard hardware (switches, sensor), far better than pedestrian vertical models asking for the same amount."
+    ],
+    "comment_tree": [
+      {
+        "id": "ocn_p23761469",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Well, probably not what you are looking for, but vertical is best from a purely ergonomic standpoint.\nhttp://www.thehumansolution.com/evoluent.html",
+        "body_ja": "求められている回答とは違うかもしれないけど、純粋なエルゴノミクスの観点から言えば縦型マウスが一番だよ。"
+      },
+      {
+        "id": "ocn_p23761840",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Well, I've seen this before but I doubt it's a good solution for gaming. But out of the \"classical\" grips, which should I be going for?",
+        "body_ja": "これについては見たことがあるけど、ゲーミング用としては良い解決策とは思えないんだよね。ただ、「古典的な」持ち方の中では、どれを選ぶべきなんだろう？"
+      },
+      {
+        "id": "ocn_p23764855",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nThe one that suits you best. The problem for your wrist is not the grip, but how you angle your mouse. I found that lowering my sens and using my arm for most motions, wrist only for finetuning, made my overall gaming experience a lot more relaxed. I have to use my arm more, but that's not a problem. I do work out regularly though.",
+        "body_ja": "自分に一番合っているものだよ。手首の最大の問題は持ち方ではなく、マウスの角度のつけ方なんだ。感度を下げて、ほとんどの動作を腕で行い、手首は微調整だけにするようにしたら、全体的なゲーム体験がかなりリラックスしたものになったんだ。腕をもっと使う必要はあるけど、それは問題ではないよ。もっとも、私は普段から定期的にワークアウトをしているけどね。"
+      },
+      {
+        "id": "ocn_p23765232",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Like Ino said, more arm movement and less wrist movement. Even though I've never had a problem with my wrist or arms hurting when playing, I definitely noticed my arm is less stressed as a whole. In the past few months I've adopted a grip where I almost never use my wrist, almost like the mousing style that mew has.",
+        "body_ja": "Inoが言ったように、腕の動きを増やして手首の動きを減らすことだね。プレイ中に手首や腕が痛くなったことは一度もないけど、腕全体の負担が確実に減っているのは実感しているよ。ここ数ヶ月は、手首をほとんど使わない持ち方を取り入れていて、mewのマウス操作スタイルに近くなっているんだ。"
+      },
+      {
+        "id": "ocn_p23765390",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Quote:\nGood point, if I started lifting or did push ups I doubt this would be much of an issue. But back to the grip. I feel that fingertipping encourages you to move your wrist a lot more than palm.",
+        "body_ja": "確かにその通りだね、もし筋トレや腕立て伏せを始めていれば、これほど大きな問題にはならなかったかもしれない。だけど持ち方の話に戻ると、つまみ持ちはかぶせ持ちに比べて手首をたくさん動かしてしまうように感じるんだよね。"
+      },
+      {
+        "id": "ocn_p23769731",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nYes, probably. I use a claw-Palm hybrid. Basically a more relaxed claw grip. Fingertip is something I only do for casual browsing or at work, but I can't game with it.",
+        "body_ja": "そうだね、おそらくそうだろうね。私はつかみ持ちとかぶせ持ちのハイブリッドを使っているよ。基本的にはよりリラックスしたつかみ持ちだね。つまみ持ちはカジュアルなブラウジングや仕事の時しかしないし、それではゲームができないんだ。"
+      },
+      {
+        "id": "ocn_p23774486",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nThis ^, or palm grip with a ergonomic mouse like the Func MS-3.\nYou should buy a slim wrist brace for carpal tunnel, it's pretty comfortable. Specially if you do a lot violently movements on the mousepad like me\n.",
+        "body_ja": "まさにそれ、もしくはFunc MS-3のようなエルゴノミクスマウスでかぶせ持ちをすることだね。手根管症候群用の薄いリストサポーターを買うといいよ、かなり快適だからね。特に自分みたいにマウスパッド上で激しいマウスの動きをたくさんするならなおさらだよ。"
+      },
+      {
+        "id": "ocn_p23776357",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Thanks for the advice. However, the mouse you recommended doesn't seem to have top hardware. What do y'all think of the Mionix Naps 7000? It has a similar \"ergonomic\" shape and an optical sensor.",
+        "body_ja": "アドバイスありがとう。だけど、おすすめされたマウスはトップクラスのハードウェアを搭載していないみたいなんだよね。Mionix Naos 7000についてはどう思う？似たような「エルゴノミクス」形状で、オプティカルセンサーを搭載しているんだけど。"
+      },
+      {
+        "id": "ocn_p23776394",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nI think you need to try out a few different mice until you find the one that you like the most, ergonomics is very subjective.",
+        "body_ja": "自分が一番気に入るものが見つかるまで、いくつか違うマウスを試してみる必要があると思うよ。エルゴノミクスは非常に主観的なものだからね。"
+      },
+      {
+        "id": "ocn_p23776628",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Certainly. I think I'll get the RoG Sica, G303 and Naos as a palm mouse and see which works best for me. Any other mice I should look into?",
+        "body_ja": "確かにそうだね。かぶせ持ち向けのマウスとしてRoG Sica、G303、Naosを手に入れて、どれが一番自分に合うか試してみようと思う。他に検討すべきマウスはあるかな？"
+      },
+      {
+        "id": "ocn_p23777871",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I find any of the IME3.0-like mice to be pretty comfortable to palm grip - you don't necessarily need a super-ergonomic focused shape, as long as the shape encourages an ergonomic grip/usage.\nWhen I had a finger injury I was able to comfortably use the Zowie EC1 while I would get pain when using the G100s.\nSo IME3.0, EC1, CM ALcor, or Rival basically.",
+        "body_ja": "IME3.0系のマウスならどれもかぶせ持ちですごく快適に使えると感じるよ。エルゴノミクス特化型の形状にこだわる必要は必ずしもなくて、その形状がエルゴノミクスに基づいた持ち方や使い方を促してくれるものであればいいんだ。指を怪我していた時、G100sだと痛みが出たんだけど、ZOWIE EC1なら快適に使えたんだよね。だからIME3.0、EC1、CM Alcor、あるいはRivalあたりがいいね。"
+      },
+      {
+        "id": "ocn_p23780758",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nIts ergonomics is crap when compared to the MS-3.\nIf you're really planning on switching to a palm grip, the Naos isn't a very good palm grip mouse. It is a fingertip grip mouse. You can palm it if your fingers are short. I would say your hand size must not exceed 18 cm.",
+        "body_ja": "MS-3と比べたら、そのエルゴノミクスはゴミみたいなものだよ。本気でかぶせ持ちに移行しようと計画しているなら、Naosやかぶせ持ち用マウスとしてあまり良くないよ。あれはつまみ持ち用のマウスだからね。指が短ければかぶせ持ちもできるけどね。手のサイズは18cmを超えない大きさじゃないとダメだと思うよ。"
+      },
+      {
+        "id": "ocn_p23780771",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nTry to see what happens if you reduce the DPI of the mouse enough that you can't reach everything on the screen in LoL with just the wrist. Try 400 dpi for example (and 1:1 and no acceleration in the Windows desktop settings of course).",
+        "body_ja": "LoLで手首だけでは画面上のすべての場所に届かないくらいまでマウスのDPIを十分に下げたらどうなるか試してみるといいよ。例えば400 DPI（もちろんWindowsのデスクトップ設定では1:1で加速なし）にしてみるんだ。"
+      },
+      {
+        "id": "ocn_p23781008",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Well, which other optical options are there? The Rival?",
+        "body_ja": "なるほどね、他にはどんなオプティカルセンサーの選択肢があるかな？Rivalはどうなんだろう？"
+      },
+      {
+        "id": "ocn_p23781042",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I'm using palm-grip and use my mouse alot with fingertips only.. I own Rival and Zowie EC1 and both are fine for me. Don't have very big hand tho.\nI think Rival has a bit better ergonimic shape for me than EC1 but love my zowie anyway.",
+        "body_ja": "自分はかぶせ持ちだけど、指先だけでマウスをかなり動かしているよ。RivalとZOWIE EC1の両方を持っているけど、どちらも自分には合っているね。そんなに手が大きいわけではないんだけどね。RivalのほうがEC1よりも少し自分好みのエルゴノミクス形状だと思うけど、ZOWIEもすごく気に入っているよ。"
+      },
+      {
+        "id": "ocn_p29575483",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "get deltahub carpio. to force you aiming with your whole arm instead of your wrist, there also cheap clone of them selling in ali/ amazon for like $8-10 and it does it job done (pick the one with skates so it can glide and follow your arm nicely)",
+        "body_ja": "Deltahub Carpioを買うといいよ。手首ではなく腕全体でエイムするように強制できるし、AliExpressやAmazonには8〜10ドルくらいの安いクローン品も売っていてちゃんと仕事をしてくれるよ（スムーズに滑って腕についてくるように、ソール付きのを選ぶんだよ）。"
+      },
+      {
+        "id": "ocn_p29584383",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Try this one;\nhttps://www.pccasegear.com/products/69520/razer-pro-click-v2-wireless-productivity-mouse\nHas really good onboard hardware (switches, sensor), far better than pedestrian vertical models asking for the same amount.",
+        "body_ja": "これを試してみてよ。同価格帯で売られているそのへんの縦型モデルより、スイッチやセンサーといったオンボードハードウェアが本当に優れているからね。"
+      }
+    ],
+    "title_ja": "つまみ持ちでの手首の痛みを防ぐには？エルゴノミクスとマウスの持ち方の関係",
+    "hook_ja": "つまみ持ちでのプレイ中に手首の痛みに悩むスレ主が、エルゴノミクスを考慮した持ち方やマウスの選択肢について海外コミュニティで議論を展開。手首への負担を減らすには、持ち方の変更だけでなく腕全体を使ったマウス操作やローセンシへの移行が重要視されています。",
+    "op_post_ja": "私は普段つまみ持ちをしていて熱心なLoLプレイヤーなのですが、しばらくプレイしていると手首に痛みが出てきます。手首の形が「よりまっすぐ」になるはずなので、かぶせ持ちなどに変えた方が手首にとって良いのではないかと考えています。しかし、実際にそれが効果があるのか分かりませんし、LoLのプレイ中にエイム精度が落ちてしまうことも心配です。みなさんはどう思いますか？",
+    "consensus_points": [
+      "手首の痛みの根本原因は持ち方そのものではなく、マウスの角度や手首だけに頼った過剰な動かし方にある",
+      "感度をローセンシにして腕全体の動きをメインにし、手首は微調整だけにすることで手首の負担を大幅に軽減できる",
+      "かぶせ持ちやエルゴノミクス形状のマウスを検討する際は、自分の手のサイズやフィット感を実際に試して確かめることが重要である"
+    ],
+    "detailed_analysis_ja": "Overclock.net（Mice）における本スレッドでは、FPSやMOBAなどのPCゲームにおいて、長時間のプレイで発生する「手首の痛み」に対するアプローチが議論されています。スレ主は普段「つまみ持ち」を採用しており、MOBAであるLoLのプレイ中に手首の疲労や痛みを覚えることから、「かぶせ持ち」などへの移行やエルゴノミクス形状のマウスへの変更を検討しています。\n\n【1. 手首の痛みの原因と腕AIMの重要性】\nスレッド内の多くのユーザーが指摘している通り、手首の痛みの主原因は特定の「持ち方」そのものというよりも、マウス操作時の手首の角度や、手首の関節のみに過度な負担をかけるプレイスタイルにあります。解決策として、感度を下げて「腕全体」で大きくマウスを動かし、手首は微調整（ファインチューニング）に限定するプレイスタイルへの移行が強く推奨されています。また、DPIを低く設定して画面全体の移動を腕で行うアプローチも提案されています。\n\n【2. エルゴノミクス形状とマウスの選択肢】\nマウスの形状に関しては、純粋なエルゴノミクスを追求した縦型マウス（Vertical Mouse）は一般的なゲーミングには不向きであるとされつつも、ZOWIE ECシリーズやSteelSeries Rival、かつてのの名機IME 3.0といったエルゴノミクス形状の選択肢が挙げられています。また、Mionix Naos 7000などのエルゴノミクス形状マウスについて、実際にはかぶせ持ちよりも手のサイズ（18cm以下など）や指の長さによって適性が大きく分かれることが議論されています。\n\n【3. リストレストやサポーターの活用】\nDeltahub Carpioのようなリストレストを活用し、手首を浮かせたり手首の過度な屈曲を防いで腕全体でエイムすることを強制する手法や、手根管症候群対策の薄型リストサポーターの着用も、ハードウェア的なアプローチとして言及されています。",
+    "devices": [
+      {
+        "name": "SteelSeries Rival",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "優れたエルゴノミクス形状を備え、手の大きくないユーザーでもかぶせ持ちで快適に使用できると評価されている。"
+      },
+      {
+        "name": "ZOWIE EC1",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "指の怪我をしている状態でも快適に扱える優れたエルゴノミクス形状を持ち、手首への負担を抑えたマウスとして推奨されている。"
+      },
+      {
+        "name": "Mionix Naos 7000",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "エルゴノミクス形状を持つオプティカルマウスだが、実際には手のサイズが18cm以下などの制限があり、かぶせ持ちよりもつまみ持ち寄りであると指摘されている。"
+      },
+      {
+        "name": "Deltahub Carpio",
+        "category": "mousepad",
+        "sentiment": "positive",
+        "comment_ja": "手首ではなく腕全体を使ったエイムを強制し、手首の痛みを予防するためのサポートアイテムとして高く評価されている。"
+      }
+    ],
+    "x_main_post": "つまみ持ちでの手首の痛みを防ぐ方法とは？海外コミュニティの議論まとめ\n・手首の痛みの原因は持ち方よりも手首の角度や過剰な関節の動き\n・ローセンシにして腕全体で操作し、手首は微調整に留めるのが効果的\n・エルゴノミクス形状のマウスやリストレストの活用もおすすめ",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "つまみ持ちでゲームすると手首が痛むのだ…どうすればいいのだ？",
+        "caption": "手首が痛む悩み"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "海外の猛者たちはローセンシにして腕全体で動かすことをおすすめしてるよ！",
+        "caption": "腕全体で動かそう！"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "持ち方を変えるんじゃないのかない？",
+        "caption": "持ち方は変えない？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "原因は持ち方よりも手首の角度や無理な動かし方にあるからなんだよね",
+        "caption": "痛みの本当の原因"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ZOWIE EC1やSteelSeries Rivalみたいなエルゴノミクス形状も人気だよ！",
+        "caption": "おすすめのマウス"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "リストレストを使うのも手首の負担を減らせて良さそうなのだ！",
+        "caption": "リストレストも効果的"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "自分の手のサイズに合うかどうかしっかり確認して選んでね！",
+        "caption": "サイズ選びが重要"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "ocn_p23761469",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "求められている回答とは違うかもしれないけど、純粋なエルゴノミクスの観点から言えば縦型マウスが一番だよ。"
+      },
+      {
+        "id": "ocn_p23761840",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "これについては見たことがあるけど、ゲーミング用としては良い解決策とは思えないんだよね。ただ、「古典的な」持ち方の中では、どれを選ぶべきなんだろう？"
+      },
+      {
+        "id": "ocn_p23764855",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "自分に一番合っているものだよ。手首の最大の問題は持ち方ではなく、マウスの角度のつけ方なんだ。感度を下げて、ほとんどの動作を腕で行い、手首は微調整だけにするようにしたら、全体的なゲーム体験がかなりリラックスしたものになったんだ。腕をもっと使う必要はあるけど、それは問題ではないよ。もっとも、私は普段から定期的にワークアウトをしているけどね。"
+      },
+      {
+        "id": "ocn_p23765232",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Inoが言ったように、腕の動きを増やして手首の動きを減らすことだね。プレイ中に手首や腕が痛くなったことは一度もないけど、腕全体の負担が確実に減っているのは実感しているよ。ここ数ヶ月は、手首をほとんど使わない持ち方を取り入れていて、mewのマウス操作スタイルに近くなっているんだ。"
+      },
+      {
+        "id": "ocn_p23765390",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "確かにその通りだね、もし筋トレや腕立て伏せを始めていれば、これほど大きな問題にはならなかったかもしれない。だけど持ち方の話に戻ると、つまみ持ちはかぶせ持ちに比べて手首をたくさん動かしてしまうように感じるんだよね。"
+      },
+      {
+        "id": "ocn_p23769731",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "そうだね、おそらくそうだろうね。私はつかみ持ちとかぶせ持ちのハイブリッドを使っているよ。基本的にはよりリラックスしたつかみ持ちだね。つまみ持ちはカジュアルなブラウジングや仕事の時しかしないし、それではゲームができないんだ。"
+      },
+      {
+        "id": "ocn_p23774486",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "まさにそれ、もしくはFunc MS-3のようなエルゴノミクスマウスでかぶせ持ちをすることだね。手根管症候群用の薄いリストサポーターを買うといいよ、かなり快適だからね。特に自分みたいにマウスパッド上で激しいマウスの動きをたくさんするならなおさらだよ。"
+      },
+      {
+        "id": "ocn_p23776357",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "アドバイスありがとう。だけど、おすすめされたマウスはトップクラスのハードウェアを搭載していないみたいなんだよね。Mionix Naos 7000についてはどう思う？似たような「エルゴノミクス」形状で、オプティカルセンサーを搭載しているんだけど。"
+      },
+      {
+        "id": "ocn_p23776394",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "自分が一番気に入るものが見つかるまで、いくつか違うマウスを試してみる必要があると思うよ。エルゴノミクスは非常に主観的なものだからね。"
+      },
+      {
+        "id": "ocn_p23776628",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "確かにそうだね。かぶせ持ち向けのマウスとしてRoG Sica、G303、Naosを手に入れて、どれが一番自分に合うか試してみようと思う。他に検討すべきマウスはあるかな？"
+      },
+      {
+        "id": "ocn_p23777871",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "IME3.0系のマウスならどれもかぶせ持ちですごく快適に使えると感じるよ。エルゴノミクス特化型の形状にこだわる必要は必ずしもなくて、その形状がエルゴノミクスに基づいた持ち方や使い方を促してくれるものであればいいんだ。指を怪我していた時、G100sだと痛みが出たんだけど、ZOWIE EC1なら快適に使えたんだよね。だからIME3.0、EC1、CM Alcor、あるいはRivalあたりがいいね。"
+      },
+      {
+        "id": "ocn_p23780758",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "MS-3と比べたら、そのエルゴノミクスはゴミみたいなものだよ。本気でかぶせ持ちに移行しようと計画しているなら、Naosやかぶせ持ち用マウスとしてあまり良くないよ。あれはつまみ持ち用のマウスだからね。指が短ければかぶせ持ちもできるけどね。手のサイズは18cmを超えない大きさじゃないとダメだと思うよ。"
+      },
+      {
+        "id": "ocn_p23780771",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "LoLで手首だけでは画面上のすべての場所に届かないくらいまでマウスのDPIを十分に下げたらどうなるか試してみるといいよ。例えば400 DPI（もちろんWindowsのデスクトップ設定では1:1で加速なし）にしてみるんだ。"
+      },
+      {
+        "id": "ocn_p23781008",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "なるほどね、他にはどんなオプティカルセンサーの選択肢があるかな？Rivalはどうなんだろう？"
+      },
+      {
+        "id": "ocn_p23781042",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "自分はかぶせ持ちだけど、指先だけでマウスをかなり動かしているよ。RivalとZOWIE EC1の両方を持っているけど、どちらも自分には合っているね。そんなに手が大きいわけではないんだけどね。RivalのほうがEC1よりも少し自分好みのエルゴノミクス形状だと思うけど、ZOWIEもすごく気に入っているよ。"
+      },
+      {
+        "id": "ocn_p29575483",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Deltahub Carpioを買うといいよ。手首ではなく腕全体でエイムするように強制できるし、AliExpressやAmazonには8〜10ドルくらいの安いクローン品も売っていてちゃんと仕事をしてくれるよ（スムーズに滑って腕についてくるように、ソール付きのを選ぶんだよ）。"
+      },
+      {
+        "id": "ocn_p29584383",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "これを試してみてよ。同価格帯で売られているそのへんの縦型モデルより、スイッチやセンサーといったオンボードハードウェアが本当に優れているからね。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/ocn_1549800.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E3%81%A4%E3%81%BE%E3%81%BF%E6%8C%81%E3%81%A1%E3%81%A7%E3%81%AE%E6%89%8B%E9%A6%96%E3%81%AE%E7%97%9B%E3%81%BF%E3%82%92%E9%98%B2%E3%81%90%E6%96%B9%E6%B3%95%E3%81%A8%E3%81%AF%EF%BC%9F%E6%B5%B7%E5%A4%96%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%81%AE%E8%AD%B0%E8%AB%96%E3%81%BE%E3%81%A8%E3%82%81%0A%E3%83%BB%E6%89%8B%E9%A6%96%E3%81%AE%E7%97%9B%E3%81%BF%E3%81%AE%E5%8E%9F%E5%9B%A0%E3%81%AF%E6%8C%81%E3%81%A1%E6%96%B9%E3%82%88%E3%82%8A%E3%82%82%E6%89%8B%E9%A6%96%E3%81%AE%E8%A7%92%E5%BA%A6%E3%82%84%E9%81%8E%E5%89%B0%E3%81%AA%E9%96%A2%E7%AF%80%E3%81%AE%E5%8B%95%E3%81%8D%0A%E3%83%BB%E3%83%AD%E3%83%BC%E3%82%BB%E3%83%B3%E3%82%B7%E3%81%AB%E3%81%97%E3%81%A6%E8%85%95%E5%85%A8%E4%BD%93%E3%81%A7%E6%93%8D%E4%BD%9C%E3%81%97%E3%80%81%E6%89%8B%E9%A6%96%E3%81%AF%E5%BE%AE%E8%AA%BF%E6%95%B4%E3%81%AB%E7%95%99%E3%82%81%E3%82%8B%E3%81%AE%E3%81%8C%E5%8A%B9%E6%9E%9C%E7%9A%84%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1549800.html",
+    "created_at": "2026-12-24T16:05:45.848614+00:00"
+  },
+  {
+    "id": "bb_15344",
+    "subreddit": "FPSAimTrainer",
+    "source": "Blur Busters Forums",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "cs2 input delay",
+    "selftext_en": "yeah the problem manifests differently for different people, when i unplug ethernet i still have the lag and reduced picture quality etc\ndid you read the part where i wrote that i am also using a transformer? when my PC is connected directly to the wall, unplugging the ethernet does NOTHING. using a transformer while the ethernet is not isolated gives me issues. ethernet on its own was not the problem, it was in conjunction with the transformmer and ethernet causing a ground loop\nCan you say for certain that ethernet without a transformer was perfectly ok? Maybe the noise was imbalanced (say 80% from dirty wall power, 20% from ethernet ground loop/noise) that the 20% became noticeable only when you fixed the biggest source",
+    "image_urls": [],
+    "score": 14,
+    "num_comments": 14,
+    "permalink": "https://forums.blurbusters.com/viewtopic.php?t=15344",
+    "comments": [
+      "[+1] did you read the part where i wrote that i am also using a transformer? when my PC is connected directly to the wall, unplugging the ethernet does NOTHING. using a transformer while the ethernet is not isolated gives me issues. ethernet on its own was not the problem, it was in conjunction with the transformmer and ethernet causing a ground loop\nCan you say for certain that ethernet without a transformer was perfectly ok? Maybe the noise was imbalanced (say 80% from dirty wall power, 20% from ethernet ground loop/noise) that the 20% became noticeable only when you fixed the biggest source\nidk for sure in percentages, idk what you mean by \"ethernet without a transformer\" anything that the wall directly delivers is bad. ethernet was only bad when i was/am using the isolation transformer, because the ethernet cable gave my computer another way to reference house ground from the router plugged into a grounded outlet, hence the loop.",
+      "[+1] thinking about doing the ethernet fix you mentioned above. would this be a big improvement without the transformer and double conversion? thanks\nim not using the double conversion right now as its sine wave is inferior to what my grid creates (atleast when my PC can only achieve 20% load on the ups) but i only had this ethernet ground loop because my computer was referencing ground from the Isolation Transformer and from the house via the ethernet cable. so you have to try both ethernet isolation and transformer isolation together for any potential result. thats why ethernet unplugged on the transformer felt good, and ethernet plugged in didnt, atleast for me\nCan you explain it like you would explain to a kid ? i think i got the same problem but got trouble understanding as my native language is not english. And what is your setup currently to make it works ? perhaps with picture if you can. Thanks <3",
+      "[+1] im not using the double conversion right now as its sine wave is inferior to what my grid creates (atleast when my PC can only achieve 20% load on the ups) but i only had this ethernet ground loop because my computer was referencing ground from the Isolation Transformer and from the house via the ethernet cable. so you have to try both ethernet isolation and transformer isolation together for any potential result. thats why ethernet unplugged on the transformer felt good, and ethernet plugged in didnt, atleast for me\nCan you explain it like you would explain to a kid ? i think i got the same problem but got trouble understanding as my native language is not english. And what is your setup currently to make it works ? perhaps with picture if you can. Thanks <3\ndoesn't matter. i got to borrow an oscilloscope and my THD% theory was wrong. differential mode noise probably isnt the culprit. my house produces 2-5% THD on any given day and my UPS produced 0.9% THD and its playability was worse. this problem for me is likely ground related and that my house wiring is fucked",
+      "[+1] Can you explain it like you would explain to a kid ? i think i got the same problem but got trouble understanding as my native language is not english. And what is your setup currently to make it works ? perhaps with picture if you can. Thanks <3\ndoesn't matter. i got to borrow an oscilloscope and my THD% theory was wrong. differential mode noise probably isnt the culprit. my house produces 2-5% THD on any given day and my UPS produced 0.9% THD and its playability was worse. this problem for me is likely ground related and that my house wiring is fucked\nI wanna fix my issue one by one. I got my desync ( Ferrari peeks/no time to react to enemies) feeling a lot better by using a specific driver and windows level tweaks + openwrt. Like I said it’s a LOT better than vanilla windows but still not nearly as good as it used to be for me or anywhere near a pro players setup. I wanna know if fixing the ground loop with fiber optic converters will make a significant difference cause honestly I’m tired of buying things and investing time in bullshit tweaks. I never tried UPS or inverter or transformer or anything of that nature.",
+      "[+1] did you read the part where i wrote that i am also using a transformer? when my PC is connected directly to the wall, unplugging the ethernet does NOTHING. using a transformer while the ethernet is not isolated gives me issues. ethernet on its own was not the problem, it was in conjunction with the transformmer and ethernet causing a ground loop\nCan you say for certain that ethernet without a transformer was perfectly ok? Maybe the noise was imbalanced (say 80% from dirty wall power, 20% from ethernet ground loop/noise) that the 20% became noticeable only when you fixed the biggest source\nidk for sure in percentages, idk what you mean by \"ethernet without a transformer\" anything that the wall directly delivers is bad. ethernet was only bad when i was/am using the isolation transformer, because the ethernet cable gave my computer another way to reference house ground from the router plugged into a grounded outlet, hence the loop.",
+      "[+1] doesn't matter. i got to borrow an oscilloscope and my THD% theory was wrong. differential mode noise probably isnt the culprit. my house produces 2-5% THD on any given day and my UPS produced 0.9% THD and its playability was worse. this problem for me is likely ground related and that my house wiring is fucked\nI wanna fix my issue one by one. I got my desync ( Ferrari peeks/no time to react to enemies) feeling a lot better by using a specific driver and windows level tweaks + openwrt. Like I said it’s a LOT better than vanilla windows but still not nearly as good as it used to be for me or anywhere near a pro players setup. I wanna know if fixing the ground loop with fiber optic converters will make a significant difference cause honestly I’m tired of buying things and investing time in bullshit tweaks. I never tried UPS or inverter or transformer or anything of that nature. Would help me a lot to know if that would help the desync in a big manner. Ty for your posts @Iyar\nWhat have you done to improve your problem with desync?",
+      "[+1] Could you please explain in more detail what exactly you did in Windows?",
+      "[+1] I wanna fix my issue one by one. I got my desync ( Ferrari peeks/no time to react to enemies) feeling a lot better by using a specific driver and windows level tweaks + openwrt. Like I said it’s a LOT better than vanilla windows but still not nearly as good as it used to be for me or anywhere near a pro players setup. I wanna know if fixing the ground loop with fiber optic converters will make a significant difference cause honestly I’m tired of buying things and investing time in bullshit tweaks. I never tried UPS or inverter or transformer or anything of that nature. Would help me a lot to know if that would help the desync in a big manner. Ty for your posts @Iyar\nWhat have you done to improve your problem with desync?\nA big combination of software level tweaks in windows and using double nat with an openwrt router. only reason i use double nat though is because my isp doesnt allow hooking up any router without their knowledge so what i did was connect the 2 using ethernet and then use ethernet from the openwrt router to my pc. it helped me reduce bufferbloat significantly. sadly i cant change the isp routing or none of that.",
+      "[+1] An ultra-low-impedance LiFePO4 battery combined with a pure sine wave, low-frequency inverter is far superior, in my opinion, to a conventional double-conversion UPS that uses lead-acid batteries and a high-frequency inverter.\nIn theory, a double-conversion UPS should isolate your equipment from most incoming power-quality problems. However, many consumer-grade double-conversion UPS units still have two major limitations. First, they use lead-acid batteries, which generally have higher internal resistance than high-quality LiFePO4 batteries and are less capable of delivering large bursts of current. Second, they use high-frequency inverters, which can generate significant amounts of conducted EMI noise.\nSome high-frequency pure sine wave inverters can produce more than 2,000 mV of measured EMI noise despite delivering a clean sine wave with low THD. A low THD sine wave doesn't necessarily mean low EMI noise.\nLow-frequency pure sine wave inverters use large transformers and can offer significantly lower conducted EMI noise when properly designed. That's exactly what we want for sensitive equipment such as gaming PCs, monitors, routers and fibre-optic modems.",
+      "[+1] I tried the device with the solar power setup shown in the picture, but the problem was not resolved.\nAlso, I am not familiar with the technical terms you explained.\nshown in the image\nhttps://cdn.imagetourls.com/uploads/tyImg/10YlY84WV.jpg",
+      "[+1] I tried the device with the solar power setup shown in the picture, but the problem was not resolved.\nAlso, I am not familiar with the technical terms you explained.\nshown in the image\nhttps://cdn.imagetourls.com/uploads/tyImg/10YlY84WV.jpg\nYou should build an off-grid power system using these components:\n- Vatrer 24V 200Ah LiFePO4 Battery with Self-Heating: https://share.google/ca4LZnH8wXGlZzGF2\n- 3000W 24V Pure Sine Wave Power Inverter with AC Charger: https://share.google/nCxBs7Q1Gsytdzj4J\n- Two or three Tier-1 600W solar panels.\nAlmost everyone on Blur Busters and elsewhere in the world has only experimented with lead-acid batteries paired with high-frequency pure sine wave inverters or cheap LiFePO4 batteries paired with high-frequency inverters.\nWe need to experiment with ultra-low-impedance LiFePO4 batteries paired with low-frequency pure sine wave inverters. This combination could potentially address various power-quality problems that conventional double conversation UPS systems struggle with.",
+      "[+1] I tried the device with the solar power setup shown in the picture, but the problem was not resolved.\nAlso, I am not familiar with the technical terms you explained.\nshown in the image\nhttps://cdn.imagetourls.com/uploads/tyImg/10YlY84WV.jpg\nYou should build an off-grid power system using these components:\n- Vatrer 24V 200Ah LiFePO4 Battery with Self-Heating: https://share.google/ca4LZnH8wXGlZzGF2\n- 3000W 24V Pure Sine Wave Power Inverter with AC Charger: https://share.google/nCxBs7Q1Gsytdzj4J\n- Two or three Tier-1 600W solar panels.\nAlmost everyone on Blur Busters and elsewhere in the world has only experimented with lead-acid batteries paired with high-frequency pure sine wave inverters or cheap LiFePO4 batteries paired with high-frequency inverters.\nWe need to experiment with ultra-low-impedance LiFePO4 batteries paired with low-frequency pure sine wave inverters. This combination could potentially address various power-quality problems that conventional double conversation UPS systems struggle with.",
+      "[+1] I tried the device with the solar power setup shown in the picture, but the problem was not resolved.\nAlso, I am not familiar with the technical terms you explained.\nshown in the image\nhttps://cdn.imagetourls.com/uploads/tyImg/10YlY84WV.jpg\nYou should build an off-grid power system using these components:\n- Vatrer 24V 200Ah LiFePO4 Battery with Self-Heating: https://share.google/ca4LZnH8wXGlZzGF2\n- 3000W 24V Pure Sine Wave Power Inverter with AC Charger: https://share.google/nCxBs7Q1Gsytdzj4J\n- Two or three Tier-1 600W solar panels.\nAlmost everyone on Blur Busters and elsewhere in the world has only experimented with lead-acid batteries paired with high-frequency pure sine wave inverters or cheap LiFePO4 batteries paired with high-frequency inverters.\nWe need to experiment with ultra-low-impedance LiFePO4 batteries paired with low-frequency pure sine wave inverters. This combination could potentially address various power-quality problems that conventional double conversation UPS systems struggle with.",
+      "[+1] Reading through all 8 pages, a lot of this has drifted into power and EMI territory. Before anyone spends money on LiFePO4 batteries or inverters, it's worth ruling out the boring software chain first, because that's where most CS2 \"my shots feel late\" cases I've seen ended up.\nWhat I'd check, in this order:\n1. G-SYNC/FreeSync on, V-SYNC on in the driver (not in game), and a frame cap a few fps below refresh. With Reflex enabled in CS2 the cap is applied automatically when G-SYNC + V-SYNC are on, so you don't stack a second limiter on top.\n2. CS2 in exclusive fullscreen, not fullscreen windowed. Check it again after every big update, it resets for some people.\n3. Turn on the in-game performance telemetry and watch frame time, not average fps. Spikes there feel exactly like \"desync\" even when the fps counter looks great.\n4. If all of that is clean, do a fresh Windows install on a spare SSD with just the GPU driver and Steam. If the delay is gone there, it's software on your main install, not your power."
+    ],
+    "comment_tree": [
+      {
+        "id": "bb_p123598",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "did you read the part where i wrote that i am also using a transformer? when my PC is connected directly to the wall, unplugging the ethernet does NOTHING. using a transformer while the ethernet is not isolated gives me issues. ethernet on its own was not the problem, it was in conjunction with the transformmer and ethernet causing a ground loop\nCan you say for certain that ethernet without a transformer was perfectly ok? Maybe the noise was imbalanced (say 80% from dirty wall power, 20% from ethernet ground loop/noise) that the 20% became noticeable only when you fixed the biggest source\nidk for sure in percentages, idk what you mean by \"ethernet without a transformer\" anything that the wall directly delivers is bad. ethernet was only bad when i was/am using the isolation transformer, because the ethernet cable gave my computer another way to reference house ground from the router plugged into a grounded outlet, hence the loop. When using the Tripp Lite isolation transformer, i fixed the problem of the ethernet cable referencing my house ground which interferes with what the isolation transformer does & helps, by turning the ethernet cable into fiber then back into ethernet, because fiber does not carry electricity. afterwards my game felt better when there isnt anything drawing alot of power in my home. surely i dont have to post the same explanation a million times over",
+        "body_ja": "僕がトランスも使っているって書いた部分を読んでくれたかい？ PCを壁コンセントに直接接続している時は、LANケーブルを抜いても何も変わらない。トランスを使っている最中にLANケーブルが絶縁されていないと問題が発生するんだ。LANケーブル単体が問題なのではなく、トランスとLANケーブルが組み合わさることでグラウンドループを引き起こしていたのが原因だった。\nトランスなしのLAN接続が完全に問題なかったと断言できる？ もしかしたらノイズの比率が不均衡で（例えば汚い壁電源から80%、LANのグラウンドループ/ノイズから20%とか）、一番大きなノイズ源を解消したことで初めてその20%が目立つようになったんじゃない？\nパーセンテージまでは分からないし、「トランスなしのLAN」が何を意味しているのかも分からない。壁から直接供給されるものはすべて劣悪だ。LANケーブルが悪影響を及ぼしていたのは、絶縁トランスを使用していた（または使用している）時だけだ。なぜなら、アース付きコンセントに接続されたルーターから、LANケーブルを介してPCが宅内アースを参照するもう一つの経路ができてしまい、ループが生じたからだ。Tripp Liteの絶縁トランスを使用する際、光ファイバーは電気を通さないため、LANケーブルを一度光ファイバーに変換してから再びLANケーブルに戻すことで、トランスの効果を妨げる宅内アース参照問題を解決した。その後は、家の中で電力を大量に消費するものがなければ、ゲームの挙動が良くなったよ。まさか同じ説明を何百万回も投稿しなきゃいけないわけじゃないよね。"
+      },
+      {
+        "id": "bb_p123600",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "thinking about doing the ethernet fix you mentioned above. would this be a big improvement without the transformer and double conversion? thanks\nim not using the double conversion right now as its sine wave is inferior to what my grid creates (atleast when my PC can only achieve 20% load on the ups) but i only had this ethernet ground loop because my computer was referencing ground from the Isolation Transformer and from the house via the ethernet cable. so you have to try both ethernet isolation and transformer isolation together for any potential result. thats why ethernet unplugged on the transformer felt good, and ethernet plugged in didnt, atleast for me\nCan you explain it like you would explain to a kid ? i think i got the same problem but got trouble understanding as my native language is not english. And what is your setup currently to make it works ? perhaps with picture if you can. Thanks <3\ndoesn't matter. i got to borrow an oscilloscope and my THD% theory was wrong. differential mode noise probably isnt the culprit. my house produces 2-5% THD on any given day and my UPS produced 0.9% THD and its playability was worse. this problem for me is likely ground related and that my house wiring is fucked",
+        "body_ja": "上記で言及していたLANの対策をやろうか考えています。トランスやダブルコンバージョンなしでも大きな改善になりますか？ ありがとう。\n現在ダブルコンバージョンは使っていません。その正弦波は僕の電力網が生成するものより劣っているから（少なくとも僕のPCがUPSの20%の負荷しか達成できない時は）。でも、僕がこのLANグラウンドループを経験したのは、PCが絶縁トランスとLANケーブル経由の宅内アースの両方を参照していたからなんだ。だから、効果を得るにはLANの絶縁とトランスの絶縁の両方を一緒に試す必要がある。それが、僕にとってトランス使用時にLANを抜くと快適で、挿すとダメだった理由だ。\n子供に説明するように分かりやすく説明してもらえますか？ 自分も同じ問題を抱えていると思うのですが、母国語が英語ではないので理解するのに苦労しています。現在動作させるためにどんな構成にしていますか？ できれば画像付きだと嬉しいです。ありがとう <3\n関係ないよ。オシロスコープを借りて調べたら、僕のTHD%（全高調波歪）理論は間違いだった。ディファレンシャルモードノイズはおそらく犯人じゃない。うちの家は普段2〜5%のTHDを出していて、UPSは0.9%のTHDを出していたけど、プレイ感は悪化した。僕のこの問題はおそらくアース関連で、家の配線が壊れているんだと思う。"
+      },
+      {
+        "id": "bb_p123603",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "im not using the double conversion right now as its sine wave is inferior to what my grid creates (atleast when my PC can only achieve 20% load on the ups) but i only had this ethernet ground loop because my computer was referencing ground from the Isolation Transformer and from the house via the ethernet cable. so you have to try both ethernet isolation and transformer isolation together for any potential result. thats why ethernet unplugged on the transformer felt good, and ethernet plugged in didnt, atleast for me\nCan you explain it like you would explain to a kid ? i think i got the same problem but got trouble understanding as my native language is not english. And what is your setup currently to make it works ? perhaps with picture if you can. Thanks <3\ndoesn't matter. i got to borrow an oscilloscope and my THD% theory was wrong. differential mode noise probably isnt the culprit. my house produces 2-5% THD on any given day and my UPS produced 0.9% THD and its playability was worse. this problem for me is likely ground related and that my house wiring is fucked\nI wanna fix my issue one by one. I got my desync ( Ferrari peeks/no time to react to enemies) feeling a lot better by using a specific driver and windows level tweaks + openwrt. Like I said it’s a LOT better than vanilla windows but still not nearly as good as it used to be for me or anywhere near a pro players setup. I wanna know if fixing the ground loop with fiber optic converters will make a significant difference cause honestly I’m tired of buying things and investing time in bullshit tweaks. I never tried UPS or inverter or transformer or anything of that nature. Would help me a lot to know if that would help the desync in a big manner. Ty for your posts @Iyar",
+        "body_ja": "現在ダブルコンバージョンは使っていません。その正弦波は僕の電力網が生成するものより劣っているから（少なくとも僕のPCがUPSの20%の負荷しか達成できない時は）。でも、僕がこのLANグラウンドループを経験したのは、PCが絶縁トランスとLANケーブル経由の宅内アースの両方を参照していたからなんだ。だから、効果を得るにはLANの絶縁とトランスの絶縁の両方を一緒に試す必要がある。それが、僕にとってトランス使用時にLANを抜くと快適で、挿すとダメだった理由だ。\n子供に説明するように分かりやすく説明してもらえますか？ 自分も同じ問題を抱えていると思うのですが、母国語が英語ではないので理解するのに苦労しています。現在動作させるためにどんな構成にしていますか？ できれば画像付きだと嬉しいです。ありがとう <3\n関係ないよ。オシロスコープを借りて調べたら、僕のTHD%（全高調波歪）理論は間違いだった。ディファレンシャルモードノイズはおそらく犯人じゃない。うちの家は普段2〜5%のTHDを出していて、UPSは0.9%のTHDを出していたけど、プレイ感は悪化した。僕のこの問題はおそらくアース関連で、家の配線が壊れているんだと思う。\n自分の問題を一つずつ解決したいです。特定のドライバーとWindowsレベルの調整＋OpenWrtを使うことで、デシンク（フェラーリピーク／敵に反応する猶予がない現象）はかなり良くなりました。言ったようにバニラのWindowsよりは遙かにマシですが、以前の状態やプロゲーマーの環境には程遠いです。光メディアコンバーターでグラウンドループを直すことで大きな違いが出るのか知りたいです。正直、無駄な調整や買い物に時間とお金を投資するのに疲れました。UPSやインバーター、トランスなどの類いは試したことがありません。それがデシンクの改善に大きく役立つかどうか知ることができれば大変助かります。@Iyar 投稿ありがとう。"
+      },
+      {
+        "id": "bb_p123627",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Can you explain it like you would explain to a kid ? i think i got the same problem but got trouble understanding as my native language is not english. And what is your setup currently to make it works ? perhaps with picture if you can. Thanks <3\ndoesn't matter. i got to borrow an oscilloscope and my THD% theory was wrong. differential mode noise probably isnt the culprit. my house produces 2-5% THD on any given day and my UPS produced 0.9% THD and its playability was worse. this problem for me is likely ground related and that my house wiring is fucked\nI wanna fix my issue one by one. I got my desync ( Ferrari peeks/no time to react to enemies) feeling a lot better by using a specific driver and windows level tweaks + openwrt. Like I said it’s a LOT better than vanilla windows but still not nearly as good as it used to be for me or anywhere near a pro players setup. I wanna know if fixing the ground loop with fiber optic converters will make a significant difference cause honestly I’m tired of buying things and investing time in bullshit tweaks. I never tried UPS or inverter or transformer or anything of that nature. Would help me a lot to know if that would help the desync in a big manner. Ty for your posts @Iyar\nWhat have you done to improve your problem with desync?",
+        "body_ja": "子供に説明するように分かりやすく説明してもらえますか？ 自分も同じ問題を抱えていると思うのですが、母国語が英語ではないので理解するのに苦労しています。現在動作させるためにどんな構成にしていますか？ できれば画像付きだと嬉しいです。ありがとう <3\n関係ないよ。オシロスコープを借りて調べたら、僕のTHD%（全高調波歪）理論は間違いだった。ディファレンシャルモードノイズはおそらく犯人じゃない。うちの家は普段2〜5%のTHDを出していて、UPSは0.9%のTHDを出していたけど、プレイ感は悪化した。僕のこの問題はおそらくアース関連で、家の配線が壊れているんだと思う。\n自分の問題を一つずつ解決したいです。特定のドライバーとWindowsレベルの調整＋OpenWrtを使うことで、デシンク（フェラーリピーク／敵に反応する猶予がない現象）はかなり良くなりました。言ったようにバニラのWindowsよりは遙かにマシですが、以前の状態やプロゲーマーの環境には程遠いです。光メディアコンバーターでグラウンドループを直すことで大きな違いが出るのか知りたいです。正直、無駄な調整や買い物に時間とお金を投資するのに疲れました。UPSやインバーター、トランスなどの類いは試したことがありません。それがデシンクの改善に大きく役立つかどうか知ることができれば大変助かります。@Iyar 投稿ありがとう。\nデシンクの問題を改善するために具体的に何を行いましたか？"
+      },
+      {
+        "id": "bb_p123628",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "did you read the part where i wrote that i am also using a transformer? when my PC is connected directly to the wall, unplugging the ethernet does NOTHING. using a transformer while the ethernet is not isolated gives me issues. ethernet on its own was not the problem, it was in conjunction with the transformmer and ethernet causing a ground loop\nCan you say for certain that ethernet without a transformer was perfectly ok? Maybe the noise was imbalanced (say 80% from dirty wall power, 20% from ethernet ground loop/noise) that the 20% became noticeable only when you fixed the biggest source\nidk for sure in percentages, idk what you mean by \"ethernet without a transformer\" anything that the wall directly delivers is bad. ethernet was only bad when i was/am using the isolation transformer, because the ethernet cable gave my computer another way to reference house ground from the router plugged into a grounded outlet, hence the loop. When using the Tripp Lite isolation transformer, i fixed the problem of the ethernet cable referencing my house ground which interferes with what the isolation transformer does & helps, by turning the ethernet cable into fiber then back into ethernet, because fiber does not carry electricity. afterwards my game felt better when there isnt anything drawing alot of power in my home. surely i dont have to post the same explanation a million times over\nI asked because I have improved my monitor smoothness by converting to fiber alone. I diagnosed this by testing with and without the ethernet cable, excluding any software/mobo overhead problems by also disabling LAN at the bios. I observed a very reproducible difference which was stabilized with the fiber and now I am smooth(er). I am now thinking of investing in a isolation transformer to finish the puzzle.",
+        "body_ja": "僕がトランスも使っているって書いた部分を読んでくれたかい？ PCを壁コンセントに直接接続している時は、LANケーブルを抜いても何も変わらない。トランスを使っている最中にLANケーブルが絶縁されていないと問題が発生するんだ。LANケーブル単体が問題なのではなく、トランスとLANケーブルが組み合わさることでグラウンドループを引き起こしていたのが原因だった。\nトランスなしのLAN接続が完全に問題なかったと断言できる？ もしかしたらノイズの比率が不均衡で（例えば汚い壁電源から80%、LANのグラウンドループ/ノイズから20%とか）、一番大きなノイズ源を解消したことで初めてその20%が目立つようになったんじゃない？\nパーセンテージまでは分からないし、「トランスなしのLAN」が何を意味しているのかも分からない。壁から直接供給されるものはすべて劣悪だ。LANケーブルが悪影響を及ぼしていたのは、絶縁トランスを使用していた（または使用している）時だけだ。なぜなら、アース付きコンセントに接続されたルーターから、LANケーブルを介してPCが宅内アースを参照するもう一つの経路ができてしまい、ループが生じたからだ。Tripp Liteの絶縁トランスを使用する際、光ファイバーは電気を通さないため、LANケーブルを一度光ファイバーに変換してから再びLANケーブルに戻すことで、トランスの効果を妨げる宅内アース参照問題を解決した。その後は、家の中で電力を大量に消費するものがなければ、ゲームの挙動が良くなったよ。まさか同じ説明を何百万回も投稿しなきゃいけないわけじゃないよね。\n尋ねたのは、僕自身が光ファイバーへの変換だけでモニターの滑らかさを改善できたからです。LANケーブルの有無でテストし、BIOSでLANを無効化してソフトウェアやマザーボードのオーバーヘッドの問題を除外することで診断しました。非常に再現性の高い違いが観察され、光ファイバーで安定し、今は滑らか（より滑らか）になりました。パズルを完成させるために、次は絶縁トランスへの投資を考えています。"
+      },
+      {
+        "id": "bb_p123647",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "doesn't matter. i got to borrow an oscilloscope and my THD% theory was wrong. differential mode noise probably isnt the culprit. my house produces 2-5% THD on any given day and my UPS produced 0.9% THD and its playability was worse. this problem for me is likely ground related and that my house wiring is fucked\nI wanna fix my issue one by one. I got my desync ( Ferrari peeks/no time to react to enemies) feeling a lot better by using a specific driver and windows level tweaks + openwrt. Like I said it’s a LOT better than vanilla windows but still not nearly as good as it used to be for me or anywhere near a pro players setup. I wanna know if fixing the ground loop with fiber optic converters will make a significant difference cause honestly I’m tired of buying things and investing time in bullshit tweaks. I never tried UPS or inverter or transformer or anything of that nature. Would help me a lot to know if that would help the desync in a big manner. Ty for your posts @Iyar\nWhat have you done to improve your problem with desync?\nA big combination of software level tweaks in windows and using double nat with an openwrt router. only reason i use double nat though is because my isp doesnt allow hooking up any router without their knowledge so what i did was connect the 2 using ethernet and then use ethernet from the openwrt router to my pc. it helped me reduce bufferbloat significantly. sadly i cant change the isp routing or none of that. the biggest difference was the windows level tweaks with the correct ethernet driver.",
+        "body_ja": "関係ないよ。オシロスコープを借りて調べたら、僕のTHD%（全高調波歪）理論は間違いだった。ディファレンシャルモードノイズはおそらく犯人じゃない。うちの家は普段2〜5%のTHDを出していて、UPSは0.9%のTHDを出していたけど、プレイ感は悪化した。僕のこの問題はおそらくアース関連で、家の配線が壊れているんだと思う。\n自分の問題を一つずつ解決したいです。特定のドライバーとWindowsレベルの調整＋OpenWrtを使うことで、デシンク（フェラーリピーク／敵に反応する猶予がない現象）はかなり良くなりました。言ったようにバニラのWindowsよりは遙かにマシですが、以前の状態やプロゲーマーの環境には程遠いです。光メディアコンバーターでグラウンドループを直すことで大きな違いが出るのか知りたいです。正直、無駄な調整や買い物に時間とお金を投資するのに疲れました。UPSやインバーター、トランスなどの類いは試したことがありません。それがデシンクの改善に大きく役立つかどうか知ることができれば大変助かります。@Iyar 投稿ありがとう。\nデシンクの問題を改善するために具体的に何を行いましたか？\nWindowsでの大量のソフトウェアレベルの調整と、OpenWrtルーターによるダブルNATの組み合わせです。ダブルNATにしている唯一の理由は、プロバイダが連絡なしでのルーター追加を許可していないためで、2つをLANケーブルで接続し、OpenWrtルーターからPCへ接続しています。これでバッファブロートを大幅に削減できました。残念ながらプロバイダのルーティングなどは変更できません。最も大きかった変化は、適切なLANドライバーとWindowsレベルの調整でした。"
+      },
+      {
+        "id": "bb_p123671",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Could you please explain in more detail what exactly you did in Windows?",
+        "body_ja": "Windowsで具体的に何を行ったのか、もう少し詳しく説明していただけますか？"
+      },
+      {
+        "id": "bb_p123673",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I wanna fix my issue one by one. I got my desync ( Ferrari peeks/no time to react to enemies) feeling a lot better by using a specific driver and windows level tweaks + openwrt. Like I said it’s a LOT better than vanilla windows but still not nearly as good as it used to be for me or anywhere near a pro players setup. I wanna know if fixing the ground loop with fiber optic converters will make a significant difference cause honestly I’m tired of buying things and investing time in bullshit tweaks. I never tried UPS or inverter or transformer or anything of that nature. Would help me a lot to know if that would help the desync in a big manner. Ty for your posts @Iyar\nWhat have you done to improve your problem with desync?\nA big combination of software level tweaks in windows and using double nat with an openwrt router. only reason i use double nat though is because my isp doesnt allow hooking up any router without their knowledge so what i did was connect the 2 using ethernet and then use ethernet from the openwrt router to my pc. it helped me reduce bufferbloat significantly. sadly i cant change the isp routing or none of that. the biggest difference was the windows level tweaks with the correct ethernet driver.\nYeah, I'd be interested to know what you did.\nI'm using a router with OpenWRT firmware.",
+        "body_ja": "自分の問題を一つずつ解決したいです。特定のドライバーとWindowsレベルの調整＋OpenWrtを使うことで、デシンク（フェラーリピーク／敵に反応する猶予がない現象）はかなり良くなりました。言ったようにバニラのWindowsよりは遙かにマシですが、以前の状態やプロゲーマーの環境には程遠いです。光メディアコンバーターでグラウンドループを直すことで大きな違いが出るのか知りたいです。正直、無駄な調整や買い物に時間とお金を投資するのに疲れました。UPSやインバーター、トランスなどの類いは試したことがありません。それがデシンクの改善に大きく役立つかどうか知ることができれば大変助かります。@Iyar 投稿ありがとう。\nデシンクの問題を改善するために具体的に何を行いましたか？\nWindowsでの大量のソフトウェアレベルの調整と、OpenWrtルーターによるダブルNATの組み合わせです。ダブルNATにしている唯一の理由は、プロバイダが連絡なしでのルーター追加を許可していないためで、2つをLANケーブルで接続し、OpenWrtルーターからPCへ接続しています。これでバッファブロートを大幅に削減できました。残念ながらプロバイダのルーティングなどは変更できません。最も大きかった変化は、適切なLANドライバーとWindowsレベルの調整でした。\nええ、あなたが何をしたのか僕も興味があります。自分もOpenWrtファームウェアのルーターを使っています。"
+      },
+      {
+        "id": "bb_p129316",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "An ultra-low-impedance LiFePO4 battery combined with a pure sine wave, low-frequency inverter is far superior, in my opinion, to a conventional double-conversion UPS that uses lead-acid batteries and a high-frequency inverter.\nIn theory, a double-conversion UPS should isolate your equipment from most incoming power-quality problems. However, many consumer-grade double-conversion UPS units still have two major limitations. First, they use lead-acid batteries, which generally have higher internal resistance than high-quality LiFePO4 batteries and are less capable of delivering large bursts of current. Second, they use high-frequency inverters, which can generate significant amounts of conducted EMI noise.\nSome high-frequency pure sine wave inverters can produce more than 2,000 mV of measured EMI noise despite delivering a clean sine wave with low THD. A low THD sine wave doesn't necessarily mean low EMI noise.\nLow-frequency pure sine wave inverters use large transformers and can offer significantly lower conducted EMI noise when properly designed. That's exactly what we want for sensitive equipment such as gaming PCs, monitors, routers and fibre-optic modems.\nUnfortunately, finding a consumer-grade double-conversion UPS that combines a high-quality LiFePO4 battery with a low-frequency, transformer-based pure sine wave inverter is extremely difficult.\nThe alternative is to build a properly engineered system yourself. You could use a high-quality 24V or 48V, 200Ah LiFePO4 battery from EVE, Vatrer, LiTime or another reputable manufacturer, combined with a 2,000W-rated low-frequency pure sine wave inverter.\nYou can charge the battery separately using a suitable LiFePO4 charger, or charge it using solar panels with a compatible MPPT charge controller. However, the charging arrangement, inverter installation, grounding and transfer switching must be properly engineered to avoid electrical hazards and prevent backfeeding.\nThis approach gives you much greater control over battery impedance, inverter topology and power quality. If you're still experiencing electrical-related problems after properly isolating your equipment from the problematic grid supply, you can investigate other possible causes.",
+        "body_ja": "超低インピーダンスのLiFePO4（リン酸鉄リチウムイオン）バッテリーと純粋正弦波の低周波インバーターの組み合わせは、鉛蓄電池と高周波インバーターを使用する従来のダブルコンバージョンUPSよりも遥かに優れていると私は考えています。\n理論上、ダブルコンバージョンUPSは電力品質の問題のほとんどから機器を隔離するはずです。しかし、市販のダブルコンバージョンUPSの多くには2つの大きな限界があります。第一に鉛蓄電池を使用しているため、高品質なLiFePO4バッテリーよりも内部抵抗が高く、大きな突発的電流を供給する能力が低いこと。第二に高周波インバーターを使用しているため、かなりの量の伝導EMIノイズを発生させる可能性があることです。\n一部の高周波純粋正弦波インバーターは、低いTHDで綺麗な正弦波を供給しているにもかかわらず、2,000mV以上の伝導EMIノイズを発生させることがあります。正弦波のTHDが低いからといって、必ずしもEMIノイズが低いことを意味しません。\n低周波純粋正弦波インバーターは大型のトランスを使用しており、適切に設計されていれば伝導EMIノイズを大幅に低減できます。これこそが、ゲーミングPC、モニター、ルーター、光回線終端装置などの精密機器に対して私たちが求めているものです。\nあいにく、高品質なLiFePO4バッテリーと低周波トランス式純粋正弦波インバーターを組み合わせた市販のダブルコンバージョンUPSを見つけるのは極めて困難です。\n代替案としては、適切に設計されたシステムをご自身で構築することです。EVE、Vatrer、LiTimeなどの信頼できるメーカーの高品質な24Vまたは48V 200Ah LiFePO4バッテリーと、定格2,000Wの低周波純粋正弦波インバーターを組み合わせることができます。\n適切なLiFePO4充電器を使用してバッテリーを個別に充電するか、互換性のあるMPPT充電コントローラーを備えたソーラーパネルを使用して充電できます。ただし、電気的危険を回避し逆流を防ぐために、充電配置、インバーターの設置、アース接続、切替スイッチは適切に設計されなければなりません。\nこのアプローチにより、バッテリーインピーダンス、インバータートポロジー、電力品質をより高度に制御できるようになります。問題のある電力網供給から機器を適切に孤立させてもなお電気関連の問題が発生する場合は、他の原因を探ることができます。"
+      },
+      {
+        "id": "bb_p129326",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I tried the device with the solar power setup shown in the picture, but the problem was not resolved.\nAlso, I am not familiar with the technical terms you explained.\nshown in the image\nhttps://cdn.imagetourls.com/uploads/tyImg/10YlY84WV.jpg",
+        "body_ja": "画像のソーラー電源構成でデバイスを試してみましたが、問題は解決しませんでした。\nまた、あなたが説明された技術用語には詳しくありません。\n画像に示されている構成：\nhttps://cdn.imagetourls.com/uploads/tyImg/10YlY84WV.jpg"
+      },
+      {
+        "id": "bb_p129337",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I tried the device with the solar power setup shown in the picture, but the problem was not resolved.\nAlso, I am not familiar with the technical terms you explained.\nshown in the image\nhttps://cdn.imagetourls.com/uploads/tyImg/10YlY84WV.jpg\nYou should build an off-grid power system using these components:\n- Vatrer 24V 200Ah LiFePO4 Battery with Self-Heating: https://share.google/ca4LZnH8wXGlZzGF2\n- 3000W 24V Pure Sine Wave Power Inverter with AC Charger: https://share.google/nCxBs7Q1Gsytdzj4J\n- Two or three Tier-1 600W solar panels.\nAlmost everyone on Blur Busters and elsewhere in the world has only experimented with lead-acid batteries paired with high-frequency pure sine wave inverters or cheap LiFePO4 batteries paired with high-frequency inverters.\nWe need to experiment with ultra-low-impedance LiFePO4 batteries paired with low-frequency pure sine wave inverters. This combination could potentially address various power-quality problems that conventional double conversation UPS systems struggle with.",
+        "body_ja": "画像のソーラー電源構成でデバイスを試してみましたが、問題は解決しませんでした。\nまた、あなたが説明された技術用語には詳しくありません。\n画像に示されている構成：\nhttps://cdn.imagetourls.com/uploads/tyImg/10YlY84WV.jpg\n以下のコンポーネントを使用してオフグリッド電源システムを構築すべきです：\n- Vatrer 24V 200Ah 自己加熱機能付きLiFePO4バッテリー：https://share.google/ca4LZnH8wXGlZzGF2\n- 3000W 24V AC充電器付き純粋正弦波パワーインバーター：https://share.google/nCxBs7Q1Gsytdzj4J\n- 2〜3枚のTier-1 600Wソーラーパネル\nBlur Bustersや世界中のほぼすべての人が、高周波純粋正弦波インバーターとペアにした鉛蓄電池、あるいは高周波インバーターとペアにした安価なLiFePO4バッテリーしか試していません。\n私たちは、超低インピーダンスのLiFePO4バッテリーと低周波純粋正弦波インバーターの組み合わせを実験する必要があります。この組み合わせにより、従来のダブルコンバージョンUPSシステムが苦戦する様々な電力品質の問題を解決できる可能性があります。"
+      },
+      {
+        "id": "bb_p129343",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I tried the device with the solar power setup shown in the picture, but the problem was not resolved.\nAlso, I am not familiar with the technical terms you explained.\nshown in the image\nhttps://cdn.imagetourls.com/uploads/tyImg/10YlY84WV.jpg\nYou should build an off-grid power system using these components:\n- Vatrer 24V 200Ah LiFePO4 Battery with Self-Heating: https://share.google/ca4LZnH8wXGlZzGF2\n- 3000W 24V Pure Sine Wave Power Inverter with AC Charger: https://share.google/nCxBs7Q1Gsytdzj4J\n- Two or three Tier-1 600W solar panels.\nAlmost everyone on Blur Busters and elsewhere in the world has only experimented with lead-acid batteries paired with high-frequency pure sine wave inverters or cheap LiFePO4 batteries paired with high-frequency inverters.\nWe need to experiment with ultra-low-impedance LiFePO4 batteries paired with low-frequency pure sine wave inverters. This combination could potentially address various power-quality problems that conventional double conversation UPS systems struggle with.\nIn your opinion, what is the secret behind the fact that some people don’t experience issues with delays, while we do? What could the problem be—could it be related to the external electricity supply coming from the utility company, for instance?",
+        "body_ja": "画像のソーラー電源構成でデバイスを試してみましたが、問題は解決しませんでした。\nまた、あなたが説明された技術用語には詳しくありません。\n画像に示されている構成：\nhttps://cdn.imagetourls.com/uploads/tyImg/10YlY84WV.jpg\n以下のコンポーネントを使用してオフグリッド電源システムを構築すべきです：\n- Vatrer 24V 200Ah 自己加熱機能付きLiFePO4バッテリー：https://share.google/ca4LZnH8wXGlZzGF2\n- 3000W 24V AC充電器付き純粋正弦波パワーインバーター：https://share.google/nCxBs7Q1Gsytdzj4J\n- 2〜3枚のTier-1 600Wソーラーパネル\nBlur Bustersや世界中のほぼすべての人が、高周波純粋正弦波インバーターとペアにした鉛蓄電池、あるいは高周波インバーターとペアにした安価なLiFePO4バッテリーしか試していません。\n私たちは、超低インピーダンスのLiFePO4バッテリーと低周波純粋正弦波インバーターの組み合わせを実験する必要があります。この組み合わせにより、従来のダブルコンバージョンUPSシステムが苦戦する様々な電力品質の問題を解決できる可能性があります。\nあなたの意見では、一部の人々が遅延の問題を経験せず、私たちが経験しているという事実の裏にある秘密は何だと思いますか？ 原因は何でしょうか。例えば電力会社からの外部電力供給に関連しているのでしょうか？"
+      },
+      {
+        "id": "bb_p129344",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I tried the device with the solar power setup shown in the picture, but the problem was not resolved.\nAlso, I am not familiar with the technical terms you explained.\nshown in the image\nhttps://cdn.imagetourls.com/uploads/tyImg/10YlY84WV.jpg\nYou should build an off-grid power system using these components:\n- Vatrer 24V 200Ah LiFePO4 Battery with Self-Heating: https://share.google/ca4LZnH8wXGlZzGF2\n- 3000W 24V Pure Sine Wave Power Inverter with AC Charger: https://share.google/nCxBs7Q1Gsytdzj4J\n- Two or three Tier-1 600W solar panels.\nAlmost everyone on Blur Busters and elsewhere in the world has only experimented with lead-acid batteries paired with high-frequency pure sine wave inverters or cheap LiFePO4 batteries paired with high-frequency inverters.\nWe need to experiment with ultra-low-impedance LiFePO4 batteries paired with low-frequency pure sine wave inverters. This combination could potentially address various power-quality problems that conventional double conversation UPS systems struggle with.\nIn your opinion, what is the secret behind the fact that some people don’t experience issues with delays, while we do? What could the problem be—could it be related to the external electricity supply coming from the utility company, for instance?\nAC power can have numerous problems, including constant microsecond voltage spikes, microsecond voltage drops, extremely high common-mode EMI, differential-mode EMI, ground EMI, nonsinusoidal power, high impedance, and excessive neutral-to-ground voltage. Your house wiring might also have ground loops, and you might have undersized wires running from your electrical panel to your AC outlets.\nIf you use a PC that draws more than 600 W, the wiring between the electrical panel and AC outlets must be appropriately sized. A PC that draws 600 W on average can also pull more than 1,200 W for a split second. Therefore, the AC mains must have ultra-low impedance, and you should use at least 12 AWG wiring where appropriate.\nFixing all these problems requires separate devices, which will add significant costs and potentially introduce additional impedance.\nThe only way to fix all these problems completely and at a reasonable cost is to use a 24 V or 48 V ultra-low-impedance LiFePO4 battery and a compatible pure-sine-wave, low-frequency inverter.\nWhy does this setup fix these problems?\nThis setup is isolated from garbage grid power. It can provide near-zero neutral-to-ground voltage when configured correctly. Ideally, neutral-to-ground voltage should be close to zero. Excessive neutral-to-ground voltage can indicate wiring or grounding problems that may affect sensitive electronic equipment.\nThis setup also has ultra-low impedance because of the LiFePO4 battery and pure-sine-wave, low-frequency inverter. It provides stable voltage without the grid-related voltage drops and surges that can affect conventional AC-powered systems. It can also significantly reduce common-mode, differential-mode, and ground EMI.\nIf you use a high-frequency pure-sine-wave inverter, it can generate significant common-mode and differential-mode EMI because of its high-frequency switching DC-to-AC conversion.\nIf people still experience problems after using this setup, their issues may no longer be electrically related.\nOther potential problems\n1. Airborne EMI\nAnother problem could be extremely high airborne EMI. To address airborne EMI, they may need to use heavily braided shielded AC power cables. The shield should be connected to protective earth using an appropriate termination arrangement. They need to look for AC power cables for their PSU and monitor that have this configuration, or they can make their own DIY shielded AC power cables.\n2. Windows automatic driver installation",
+        "body_ja": "画像のソーラー電源構成でデバイスを試してみましたが、問題は解決しませんでした。\nまた、あなたが説明された技術用語には詳しくありません。\n画像に示されている構成：\nhttps://cdn.imagetourls.com/uploads/tyImg/10YlY84WV.jpg\n以下のコンポーネントを使用してオフグリッド電源システムを構築すべきです：\n- Vatrer 24V 200Ah 自己加熱機能付きLiFePO4バッテリー：https://share.google/ca4LZnH8wXGlZzGF2\n- 3000W 24V AC充電器付き純粋正弦波パワーインバーター：https://share.google/nCxBs7Q1Gsytdzj4J\n- 2〜3枚のTier-1 600Wソーラーパネル\nBlur Bustersや世界中のほぼすべての人が、高周波純粋正弦波インバーターとペアにした鉛蓄電池、あるいは高周波インバーターとペアにした安価なLiFePO4バッテリーしか試していません。\n私たちは、超低インピーダンスのLiFePO4バッテリーと低周波純粋正弦波インバーターの組み合わせを実験する必要があります。この組み合わせにより、従来のダブルコンバージョンUPSシステムが苦戦する様々な電力品質の問題を解決できる可能性があります。\nあなたの意見では、一部の人々が遅延の問題を経験せず、私たちが経験しているという事実の裏にある秘密は何だと思いますか？ 原因は何でしょうか。例えば電力会社からの外部電力供給に関連しているのでしょうか？\nAC電源には、定常的なマイクロ秒単位の電圧スパイク、マイクロ秒単位の電圧降下、極めて高いコモンモードEMI、ディファレンシャルモードEMI、アースEMI、非正弦波電力、高インピーダンス、過剰な中性線-アース間電圧など、多数の問題が存在する可能性があります。また、家の配線にグラウンドループがあるかもしれず、分電盤からACコンセントへの配線径が不足している可能性もあります。\n600W以上を消費するPCを使用する場合、分電盤とACコンセントの間の配線は適切なサイズでなければなりません。平均600Wを消費するPCでも、一瞬で1,200W以上を引き込むことがあります。したがって、AC主電源は超低インピーダンスである必要があり、適宜少なくとも12 AWGの配線を使用すべきです。\nこれらすべての問題を解決するには別々の装置が必要となり、かなりのコストがかかる上、さらなるインピーダンスをもたらす可能性があります。\nこれらすべての問題を合理的コストで完全に解決する唯一の方法は、24Vまたは48Vの超低インピーダンスLiFePO4バッテリーと、互換性のある低周波純粋正弦波インバーターを使用することです。\nなぜこの構成で問題が解決するのか？\nこの構成は劣悪な電力網から隔離されているためです。正しく設定されれば、ほぼゼロの中性線-アース間電圧を提供できます。理想的には、中性線-アース間電圧はゼロに近い必要があります。過剰な中性線-アース間電圧は、精密電子機器に影響を与える可能性のある配線やアースの問題を示唆しています。\nまた、LiFePO4バッテリーと低周波純粋正弦波インバーターにより超低インピーダンスを実現します。従来のAC電源システムに影響を与えるような電力網由来の電圧降下やサージなしに、安定した電圧を供給します。さらに、コモンモード、ディファレンシャルモード、およびアースEMIを大幅に低減できます。\n高周波純粋正弦波インバーターを使用した場合、高周波SwitchingによるDC-AC変換のため、相当なコモンモードおよびディファレンシャルモードEMIが発生する可能性があります。\nこの構成を使用してもなお問題が発生する場合、その問題はもはや電気的要因ではない可能性があります。\nその他の潜在的問題\n1. 空間伝播EMI（電磁波）\nもう一つの問題は、極めて高い空間伝播EMIです。これに対処するには、厚い編組シールドが施されたAC電源ケーブルを使用する必要があるかもしれません。シールドは適切な端末処理を施して保護接地（アース）に接続する必要があります。電源ユニットやモニター用にこの構成のAC電源ケーブルを探すか、自作のシールド付きAC電源ケーブルを作成できます。\n2. Windowsの自動ドライバーインストール"
+      },
+      {
+        "id": "bb_p129616",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Reading through all 8 pages, a lot of this has drifted into power and EMI territory. Before anyone spends money on LiFePO4 batteries or inverters, it's worth ruling out the boring software chain first, because that's where most CS2 \"my shots feel late\" cases I've seen ended up.\nWhat I'd check, in this order:\n1. G-SYNC/FreeSync on, V-SYNC on in the driver (not in game), and a frame cap a few fps below refresh. With Reflex enabled in CS2 the cap is applied automatically when G-SYNC + V-SYNC are on, so you don't stack a second limiter on top.\n2. CS2 in exclusive fullscreen, not fullscreen windowed. Check it again after every big update, it resets for some people.\n3. Turn on the in-game performance telemetry and watch frame time, not average fps. Spikes there feel exactly like \"desync\" even when the fps counter looks great.\n4. If all of that is clean, do a fresh Windows install on a spare SSD with just the GPU driver and Steam. If the delay is gone there, it's software on your main install, not your power.\nI write guides for CounterStrikeGO and put the full settings order together in a CS2 video settings guide here: https://counterstrikego.com/guides/cs2-best-settings/ It covers the Reflex, G-SYNC and fps_max combinations in more detail.\nNot saying power quality never matters, but it should be the last thing on the list, not the first.",
+        "body_ja": "全8ページを読みましたが、議論の多くが電源やEMIの領域に逸れてしまっていますね。LiFePO4バッテリーやインバーターにお金をかける前に、まずは退屈なソフトウェア設定から排除していく価値があります。私が見てきたCS2の「弾の出が遅く感じる」ケースのほとんどは、結局ソフトウェア側が原因だったからです。\n確認すべき順番は以下の通りです：\n1. G-SYNC/FreeSyncをオン、ドライバー側でV-SYNCをオン（ゲーム内はオフ）、リフレッシュレートより数fps低い上限フレームレートを設定。CS2でReflexを有効にしている場合、G-SYNC＋V-SYNCがオンであれば自動的に上限が適用されるため、2重にリミッターを重ねないようにする。\n2. CS2はウィンドウモード（全画面）ではなく、専用フルスクリーンで実行する。大きなアップデートのたびに設定がリセットされることがあるので再確認する。\n3. ゲーム内のパフォーマンス表示を有効にし、平均fpsではなくフレームタイムを観察する。フレームタイムのスパイクは、fpsカウンターが良好に見えてもまさに「デシンク」と同じ体感をもたらす。\n4. これらすべてをクリアしてもダメな場合は、予備のSSDにGPUドライバーとSteamだけを入れたクリーンなWindowsをインストールして試す。そこで遅延が消えるなら、原因は電源ではなくメイン環境のソフトウェアにある。\n私はCounterStrikeGOのガイドを執筆しており、CS2の最適な設定手順を動画設定ガイド（https://counterstrikego.com/guides/cs2-best-settings/）にまとめています。Reflex、G-SYNC、fps_maxの組み合わせについて詳細に解説しています。\n電力品質が一切関係ないと言っているわけではありませんが、検討リストの最初ではなく最後に置くべきです。"
+      }
+    ],
+    "title_ja": "CS2の遅延・デシンク問題：電気のノイズ（ノイズ・アースループ）とソフト設定の真相",
+    "hook_ja": "CS2で敵に反応できない「デシンク」や入力遅延の原因をめぐり、電源のグラウンドループ・光メディアコンバーター導入から、最新のG-SYNC/Reflex設定といったソフトウェア側の根本見直しまで多角的な検証が議論されています。",
+    "op_post_ja": "ああ、その問題は人によって現れ方が違うんだ。LANケーブルを抜いても、僕の場合はラグや画質の低下などが起きる。\n僕がトランス（絶縁トランス）も使っているって書いた部分を読んでくれたかい？ PCを壁コンセントに直接接続している時は、LANケーブルを抜いても何も変わらない。絶縁トランスを使っている最中にLANケーブルが絶縁されていないと問題が発生するんだ。LANケーブル単体が問題なのではなく、トランスとLANケーブルが組み合わさることでグラウンドループを引き起こしていたのが原因だった。\nトランスなしのLAN接続が完全に問題なかったと断言できる？ もしかしたらノイズの比率が不均衡で（例えば汚い壁電源から80%、LANのグラウンドループ/ノイズから20%とか）、一番大きなノイズ源を解消したことで初めてその20%が目立つようになったんじゃない？",
+    "consensus_points": [
+      "絶縁トランス等の電源対策を行う際、LANケーブル経由で家庭用アースを参照してグラウンドループが発生する場合があり、光メディアコンバーターによる絶縁が有効な場合がある",
+      "安価なオンライン（ダブルコンバージョン）UPSや高周波インバーターは伝導ノイズ（EMI）を発生させるリスクがあり、純粋正弦波や超低インピーダンスな電源構成（LiFePO4＋低周波インバーター等）が理論上好ましい",
+      "電磁波や電源ノイズを疑って高額な機材を購入する前に、G-SYNC/Reflexの設定最適化、フルスクリーン表示、クリーンインストール等の基本的なソフトウェア環境の検証を優先すべき"
+    ],
+    "detailed_analysis_ja": "海外コミュニティ（Blur Busters Forums）におけるCS2の入力遅延（Input Lag）および敵の飛び出しに反応できない「デシンク」現象に関する議論では、ハードウェア電気環境（ノイズ・アース）派とソフトウェア・ネットワーク最適化派の間で深い検証が行われています。\n\n【1. 電源ノイズとグラウンドループのメカニズム】\n壁コンセントからの汚れた電力（高周波ノイズや歪み）を遮断するために絶縁トランス（Tripp Lite等）やUPSを導入するユーザーが多いですが、ルーター側のLANケーブルを通じてPCが家庭用アースと電気的に接続されてしまう「グラウンドループ」現象が発生することが指摘されています。これを回避するため、金属線を含まない光ファイバーへ一度変換する「光メディアコンバーター」を用いてLAN配線を電気的に完全絶縁する手法が推奨されています。\n\n【2. 電源機器（UPS・インバーター・LiFePO4）の選定】\n高調波歪み率（THD）が低くても、高周波インバーターを用いた一般的なダブルコンバージョンUPSでは伝導EMIノイズが増大するリスクがあります。コミュニティでは、内部抵抗が極めて低いリン酸鉄リチウムイオン（LiFePO4）バッテリーと大型トランスを備えた低周波純粋正弦波インバーターを組み合わせるオフグリッド電源構築などが理論的解決策として議論されています。\n\n【3. ソフトウェア・OSレベルでの切り分けの重要性】\n電源環境への過度な投資を行う前に、CS2におけるG-SYNC/FreeSync＋V-SYNC＋Reflexの適切な組み合わせ、画面表示の専用フルスクリーン設定、Windowsのクリーンインストールによる切り分けが最優先課題として提示されています。特にフレームタイムのスパイクはデシンクと全く同じ体感をもたらすため、まずソフト面での設定確認が不可欠です。",
+    "devices": [],
+    "x_main_post": "CS2の遅延や「敵の飛び出しに反応できない」デシンク現象の原因を徹底検証。電気のグラウンドループ対策として光コンバーターが有効な一方、高額な電源機器を買う前にG-SYNC＋Reflexの適切な設定やフレームタイムの確認など、ソフト側の見直しが最優先と結論付けられています。",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "CS2で敵に即撃ちされるデシンクに悩んでるのだ！",
+        "caption": "CS2のデシンク問題"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "電源のノイズを疑う人もいるけど、まずはソフト設定の見直しが最優先だよ！",
+        "caption": "まずは設定見直し"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "電気のノイズやグラウンドループが原因じゃないのだ？",
+        "caption": "電気ノイズの影響？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "LAN経由のノイズ対策で光コンバーターを使う人もいるけど、機材買うのは最後なんだよね。",
+        "caption": "光絶縁も手だが…"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "G-SYNCとReflexの設定、専用フルスクリーン、フレームタイムの確認で直ることが多いよ！",
+        "caption": "G-SYNCとReflex最適化"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "平均FPSじゃなくてフレームタイムを見るのが大事なのだね！",
+        "caption": "フレームタイムが鍵"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "高価なバッテリーやUPSに手を出す前に、サブSSDでクリーンインストールも試してね！",
+        "caption": "高額な電源の前に"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "bb_p123598",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "僕がトランスも使っているって書いた部分を読んでくれたかい？ PCを壁コンセントに直接接続している時は、LANケーブルを抜いても何も変わらない。トランスを使っている最中にLANケーブルが絶縁されていないと問題が発生するんだ。LANケーブル単体が問題なのではなく、トランスとLANケーブルが組み合わさることでグラウンドループを引き起こしていたのが原因だった。\nトランスなしのLAN接続が完全に問題なかったと断言できる？ もしかしたらノイズの比率が不均衡で（例えば汚い壁電源から80%、LANのグラウンドループ/ノイズから20%とか）、一番大きなノイズ源を解消したことで初めてその20%が目立つようになったんじゃない？\nパーセンテージまでは分からないし、「トランスなしのLAN」が何を意味しているのかも分からない。壁から直接供給されるものはすべて劣悪だ。LANケーブルが悪影響を及ぼしていたのは、絶縁トランスを使用していた（または使用している）時だけだ。なぜなら、アース付きコンセントに接続されたルーターから、LANケーブルを介してPCが宅内アースを参照するもう一つの経路ができてしまい、ループが生じたからだ。Tripp Liteの絶縁トランスを使用する際、光ファイバーは電気を通さないため、LANケーブルを一度光ファイバーに変換してから再びLANケーブルに戻すことで、トランスの効果を妨げる宅内アース参照問題を解決した。その後は、家の中で電力を大量に消費するものがなければ、ゲームの挙動が良くなったよ。まさか同じ説明を何百万回も投稿しなきゃいけないわけじゃないよね。"
+      },
+      {
+        "id": "bb_p123600",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "上記で言及していたLANの対策をやろうか考えています。トランスやダブルコンバージョンなしでも大きな改善になりますか？ ありがとう。\n現在ダブルコンバージョンは使っていません。その正弦波は僕の電力網が生成するものより劣っているから（少なくとも僕のPCがUPSの20%の負荷しか達成できない時は）。でも、僕がこのLANグラウンドループを経験したのは、PCが絶縁トランスとLANケーブル経由の宅内アースの両方を参照していたからなんだ。だから、効果を得るにはLANの絶縁とトランスの絶縁の両方を一緒に試す必要がある。それが、僕にとってトランス使用時にLANを抜くと快適で、挿すとダメだった理由だ。\n子供に説明するように分かりやすく説明してもらえますか？ 自分も同じ問題を抱えていると思うのですが、母国語が英語ではないので理解するのに苦労しています。現在動作させるためにどんな構成にしていますか？ できれば画像付きだと嬉しいです。ありがとう <3\n関係ないよ。オシロスコープを借りて調べたら、僕のTHD%（全高調波歪）理論は間違いだった。ディファレンシャルモードノイズはおそらく犯人じゃない。うちの家は普段2〜5%のTHDを出していて、UPSは0.9%のTHDを出していたけど、プレイ感は悪化した。僕のこの問題はおそらくアース関連で、家の配線が壊れているんだと思う。"
+      },
+      {
+        "id": "bb_p123603",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "現在ダブルコンバージョンは使っていません。その正弦波は僕の電力網が生成するものより劣っているから（少なくとも僕のPCがUPSの20%の負荷しか達成できない時は）。でも、僕がこのLANグラウンドループを経験したのは、PCが絶縁トランスとLANケーブル経由の宅内アースの両方を参照していたからなんだ。だから、効果を得るにはLANの絶縁とトランスの絶縁の両方を一緒に試す必要がある。それが、僕にとってトランス使用時にLANを抜くと快適で、挿すとダメだった理由だ。\n子供に説明するように分かりやすく説明してもらえますか？ 自分も同じ問題を抱えていると思うのですが、母国語が英語ではないので理解するのに苦労しています。現在動作させるためにどんな構成にしていますか？ できれば画像付きだと嬉しいです。ありがとう <3\n関係ないよ。オシロスコープを借りて調べたら、僕のTHD%（全高調波歪）理論は間違いだった。ディファレンシャルモードノイズはおそらく犯人じゃない。うちの家は普段2〜5%のTHDを出していて、UPSは0.9%のTHDを出していたけど、プレイ感は悪化した。僕のこの問題はおそらくアース関連で、家の配線が壊れているんだと思う。\n自分の問題を一つずつ解決したいです。特定のドライバーとWindowsレベルの調整＋OpenWrtを使うことで、デシンク（フェラーリピーク／敵に反応する猶予がない現象）はかなり良くなりました。言ったようにバニラのWindowsよりは遙かにマシですが、以前の状態やプロゲーマーの環境には程遠いです。光メディアコンバーターでグラウンドループを直すことで大きな違いが出るのか知りたいです。正直、無駄な調整や買い物に時間とお金を投資するのに疲れました。UPSやインバーター、トランスなどの類いは試したことがありません。それがデシンクの改善に大きく役立つかどうか知ることができれば大変助かります。@Iyar 投稿ありがとう。"
+      },
+      {
+        "id": "bb_p123627",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "子供に説明するように分かりやすく説明してもらえますか？ 自分も同じ問題を抱えていると思うのですが、母国語が英語ではないので理解するのに苦労しています。現在動作させるためにどんな構成にしていますか？ できれば画像付きだと嬉しいです。ありがとう <3\n関係ないよ。オシロスコープを借りて調べたら、僕のTHD%（全高調波歪）理論は間違いだった。ディファレンシャルモードノイズはおそらく犯人じゃない。うちの家は普段2〜5%のTHDを出していて、UPSは0.9%のTHDを出していたけど、プレイ感は悪化した。僕のこの問題はおそらくアース関連で、家の配線が壊れているんだと思う。\n自分の問題を一つずつ解決したいです。特定のドライバーとWindowsレベルの調整＋OpenWrtを使うことで、デシンク（フェラーリピーク／敵に反応する猶予がない現象）はかなり良くなりました。言ったようにバニラのWindowsよりは遙かにマシですが、以前の状態やプロゲーマーの環境には程遠いです。光メディアコンバーターでグラウンドループを直すことで大きな違いが出るのか知りたいです。正直、無駄な調整や買い物に時間とお金を投資するのに疲れました。UPSやインバーター、トランスなどの類いは試したことがありません。それがデシンクの改善に大きく役立つかどうか知ることができれば大変助かります。@Iyar 投稿ありがとう。\nデシンクの問題を改善するために具体的に何を行いましたか？"
+      },
+      {
+        "id": "bb_p123628",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "僕がトランスも使っているって書いた部分を読んでくれたかい？ PCを壁コンセントに直接接続している時は、LANケーブルを抜いても何も変わらない。トランスを使っている最中にLANケーブルが絶縁されていないと問題が発生するんだ。LANケーブル単体が問題なのではなく、トランスとLANケーブルが組み合わさることでグラウンドループを引き起こしていたのが原因だった。\nトランスなしのLAN接続が完全に問題なかったと断言できる？ もしかしたらノイズの比率が不均衡で（例えば汚い壁電源から80%、LANのグラウンドループ/ノイズから20%とか）、一番大きなノイズ源を解消したことで初めてその20%が目立つようになったんじゃない？\nパーセンテージまでは分からないし、「トランスなしのLAN」が何を意味しているのかも分からない。壁から直接供給されるものはすべて劣悪だ。LANケーブルが悪影響を及ぼしていたのは、絶縁トランスを使用していた（または使用している）時だけだ。なぜなら、アース付きコンセントに接続されたルーターから、LANケーブルを介してPCが宅内アースを参照するもう一つの経路ができてしまい、ループが生じたからだ。Tripp Liteの絶縁トランスを使用する際、光ファイバーは電気を通さないため、LANケーブルを一度光ファイバーに変換してから再びLANケーブルに戻すことで、トランスの効果を妨げる宅内アース参照問題を解決した。その後は、家の中で電力を大量に消費するものがなければ、ゲームの挙動が良くなったよ。まさか同じ説明を何百万回も投稿しなきゃいけないわけじゃないよね。\n尋ねたのは、僕自身が光ファイバーへの変換だけでモニターの滑らかさを改善できたからです。LANケーブルの有無でテストし、BIOSでLANを無効化してソフトウェアやマザーボードのオーバーヘッドの問題を除外することで診断しました。非常に再現性の高い違いが観察され、光ファイバーで安定し、今は滑らか（より滑らか）になりました。パズルを完成させるために、次は絶縁トランスへの投資を考えています。"
+      },
+      {
+        "id": "bb_p123647",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "関係ないよ。オシロスコープを借りて調べたら、僕のTHD%（全高調波歪）理論は間違いだった。ディファレンシャルモードノイズはおそらく犯人じゃない。うちの家は普段2〜5%のTHDを出していて、UPSは0.9%のTHDを出していたけど、プレイ感は悪化した。僕のこの問題はおそらくアース関連で、家の配線が壊れているんだと思う。\n自分の問題を一つずつ解決したいです。特定のドライバーとWindowsレベルの調整＋OpenWrtを使うことで、デシンク（フェラーリピーク／敵に反応する猶予がない現象）はかなり良くなりました。言ったようにバニラのWindowsよりは遙かにマシですが、以前の状態やプロゲーマーの環境には程遠いです。光メディアコンバーターでグラウンドループを直すことで大きな違いが出るのか知りたいです。正直、無駄な調整や買い物に時間とお金を投資するのに疲れました。UPSやインバーター、トランスなどの類いは試したことがありません。それがデシンクの改善に大きく役立つかどうか知ることができれば大変助かります。@Iyar 投稿ありがとう。\nデシンクの問題を改善するために具体的に何を行いましたか？\nWindowsでの大量のソフトウェアレベルの調整と、OpenWrtルーターによるダブルNATの組み合わせです。ダブルNATにしている唯一の理由は、プロバイダが連絡なしでのルーター追加を許可していないためで、2つをLANケーブルで接続し、OpenWrtルーターからPCへ接続しています。これでバッファブロートを大幅に削減できました。残念ながらプロバイダのルーティングなどは変更できません。最も大きかった変化は、適切なLANドライバーとWindowsレベルの調整でした。"
+      },
+      {
+        "id": "bb_p123671",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Windowsで具体的に何を行ったのか、もう少し詳しく説明していただけますか？"
+      },
+      {
+        "id": "bb_p123673",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "自分の問題を一つずつ解決したいです。特定のドライバーとWindowsレベルの調整＋OpenWrtを使うことで、デシンク（フェラーリピーク／敵に反応する猶予がない現象）はかなり良くなりました。言ったようにバニラのWindowsよりは遙かにマシですが、以前の状態やプロゲーマーの環境には程遠いです。光メディアコンバーターでグラウンドループを直すことで大きな違いが出るのか知りたいです。正直、無駄な調整や買い物に時間とお金を投資するのに疲れました。UPSやインバーター、トランスなどの類いは試したことがありません。それがデシンクの改善に大きく役立つかどうか知ることができれば大変助かります。@Iyar 投稿ありがとう。\nデシンクの問題を改善するために具体的に何を行いましたか？\nWindowsでの大量のソフトウェアレベルの調整と、OpenWrtルーターによるダブルNATの組み合わせです。ダブルNATにしている唯一の理由は、プロバイダが連絡なしでのルーター追加を許可していないためで、2つをLANケーブルで接続し、OpenWrtルーターからPCへ接続しています。これでバッファブロートを大幅に削減できました。残念ながらプロバイダのルーティングなどは変更できません。最も大きかった変化は、適切なLANドライバーとWindowsレベルの調整でした。\nええ、あなたが何をしたのか僕も興味があります。自分もOpenWrtファームウェアのルーターを使っています。"
+      },
+      {
+        "id": "bb_p129316",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "超低インピーダンスのLiFePO4（リン酸鉄リチウムイオン）バッテリーと純粋正弦波の低周波インバーターの組み合わせは、鉛蓄電池と高周波インバーターを使用する従来のダブルコンバージョンUPSよりも遥かに優れていると私は考えています。\n理論上、ダブルコンバージョンUPSは電力品質の問題のほとんどから機器を隔離するはずです。しかし、市販のダブルコンバージョンUPSの多くには2つの大きな限界があります。第一に鉛蓄電池を使用しているため、高品質なLiFePO4バッテリーよりも内部抵抗が高く、大きな突発的電流を供給する能力が低いこと。第二に高周波インバーターを使用しているため、かなりの量の伝導EMIノイズを発生させる可能性があることです。\n一部の高周波純粋正弦波インバーターは、低いTHDで綺麗な正弦波を供給しているにもかかわらず、2,000mV以上の伝導EMIノイズを発生させることがあります。正弦波のTHDが低いからといって、必ずしもEMIノイズが低いことを意味しません。\n低周波純粋正弦波インバーターは大型のトランスを使用しており、適切に設計されていれば伝導EMIノイズを大幅に低減できます。これこそが、ゲーミングPC、モニター、ルーター、光回線終端装置などの精密機器に対して私たちが求めているものです。\nあいにく、高品質なLiFePO4バッテリーと低周波トランス式純粋正弦波インバーターを組み合わせた市販のダブルコンバージョンUPSを見つけるのは極めて困難です。\n代替案としては、適切に設計されたシステムをご自身で構築することです。EVE、Vatrer、LiTimeなどの信頼できるメーカーの高品質な24Vまたは48V 200Ah LiFePO4バッテリーと、定格2,000Wの低周波純粋正弦波インバーターを組み合わせることができます。\n適切なLiFePO4充電器を使用してバッテリーを個別に充電するか、互換性のあるMPPT充電コントローラーを備えたソーラーパネルを使用して充電できます。ただし、電気的危険を回避し逆流を防ぐために、充電配置、インバーターの設置、アース接続、切替スイッチは適切に設計されなければなりません。\nこのアプローチにより、バッテリーインピーダンス、インバータートポロジー、電力品質をより高度に制御できるようになります。問題のある電力網供給から機器を適切に孤立させてもなお電気関連の問題が発生する場合は、他の原因を探ることができます。"
+      },
+      {
+        "id": "bb_p129326",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "画像のソーラー電源構成でデバイスを試してみましたが、問題は解決しませんでした。\nまた、あなたが説明された技術用語には詳しくありません。\n画像に示されている構成：\nhttps://cdn.imagetourls.com/uploads/tyImg/10YlY84WV.jpg"
+      },
+      {
+        "id": "bb_p129337",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "画像のソーラー電源構成でデバイスを試してみましたが、問題は解決しませんでした。\nまた、あなたが説明された技術用語には詳しくありません。\n画像に示されている構成：\nhttps://cdn.imagetourls.com/uploads/tyImg/10YlY84WV.jpg\n以下のコンポーネントを使用してオフグリッド電源システムを構築すべきです：\n- Vatrer 24V 200Ah 自己加熱機能付きLiFePO4バッテリー：https://share.google/ca4LZnH8wXGlZzGF2\n- 3000W 24V AC充電器付き純粋正弦波パワーインバーター：https://share.google/nCxBs7Q1Gsytdzj4J\n- 2〜3枚のTier-1 600Wソーラーパネル\nBlur Bustersや世界中のほぼすべての人が、高周波純粋正弦波インバーターとペアにした鉛蓄電池、あるいは高周波インバーターとペアにした安価なLiFePO4バッテリーしか試していません。\n私たちは、超低インピーダンスのLiFePO4バッテリーと低周波純粋正弦波インバーターの組み合わせを実験する必要があります。この組み合わせにより、従来のダブルコンバージョンUPSシステムが苦戦する様々な電力品質の問題を解決できる可能性があります。"
+      },
+      {
+        "id": "bb_p129343",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "画像のソーラー電源構成でデバイスを試してみましたが、問題は解決しませんでした。\nまた、あなたが説明された技術用語には詳しくありません。\n画像に示されている構成：\nhttps://cdn.imagetourls.com/uploads/tyImg/10YlY84WV.jpg\n以下のコンポーネントを使用してオフグリッド電源システムを構築すべきです：\n- Vatrer 24V 200Ah 自己加熱機能付きLiFePO4バッテリー：https://share.google/ca4LZnH8wXGlZzGF2\n- 3000W 24V AC充電器付き純粋正弦波パワーインバーター：https://share.google/nCxBs7Q1Gsytdzj4J\n- 2〜3枚のTier-1 600Wソーラーパネル\nBlur Bustersや世界中のほぼすべての人が、高周波純粋正弦波インバーターとペアにした鉛蓄電池、あるいは高周波インバーターとペアにした安価なLiFePO4バッテリーしか試していません。\n私たちは、超低インピーダンスのLiFePO4バッテリーと低周波純粋正弦波インバーターの組み合わせを実験する必要があります。この組み合わせにより、従来のダブルコンバージョンUPSシステムが苦戦する様々な電力品質の問題を解決できる可能性があります。\nあなたの意見では、一部の人々が遅延の問題を経験せず、私たちが経験しているという事実の裏にある秘密は何だと思いますか？ 原因は何でしょうか。例えば電力会社からの外部電力供給に関連しているのでしょうか？"
+      },
+      {
+        "id": "bb_p129344",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "画像のソーラー電源構成でデバイスを試してみましたが、問題は解決しませんでした。\nまた、あなたが説明された技術用語には詳しくありません。\n画像に示されている構成：\nhttps://cdn.imagetourls.com/uploads/tyImg/10YlY84WV.jpg\n以下のコンポーネントを使用してオフグリッド電源システムを構築すべきです：\n- Vatrer 24V 200Ah 自己加熱機能付きLiFePO4バッテリー：https://share.google/ca4LZnH8wXGlZzGF2\n- 3000W 24V AC充電器付き純粋正弦波パワーインバーター：https://share.google/nCxBs7Q1Gsytdzj4J\n- 2〜3枚のTier-1 600Wソーラーパネル\nBlur Bustersや世界中のほぼすべての人が、高周波純粋正弦波インバーターとペアにした鉛蓄電池、あるいは高周波インバーターとペアにした安価なLiFePO4バッテリーしか試していません。\n私たちは、超低インピーダンスのLiFePO4バッテリーと低周波純粋正弦波インバーターの組み合わせを実験する必要があります。この組み合わせにより、従来のダブルコンバージョンUPSシステムが苦戦する様々な電力品質の問題を解決できる可能性があります。\nあなたの意見では、一部の人々が遅延の問題を経験せず、私たちが経験しているという事実の裏にある秘密は何だと思いますか？ 原因は何でしょうか。例えば電力会社からの外部電力供給に関連しているのでしょうか？\nAC電源には、定常的なマイクロ秒単位の電圧スパイク、マイクロ秒単位の電圧降下、極めて高いコモンモードEMI、ディファレンシャルモードEMI、アースEMI、非正弦波電力、高インピーダンス、過剰な中性線-アース間電圧など、多数の問題が存在する可能性があります。また、家の配線にグラウンドループがあるかもしれず、分電盤からACコンセントへの配線径が不足している可能性もあります。\n600W以上を消費するPCを使用する場合、分電盤とACコンセントの間の配線は適切なサイズでなければなりません。平均600Wを消費するPCでも、一瞬で1,200W以上を引き込むことがあります。したがって、AC主電源は超低インピーダンスである必要があり、適宜少なくとも12 AWGの配線を使用すべきです。\nこれらすべての問題を解決するには別々の装置が必要となり、かなりのコストがかかる上、さらなるインピーダンスをもたらす可能性があります。\nこれらすべての問題を合理的コストで完全に解決する唯一の方法は、24Vまたは48Vの超低インピーダンスLiFePO4バッテリーと、互換性のある低周波純粋正弦波インバーターを使用することです。\nなぜこの構成で問題が解決するのか？\nこの構成は劣悪な電力網から隔離されているためです。正しく設定されれば、ほぼゼロの中性線-アース間電圧を提供できます。理想的には、中性線-アース間電圧はゼロに近い必要があります。過剰な中性線-アース間電圧は、精密電子機器に影響を与える可能性のある配線やアースの問題を示唆しています。\nまた、LiFePO4バッテリーと低周波純粋正弦波インバーターにより超低インピーダンスを実現します。従来のAC電源システムに影響を与えるような電力網由来の電圧降下やサージなしに、安定した電圧を供給します。さらに、コモンモード、ディファレンシャルモード、およびアースEMIを大幅に低減できます。\n高周波純粋正弦波インバーターを使用した場合、高周波SwitchingによるDC-AC変換のため、相当なコモンモードおよびディファレンシャルモードEMIが発生する可能性があります。\nこの構成を使用してもなお問題が発生する場合、その問題はもはや電気的要因ではない可能性があります。\nその他の潜在的問題\n1. 空間伝播EMI（電磁波）\nもう一つの問題は、極めて高い空間伝播EMIです。これに対処するには、厚い編組シールドが施されたAC電源ケーブルを使用する必要があるかもしれません。シールドは適切な端末処理を施して保護接地（アース）に接続する必要があります。電源ユニットやモニター用にこの構成のAC電源ケーブルを探すか、自作のシールド付きAC電源ケーブルを作成できます。\n2. Windowsの自動ドライバーインストール"
+      },
+      {
+        "id": "bb_p129616",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "全8ページを読みましたが、議論の多くが電源やEMIの領域に逸れてしまっていますね。LiFePO4バッテリーやインバーターにお金をかける前に、まずは退屈なソフトウェア設定から排除していく価値があります。私が見てきたCS2の「弾の出が遅く感じる」ケースのほとんどは、結局ソフトウェア側が原因だったからです。\n確認すべき順番は以下の通りです：\n1. G-SYNC/FreeSyncをオン、ドライバー側でV-SYNCをオン（ゲーム内はオフ）、リフレッシュレートより数fps低い上限フレームレートを設定。CS2でReflexを有効にしている場合、G-SYNC＋V-SYNCがオンであれば自動的に上限が適用されるため、2重にリミッターを重ねないようにする。\n2. CS2はウィンドウモード（全画面）ではなく、専用フルスクリーンで実行する。大きなアップデートのたびに設定がリセットされることがあるので再確認する。\n3. ゲーム内のパフォーマンス表示を有効にし、平均fpsではなくフレームタイムを観察する。フレームタイムのスパイクは、fpsカウンターが良好に見えてもまさに「デシンク」と同じ体感をもたらす。\n4. これらすべてをクリアしてもダメな場合は、予備のSSDにGPUドライバーとSteamだけを入れたクリーンなWindowsをインストールして試す。そこで遅延が消えるなら、原因は電源ではなくメイン環境のソフトウェアにある。\n私はCounterStrikeGOのガイドを執筆しており、CS2の最適な設定手順を動画設定ガイド（https://counterstrikego.com/guides/cs2-best-settings/）にまとめています。Reflex、G-SYNC、fps_maxの組み合わせについて詳細に解説しています。\n電力品質が一切関係ないと言っているわけではありませんが、検討リストの最初ではなく最後に置くべきです。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/bb_15344.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=CS2%E3%81%AE%E9%81%85%E5%BB%B6%E3%82%84%E3%80%8C%E6%95%B5%E3%81%AE%E9%A3%9B%E3%81%B3%E5%87%BA%E3%81%97%E3%81%AB%E5%8F%8D%E5%BF%9C%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E3%80%8D%E3%83%87%E3%82%B7%E3%83%B3%E3%82%AF%E7%8F%BE%E8%B1%A1%E3%81%AE%E5%8E%9F%E5%9B%A0%E3%82%92%E5%BE%B9%E5%BA%95%E6%A4%9C%E8%A8%BC%E3%80%82%E9%9B%BB%E6%B0%97%E3%81%AE%E3%82%B0%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89%E3%83%AB%E3%83%BC%E3%83%97%E5%AF%BE%E7%AD%96%E3%81%A8%E3%81%97%E3%81%A6%E5%85%89%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%8C%E6%9C%89%E5%8A%B9%E3%81%AA%E4%B8%80%E6%96%B9%E3%80%81%E9%AB%98%E9%A1%8D%E3%81%AA%E9%9B%BB%E6%BA%90%E6%A9%9F%E5%99%A8%E3%82%92%E8%B2%B7%E3%81%86%E5%89%8D%E3%81%ABG-SYNC%EF%BC%8BReflex%E3%81%AE%E9%81%A9%E5%88%87%E3%81%AA%E8%A8%AD%E5%AE%9A%E3%82%84%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%82%BF%E3%82%A4%E3%83%A0%E3%81%AE%E7%A2%BA%E8%AA%8D%E3%81%AA%E3%81%A9%E3%80%81%E3%82%BD%E3%83%95%E3%83%88%E5%81%B4%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97%E3%81%8C%E6%9C%80%E2%80%A6%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_15344.html",
+    "created_at": "2026-12-24T16:07:51.923286+00:00"
+  },
+  {
+    "id": "ocn_1819218",
+    "subreddit": "MouseReview",
+    "source": "Overclock.net (Mice)",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Logitech Pro X2 Superstrike",
+    "selftext_en": "I recently received Logitech's new mouse with hall effect primary and secondary buttons that have the same variable actuation point and rapid trigger that the hall effect keyboards do.\nI quite like it, the feel of clicks is great and I like the very light pressure needed. I have the actuation point set to 2 and haptic feedback set to 1. Double clicking has never been easier.\nI am not a competitive gamer, so it doesn't do anything important for me, but I am pretty happy with it. Has anyone...\nLogitech Pro X2 Superstrike",
+    "image_urls": [],
+    "score": 9,
+    "num_comments": 9,
+    "permalink": "https://www.overclock.net/threads/logitech-pro-x2-superstrike.1819218/",
+    "comments": [
+      "[+1] I tried it for a couple of hours. It's a meh.\nExpensive, not balanced (front heavy), same old terrible wheel like on my DA v3. At least that one cost me 30 eur. White shell is also not great, as it won't be white for very long. Only benefit I see are quiet M1/M2 buttons.",
+      "[+1] Definitely expensive.\nI agree, the weight balance isn't as centered as I would like and I wish they were willing to put a better wheel in, even if it is heavier.",
+      "[+1] My main issue with the wheel is the encoder. DA v4 Pro has optical one which supposedly fixes the jittery scroll, but I haven't tried it. Spending 180 eur to find out isn't too enticing either. Luckily superstrike I had was a loan.",
+      "[+1] The weight centering is right on the sensor with the PowerPlay 2 puck in. It makes it feel a lot better.",
+      "[+1] Can you save the settings in internal memory so you can use it on Linux without their app?",
+      "[+1] Yes! In fact Logitech has a utility to only configure the on-mouse settings, instead of using G HUB, called Onboard Memory Manager. Windows only, but once setup you do not need any software. I highly recommend using it instead of G HUB.\nIt is a single executable, you don't even install it.\nOnboard Memory Manager\nOnboard Memory Manager More\nsupport.logi.com",
+      "[+1] I have it and like it. But ultimately, meh due to the cost. I'm 37 and can't really squeeze the most out of it. My fav feature is having a wireless mouse that doesn't suck.\nis it the absolute best mouse on the market? prob not",
+      "[+1] I have it and am a big fan. I'm using 1 on the left click and 2 on the right click, and 1 for the haptic strength. My grip style (fingertip) suits it perfectly and I don't have any issues with double clicks or unintended inputs, but this will vary a lot depending on your grip style.\nDue to the price, I would only recommend it to those who are into competitive shooters (or something similar) and whose grip style matches the mouse well. The main switches are a neat step forward, and hopefully we see this type of switch become more common."
+    ],
+    "comment_tree": [
+      {
+        "id": "ocn_p29576875",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I tried it for a couple of hours. It's a meh.\nExpensive, not balanced (front heavy), same old terrible wheel like on my DA v3. At least that one cost me 30 eur. White shell is also not great, as it won't be white for very long. Only benefit I see are quiet M1/M2 buttons.",
+        "body_ja": "数時間試してみたけど、いまいちだった。高価だし、バランスが悪くてフロントヘビーだし、ホイールは相変わらずひどい（Razer DeathAdder V3と同じ感じ）。少なくともそっちは30ユーロだったけどね。白いシェルも、すぐに汚れてしまうからあまり良くない。見出せた唯一のメリットは、M1/M2ボタンが静かということくらいかな。"
+      },
+      {
+        "id": "ocn_p29576913",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Definitely expensive.\nI agree, the weight balance isn't as centered as I would like and I wish they were willing to put a better wheel in, even if it is heavier.",
+        "body_ja": "確かに高価だね。私も同感で、重量バランスがもう少し中心寄りがよかったし、たとえ重くなったとしても、メーカーにはもっとましなホイールを載せてほしかったと思う。"
+      },
+      {
+        "id": "ocn_p29576917",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "My main issue with the wheel is the encoder. DA v4 Pro has optical one which supposedly fixes the jittery scroll, but I haven't tried it. Spending 180 eur to find out isn't too enticing either. Luckily superstrike I had was a loan.",
+        "body_ja": "ホイールに関する一番の不満はエンコーダーなんだ。DeathAdder V4 Proには光学式が搭載されていて、スクロールのブレが解消されているらしいけど、自分では試していない。それを確かめるために180ユーロも払う気にはならないしね。幸い、私が触ったスーパーストライクは借り物だったよ。"
+      },
+      {
+        "id": "ocn_p29577127",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "The weight centering is right on the sensor with the PowerPlay 2 puck in. It makes it feel a lot better.",
+        "body_ja": "PowerPlay 2のパックを入れると、重量バランスがちょうどセンサーの位置にくるんだ。これによってかなりフィーリングが良くなるよ。"
+      },
+      {
+        "id": "ocn_p29577351",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Can you save the settings in internal memory so you can use it on Linux without their app?",
+        "body_ja": "専用アプリを使わずにLinuxでも使えるように、設定を内部メモリに保存できるの？"
+      },
+      {
+        "id": "ocn_p29577365",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Yes! In fact Logitech has a utility to only configure the on-mouse settings, instead of using G HUB, called Onboard Memory Manager. Windows only, but once setup you do not need any software. I highly recommend using it instead of G HUB.\nIt is a single executable, you don't even install it.\nOnboard Memory Manager\nOnboard Memory Manager More\nsupport.logi.com",
+        "body_ja": "できるよ！ 実際、LogicoolにはG HUBを使わずにマウス上の設定だけを変更できる「Onboard Memory Manager」というユーティリティがあるんだ。Windows専用だけど、一度設定してしまえばソフトウェアは一切不要になる。G HUBの代わりに使うことを強くおすすめするよ。インストールすら不要の、単一の実行ファイルなんだ。\nOnboard Memory Manager\nOnboard Memory Manager More\nsupport.logi.com"
+      },
+      {
+        "id": "ocn_p29577379",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I have it and like it. But ultimately, meh due to the cost. I'm 37 and can't really squeeze the most out of it. My fav feature is having a wireless mouse that doesn't suck.\nis it the absolute best mouse on the market? prob not",
+        "body_ja": "持っているし気に入っているよ。でも結局のところ、価格のせいでいまいち感はある。自分は37歳だし、性能を限界まで引き出せるわけじゃないからね。お気に入りの機能は、ダメダメじゃないワイヤレスマウスを手に入れられたことかな。\n市場で絶対的な最高のマウスかと言われたら、おそらく違うだろうね。"
+      },
+      {
+        "id": "ocn_p29577387",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I have it and am a big fan. I'm using 1 on the left click and 2 on the right click, and 1 for the haptic strength. My grip style (fingertip) suits it perfectly and I don't have any issues with double clicks or unintended inputs, but this will vary a lot depending on your grip style.\nDue to the price, I would only recommend it to those who are into competitive shooters (or something similar) and whose grip style matches the mouse well. The main switches are a neat step forward, and hopefully we see this type of switch become more common.",
+        "body_ja": "私も持っていて大ファンだよ。左クリックを1、右クリックを2、ハプティックの強さを1に設定して使っている。自分の持ち方（つまみ持ち）に完璧に合っているし、ダブルクリックの誤作動や意図しない入力といった問題も起きていない。ただ、これは持ち方によってかなり変わるだろうね。\n価格が高いからこそ、競技系シューターなどをやっていて、かつ持ち方がマウスにしっかり合っている人にしかおすすめできない。メインスイッチはきちんとした進化を遂げているし、今後こういう種類のスイッチがもっと普及していくことを願っているよ。"
+      }
+    ],
+    "title_ja": "Logicoolのホールエフェクト搭載新型マウスについての海外レビュー",
+    "hook_ja": "Logicool製の新しいホールエフェクトスイッチ搭載マウスについて、使用感や価格面での評価が議論されています。",
+    "op_post_ja": "最近、Logicoolの新しいマウスを手に入れました。メインとサブのボタンにホールエフェクトを採用しており、ホールエフェクトキーボードと同様に可変アクチュエーションポイントとラピッドトリガーを備えています。\nかなり気に入っています。クリックの感触が素晴らしく、必要な押し圧がとても軽いところも好きです。アクチュエーションポイントは2に設定し、ハプティックフィードバックは1に設定しています。ダブルクリックがこれ以上ないほど簡単になりました。\n私は競技ゲーマーではないため、ゲームにおいて重要なメリットはありませんが、かなり満足しています。誰か……\nLogicool Pro X2 Superstrike",
+    "consensus_points": [
+      "クリックの感触や軽さ、ラピッドトリガー的な機能の進化は高く評価されている",
+      "価格が非常に高く、重量バランスやホイールの出来栄えについては不満の声もある",
+      "G HUBの代わりにOnboard Memory Managerを使用することで設定をオンボード保存できる点が便利"
+    ],
+    "detailed_analysis_ja": "【1. ホールエフェクトスイッチの評価】\nマウスのメイン・サブボタンに磁気検知式のホールエフェクトを採用し、アクチュエーションポイントの調整やラピッドトリガーに近い機能を備えている点が大きな特徴として取り上げられています。クリック圧の軽さやダブルクリックのしやすさについては好意的な意見が多い一方、価格の高さがネックとして指摘されています。\n\n【2. 重量バランスとホイールの課題】\n筐体の重量バランスがややフロントヘビーである点や、ホイールのエンコーダー周りの仕様については改善の余地があるという意見が出ています。PowerPlay 2のパックを入れることで重量バランスが改善するという情報もあり、使用環境によって体感が変わる要素となっています。\n\n【3. ソフトウェアと利便性】\n専用ソフトのG HUBを使わずとも、軽量な単体実行ファイルである「Onboard Memory Manager」を使用してオンボードメモリに設定を保存できる点が評価されています。これにより、Linux環境などでも設定済みの状態でそのまま使用することが可能です。",
+    "devices": [
+      {
+        "name": "Logicool G PRO X SUPERLIGHT 2",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "ホールエフェクトスイッチや可変アクチュエーションポイントを搭載したモデルとして話題になり、クリックの感触や軽さは評価されているものの、価格の高さや重量バランスについて意見が分かれている。"
+      }
+    ],
+    "x_main_post": "Logicoolのホールエフェクト搭載新型マウスについて海外で議論中！\n・クリックの軽さや反応速度の進化は好評\n・価格の高さや重量バランス、ホイールの仕様には不満の声も\n・Onboard Memory Managerでの設定保存が便利",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "Logicoolの新型マウスの評判はどうなのだ？",
+        "caption": "新型マウスの評価"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "クリックの感触や機能の進化はすごく好評なんだよね！",
+        "caption": "クリックの感触が抜群"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "でも価格や使い心地はどうなのだ？",
+        "caption": "気になる使い心地は？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "価格がかなり高いのと、重量バランスやホイールに不満の声もあるんだよ！",
+        "caption": "価格と重量に課題"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "一方でOnboard Memory Managerで設定を保存できるのは便利っておすすめされてるよ！",
+        "caption": "オンボード設定が便利"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "ソフトを入れなくていいのは助かるのだ！",
+        "caption": "ソフト不要で快適"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ持ち方によって相性があるからそこは気をつけてね！",
+        "caption": "持ち方との相性に注意"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "ocn_p29576875",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "数時間試してみたけど、いまいちだった。高価だし、バランスが悪くてフロントヘビーだし、ホイールは相変わらずひどい（Razer DeathAdder V3と同じ感じ）。少なくともそっちは30ユーロだったけどね。白いシェルも、すぐに汚れてしまうからあまり良くない。見出せた唯一のメリットは、M1/M2ボタンが静かということくらいかな。"
+      },
+      {
+        "id": "ocn_p29576913",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "確かに高価だね。私も同感で、重量バランスがもう少し中心寄りがよかったし、たとえ重くなったとしても、メーカーにはもっとましなホイールを載せてほしかったと思う。"
+      },
+      {
+        "id": "ocn_p29576917",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ホイールに関する一番の不満はエンコーダーなんだ。DeathAdder V4 Proには光学式が搭載されていて、スクロールのブレが解消されているらしいけど、自分では試していない。それを確かめるために180ユーロも払う気にはならないしね。幸い、私が触ったスーパーストライクは借り物だったよ。"
+      },
+      {
+        "id": "ocn_p29577127",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "PowerPlay 2のパックを入れると、重量バランスがちょうどセンサーの位置にくるんだ。これによってかなりフィーリングが良くなるよ。"
+      },
+      {
+        "id": "ocn_p29577351",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "専用アプリを使わずにLinuxでも使えるように、設定を内部メモリに保存できるの？"
+      },
+      {
+        "id": "ocn_p29577365",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "できるよ！ 実際、LogicoolにはG HUBを使わずにマウス上の設定だけを変更できる「Onboard Memory Manager」というユーティリティがあるんだ。Windows専用だけど、一度設定してしまえばソフトウェアは一切不要になる。G HUBの代わりに使うことを強くおすすめするよ。インストールすら不要の、単一の実行ファイルなんだ。\nOnboard Memory Manager\nOnboard Memory Manager More\nsupport.logi.com"
+      },
+      {
+        "id": "ocn_p29577379",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "持っているし気に入っているよ。でも結局のところ、価格のせいでいまいち感はある。自分は37歳だし、性能を限界まで引き出せるわけじゃないからね。お気に入りの機能は、ダメダメじゃないワイヤレスマウスを手に入れられたことかな。\n市場で絶対的な最高のマウスかと言われたら、おそらく違うだろうね。"
+      },
+      {
+        "id": "ocn_p29577387",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "私も持っていて大ファンだよ。左クリックを1、右クリックを2、ハプティックの強さを1に設定して使っている。自分の持ち方（つまみ持ち）に完璧に合っているし、ダブルクリックの誤作動や意図しない入力といった問題も起きていない。ただ、これは持ち方によってかなり変わるだろうね。\n価格が高いからこそ、競技系シューターなどをやっていて、かつ持ち方がマウスにしっかり合っている人にしかおすすめできない。メインスイッチはきちんとした進化を遂げているし、今後こういう種類のスイッチがもっと普及していくことを願っているよ。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/ocn_1819218.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=Logicool%E3%81%AE%E3%83%9B%E3%83%BC%E3%83%AB%E3%82%A8%E3%83%95%E3%82%A7%E3%82%AF%E3%83%88%E6%90%AD%E8%BC%89%E6%96%B0%E5%9E%8B%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%B5%B7%E5%A4%96%E3%81%A7%E8%AD%B0%E8%AB%96%E4%B8%AD%EF%BC%81%0A%E3%83%BB%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%81%AE%E8%BB%BD%E3%81%95%E3%82%84%E5%8F%8D%E5%BF%9C%E9%80%9F%E5%BA%A6%E3%81%AE%E9%80%B2%E5%8C%96%E3%81%AF%E5%A5%BD%E8%A9%95%0A%E3%83%BB%E4%BE%A1%E6%A0%BC%E3%81%AE%E9%AB%98%E3%81%95%E3%82%84%E9%87%8D%E9%87%8F%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9%E3%80%81%E3%83%9B%E3%82%A4%E3%83%BC%E3%83%AB%E3%81%AE%E4%BB%95%E6%A7%98%E3%81%AB%E3%81%AF%E4%B8%8D%E6%BA%80%E3%81%AE%E5%A3%B0%E3%82%82%0A%E3%83%BBOnboard%20Memory%20Manager%E3%81%A7%E3%81%AE%E8%A8%AD%E5%AE%9A%E4%BF%9D%E5%AD%98%E3%81%8C%E4%BE%BF%E5%88%A9%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1819218.html",
+    "created_at": "2026-12-24T16:08:06.443895+00:00"
   }
 ]
