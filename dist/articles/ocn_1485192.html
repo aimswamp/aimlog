@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SteelSeries Senseiのホイール「8ノッチ目の逆ジャンプ」原因と自力分解修理法まとめ | エイム沼の海外ログ</title>
+  <meta name="description" content="SteelSeries SenseiやRivalで多発するスクロールホイールの定期的な逆ジャンプ現象。保証対応の難しさと、分解清掃・ロータリーエンコーダーの接点修復による解決策を徹底解説します。 8ノッチごとのスクロールジャンプは、機械式エンコーダー内部のホコリ・髪の毛の混入、または内部グリスの固着や端子の…">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GVJ6WP67D7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GVJ6WP67D7');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
+      var itemName = a.dataset.itemName || '';
+      if (!itemName) {
+        var card = a.closest('.gear-row, .rank-row, .device-summary-box, .device-index-row');
+        var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hero-name, .device-index-name') : null;
+        itemName = nameEl ? nameEl.textContent.trim() : '';
+      }
+      gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
+    });
+  </script>
+  <link rel="canonical" href="https://aimswamp.com/articles/ocn_1485192.html">
+  <link rel="alternate" type="application/atom+xml" title="エイム沼の海外ログ Atom Feed" href="https://aimswamp.com/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="SteelSeries Senseiのホイール「8ノッチ目の逆ジャンプ」原因と自力分解修理法まとめ | エイム沼の海外ログ">
+  <meta property="og:description" content="SteelSeries SenseiやRivalで多発するスクロールホイールの定期的な逆ジャンプ現象。保証対応の難しさと、分解清掃・ロータリーエンコーダーの接点修復による解決策を徹底解説します。 8ノッチごとのスクロールジャンプは、機械式エンコーダー内部のホコリ・髪の毛の混入、または内部グリスの固着や端子の…">
+  <meta property="og:url" content="https://aimswamp.com/articles/ocn_1485192.html">
+  <meta property="og:image" content="https://aimswamp.com/ogp/ogp-mouse.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.com/ogp/ogp-mouse.png">
+  <meta name="twitter:site" content="@aimswamp">
+  <meta name="twitter:title" content="SteelSeries Senseiのホイール「8ノッチ目の逆ジャンプ」原因と自力分解修理法まとめ | エイム沼の海外ログ">
+  <meta name="twitter:description" content="SteelSeries SenseiやRivalで多発するスクロールホイールの定期的な逆ジャンプ現象。保証対応の難しさと、分解清掃・ロータリーエンコーダーの接点修復による解決策を徹底解説します。 8ノッチごとのスクロールジャンプは、機械式エンコーダー内部のホコリ・髪の毛の混入、または内部グリスの固着や端子の…">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "SteelSeries Senseiのホイール「8ノッチ目の逆ジャンプ」原因と自力分解修理法まとめ", "text": "SteelSeries Senseiのスクロールホイールで、8ノッチ（8クリック感）ごとに「ジャンプ（逆方向への動作）」が発生する現象に悩まされています。ホイールのクリックボタンではなく、スクロールの回転ノッチ位置での問題です。\nこれは私の個体の不良なのでしょうか？それともこの特定の領域や、スクロールホイールの構造全般によくある問題なのでしょうか？数ヶ月前にマウスを購入して以来ずっと発生しています。無視しようと努めてきましたが、最近ついに耐えきれない問題を引き起こすようになり、我慢の限界を迎えました。\n一体何が原因なのでしょうか……。", "description": "SteelSeries SenseiやRivalで多発するスクロールホイールの定期的な逆ジャンプ現象。保証対応の難しさと、分解清掃・ロータリーエンコーダーの接点修復による解決策を徹底解説します。 8ノッチごとのスクロールジャンプは、機械式エンコーダー内部のホコリ・髪の毛の混入、または内部グリスの固着や端子の…", "inLanguage": "ja", "url": "https://aimswamp.com/articles/ocn_1485192.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.com/articles/ocn_1485192.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "datePublished": "2026-12-25T02:24:17.287643+00:00", "dateModified": "2026-12-25T02:24:17.287643+00:00", "commentCount": 26, "articleSection": "マウス", "image": "https://aimswamp.com/ogp/ogp-mouse.png", "comment": [{"@type": "Comment", "text": "ハードウェアの不具合のように聞こえますね。", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/ocn_1485192.html"}, "datePublished": "2026-12-25T02:24:17.287643+00:00"}, {"@type": "Comment", "text": "ハードウェアの問題ですよ。私はSenseiで山ほどトラブルを経験してきましたが、その症状だけは起きたことがありません。", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/ocn_1485192.html"}, "datePublished": "2026-12-25T02:24:17.287643+00:00"}, {"@type": "Comment", "text": "ハードウェア障害ですね。私が所有していたSenseiの1台でも同じ症状が起きました（定番のケーブル断線問題と一緒に）。RMA申請が必要になりますが、デンマークまで送付し、向こうで不具合を確認してもらった上で交換品を送ってもらうのを待つことになります。しかも、私に送られてきた交換品みたいに、背面の滑り止めソール（マウスソール）が2つ抜けていて、結局交換前のマウスと同じ不具合が発生するような個体じゃないといいですね。総じてSteelSeriesの品質管理は素晴らしい見せ物ですよ。", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/ocn_1485192.html"}, "datePublished": "2026-12-25T02:24:17.287643+00:00"}, {"@type": "Comment", "text": "まあ、それは素晴らしい話ですね。購入した店舗の返品期間内にまだ収まっているか確認してみます。SteelSeriesについては良い評判をたくさん聞いていたので期待が高かったのですが。\n私はどうもマウス運が無いようです。1〜2年以上まともに動いたマウスがありませんし、購入した最初の個体がまともに動作したマウスなんて（初代MX500を除いて）10年以上ありませんでした。どれもこんな感じのバグや断線が発生します。最近の製品はどれも安造りで、品質管理が粗悪極まりないように思えます。本当にイライラします。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1485192.html"}, "datePublished": "2026-12-25T02:24:17.287643+00:00"}, {"@type": "Comment", "text": "確かにイライラしますよね。特に私が3回も遭遇したケーブル断線問題はSenseiで非常に有名かつ一般的な問題で、Googleで軽く検索するだけで同じ問題の報告や動画が山ほど出てくるのに、彼らは未だに何も対策していないようです。\n現在はSteelSeriesのRivalを試しているところですが、ZOWIEも試してみようと思っています。シェイプがSenseiに少し右利き用のエルゴノミクス的微調整を加えたような感じに見えますしね。Senseiで徐々に嫌になってきたのは背の低さ（私には少し低い）と、布製マウスパッドで使っているせいかもしれませんがセンサーくらいです。", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/ocn_1485192.html"}, "datePublished": "2026-12-25T02:24:17.287643+00:00"}, {"@type": "Comment", "text": "ホイール内に溜まったホコリの可能性もあると思っています。数年前の記憶を呼び起こしているのですが、Logicoolのマウスの断線修理をした時に内部を綺麗に掃除したことがありました。確かそのマウスもスクロールホイールでたまにジャンプ/ジッターが発生していたはずです。Logicoolのマウスはたくさん所有しすぎて把握しきれませんが。\n追跡付き保険付きの宅配便で送るとマウス本体の2倍の送料がかかりますし、保証・追跡なしの普通郵便でデンマークに送っても本体価格の半分程度かかるため、分解して清掃してみようと思います。ホイールを上から覗き込んでも何も見えませんが、センサーが動きを検知している部分にゴミがないとは言い切れませんからね。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1485192.html"}, "datePublished": "2026-12-25T02:24:17.287643+00:00"}, {"@type": "Comment", "text": "彼らのところへ送る送料は、私（イギリス）にとってはそこまで悪くありませんが、あなたのようにアメリカに住んでいる人にとってはバカげていますよね。ただ、分解した瞬間に保証は無効になるので、まずは購入した販売店やECショップに持っていくことをお勧めします。ホコリが原因である可能性はほぼゼロに近いです。私が返送待ちにしているSenseiのホイールも全く同じ症状で、下にスクロールしている最中に上に跳ねてからスクロールが継続する状態でした。", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/ocn_1485192.html"}, "datePublished": "2026-12-25T02:24:17.287643+00:00"}, {"@type": "Comment", "text": "販売店の返品期限は30日なんです……12月に購入したので、もう過ぎています。店舗側はデンマークの会社と特別な取り決めをしているわけでもないようで、取り合ってくれませんでした。出勤中の店長と話し合い、生後4〜5ヶ月の製品が不具合を起こし、（国際送料が高すぎるために）新しいものを買わざるを得ないのは理不尽だと説得を試みましたが、全く取り合ってもらえませんでした。彼らのせいではないのは分かっていますが、特に通信販売がこれだけ安くなっている時代なのですから、せめて顧客の面倒を見ようとしてくれてもいいのにと思いました。私個人の意見としては、SteelSeriesが北米で競争するつもりなら、北米にRMAの拠点を持つべきです。現状、実質的に保証なしのマウスを買わされ、正しく機能しなくなって詰んでいる状態です。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1485192.html"}, "datePublished": "2026-12-25T02:24:17.287643+00:00"}, {"@type": "Comment", "text": "私だったら、チケットシステムかOverclock.net内の代理人を通じてSteelSeriesに連絡し、送料の高さを伝えて何か対応できないか聞いてみますね。\n地元のRMAセンターに関するご意見には全面的に同意しますが、採算が合わないから設置しないという理由も理解はできます。", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/ocn_1485192.html"}, "datePublished": "2026-12-25T02:24:17.287643+00:00"}, {"@type": "Comment", "text": "ええ、採算性の問題については完全に理解しています。私自身も事業をやっていますし、口コミやローカル領域を超えて幅広く販売することを検討したことがありますが、安くはありません。国際展開なんて自分にとっては完全に論外です。成り立たせるには大幅に値上げするか、欧州でパートナーを見つける必要があります。\nRMAの送り先がデンマークということは、サイトに記載されている米国オフィスは単なる事務所なのでしょう。PRや米国のベンダーとの連絡を行うためだけのオフィスです。SteelSeriesは販売個数が少ない会社に見えるので、北米のRMA処理オフィスを持つには不利ですが、市場が拡大している以上、サポートも拡充すべきです。\n代替品の手配や不良品の処理を規定通りに行う人を非常勤や契約社員で雇うコストなんて、失う可能性のある顧客基盤に比べれば大したことないはずです。SteelSeriesの販売数量は分かりませんが、米国にRMAセンターとスタッフを維持するには数万個単位の売上が必要なのかもしれません。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1485192.html"}, "datePublished": "2026-12-25T02:24:17.287643+00:00"}], "keywords": "SteelSeries Sensei, SteelSeries Sensei RAW, SteelSeries Rival, ROCCAT Kone Pure Military, Logicool MX500, Logicool G400", "isBasedOn": "https://www.overclock.net/threads/steelseries-sensei-scroll-wheel-jump.1485192/"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.com/"}, {"@type": "ListItem", "position": 2, "name": "マウス", "item": "https://aimswamp.com/index.html?sub=MouseReview"}, {"@type": "ListItem", "position": 3, "name": "SteelSeries Senseiのホイール「8ノッチ目の逆ジャンプ」原因と自力分解修理法まとめ", "item": "https://aimswamp.com/articles/ocn_1485192.html"}]}]</script>
+  <link rel="stylesheet" href="../style.css?v=a3cdbdc8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=optional" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">スレッド一覧</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a>
+            <span class="meta-sep">/</span>
+            <span>コメント 26件</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">SteelSeries Senseiのホイール「8ノッチ目の逆ジャンプ」原因と自力分解修理法まとめ</h1>
+          <p class="thread-source-line">
+            元スレッド: <a href="https://www.overclock.net/threads/steelseries-sensei-scroll-wheel-jump.1485192/" target="_blank" rel="noopener">[steelseries Sensei] Scroll wheel &#x27;jump&#x27;</a>
+          </p>
+        </header>
+
+        <section class="consensus-sheet">
+          <p class="consensus-hook">SteelSeries SenseiやRivalで多発するスクロールホイールの定期的な逆ジャンプ現象。保証対応の難しさと、分解清掃・ロータリーエンコーダーの接点修復による解決策を徹底解説します。</p>
+          <div class="consensus-head">スレッドの要点</div>
+          <ul class="consensus-list"><li>8ノッチごとのスクロールジャンプは、機械式エンコーダー内部のホコリ・髪の毛の混入、または内部グリスの固着や端子の接触不良が原因。</li><li>隙間からブロワーやエアダスターを送る簡易清掃で一時的に改善することもあるが、根本解決にはマウスの分解が必要。</li><li>エンコーダー内部のグリスを清掃し、3本の金属端子（コンタクトピン）を極小マイナスドライバー等でわずかに起こして接触圧を高めることで完全に直る。</li></ul>
+        </section>
+        <section class="gear-section gear-section-mobile-top">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neg">注意点あり</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=SteelSeries%20Sensei">SteelSeries Sensei</a></h3>
+              <p class="gear-desc">優れたシェイプを持つ一方で、ロータリーエンコーダーのグリス固着やホコリ侵入によるスクロールホイールの8ノッチごとの逆ジャンプ、およびケーブル断線不具合が多発すると報告されています。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="SteelSeries Sensei" href="https://www.amazon.co.jp/s?k=SteelSeries+Sensei&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="SteelSeries Sensei" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSteelSeries%2520Sensei%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neg">注意点あり</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=SteelSeries%20Sensei%20RAW">SteelSeries Sensei RAW</a></h3>
+              <p class="gear-desc">オリジナルモデルと同様に、エンコーダー内部の接触不良によるスクロール跳ね現象が報告されています。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="SteelSeries Sensei RAW" href="https://www.amazon.co.jp/s?k=SteelSeries+Sensei+RAW&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="SteelSeries Sensei RAW" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSteelSeries%2520Sensei%2520RAW%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=SteelSeries%20Rival">SteelSeries Rival</a></h3>
+              <p class="gear-desc">Senseiのシェイプにエルゴノミクス的な要素を加えたモデルとして言及されていますが、1年未満でスクロールホイールのジャンプ不具合が発生する例が報告されています。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="SteelSeries Rival" href="https://www.amazon.co.jp/s?k=SteelSeries+Rival&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="SteelSeries Rival" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSteelSeries%2520Rival%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-pos">高評価</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=ROCCAT%20Kone%20Pure%20Military">ROCCAT Kone Pure Military</a></h3>
+              <p class="gear-desc">小型エルゴノミクスマウスの乗り換え候補として魅力的な選択肢として挙げられています。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="ROCCAT Kone Pure Military" href="https://www.amazon.co.jp/s?k=ROCCAT+Kone+Pure+Military&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="ROCCAT Kone Pure Military" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FROCCAT%2520Kone%2520Pure%2520Military%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-pos">高評価</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Logicool%20MX500">Logicool MX500</a></h3>
+              <p class="gear-desc">長期間不具合なく動作した耐久性の高い名機として過去の例に挙げられています。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool MX500" href="https://www.amazon.co.jp/s?k=Logicool+MX500&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool MX500" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520MX500%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neg">注意点あり</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Logicool%20G400">Logicool G400</a></h3>
+              <p class="gear-desc">過去に断線問題などが多発し、マイナーチェンジが行われた例として言及されています。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G400" href="https://www.amazon.co.jp/s?k=Logicool+G400&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G400" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G400%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="thread-log-section">
+          <div class="section-header">
+            <h2 class="section-title">コメント（26件）</h2>
+          </div>
+          <div class="rc-op-post" id="op-post"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span></div><div class="rc-body">SteelSeries Senseiのスクロールホイールで、8ノッチ（8クリック感）ごとに「ジャンプ（逆方向への動作）」が発生する現象に悩まされています。ホイールのクリックボタンではなく、スクロールの回転ノッチ位置での問題です。<br>これは私の個体の不良なのでしょうか？それともこの特定の領域や、スクロールホイールの構造全般によくある問題なのでしょうか？数ヶ月前にマウスを購入して以来ずっと発生しています。無視しようと努めてきましたが、最近ついに耐えきれない問題を引き起こすようになり、我慢の限界を迎えました。<br>一体何が原因なのでしょうか……。</div></div>
+<div class="rc-tree">
+<div class="rc-node" id="c-ocn_p22171568"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ハードウェアの不具合のように聞こえますね。</div></div></div>
+<div class="rc-node" id="c-ocn_p22172454"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ハードウェアの問題ですよ。私はSenseiで山ほどトラブルを経験してきましたが、その症状だけは起きたことがありません。</div></div></div>
+<div class="rc-node" id="c-ocn_p22172472"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ハードウェア障害ですね。私が所有していたSenseiの1台でも同じ症状が起きました（定番のケーブル断線問題と一緒に）。RMA申請が必要になりますが、デンマークまで送付し、向こうで不具合を確認してもらった上で交換品を送ってもらうのを待つことになります。しかも、私に送られてきた交換品みたいに、背面の滑り止めソール（マウスソール）が2つ抜けていて、結局交換前のマウスと同じ不具合が発生するような個体じゃないといいですね。総じてSteelSeriesの品質管理は素晴らしい見せ物ですよ。</div></div></div>
+<div class="rc-node" id="c-ocn_p22175936"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">まあ、それは素晴らしい話ですね。購入した店舗の返品期間内にまだ収まっているか確認してみます。SteelSeriesについては良い評判をたくさん聞いていたので期待が高かったのですが。<br>私はどうもマウス運が無いようです。1〜2年以上まともに動いたマウスがありませんし、購入した最初の個体がまともに動作したマウスなんて（初代MX500を除いて）10年以上ありませんでした。どれもこんな感じのバグや断線が発生します。最近の製品はどれも安造りで、品質管理が粗悪極まりないように思えます。本当にイライラします。</div></div></div>
+<div class="rc-node" id="c-ocn_p22176113"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">確かにイライラしますよね。特に私が3回も遭遇したケーブル断線問題はSenseiで非常に有名かつ一般的な問題で、Googleで軽く検索するだけで同じ問題の報告や動画が山ほど出てくるのに、彼らは未だに何も対策していないようです。<br>現在はSteelSeriesのRivalを試しているところですが、ZOWIEも試してみようと思っています。シェイプがSenseiに少し右利き用のエルゴノミクス的微調整を加えたような感じに見えますしね。Senseiで徐々に嫌になってきたのは背の低さ（私には少し低い）と、布製マウスパッドで使っているせいかもしれませんがセンサーくらいです。</div></div></div>
+<div class="rc-node" id="c-ocn_p22176700"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ホイール内に溜まったホコリの可能性もあると思っています。数年前の記憶を呼び起こしているのですが、Logicoolのマウスの断線修理をした時に内部を綺麗に掃除したことがありました。確かそのマウスもスクロールホイールでたまにジャンプ/ジッターが発生していたはずです。Logicoolのマウスはたくさん所有しすぎて把握しきれませんが。<br>追跡付き保険付きの宅配便で送るとマウス本体の2倍の送料がかかりますし、保証・追跡なしの普通郵便でデンマークに送っても本体価格の半分程度かかるため、分解して清掃してみようと思います。ホイールを上から覗き込んでも何も見えませんが、センサーが動きを検知している部分にゴミがないとは言い切れませんからね。</div></div></div>
+<div class="rc-node" id="c-ocn_p22176822"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">彼らのところへ送る送料は、私（イギリス）にとってはそこまで悪くありませんが、あなたのようにアメリカに住んでいる人にとってはバカげていますよね。ただ、分解した瞬間に保証は無効になるので、まずは購入した販売店やECショップに持っていくことをお勧めします。ホコリが原因である可能性はほぼゼロに近いです。私が返送待ちにしているSenseiのホイールも全く同じ症状で、下にスクロールしている最中に上に跳ねてからスクロールが継続する状態でした。</div></div></div>
+<div class="rc-node" id="c-ocn_p22176957"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">販売店の返品期限は30日なんです……12月に購入したので、もう過ぎています。店舗側はデンマークの会社と特別な取り決めをしているわけでもないようで、取り合ってくれませんでした。出勤中の店長と話し合い、生後4〜5ヶ月の製品が不具合を起こし、（国際送料が高すぎるために）新しいものを買わざるを得ないのは理不尽だと説得を試みましたが、全く取り合ってもらえませんでした。彼らのせいではないのは分かっていますが、特に通信販売がこれだけ安くなっている時代なのですから、せめて顧客の面倒を見ようとしてくれてもいいのにと思いました。私個人の意見としては、SteelSeriesが北米で競争するつもりなら、北米にRMAの拠点を持つべきです。現状、実質的に保証なしのマウスを買わされ、正しく機能しなくなって詰んでいる状態です。</div></div></div>
+<div class="rc-node" id="c-ocn_p22177417"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">私だったら、チケットシステムかOverclock.net内の代理人を通じてSteelSeriesに連絡し、送料の高さを伝えて何か対応できないか聞いてみますね。<br>地元のRMAセンターに関するご意見には全面的に同意しますが、採算が合わないから設置しないという理由も理解はできます。</div></div></div>
+<div class="rc-node" id="c-ocn_p22177677"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ええ、採算性の問題については完全に理解しています。私自身も事業をやっていますし、口コミやローカル領域を超えて幅広く販売することを検討したことがありますが、安くはありません。国際展開なんて自分にとっては完全に論外です。成り立たせるには大幅に値上げするか、欧州でパートナーを見つける必要があります。<br>RMAの送り先がデンマークということは、サイトに記載されている米国オフィスは単なる事務所なのでしょう。PRや米国のベンダーとの連絡を行うためだけのオフィスです。SteelSeriesは販売個数が少ない会社に見えるので、北米のRMA処理オフィスを持つには不利ですが、市場が拡大している以上、サポートも拡充すべきです。<br>代替品の手配や不良品の処理を規定通りに行う人を非常勤や契約社員で雇うコストなんて、失う可能性のある顧客基盤に比べれば大したことないはずです。SteelSeriesの販売数量は分かりませんが、米国にRMAセンターとスタッフを維持するには数万個単位の売上が必要なのかもしれません。<br>しかし考えてみれば、デンマークへの送料が高すぎるためにアメリカでは実質的に保証が存在しないと顧客に気づかれた時に失う利益に比べれば、パートタイムの検査員1人のコストなんてマシなはずです。リファービッシュ品（再整備品）と90日保証を受け取るためだけに、マウスの半額もの送料を誰が払うでしょうか。私は輸送トラブルを何度も経験しているので、保証も追跡もない荷物は信用できません。途中で荷物が消えたり壊れたりする頻度の高さには驚かされますよ。私のケースで言えば、荷物が届かなければ25ドル程度と、（スクロール以外は）まだ一応動く50〜60ドルのマウスを失うことになります。<br>例として断線問題（これはLogicoolのMX510/518やG400でも大きな問題でした。G400は数年未満で廃盤になりアップグレードされました）を挙げると、それが一般的な問題で自分の個体にも発生した場合、RMAに出し、追跡なし・保険なしの送料に25ドルを払い、届くかどうか一か八かの賭けをし、リファービッシュ品を受け取って、数ヶ月後にまた同じ問題が発生するわけです。私はLogicoolでそれを何度も経験しました。本当に面倒くさいです。反対に、米国内への返送がSteelSeriesにとって採算が合うのかも疑問です。国外へ送るよりはアメリカ国内へ送る方が安いですが、彼らは（自社負担で）製品と送料を支払って送ってくるわけです。新しいマウスを買えるギフトコードやプロモコードを送ってくれた方が彼らにとっても安上がりでしょう。ちょっと頭の中でブレインストーミングしてみただけですが。</div></div></div>
+<div class="rc-node" id="c-ocn_p22177782"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">それは素晴らしいアイディアに見えますが、不具合は簡単に偽装できるため悪用されやすく、直接検査して初めて不具合の存在が証明できるという側面があります。しかし、あなたが挙げたケースはまさに私に起きたことそのものです。Senseiを購入したら断線問題が発生し、交換品が届いたものの、背面の滑り止めソールが2つ無い上に、結局同じ不具合が発生しましたから。</div></div></div>
+<div class="rc-node" id="c-ocn_p22190414"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">案内されたRMAの送付先住所はアメリカ国内（大陸の反対側ですが）でした。少なくともアメリカ国内にあることが分かって良かったです。</div></div></div>
+<div class="rc-node" id="c-ocn_p22455673"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー4</span><span class="rc-score">+1 pts</span></div><div class="rc-body">「古い」スレッドへの書き込みで失礼します。しかし、私のSensei [RAW]でも全く同じ現象が起きていることに気づきました。スレ主が説明していた通り、8「ノッチ」ごとにマウスが逆方向に跳ねるのです。元々いじり好きな性格なので自分で調べて修理してみることにしたのですが、予想以上に簡単でした。同じ問題に遭遇し、どこにも送らずに自力で直したい人のために書いておきます：<br><br>原因はホイール回転センサー内部へのホコリや髪の毛の侵入です（私のはホコリと猫の毛がかなり入っていました）。清掃するには、まずマウスを分解します（ネジは底面の黒いマウスソールの下にあります）。鋭利なナイフをソールの下に差し込み、非常に慎重にナイフを捻って黒いソールをゆっくり剥がします。ソールは簡単に変形するので強く捻りすぎないよう注意してください。トップカバーを外したら、ホイール周辺作業をしやすくするためにトップ側のケーブルを外します。ホイールの組み込まれた基板（PCB）を固定している内部のネジ2本を外します。基板を持ち上げると、ホイールを簡単に取り外せます。ホイールを清掃しますが、ホイール左側の六角形の軸はセンサーを回転させる部分なので傷つけないよう注意してください。ここが緩むとホイール全体のガタつきに繋がります。センサーをホイールで少し回転させながら、センサーのギア内部に髪の毛やホコリなどのゴミがないか確認します。内部の不要なホコリやゴミを全て清掃し、分解と逆の手順で組み立てます。<br><br>作業後、私のマウスは新品のように蘇り、ホイール動作は滑らかで正確、かつ静かになりました（以前は回転時にカチカチと大きな音がしていました）。</div></div></div>
+<div class="rc-node" id="c-ocn_p22455703"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">私は結局マウスを送らず、分解せずに清掃することに成功しましたが、数週間ごとにこれを行う必要があります。<br>センサーの邪魔になる位置にホコリが大量に入るような奇妙な構造になっているのだと思います。これまで10年以上、半ダースほどのMX700/500/510/518/g400等のマウスを使ってきて、スクロールの跳ねが発生したのは数回程度でしたから。</div></div></div>
+<div class="rc-node" id="c-ocn_p22974212"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー5</span><span class="rc-score">+1 pts</span></div><div class="rc-body">このスレッドをあげさせてください。私も全く同じ問題が発生しています。頻繁に勝手にスクロールしたり飛んだりして、正直狂いそうです。使って12〜18ヶ月くらいの個体です。</div></div></div>
+<div class="rc-node" id="c-ocn_p23157019"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー6</span><span class="rc-score">+1 pts</span></div><div class="rc-body">私もホイールで同じ問題を抱えていました。Microx256が書いてくれたようにホコリや髪の毛を清掃しても、全員が解決するわけではありません。ホイールが接続されているロータリースイッチ内部の接点が酸化していると思われるので、無水エタノールを使って清掃できます。綿棒を使って内部にアルコールを塗り、ホイールを上下に数分間回転させてアルコールを行き渡らせ、接点を清掃します。組み立てた後はしばらく乾燥させてください。PCにすぐ接続すると正しく動作しない場合がありますが、乾けば新品同様に動作します。マウスボタンに問題がある場合も、同様の方法でアルコール清掃が可能です。</div></div></div>
+<div class="rc-node" id="c-ocn_p23159146"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー7</span><span class="rc-score">+1 pts</span></div><div class="rc-body">似たような不具合ですが、私のRAT3で起きています……。自分の「持ち方（持ち方）」や「感度レベル（ローセンシ/ハイセンシ）」に驚くほどフィットする軽量で素晴らしいマウスなのですが、ランダムに、しかも頻繁〜超頻繁にフリーズする症状に散々悩まされています……。Windowsのハードウェア取り外し音（「ポコン」という音）は鳴らず、センサーのLEDは点灯しているので電源は入っていますが、クリック、スクロール、デスクへの叩きつけ（冗談ですが……）など、あらゆる入力に一切反応しなくなります。<br>唯一直る方法は、マウスのUSBケーブルを物理的に抜き差しすることだけです。数ヶ月間、思いつく限りのあらゆる角度（マウス本体のハード問題、マザーボード側の問題、Windowsの問題、ドライバー、USBケーブル、デバイスマネージャーの完全クリーンアップを最低6回は実施、高精度マルチメーターでの消費電力測定、センサーの清掃、IRQ競合の確認など）から試せる修正案を全て実行しました。<br>最高でも数日間不具合が消えるだけで、その後徐々に発生頻度が戻ってきます。<br>ただ、スクロールホイールを積極的に操作している時以外にフリーズした記憶が本当にありません……。Webブラウジングやフォルダ整理中には頻発しますが、ゲーム中には著しく減ります。ゲームでは武器切り替えにホイールを使っていますが、プレイ中に固まった記憶はありません。<br>ただし、Witcher 2のようなRPGのメニュー画面を開くと、デスクトップと同じ頻度で固まります……。<br>誰かアイディアがある方、あるいは同じ経験をして解決した方がいれば、何を試したか教えていただけませんか？よろしくお願いします！</div></div></div>
+<div class="rc-node" id="c-ocn_p23160720"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー6</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ホコリの問題には聞こえませんね。ソフトウェアかハードウェアの不具合のようです。問題の切り分けのために別のPCで試しましたか？マウスケーブルの付け根を折り曲げてみてフリーズするか確認してみてください。<br>また、USB 3.0ポートがあるならそこに接続して正常に動くか試してみてください。</div></div></div>
+<div class="rc-node" id="c-ocn_p23292574"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー8</span><span class="rc-score">+1 pts</span></div><div class="rc-body">直せました！！<br>SteelSeries Sensei RAWです。<br>全く同じ問題で、ホイールの8クリックごとに上方向に跳ねていました。レシートを失くしていたのでSteelSeriesへの連絡は最初から諦めていました。<br>初期段階の画像が無くて申し訳ないですが、何が問題か判明して「あ、これ直せるわ」と気づいた時にはもう作業が進んでいました。<br><br>1 - 底面のプラスチック滑り止めパッド（マウスソール）を剥がします。ネジはその下にあります（爪で端を引っ掛けました。粘着剤は再組み立て時に再利用できるくらいベタついていますが、ドライヤーで温めると楽です）。<br>2 - 上部PCBをつなぐケーブルを抜きます（両端を掴み、上に引き抜きつつ左右に優しく揺らします）。<br>3 - ホイールLEDを取り外します。LED基板は2本のピンに乗っているだけなので、慎重に持ち上げてピンから外れたら手前に引き抜きます。<br>4 - メイン基板を固定している2本のネジを外します（必須ではないですが、以降の作業が楽になります）。<br>5 - 基板の下から伸びているケーブルを抜きます。<br>6 - 基板を固定ピンから持ち上げて外します。<br>7 - ホイールを取り外します。右側にすんなり落ちて外れます。<br>8 - デザインナイフと超極小マイナスドライバーを使い、「小型ホイール（エンコーダー）」パーツを止めている4つの金属タブを起こします。黒いパーツが金属面から離れる程度に4箇所とも曲げます。<br>9 - 黒い側面を十分に開いたら、曲がった金属クリックパーツを金属フレーム側に押し、中のプラスチック製ミニホイールを押し出して取り出します。<br><br>取り出すと中の構造が見えます：<br>この段階で、ミニホイールユニットの内部に8つの小さな接触ストリップと1つの長いストリップがあり、ホイール側の3本のコンタクトピンがそれに接触する構造になっているのが分かります。また、固着した汚い油（グリス）が付着しているのも確認できます。私の推測では、ピンの押し当て圧が足りないか、油の過剰付着によって接触不良を起こし、いずれかの小さなストリップとピンの接触が切れることでこの問題が発生します。<br><br>10 - 清掃布を被せた小さなマイナスドライバーを使い、接触面の油をきれいに拭き取り、ホイール側の3本の金属足を極めて慎重に少しだけ上へ曲げて、接触圧を強めます。ドライバーの先を足の下に滑り込ませ、横に回転させるようにして制御しながらゆっくり持ち上げました。作業後は、ホイールを横から見た時に足が少し浮いて見える程度になれば十分です。<br>11 - 全てを元通りに組み立てて完了です。<br><br>私のはこれで完璧に動くようになりました！誰かの助けになれば幸いです！！<br>チャオ、<br>Xav</div></div></div>
+<div class="rc-node" id="c-ocn_p28968648"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー9</span><span class="rc-score">+1 pts</span></div><div class="rc-body">少し未来から投稿しています。この呪われた問題を解決する唯一の方法を投稿してくれたこの人物に感謝を申し上げます。</div></div></div>
+<div class="rc-node" id="c-ocn_p23292855"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー7</span><span class="rc-score">+1 pts</span></div><div class="rc-body">最高だよあんた！私もRAT3を何度かバラしたことはありましたが、そこまで深く分解したことはありませんでした！<br>RATシリーズの形状が超快適だと感じる変人タイプの人間なので、新しいマウスを探してはいたものの、Kone Pure Militaryも魅力的だなと思っていました……。</div></div></div>
+<div class="rc-node" id="c-ocn_p23295875"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー10</span><span class="rc-score">+1 pts</span></div><div class="rc-body">xav22001に感謝します！私のRivalも全く同じ不具合を抱えており、購入して1年も経っていないマウスでした。<br>RMAに出すか自力で直すか迷っていたところ、このスレッドに辿り着き、xav22001のガイドに従ったら見事に直りました！スクロールアップ時の跳ねが完全に消えました。<br>内部の油だか何かがカチカチに固まっていて、ミニホイールを取り外した際にボロっと落ちてきました。<br>xav22001、本当にありがとう！</div></div></div>
+<div class="rc-node" id="c-ocn_p23313404"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー11</span><span class="rc-score">+1 pts</span></div><div class="rc-body">PowerSlideと同感です。私のも1年未満のマウスで全く同じ症状でした。いわゆる「プロゲーマー向けマウス」がなぜこれほど粗悪に設計されているのか疑問に思わざるを得ません。一定期間で壊れるように意図されているのかもしれませんね。<br>xav22001ありがとう。ナイフ1本だけで全ての作業をやり遂げました。</div></div></div>
+<div class="rc-node" id="c-ocn_p23452629"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー12</span><span class="rc-score">+1 pts</span></div><div class="rc-body">xav22001、お前は本当に最高だ。この不具合に何ヶ月も悩まされていました。詳細な手順を書いてくれて本当にありがとう。</div></div></div>
+<div class="rc-node" id="c-ocn_p23573770"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー13</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ハハッ、ありがとう兄弟！うまくいったよ！<br>追記：約2週間だけな。</div></div></div>
+<div class="rc-node" id="c-ocn_p24222779"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー14</span><span class="rc-score">+1 pts</span></div><div class="rc-body">私のSS Sensei RAWも同じ挙動をしていたので、この裏技を試したら直りました。<br>今後の参照用にメモ：黒い小さなホイール（2）の溝に向けて、小さな金属パーツ（3、画像の赤色部分）を配置するのを忘れないでください。これでスクロールにノッチ感が戻ります。パーツ（1）は基板にハンダ付けされた3本の金属脚を持つ黒いパーツです。</div></div></div>
+</div>
+        </section>
+
+        <section class="analysis-section">
+          <div class="section-header">
+            <h2 class="section-title">ひとことノート</h2>
+          </div>
+          <div class="analysis-prose">
+            <p class="analysis-para">Overclock.netのマウス板における本スレッドでは、SteelSeries SenseiやSensei RAW、Rivalなどの旧名機において頻発した「スクロールホイールが8ノッチごとに逆方向に跳ねる・ジャンプする」という不具合のメカニズムと対策が議論されています。</p>
+<h3 class="analysis-subhead">1. 不具合の構造と原因</h3>
+<p class="analysis-para">この症状の原因は大きく分けて2つ存在します。1つはホイールの機構隙間から内部へ侵入した埃や髪の毛などのゴミが光学的・機械的センサーを誤作動させているケース。もう1つは、多くの機械式スクロールエンコーダー内部に塗布されているグリスが経年変化で固着・酸化し、8箇所ある内部の接点（金属ストリップ）と回転側の3本爪ピンの電気的接触を阻害しているケースです。</p>
+<h3 class="analysis-subhead">2. サポート・保証（RMA）の課題</h3>
+<p class="analysis-para">当時、北米ユーザーにとってデンマーク本国への返品送料が本体価格の半分から同等以上にかかるケースがあり、保証申請（RMA）のハードルが非常に高いと議論されていました。また、代替品を受け取っても同様のケーブル断線やホイール不良が発生する例があり、メーカーの品質管理（QC）に対する不満と自力修理の必要性が浮き彫りになりました。</p>
+<h3 class="analysis-subhead">3. エンコーダーの自力修理プロセス</h3>
+<p class="analysis-para">スレッド後半で共有された解決策として、マウス底面のマウスソール裏にあるネジを外してPCBを取り出し、エンコーダーの金属爪4箇所を起こして内部パーツを露出させる方法が提示されています。固着したグリスを無水エタノール等で拭き取り、3本の金属脚をミリ単位で微調整して押し当て圧を高めることで、新品同様の滑らかさと正確性を維持した修理が可能となります。</p>
+          </div>
+        </section>
+
+        <nav class="related-section" aria-label="その他のスレッド">
+          <div class="section-header">
+            <h2 class="section-title">他のスレッド</h2>
+            <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
+          </div>
+          <ul class="related-list">
+            <li class="related-item"><a class="related-link" href="ocn_1819146.html">VALORANTで急に感度が狂って浮遊感が出る原因と対策まとめ</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 7件</div></li><li class="related-item"><a class="related-link" href="ocn_1819218.html">Logicoolのホールエフェクト搭載新型マウスについての海外レビュー</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 8件</div></li><li class="related-item"><a class="related-link" href="ocn_1549800.html">つまみ持ちでの手首の痛みを防ぐには？エルゴノミクスとマウスの持ち方の関係</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 17件</div></li><li class="related-item"><a class="related-link" href="ocn_1815626.html">Logicool G502 Xの操作感が日によって変わる？センサー遅延とソフトウェアの影響を検証</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 6件</div></li><li class="related-item"><a class="related-link" href="ocn_1809240.html">Gravastarのマウスの評判や品質は？Overclock.netでの海外ユーザーの反応と購入時の注意点</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 3件</div></li>
+          </ul>
+        </nav>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
+        </form>
+
+        <section class="gear-section gear-section-has-items">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neg">注意点あり</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=SteelSeries%20Sensei">SteelSeries Sensei</a></h3>
+              <p class="gear-desc">優れたシェイプを持つ一方で、ロータリーエンコーダーのグリス固着やホコリ侵入によるスクロールホイールの8ノッチごとの逆ジャンプ、およびケーブル断線不具合が多発すると報告されています。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="SteelSeries Sensei" href="https://www.amazon.co.jp/s?k=SteelSeries+Sensei&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="SteelSeries Sensei" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSteelSeries%2520Sensei%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neg">注意点あり</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=SteelSeries%20Sensei%20RAW">SteelSeries Sensei RAW</a></h3>
+              <p class="gear-desc">オリジナルモデルと同様に、エンコーダー内部の接触不良によるスクロール跳ね現象が報告されています。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="SteelSeries Sensei RAW" href="https://www.amazon.co.jp/s?k=SteelSeries+Sensei+RAW&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="SteelSeries Sensei RAW" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSteelSeries%2520Sensei%2520RAW%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=SteelSeries%20Rival">SteelSeries Rival</a></h3>
+              <p class="gear-desc">Senseiのシェイプにエルゴノミクス的な要素を加えたモデルとして言及されていますが、1年未満でスクロールホイールのジャンプ不具合が発生する例が報告されています。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="SteelSeries Rival" href="https://www.amazon.co.jp/s?k=SteelSeries+Rival&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="SteelSeries Rival" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FSteelSeries%2520Rival%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-pos">高評価</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=ROCCAT%20Kone%20Pure%20Military">ROCCAT Kone Pure Military</a></h3>
+              <p class="gear-desc">小型エルゴノミクスマウスの乗り換え候補として魅力的な選択肢として挙げられています。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="ROCCAT Kone Pure Military" href="https://www.amazon.co.jp/s?k=ROCCAT+Kone+Pure+Military&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="ROCCAT Kone Pure Military" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FROCCAT%2520Kone%2520Pure%2520Military%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-pos">高評価</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Logicool%20MX500">Logicool MX500</a></h3>
+              <p class="gear-desc">長期間不具合なく動作した耐久性の高い名機として過去の例に挙げられています。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool MX500" href="https://www.amazon.co.jp/s?k=Logicool+MX500&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool MX500" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520MX500%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neg">注意点あり</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Logicool%20G400">Logicool G400</a></h3>
+              <p class="gear-desc">過去に断線問題などが多発し、マイナーチェンジが行われた例として言及されています。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G400" href="https://www.amazon.co.jp/s?k=Logicool+G400&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G400" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G400%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="x-account-section"><div class="section-header"><h2 class="section-title">X (Twitter)</h2></div><div class="x-account-box"><a class="x-account-link" href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp ↗</a></div></section>
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview / Overclock.net / Blur Busters</div>
+        <div>UPDATED: 2026.12.25 · 548 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
+        <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {
+      const u = window.location.href;
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }
+    function copyPageUrl(btn) {
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+  </script>
+</body>
+</html>

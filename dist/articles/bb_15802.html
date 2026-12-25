@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WindowsのPer-Monitor v1が入力遅延とスタッタリングの根本原因？レジストリ変更の是非を巡る議論 | エイム沼の海外ログ</title>
+  <meta name="description" content="高リフレッシュレート環境での入力遅延やフレームの不安定さは、Windowsの古いDPIスケーリング仕様（Per-Monitor v1）が原因であるとする主張が投稿されました。しかし、海外ユーザーからは実測値の提示を求める声やプラシーボ（思い込み）だとする懐疑的な意見が相次いでいます。 スレ主はタスクマネージ…">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GVJ6WP67D7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GVJ6WP67D7');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
+      var itemName = a.dataset.itemName || '';
+      if (!itemName) {
+        var card = a.closest('.gear-row, .rank-row, .device-summary-box, .device-index-row');
+        var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hero-name, .device-index-name') : null;
+        itemName = nameEl ? nameEl.textContent.trim() : '';
+      }
+      gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
+    });
+  </script>
+  <link rel="canonical" href="https://aimswamp.com/articles/bb_15802.html">
+  <link rel="alternate" type="application/atom+xml" title="エイム沼の海外ログ Atom Feed" href="https://aimswamp.com/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="WindowsのPer-Monitor v1が入力遅延とスタッタリングの根本原因？レジストリ変更の是非を巡る議論 | エイム沼の海外ログ">
+  <meta property="og:description" content="高リフレッシュレート環境での入力遅延やフレームの不安定さは、Windowsの古いDPIスケーリング仕様（Per-Monitor v1）が原因であるとする主張が投稿されました。しかし、海外ユーザーからは実測値の提示を求める声やプラシーボ（思い込み）だとする懐疑的な意見が相次いでいます。 スレ主はタスクマネージ…">
+  <meta property="og:url" content="https://aimswamp.com/articles/bb_15802.html">
+  <meta property="og:image" content="https://aimswamp.com/ogp/ogp-aim.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.com/ogp/ogp-aim.png">
+  <meta name="twitter:site" content="@aimswamp">
+  <meta name="twitter:title" content="WindowsのPer-Monitor v1が入力遅延とスタッタリングの根本原因？レジストリ変更の是非を巡る議論 | エイム沼の海外ログ">
+  <meta name="twitter:description" content="高リフレッシュレート環境での入力遅延やフレームの不安定さは、Windowsの古いDPIスケーリング仕様（Per-Monitor v1）が原因であるとする主張が投稿されました。しかし、海外ユーザーからは実測値の提示を求める声やプラシーボ（思い込み）だとする懐疑的な意見が相次いでいます。 スレ主はタスクマネージ…">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "WindowsのPer-Monitor v1が入力遅延とスタッタリングの根本原因？レジストリ変更の是非を巡る議論", "text": "皆さんこんにちは。\n高リフレッシュレート（240Hz、360Hz、あるいはそれ以上）のゲーミングモニターを使用している場合、FPSカウンターが240 FPSに張り付き、RivaTunerのフレームタイムが平坦であるにもかかわらず、捉えどころのないマイクロスタッターやフレームペーシングの乱れ、エンドツーエンド遅延の急激なスパイクに気づくことがあるかもしれません。\nその隠れた犯人は、WindowsのPer-Monitor v1（PMv1）DPI認識です。このレガシーなスケーリング層は、2013年10月にWindows 8.1で導入されました。驚くべきことに、今日でも最新のリリースを含む大多数のPCゲームが、デフォルトでこの時代遅れのv1プロトコルを使用して出荷されています。重要な点として、Windowsはデスクトップのスケーリングが正確に100%に設定されていても、PMv1プロセスに対してこの仮想解像度レイヤーを強制します。つまり、OSのスケーリングを無効にするだけでは、このパフォーマンス上のペナルティから逃れることはできません。\n現代の低遅延ゲーミングシステムにおける絶対的な目標は、アクティブなプロセスツリーからPMv1を完全に排除することです。排他的フルスクリーンを含むディスプレイモードに関係なく、バックグラウンドアプリ、サービス、またはドライバーユーティリティが1つもPer-Monitor v1モードで実行されていないことを確認することが必須となります。これが膨大な入力遅延を引き起こし、コアとなるフレーム表示タイミングを破壊するからです。\n\n仮想DPIスケーリングループと表示の中断\n・グラフィックス表示パイプライン：v1では、ゲーム自体がパネルの真の解像度（例：ネイティブ4K）で完全にネイティブレンダリングされていても、WindowsがOSレベルでスワップチェーンの表示に割り込みます。強制的な仮想解像度スケーリングループ（内部で縮小し、表示のために拡大し直す）の中でアプリケーションコンテキストを処理するため、ネイティブGPUの割り当てが高いにもかかわらず、空間ピクセル補間（ぼやけ）と表示遅延が発生します。\n・マウスカーソル入力ループと膨大な入力遅延：精密なハードウェアマウス入力が、この仮想座標サブシステムを通過させられます。ゲーム設定でRaw Inputが有効になっていても、OSはアクティブなDWM合成レイヤー間でカーソル状態の一貫性を維持するため、デスクトップ空間とゲームビューポート間で絶対ハードウェアマウス座標を絶えず変換・再マッピングします。この仮想化プロセスは標準的な低遅延ハードウェアパスをバイパスし、膨大で鈍重な入力遅延と顕著なカーソルオフセットを注入します。\n\n60Hz仮想リフレッシュレートの競合とフレームペーシングの崩壊\n最も苛立たしいのは、ゲームエンジンが完璧に最適化されていても起こり得る点です。Per-Monitor v1を実行しているバックグラウンドプロセスがたった1つアクティブなだけで、ゲームの提示タイミングが破損し、エンドツーエンド遅延が急増するのに十分です。\nこれは、ハードコードされたWindowsの省電力およびリソース割り当てメカニズムによって発生します。WindowsはCPU/GPUのオーバーヘッドを最小限に抑えるため、アクティブなフォアグラウンドアプリケーション以外のすべてを、バックグラウンドで60Hz（またはそれ以下）の仮想リフレッシュレートで実行するようにスロットリング（制限）します。\n現代のWindowsバージョンでは、「排他的フルスクリーン」でさえ最適化レイヤー（FSO）を介してDesktop Window Manager（DWM）の合成パイプラインに直接マッピングされるため、システムはゲームをこれらの60Hzのバックグラウンド要素と同期させることを強制されます。PMv1アプリは、あらゆるディスプレイモードでこのパイプラインを破壊します。\n1. 合成遅延：DWMは、そのバックグラウンドプロセスの仮想DPIレイヤーを計算しようとして、ミリ秒レベルの不規則なスケジューリング遅延を発生させます。\n2. ハードウェアフリップキューの崩壊：DWMがスロットリングされた60Hzのバックグラウンドアプリとゲームの240 FPSを単一の合成タイムライン上で揃えようとするため、フレームペーシングが粉砕されます。ゲームフレームは完璧な4.16ms間隔でディスプレイに届かなくなります。\n3. ジャダー（ガタつき）の錯覚：240Hzモニターは、非同期な合成キューのためにフレームのドロップや重複を強制されます。ゲームは視覚的に60Hzで動作しているかのようにガタつき、膨大な入力遅延の感覚をさらに悪化させます。\n\n直接的な技術比較：PMv1 対 クリーンなPMv2環境\n・導入時期：\n-> PMv1：2013年10月（Windows 8.1）\n-> PMv2：2017年4月（Windows 10 Creators Update）\n・バックグラウンドプロセスのリフレッシュレート：\n-> PMv1：リソース節約のため仮想60Hzにスロットリングされる。\n-> PMv2：独立したプロセスはDWM合成タイムラインをブロックしない。\n・入力遅延（マウス/コントローラー）：\n-> PMv1：仮想座標マッピングを通過する。Raw Input有効時でも膨大な入力遅延とフワフワした反応を引き起こす。\n-> PMv2：超低遅延のために仮想化レイヤーをバイパスするダイレクトハードウェア入力（Raw Input）。\n・フレーム提示タイミング：\n-> PMv1：60HzのDWM競合による非同期フレームペーシングと表示ジャダー。\n-> PMv2：真の滑らかな240Hz以上の表示間隔での同期されたクリーンなフレーム配信。", "description": "高リフレッシュレート環境での入力遅延やフレームの不安定さは、Windowsの古いDPIスケーリング仕様（Per-Monitor v1）が原因であるとする主張が投稿されました。しかし、海外ユーザーからは実測値の提示を求める声やプラシーボ（思い込み）だとする懐疑的な意見が相次いでいます。 スレ主はタスクマネージ…", "inLanguage": "ja", "url": "https://aimswamp.com/articles/bb_15802.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.com/articles/bb_15802.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "datePublished": "2026-12-25T02:29:32.823143+00:00", "dateModified": "2026-12-25T02:29:32.823143+00:00", "commentCount": 10, "articleSection": "AIM練習・理論", "image": "https://aimswamp.com/ogp/ogp-aim.png", "comment": [{"@type": "Comment", "text": "実測データはありますか？", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/bb_15802.html"}, "datePublished": "2026-12-25T02:29:32.823143+00:00"}, {"@type": "Comment", "text": "違いは全く感じられませんでした。マウスは相変わらず悪いままです。", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/bb_15802.html"}, "datePublished": "2026-12-25T02:29:32.823143+00:00"}, {"@type": "Comment", "text": "タスクマネージャーの「DPI 認識」列を確認したところ、私のゲームの実行ファイルが「Per-Monitor (v1)」として表示されていました。\nゲームのEXEに加えて、以下のプロセスも「Per-Monitor (v1)」として実行されているのを見つけました：\n- ShellExperienceHost.exe\n- RuntimeBroker.exe (3インスタンス)\n- dwm.exe\n- csrss.exe\n- StartMenuExperienceHost.exe\n- SearchHost.exe\n- msedgewebview2.exe (4インスタンス)\n- TextInputHost.exe\n- winlogon.exe\n- LockApp.exe\nPMv1を完全に排除するために、Windowsのシステムプロセスを含め、これらすべてのプロセスにレジストリの上書きを適用すべきなのでしょうか？\nそれとも、そのままにしておくべき特定のプロセスがあるのでしょうか？", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/bb_15802.html"}, "datePublished": "2026-12-25T02:29:32.823143+00:00"}, {"@type": "Comment", "text": "ゲームのexeは「Per Monitor V2」になりました。違いを感じるかどうかはまだテスト中です。\nまだ「Per-Monitor V1」のまま残っているプロセスのうち、どれを変更すべきで、どれを変更すべきでないでしょうか？\n- csrss.exe\n- winlogon.exe\n- dwm.exe", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/bb_15802.html"}, "datePublished": "2026-12-25T02:29:32.823143+00:00"}, {"@type": "Comment", "text": "プラシーボ（思い込み）ですね。タイトルで主張しているようなものでは絶対にありません。", "author": {"@type": "Person", "name": "海外ユーザー4", "url": "https://aimswamp.com/articles/bb_15802.html"}, "datePublished": "2026-12-25T02:29:32.823143+00:00"}, {"@type": "Comment", "text": "グラフィックカードのVBIOSが問題の根本原因なのですが、残念ながらそれを調査している人はほとんどいません。VBIOSの書き換えには非常に高度な専門知識が必要であり、それが大多数の人々を遠ざけるのに十分な障壁となっています。", "author": {"@type": "Person", "name": "海外ユーザー5", "url": "https://aimswamp.com/articles/bb_15802.html"}, "datePublished": "2026-12-25T02:29:32.823143+00:00"}, {"@type": "Comment", "text": "プラシーボだよ。", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/bb_15802.html"}, "datePublished": "2026-12-25T02:29:32.823143+00:00"}, {"@type": "Comment", "text": "みんなありがとう", "author": {"@type": "Person", "name": "海外ユーザー6", "url": "https://aimswamp.com/articles/bb_15802.html"}, "datePublished": "2026-12-25T02:29:32.823143+00:00"}, {"@type": "Comment", "text": "興味深くは見えますが、RTSSがv1を使用しているため、少し懐疑的ですね。", "author": {"@type": "Person", "name": "海外ユーザー7", "url": "https://aimswamp.com/articles/bb_15802.html"}, "datePublished": "2026-12-25T02:29:32.823143+00:00"}, {"@type": "Comment", "text": "Microsoft自身のドキュメントは、PMv1がビットマップスケーリングを強制するというあなたの主張と矛盾しています。このハードコードされた60Hz制限という話は一体どこから得たのですか？さらに重要なこととして、これらの変更の前後で実際に表示されたフレームタイムや入力遅延を測定したのでしょうか、それともこの説明全体がゲームの体感に基づいているだけなのでしょうか？", "author": {"@type": "Person", "name": "海外ユーザー8", "url": "https://aimswamp.com/articles/bb_15802.html"}, "datePublished": "2026-12-25T02:29:32.823143+00:00"}], "isBasedOn": "https://forums.blurbusters.com/viewtopic.php?t=15802"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.com/"}, {"@type": "ListItem", "position": 2, "name": "AIM練習・理論", "item": "https://aimswamp.com/index.html?sub=FPSAimTrainer"}, {"@type": "ListItem", "position": 3, "name": "WindowsのPer-Monitor v1が入力遅延とスタッタリングの根本原因？レジストリ変更の是非を巡る議論", "item": "https://aimswamp.com/articles/bb_15802.html"}]}]</script>
+  <link rel="stylesheet" href="../style.css?v=a3cdbdc8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=optional" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">スレッド一覧</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a>
+            <span class="meta-sep">/</span>
+            <span>コメント 10件</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">WindowsのPer-Monitor v1が入力遅延とスタッタリングの根本原因？レジストリ変更の是非を巡る議論</h1>
+          <p class="thread-source-line">
+            元スレッド: <a href="https://forums.blurbusters.com/viewtopic.php?t=15802" target="_blank" rel="noopener">Virtual resolutions via Per Monitor v1 are the root cause of input lag and frame stuttering</a>
+          </p>
+        </header>
+
+        <section class="consensus-sheet">
+          <p class="consensus-hook">高リフレッシュレート環境での入力遅延やフレームの不安定さは、Windowsの古いDPIスケーリング仕様（Per-Monitor v1）が原因であるとする主張が投稿されました。しかし、海外ユーザーからは実測値の提示を求める声やプラシーボ（思い込み）だとする懐疑的な意見が相次いでいます。</p>
+          <div class="consensus-head">スレッドの要点</div>
+          <ul class="consensus-list"><li>スレ主はタスクマネージャーから「Per-Monitor (v1)」のプロセスを特定し、レジストリ（IFEO）でPMv2に強制変更することで入力遅延とスタッタリングが解消されると主張している</li><li>一方でコメント欄では、実際に変更しても違いが感じられない、あるいは完全なプラシーボ（思い込み）であるという懐疑的な反応が多数を占めている</li><li>Microsoftの公式ドキュメントとの矛盾や、RTSS（RivaTuner）自体がv1を使用している点など技術的な疑問が呈されており、実測データの提示が求められている</li></ul>
+        </section>
+
+        <section class="thread-log-section">
+          <div class="section-header">
+            <h2 class="section-title">コメント（10件）</h2>
+          </div>
+          <div class="rc-op-post" id="op-post"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span></div><div class="rc-body">皆さんこんにちは。<br>高リフレッシュレート（240Hz、360Hz、あるいはそれ以上）のゲーミングモニターを使用している場合、FPSカウンターが240 FPSに張り付き、RivaTunerのフレームタイムが平坦であるにもかかわらず、捉えどころのないマイクロスタッターやフレームペーシングの乱れ、エンドツーエンド遅延の急激なスパイクに気づくことがあるかもしれません。<br>その隠れた犯人は、WindowsのPer-Monitor v1（PMv1）DPI認識です。このレガシーなスケーリング層は、2013年10月にWindows 8.1で導入されました。驚くべきことに、今日でも最新のリリースを含む大多数のPCゲームが、デフォルトでこの時代遅れのv1プロトコルを使用して出荷されています。重要な点として、Windowsはデスクトップのスケーリングが正確に100%に設定されていても、PMv1プロセスに対してこの仮想解像度レイヤーを強制します。つまり、OSのスケーリングを無効にするだけでは、このパフォーマンス上のペナルティから逃れることはできません。<br>現代の低遅延ゲーミングシステムにおける絶対的な目標は、アクティブなプロセスツリーからPMv1を完全に排除することです。排他的フルスクリーンを含むディスプレイモードに関係なく、バックグラウンドアプリ、サービス、またはドライバーユーティリティが1つもPer-Monitor v1モードで実行されていないことを確認することが必須となります。これが膨大な入力遅延を引き起こし、コアとなるフレーム表示タイミングを破壊するからです。<br><br>仮想DPIスケーリングループと表示の中断<br>・グラフィックス表示パイプライン：v1では、ゲーム自体がパネルの真の解像度（例：ネイティブ4K）で完全にネイティブレンダリングされていても、WindowsがOSレベルでスワップチェーンの表示に割り込みます。強制的な仮想解像度スケーリングループ（内部で縮小し、表示のために拡大し直す）の中でアプリケーションコンテキストを処理するため、ネイティブGPUの割り当てが高いにもかかわらず、空間ピクセル補間（ぼやけ）と表示遅延が発生します。<br>・マウスカーソル入力ループと膨大な入力遅延：精密なハードウェアマウス入力が、この仮想座標サブシステムを通過させられます。ゲーム設定でRaw Inputが有効になっていても、OSはアクティブなDWM合成レイヤー間でカーソル状態の一貫性を維持するため、デスクトップ空間とゲームビューポート間で絶対ハードウェアマウス座標を絶えず変換・再マッピングします。この仮想化プロセスは標準的な低遅延ハードウェアパスをバイパスし、膨大で鈍重な入力遅延と顕著なカーソルオフセットを注入します。<br><br>60Hz仮想リフレッシュレートの競合とフレームペーシングの崩壊<br>最も苛立たしいのは、ゲームエンジンが完璧に最適化されていても起こり得る点です。Per-Monitor v1を実行しているバックグラウンドプロセスがたった1つアクティブなだけで、ゲームの提示タイミングが破損し、エンドツーエンド遅延が急増するのに十分です。<br>これは、ハードコードされたWindowsの省電力およびリソース割り当てメカニズムによって発生します。WindowsはCPU/GPUのオーバーヘッドを最小限に抑えるため、アクティブなフォアグラウンドアプリケーション以外のすべてを、バックグラウンドで60Hz（またはそれ以下）の仮想リフレッシュレートで実行するようにスロットリング（制限）します。<br>現代のWindowsバージョンでは、「排他的フルスクリーン」でさえ最適化レイヤー（FSO）を介してDesktop Window Manager（DWM）の合成パイプラインに直接マッピングされるため、システムはゲームをこれらの60Hzのバックグラウンド要素と同期させることを強制されます。PMv1アプリは、あらゆるディスプレイモードでこのパイプラインを破壊します。<br>1. 合成遅延：DWMは、そのバックグラウンドプロセスの仮想DPIレイヤーを計算しようとして、ミリ秒レベルの不規則なスケジューリング遅延を発生させます。<br>2. ハードウェアフリップキューの崩壊：DWMがスロットリングされた60Hzのバックグラウンドアプリとゲームの240 FPSを単一の合成タイムライン上で揃えようとするため、フレームペーシングが粉砕されます。ゲームフレームは完璧な4.16ms間隔でディスプレイに届かなくなります。<br>3. ジャダー（ガタつき）の錯覚：240Hzモニターは、非同期な合成キューのためにフレームのドロップや重複を強制されます。ゲームは視覚的に60Hzで動作しているかのようにガタつき、膨大な入力遅延の感覚をさらに悪化させます。<br><br>直接的な技術比較：PMv1 対 クリーンなPMv2環境<br>・導入時期：<br>-&gt; PMv1：2013年10月（Windows 8.1）<br>-&gt; PMv2：2017年4月（Windows 10 Creators Update）<br>・バックグラウンドプロセスのリフレッシュレート：<br>-&gt; PMv1：リソース節約のため仮想60Hzにスロットリングされる。<br>-&gt; PMv2：独立したプロセスはDWM合成タイムラインをブロックしない。<br>・入力遅延（マウス/コントローラー）：<br>-&gt; PMv1：仮想座標マッピングを通過する。Raw Input有効時でも膨大な入力遅延とフワフワした反応を引き起こす。<br>-&gt; PMv2：超低遅延のために仮想化レイヤーをバイパスするダイレクトハードウェア入力（Raw Input）。<br>・フレーム提示タイミング：<br>-&gt; PMv1：60HzのDWM競合による非同期フレームペーシングと表示ジャダー。<br>-&gt; PMv2：真の滑らかな240Hz以上の表示間隔での同期されたクリーンなフレーム配信。<br><br>タスクマネージャーでPMv1の悪玉を暴く方法<br>システムからPMv1プロセスを一掃するには、Windowsタスクマネージャーでそれらを可視化する必要があります。<br>1. タスクマネージャーを開きます（Ctrl + Shift + Esc）。<br>2. 「詳細」タブに移動します。<br>3. 列のヘッダー（例：名前やPID）を右クリックし、「列の選択」をクリックします。<br>4. 下にスクロールして「DPI 認識」にチェックを入れ、「OK」をクリックします。<br>プロセスツリーの新しい列を分析します。<br>・Per Monitor (v1) または Per Monitor：これらが240Hzのフレーム表示とマウスレスポンスを破壊している重大なパフォーマンスキラーです。レジストリの上書きによって強制的にPMv2にする必要があります。<br>・Per Monitor (v2)：クリーンです。これらのアプリは現代のWindowsスケーリングをネイティブにサポートしており、仮想スケーリング層を完全にバイパスするため、遅延に影響を与えません。<br>・Unaware または Per System：これらのアプリは動的なDPI変更を要求しません。Windowsのデスクトップースケーリングが100%に設定されていれば、スケーリング層なしで元のサイズのまま動作します。スケーリングが100%を超えている場合、Windowsは静的なビットマップとして引き伸ばします。ただし、動的で予測不可能なミリ秒レベルの仮想解像度計算を行わないため、DWMのフレーム表示タイムラインには無害です。<br><br>究極の修正方法：IFEOレジストリ上書き<br>Per Monitor (v1) で動作している頑固なバックグラウンドアプリ（Windowsネイティブアプリ、バックグラウンドサービス、レガシーなRGBソフトウェア、周辺機器のコンパニオンツール、アンチウイルスオーバーレイなど）を特定した場合、レジストリのImage File Execution Options（IFEO）を使用して強制的にPer-Monitor v2（PMv2）にすることができます。最終的な目標は、Per-Monitor v1で動作するものが一切なくなるようにし、この仮想60Hzタイミングの障害をシステム全体から完全に排除することです。<br>1. regeditを開き、次のパスに移動します：<br>HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Options<br>2. バックグラウンドアプリの実行ファイル名と完全に一致する新しいキーを作成します（例：stutteringapp.exe）。<br>3. その新しいキーの中に、新しいDWORD（32ビット）値を作成し、「dpiAwareness」と名付けます。<br>4. その値を3に設定します（これによりグローバルにPer-Monitor v2が強制されます）。<br>対象のアプリケーションを再起動します。常駐するバックグラウンドユーティリティやコアシステムプロセスに関する注意点：頑固なサービス、システムツール、またはWindows UIシェルに直接結びついたプロセスにこの上書きを適用する場合、単純なアプリの再起動では不十分です。グローバルな環境コンテキストがPer-Monitor v2の下でクリーンに再初期化されるよう、PC全体を再起動する必要があります。なお、csrss.exeのような中核となる重要なシステムファイルはWindowsによって厳格にブロックされるためPMv2に切り替えられませんが、CSRSSはグラフィック表示出力を生成せず表示タイミングに影響を与えないため、これで全く問題ありません。<br>（はい、英語が母国語ではないため、これを書いて翻訳するのにAIを使用しました）</div></div>
+<div class="rc-tree">
+<div class="rc-node" id="c-bb_p128457"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">実測データはありますか？</div></div></div>
+<div class="rc-node" id="c-bb_p128459"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">違いは全く感じられませんでした。マウスは相変わらず悪いままです。</div></div></div>
+<div class="rc-node" id="c-bb_p128462"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">タスクマネージャーの「DPI 認識」列を確認したところ、私のゲームの実行ファイルが「Per-Monitor (v1)」として表示されていました。<br>ゲームのEXEに加えて、以下のプロセスも「Per-Monitor (v1)」として実行されているのを見つけました：<br>・ShellExperienceHost.exe<br>・RuntimeBroker.exe (3インスタンス)<br>・dwm.exe<br>・csrss.exe<br>・StartMenuExperienceHost.exe<br>・SearchHost.exe<br>・msedgewebview2.exe (4インスタンス)<br>・TextInputHost.exe<br>・winlogon.exe<br>・LockApp.exe<br>PMv1を完全に排除するために、Windowsのシステムプロセスを含め、これらすべてのプロセスにレジストリの上書きを適用すべきなのでしょうか？<br>それとも、そのままにしておくべき特定のプロセスがあるのでしょうか？</div></div></div>
+<div class="rc-node" id="c-bb_p128463"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ゲームのexeは「Per Monitor V2」になりました。違いを感じるかどうかはまだテスト中です。<br>まだ「Per-Monitor V1」のまま残っているプロセスのうち、どれを変更すべきで、どれを変更すべきでないでしょうか？<br>・csrss.exe<br>・winlogon.exe<br>・dwm.exe</div></div></div>
+<div class="rc-node" id="c-bb_p128465"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー4</span><span class="rc-score">+1 pts</span></div><div class="rc-body">プラシーボ（思い込み）ですね。タイトルで主張しているようなものでは絶対にありません。</div></div></div>
+<div class="rc-node" id="c-bb_p128470"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー5</span><span class="rc-score">+1 pts</span></div><div class="rc-body">グラフィックカードのVBIOSが問題の根本原因なのですが、残念ながらそれを調査している人はほとんどいません。VBIOSの書き換えには非常に高度な専門知識が必要であり、それが大多数の人々を遠ざけるのに十分な障壁となっています。</div></div></div>
+<div class="rc-node" id="c-bb_p128473"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">プラシーボだよ。</div></div></div>
+<div class="rc-node" id="c-bb_p128935"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー6</span><span class="rc-score">+1 pts</span></div><div class="rc-body">みんなありがとう</div></div></div>
+<div class="rc-node" id="c-bb_p129617"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー7</span><span class="rc-score">+1 pts</span></div><div class="rc-body">興味深くは見えますが、RTSSがv1を使用しているため、少し懐疑的ですね。</div></div></div>
+<div class="rc-node" id="c-bb_p129620"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー8</span><span class="rc-score">+1 pts</span></div><div class="rc-body">Microsoft自身のドキュメントは、PMv1がビットマップスケーリングを強制するというあなたの主張と矛盾しています。このハードコードされた60Hz制限という話は一体どこから得たのですか？さらに重要なこととして、これらの変更の前後で実際に表示されたフレームタイムや入力遅延を測定したのでしょうか、それともこの説明全体がゲームの体感に基づいているだけなのでしょうか？</div></div></div>
+</div>
+        </section>
+
+        <section class="analysis-section">
+          <div class="section-header">
+            <h2 class="section-title">ひとことノート</h2>
+          </div>
+          <div class="analysis-prose">
+            <h3 class="analysis-subhead">1. スレッドの背景とスレ主の主張</h3>
+<p class="analysis-para">本スレッドは、高リフレッシュレート環境（240Hz以上）における原因不明の入力遅延やマイクロスタッターの原因を、WindowsのDPIスケーリング仕様である「Per-Monitor v1（PMv1）」に求める投稿から始まりました。スレ主はAIを用いて長文の技術的解説を作成し、PMv1で動作するバックグラウンドプロセスが存在すると、DWM（Desktop Window Manager）の合成パイプラインが60Hzの仮想リフレッシュレートと競合し、ゲームのフレームペーシングやマウス入力に悪影響を及ぼすと主張しています。その対策として、WindowsのImage File Execution Options（IFEO）レジストリを編集し、強制的に「Per-Monitor v2（PMv2）」へ切り替える手法を提示しました。</p>
+<h3 class="analysis-subhead">2. 海外コミュニティの反応と技術的な疑問</h3>
+<p class="analysis-para">しかし、Blur Busters Forumsのユーザーからは非常に懐疑的な反応が相次ぎました。実際にレジストリを変更して試したユーザーからは「マウスが相変わらず悪いまま」「プラシーボ（思い込み）だ」という声が上がっています。</p>
+<p class="analysis-para">さらに技術的な観点からも厳しいツッコミが入っています。例えば、フレームタイム計測の定番ツールであるRTSS（RivaTuner Statistics Server）自体がPMv1を使用しているにもかかわらず、それが原因で遅延が起きているのかという疑問や、「PMv1がビットマップのスケーリングを強制するという主張はMicrosoftの公式ドキュメントと矛盾している」「ハードコードされた60Hz制限の根拠はどこにあるのか」といった指摘がなされています。</p>
+<h3 class="analysis-subhead">3. 実測値の欠如とシステム変更のリスク</h3>
+<p class="analysis-para">また、スレッド内では「実際に変更前後のフレームタイムや入力遅延を測定したのか、それとも単なる体感（feel）に基づいた説明なのか」と、客観的なベンチマークや計測データの提示を求めるコメントも投稿されています。加えて、質問者からは「dwm.exeやwinlogon.exeといったWindowsの重要なシステムプロセスまでレジストリで変更してよいのか」という不安の声も上がっており、十分な検証なしにシステム全体のDPI認識設定を書き換えることへの懸念が浮き彫りになっています。</p>
+          </div>
+        </section>
+
+        <nav class="related-section" aria-label="その他のスレッド">
+          <div class="section-header">
+            <h2 class="section-title">他のスレッド</h2>
+            <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
+          </div>
+          <ul class="related-list">
+            <li class="related-item"><a class="related-link" href="ocn_1815626.html">Logicool G502 Xの操作感が日によって変わる？センサー遅延とソフトウェアの影響を検証</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 6件</div></li><li class="related-item"><a class="related-link" href="ocn_1809240.html">Gravastarのマウスの評判や品質は？Overclock.netでの海外ユーザーの反応と購入時の注意点</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 3件</div></li><li class="related-item"><a class="related-link" href="bb_15344.html">CS2の遅延・デシンク問題：電気のノイズ（ノイズ・アースループ）とソフト設定の真相</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 14件</div></li><li class="related-item"><a class="related-link" href="bb_15940.html">入力遅延とデシンクの原因は静電気？海外フォーラムでの主張と厳しい反論</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 7件</div></li><li class="related-item"><a class="related-link" href="bb_15943.html">ゲーム操作が重く遅くなる謎の現象はモニタのコンセント抜差しで一時改善？電磁波や静電気の影響か</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 10件</div></li>
+          </ul>
+        </nav>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
+        </form>
+
+        <section class="gear-section">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          <p class="analysis-para">このスレッドでは特定製品の指定はありません（エイム技術・設定中心の議論）。</p>
+        </section>
+
+        <section class="x-account-section"><div class="section-header"><h2 class="section-title">X (Twitter)</h2></div><div class="x-account-box"><a class="x-account-link" href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp ↗</a></div></section>
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview / Overclock.net / Blur Busters</div>
+        <div>UPDATED: 2026.12.25 · 548 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
+        <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {
+      const u = window.location.href;
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }
+    function copyPageUrl(btn) {
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+  </script>
+</body>
+</html>

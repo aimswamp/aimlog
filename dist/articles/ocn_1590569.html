@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>マウス性能検証ソフト「MouseTester Software Reloaded」の機能拡張と不具合修正スレッド | エイム沼の海外ログ</title>
+  <meta name="description" content="Microe氏によって開発が停止していたオープンソースの「MouseTester」を、有志開発者が大幅リローデッド。インプットラグ測定や加速チェック、各種グラフ出力機能の追加と、特定環境で発生するエラーの修正が行われています。 MouseTester Reloadedはデュアルマウスモードによるインプットラ…">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GVJ6WP67D7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GVJ6WP67D7');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
+      var itemName = a.dataset.itemName || '';
+      if (!itemName) {
+        var card = a.closest('.gear-row, .rank-row, .device-summary-box, .device-index-row');
+        var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hero-name, .device-index-name') : null;
+        itemName = nameEl ? nameEl.textContent.trim() : '';
+      }
+      gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
+    });
+  </script>
+  <link rel="canonical" href="https://aimswamp.com/articles/ocn_1590569.html">
+  <link rel="alternate" type="application/atom+xml" title="エイム沼の海外ログ Atom Feed" href="https://aimswamp.com/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="マウス性能検証ソフト「MouseTester Software Reloaded」の機能拡張と不具合修正スレッド | エイム沼の海外ログ">
+  <meta property="og:description" content="Microe氏によって開発が停止していたオープンソースの「MouseTester」を、有志開発者が大幅リローデッド。インプットラグ測定や加速チェック、各種グラフ出力機能の追加と、特定環境で発生するエラーの修正が行われています。 MouseTester Reloadedはデュアルマウスモードによるインプットラ…">
+  <meta property="og:url" content="https://aimswamp.com/articles/ocn_1590569.html">
+  <meta property="og:image" content="https://aimswamp.com/ogp/ogp-mouse.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.com/ogp/ogp-mouse.png">
+  <meta name="twitter:site" content="@aimswamp">
+  <meta name="twitter:title" content="マウス性能検証ソフト「MouseTester Software Reloaded」の機能拡張と不具合修正スレッド | エイム沼の海外ログ">
+  <meta name="twitter:description" content="Microe氏によって開発が停止していたオープンソースの「MouseTester」を、有志開発者が大幅リローデッド。インプットラグ測定や加速チェック、各種グラフ出力機能の追加と、特定環境で発生するエラーの修正が行われています。 MouseTester Reloadedはデュアルマウスモードによるインプットラ…">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "マウス性能検証ソフト「MouseTester Software Reloaded」の機能拡張と不具合修正スレッド", "text": "MouseTester Software Reloaded\n\nMicroe氏がMITライセンス下で開発した小さなマウス測定用ソフトウェアですが、v1.2で開発が停止していました。そこで、役に立つ多くの機能を追加したバージョンをここに公開します。\n\n動作には.NET 4.0 Fullが必要です。Windows XPをご利用の場合は、指定のパッチもインストールする必要がありますのでご注意ください。\n\n主な機能\nこのツールを使用することで、センサーのデータパス限界などの各種不具合を検出・測定することができます…\nMouseTester Software Reloaded", "description": "Microe氏によって開発が停止していたオープンソースの「MouseTester」を、有志開発者が大幅リローデッド。インプットラグ測定や加速チェック、各種グラフ出力機能の追加と、特定環境で発生するエラーの修正が行われています。 MouseTester Reloadedはデュアルマウスモードによるインプットラ…", "inLanguage": "ja", "url": "https://aimswamp.com/articles/ocn_1590569.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.com/articles/ocn_1590569.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "datePublished": "2026-12-24T16:03:00.503195+00:00", "dateModified": "2026-12-24T16:03:00.503195+00:00", "commentCount": 25, "articleSection": "マウス", "image": "https://aimswamp.com/ogp/ogp-mouse.png", "comment": [{"@type": "Comment", "text": "基本操作手順\n引用:", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1590569.html"}, "datePublished": "2026-12-24T16:03:00.503195+00:00"}, {"@type": "Comment", "text": "グラフの説明\n引用:", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1590569.html"}, "datePublished": "2026-12-24T16:03:00.503195+00:00"}, {"@type": "Comment", "text": "その他の注意事項\n引用:", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1590569.html"}, "datePublished": "2026-12-24T16:03:00.503195+00:00"}, {"@type": "Comment", "text": "更新履歴\n引用:\nv1.3での変更点（2015年11月2日）\n・インプットラグ測定機能を内蔵したデュアルマウスモードを追加\n・PNG出力機能を追加：固定サイズ/可変サイズ、背景透過/白背景を選択可能\n・周波数 vs 時間のグラフ（Frequency vs. Time plot）を追加\n\nv1.4での変更点（2016年1月6日）\n・config.iniに以下のユーザー設定を保存するように変更：\n  - 線（Lines）\n  - ステム（Stem）\n  - 透過PNG\n  - 固定サイズPNG\n  - ウィンドウの最大化状態\n※正常に動作させるにはconfig.iniへの書き込み権限が必要です。\n\nv1.5での変更点（2016年2月8日）\n・加速の測定に有用な「Sum vs. Time」グラフを追加\n・ウィンドウ位置、マウスの名前およびCPIの保存機能を追加\n・ログの開始/停止を行うショートカットキーを追加", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1590569.html"}, "datePublished": "2026-12-24T16:03:00.503195+00:00"}, {"@type": "Comment", "text": "よくある質問 (FAQ)\n引用:", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1590569.html"}, "datePublished": "2026-12-24T16:03:00.503195+00:00"}, {"@type": "Comment", "text": "素晴らしいですね。でも、こちらの環境では動きません。「plot」をクリックすると毎回エラーが出ます。", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/ocn_1590569.html"}, "datePublished": "2026-12-24T16:03:00.503195+00:00"}, {"@type": "Comment", "text": "Windows 7で無事に動作しました。\nもう一つ気づいたのですが、ログ計測中も「Plot」を押し続ければ結果を再描画し続けられますよね。ということは、グラフのリアルタイム更新（ライブアップデート）機能まであと一歩のところに来ているのではないでしょうか？実装されたらかなり魅力的だと思います。", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/ocn_1590569.html"}, "datePublished": "2026-12-24T16:03:00.503195+00:00"}, {"@type": "Comment", "text": "引用:\n私もまったく同じ症状です。システムに.NET 4.6が入っている時の問題のようです。\n追記：v1.4とv1.5で問題が発生し、v1.3では発生しません。", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/ocn_1590569.html"}, "datePublished": "2026-12-24T16:03:00.503195+00:00"}, {"@type": "Comment", "text": "開発と共有に感謝します！\nWindows 8.1 x64環境で問題なく動作しています。", "author": {"@type": "Person", "name": "海外ユーザー4", "url": "https://aimswamp.com/articles/ocn_1590569.html"}, "datePublished": "2026-12-24T16:03:00.503195+00:00"}, {"@type": "Comment", "text": "機能リクエスト：スピードメーター機能。\nここの掲示板の多くの人が、ゲーム内でマウスを4m/sで動かしていると思い込んでいます。なので、日常的な使用で実際にどれくらいの速度で動かしているかを測定できる機能があると嬉しいです。", "author": {"@type": "Person", "name": "海外ユーザー5", "url": "https://aimswamp.com/articles/ocn_1590569.html"}, "datePublished": "2026-12-24T16:03:00.503195+00:00"}], "isBasedOn": "https://www.overclock.net/threads/mousetester-software-reloaded.1590569/"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.com/"}, {"@type": "ListItem", "position": 2, "name": "マウス", "item": "https://aimswamp.com/index.html?sub=MouseReview"}, {"@type": "ListItem", "position": 3, "name": "マウス性能検証ソフト「MouseTester Software Reloaded」の機能拡張と不具合修正スレッド", "item": "https://aimswamp.com/articles/ocn_1590569.html"}]}]</script>
+  <link rel="stylesheet" href="../style.css?v=a3cdbdc8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=optional" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">スレッド一覧</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a>
+            <span class="meta-sep">/</span>
+            <span>コメント 25件</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">マウス性能検証ソフト「MouseTester Software Reloaded」の機能拡張と不具合修正スレッド</h1>
+          <p class="thread-source-line">
+            元スレッド: <a href="https://www.overclock.net/threads/mousetester-software-reloaded.1590569/" target="_blank" rel="noopener">MouseTester Software Reloaded</a>
+          </p>
+        </header>
+
+        <section class="consensus-sheet">
+          <p class="consensus-hook">Microe氏によって開発が停止していたオープンソースの「MouseTester」を、有志開発者が大幅リローデッド。インプットラグ測定や加速チェック、各種グラフ出力機能の追加と、特定環境で発生するエラーの修正が行われています。</p>
+          <div class="consensus-head">スレッドの要点</div>
+          <ul class="consensus-list"><li>MouseTester Reloadedはデュアルマウスモードによるインプットラグ測定や加速測定（Sum vs Time）などの強力な新機能を搭載している</li><li>.NET Framework 4.6/4.6.1環境において「Plot」を押した際にNullReferenceExceptionエラーでクラッシュする不具合が存在した</li><li>ユーザーSweetLow氏のコード解析により、フォーム初期化時のResizeイベントにおけるオブジェクト未初期化バグが特定され、修正版（v1.5.2以降）で解決した</li></ul>
+        </section>
+
+        <section class="thread-log-section">
+          <div class="section-header">
+            <h2 class="section-title">コメント（25件）</h2>
+          </div>
+          <div class="rc-op-post" id="op-post"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span></div><div class="rc-body">MouseTester Software Reloaded<br><br>Microe氏がMITライセンス下で開発した小さなマウス測定用ソフトウェアですが、v1.2で開発が停止していました。そこで、役に立つ多くの機能を追加したバージョンをここに公開します。<br><br>動作には.NET 4.0 Fullが必要です。Windows XPをご利用の場合は、指定のパッチもインストールする必要がありますのでご注意ください。<br><br>主な機能<br>このツールを使用することで、センサーのデータパス限界などの各種不具合を検出・測定することができます…<br>MouseTester Software Reloaded</div></div>
+<div class="rc-tree">
+<div class="rc-node" id="c-ocn_p24873091"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">基本操作手順<br>引用:</div></div></div>
+<div class="rc-node" id="c-ocn_p24873092"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">グラフの説明<br>引用:</div></div></div>
+<div class="rc-node" id="c-ocn_p24873093"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">その他の注意事項<br>引用:</div></div></div>
+<div class="rc-node" id="c-ocn_p24873094"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">更新履歴<br>引用:<br>v1.3での変更点（2015年11月2日）<br>・インプットラグ測定機能を内蔵したデュアルマウスモードを追加<br>・PNG出力機能を追加：固定サイズ/可変サイズ、背景透過/白背景を選択可能<br>・周波数 vs 時間のグラフ（Frequency vs. Time plot）を追加<br><br>v1.4での変更点（2016年1月6日）<br>・config.iniに以下のユーザー設定を保存するように変更：<br>・線（Lines）<br>・ステム（Stem）<br>・透過PNG<br>・固定サイズPNG<br>・ウィンドウの最大化状態<br>※正常に動作させるにはconfig.iniへの書き込み権限が必要です。<br><br>v1.5での変更点（2016年2月8日）<br>・加速の測定に有用な「Sum vs. Time」グラフを追加<br>・ウィンドウ位置、マウスの名前およびCPIの保存機能を追加<br>・ログの開始/停止を行うショートカットキーを追加<br><br>v1.5.3での変更点（2016年2月11日）<br>・WindowsのDPI設定が96 DPI以外に設定されている時に発生していたクラッシュを修正<br>・誰も気づいていなかった細かい不具合を修正</div></div></div>
+<div class="rc-node" id="c-ocn_p24873100"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">よくある質問 (FAQ)<br>引用:</div></div></div>
+<div class="rc-node" id="c-ocn_p24877834"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">素晴らしいですね。でも、こちらの環境では動きません。「plot」をクリックすると毎回エラーが出ます。</div></div></div>
+<div class="rc-node" id="c-ocn_p24877892"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">Windows 7で無事に動作しました。<br>もう一つ気づいたのですが、ログ計測中も「Plot」を押し続ければ結果を再描画し続けられますよね。ということは、グラフのリアルタイム更新（ライブアップデート）機能まであと一歩のところに来ているのではないでしょうか？実装されたらかなり魅力的だと思います。</div></div></div>
+<div class="rc-node" id="c-ocn_p24878095"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">引用:<br>私もまったく同じ症状です。システムに.NET 4.6が入っている時の問題のようです。<br>追記：v1.4とv1.5で問題が発生し、v1.3では発生しません。</div></div></div>
+<div class="rc-node" id="c-ocn_p24878209"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー4</span><span class="rc-score">+1 pts</span></div><div class="rc-body">開発と共有に感謝します！<br>Windows 8.1 x64環境で問題なく動作しています。</div></div></div>
+<div class="rc-node" id="c-ocn_p24878213"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー5</span><span class="rc-score">+1 pts</span></div><div class="rc-body">機能リクエスト：スピードメーター機能。<br>ここの掲示板の多くの人が、ゲーム内でマウスを4m/sで動かしていると思い込んでいます。なので、日常的な使用で実際にどれくらいの速度で動かしているかを測定できる機能があると嬉しいです。</div></div></div>
+<div class="rc-node" id="c-ocn_p24878247"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー4</span><span class="rc-score">+1 pts</span></div><div class="rc-body">引用:<br>xVelocityのグラフを出力すれば確認できますよ。</div></div></div>
+<div class="rc-node" id="c-ocn_p24879773"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">引用:<br>フィードバックをありがとうございます。<br>こちらのアップデートはインストールされましたか？<br>お使いのOSのバージョンは何でしょうか？</div></div></div>
+<div class="rc-node" id="c-ocn_p24879775"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">.NET FW 4.61がインストールされています。</div></div></div>
+<div class="rc-node" id="c-ocn_p24879780"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">引用:<br>それなら、.NET 4.0 Fullをインストールしてみてください。</div></div></div>
+<div class="rc-node" id="c-ocn_p24879822"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">4.61の上からだとインストールできないようです。<br>4.61の環境で試したことはありますか？<br>最新バージョンとも互換性があるべきだと思うのですが。</div></div></div>
+<div class="rc-node" id="c-ocn_p24879833"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー6</span><span class="rc-score">+1 pts</span></div><div class="rc-body">こちらの環境では問題なく動いています。Win7 64bit, FW 4.5.1インストール済みです。<br>dobragabさん、ありがとう。</div></div></div>
+<div class="rc-node" id="c-ocn_p24880226"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">引用:<br>仮想マシンのWin10環境で試してもバグが再現できません。どのような手順で操作したか教えていただけますか？</div></div></div>
+<div class="rc-node" id="c-ocn_p24880244"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー7</span><span class="rc-score">+1 pts</span></div><div class="rc-body">どうしてこれを見落としていたんだろう？家に帰ったら確認してみないと。</div></div></div>
+<div class="rc-node" id="c-ocn_p24880311"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">引用:<br>手順としては、解凍 -&gt; .exe起動 -&gt; collectをクリック -&gt; plotをクリック -&gt; エラー発生 -&gt; 管理者権限で.exe起動 -&gt; やっぱりエラー -&gt; 最新の.NETをインストール -&gt; まだエラー -&gt; リンクされていた.NETを入れようとする -&gt; 新しい.NETが入っているので上書きインストール不可、という流れです。<br>ちなみに元祖MouseTesterは動きます。</div></div></div>
+<div class="rc-node" id="c-ocn_p24880488"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">引用:<br>Win 7 x64です。すべての.NET 4.x環境（スタンドアロンのFull 4.0を入れてから、Windows Update経由で4.5x、4.6xを入れた状態）です。それ以外は何も入れていません。<br>Win7 x32で4.6が入っていない環境だと正常に動きます。<br><br>引用:<br>4.5や4.6を入れた後にですか？？それは悪い助言ですね。</div></div></div>
+<div class="rc-node" id="c-ocn_p24881086"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">エラーログです：<br>スポイラー: 警告: スポイラー！<br>JIT デバッグの呼び出しに関する詳細情報は、<br>このメッセージの末尾を参照してください。<br><br><strong><strong></strong><strong></strong></strong><strong>** 例外テキスト </strong><strong><strong></strong><strong></strong></strong>**<br>System.NullReferenceException: オブジェクト参照がオブジェクト インスタンスに設定されていません。<br> 場所 MouseTester.MousePlot.MousePlot_Resize(Object sender, EventArgs e)<br> 場所 System.Windows.Forms.Control.OnResize(EventArgs e)<br> 場所 System.Windows.Forms.Form.OnResize(EventArgs e)<br> 場所 System.Windows.Forms.Control.OnSizeChanged(EventArgs e)<br> 場所 System.Windows.Forms.Control.UpdateBounds(Int32 x, Int32 y, Int32 width, Int32 height, Int32 clientWidth, Int32 clientHeight)<br> 場所 System.Windows.Forms.Control.UpdateBounds(Int32 x, Int32 y, Int32 width, Int32 height)<br> 場所 System.Windows.Forms.Control.SetBoundsCore(Int32 x, Int32 y, Int32 width, Int32 height, BoundsSpecified specified)<br> 場所 System.Windows.Forms.Form.SetBoundsCore(Int32 x, Int32 y, Int32 width, Int32 height, BoundsSpecified specified)<br> 場所 System.Windows.Forms.Control.ScaleControl(SizeF factor, BoundsSpecified specified)<br> 場所 System.Windows.Forms.ScrollableControl.ScaleControl(SizeF factor, BoundsSpecified specified)<br> 場所 System.Windows.Forms.Form.ScaleControl(SizeF factor, BoundsSpecified specified)<br> 場所 System.Windows.Forms.Control.ScaleControl(SizeF includedFactor, SizeF excludedFactor, Control requestingControl)<br> 場所 System.Windows.Forms.ContainerControl.Scale(SizeF includedFactor, SizeF excludedFactor, Control requestingControl)<br> 場所 System.Windows.Forms.ContainerControl.PerformAutoScale(Boolean includedBounds, Boolean excludedBounds)<br> 場所 System.Windows.Forms.ContainerControl.PerformNeededAutoScaleOnLayout()<br> 場所 System.Windows.Forms.ContainerControl.OnLayoutResuming(Boolean performLayout)<br> 場所 System.Windows.Forms.Control.ResumeLayout(Boolean performLayout)<br> 場所 MouseTester.MousePlot.InitializeComponent()<br> 場所 MouseTester.MousePlot..ctor(MouseLog Mlog, MouseLog Mlog2, Settings settings)<br> 場所 MouseTester.Form1.buttonPlot_Click(Object sender, EventArgs e)<br> 場所 System.Windows.Forms.Control.OnClick(EventArgs e)<br> 場所 System.Windows.Forms.Button.OnClick(EventArgs e)<br> 場所 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)<br> 場所 System.Windows.Forms.Control.WmMouseUp(Message&amp; m, MouseButtons button, Int32 clicks)<br> 場所 System.Windows.Forms.Control.WndProc(Message&amp; m)<br> 場所 System.Windows.Forms.ButtonBase.WndProc(Message&amp; m)<br> 場所 System.Windows.Forms.Button.WndProc(Message&amp; m)<br> 場所 System.Windows.Forms.Control.ControlNativeWindow.OnMessage(Message&amp; m)<br> 場所 System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message&amp; m)<br> 場所 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)<br><br><strong><strong></strong><strong></strong></strong><strong>** 読み込まれたアセンブリ </strong><strong><strong></strong><strong></strong></strong>**<br>mscorlib<br> アセンブリ バージョン: 4.0.0.0<br> Win32 バージョン: 4.6.1055.0 built by: NETFXREL2<br> コードベース: file:///C:/Windows/Microsoft.NET/Framework/v4.0.30319/mscorlib.dll<br>MouseTester<br> アセンブリ バージョン: 1.5.0.0<br> Win32 バージョン: 1.5.0.0<br> コードベース: file:///C:/Users/XXX/Desktop/MouseTester_v1.5/MouseTester.exe<br>System.Windows.Forms<br> アセンブリ バージョン: 4.0.0.0<br> Win32 バージョン: 4.6.1055.0 built by: NETFXREL2<br> コードベース: file:///C:/WINDOWS/Microsoft.Net/assembly/GAC_MSIL/System.Windows.Forms/v4.0_4.0.0.0__b77a5c561934e089/System.Windows.Forms.dll<br>System<br> アセンブリ バージョン: 4.0.0.0<br> Win32 バージョン: 4.6.1055.0 built by: NETFXREL2<br> コードベース: file:///C:/WINDOWS/Microsoft.Net/assembly/GAC_MSIL/System/v4.0_4.0.0.0__b77a5c561934e089/System.dll<br>System.Drawing<br> アセンブリ バージョン: 4.0.0.0<br> Win32 バージョン: 4.6.1068.2 built by: NETFXREL3STAGE<br> コードベース: file:///C:/WINDOWS/Microsoft.Net/assembly/GAC_MSIL/System.Drawing/v4.0_4.0.0.0__b03f5f7f11d50a3a/System.Drawing.dll<br>System.Configuration<br> アセンブリ バージョン: 4.0.0.0<br> Win32 バージョン: 4.6.1055.0 built by: NETFXREL2<br> コードベース: file:///C:/WINDOWS/Microsoft.Net/assembly/GAC_MSIL/System.Configuration/v4.0_4.0.0.0__b03f5f7f11d50a3a/System.Configuration.dll<br>System.Core<br> アセンブリ バージョン: 4.0.0.0</div></div></div>
+<div class="rc-node" id="c-ocn_p24881192"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">分かりやすいバグ報告をありがとうございます！<br>NullReferenceExceptionが発生しているのはわずか4行のMousePlot_Resize関数内ですね。<br>考えられる原因は一つしかありません。このバージョンで解決するか試してみてください。自分の環境で再現できないためデバッグが非常に難しいのですが…<br>こちらのバージョンを試してみてください。直るかどうかは分かりませんが…</div></div></div>
+<div class="rc-node" id="c-ocn_p24881218"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">引用:<br>残念ながら、相変わらず同じエラーが発生します。</div></div></div>
+<div class="rc-node" id="c-ocn_p24881409"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">引用:<br>それだと絶対に同じエラーになりますよ！<br><br>public MousePlot(MouseLog Mlog, MouseLog Mlog2, Settings settings)<br>{<br>    InitializeComponent(); //ここで暗黙的にMousePlot_Resizeが呼ばれる<br>    this.settings = settings;<br>......................................<br>private void MousePlot_Resize(object sender, EventArgs e)<br>{<br>    if (this.WindowState == FormWindowState.Normal)<br>        settings.maximized = false; // !!! 未初期化のオブジェクトを参照している<br>    else if (this.WindowState == FormWindowState.Maximized)<br>        settings.maximized = true;<br>}<br><br>dobragabさん、単に <code>InitializeComponent();</code> と <code>this.settings = settings;</code> の行を入れ替えてみてください。</div></div></div>
+<div class="rc-node" id="c-ocn_p24881431"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">SweetLowさん、ありがとうございます。ソースコードを見てほしいと頼もうと思っていたところでした。<br>これで修正されることを願っています。<br>Win10やWin8.1 x64で.NET 4.6.1に変更して試してみたのですが、バグを再現できませんでした。なぜあなたのPCではコンストラクタが暗黙的にMousePlot_Resizeを呼び出し、私のPCでは呼び出さなかったのかは謎のままですが。<br>添付ファイルを差し替えました。</div></div></div>
+</div>
+        </section>
+
+        <section class="analysis-section">
+          <div class="section-header">
+            <h2 class="section-title">ひとことノート</h2>
+          </div>
+          <div class="analysis-prose">
+            <p class="analysis-para">ゲーミングマウスのセンサー性能や応答性を客観的に数値化・グラフ化するツールとして広く使われている「MouseTester」は、元々Microe氏によって開発されたオープンソースソフトです。しかし、バージョン1.2で更新が止まったため、スレ主（dobragab氏）が機能拡張を施した「MouseTester Software Reloaded」を立ち上げました。</p>
+<h3 class="analysis-subhead">1. 追加された新機能と検証できる要素</h3>
+<p class="analysis-para">本バージョンでは、2台のマウスを同時に接続して入力遅延を比較測定できる「Dual Mouse mode（インプットラグ測定）」、時間経過に伴うカウント累積からセンサーの加速・減速の有無を確認できる「Sum vs. Time plot」、X/Y軸方向の移動速度の変化をグラフ化する「Frequency / Velocity vs. Time plot」など、競技シーンやハードウェアレビューで不可欠な機能が多数追加されました。</p>
+<h3 class="analysis-subhead">2. .NET Framework 4.6環境におけるクラッシュ問題</h3>
+<p class="analysis-para">スレッド内では、Windows 7/8.1/10環境かつ.NET Framework 4.6/4.6.1を導入しているPCで「Plot」ボタンを押すとエラー（System.NullReferenceException）が発生し、グラフが表示されないという報告が相次ぎました。開発者の環境では再現しなかったため一時難航しましたが、有志ユーザーのSweetLow氏がスタックトレースを解読し、コンストラクタ内で <code>InitializeComponent()</code> が呼び出された際、暗黙的に発生する <code>MousePlot_Resize</code> イベントが未初期化の <code>settings</code> オブジェクトを参照していたことが原因であると特定しました。</p>
+<h3 class="analysis-subhead">3. エイム・センサー検証における意義</h3>
+<p class="analysis-para">FPSコミュニティやVoltaicなどのエイム研究において、センサーのポインタ跳び（DPIドロップ）、トラッキングの滑らかさ（Smoothness）、高スピード移動時の追従限界速度、入力遅延の検証は非常に重要な意味を持ちます。本ツールのバグ修正と更新によって、ユーザーは自身のマウスの正確な挙動を再現性高く分析できるようになりました。</p>
+          </div>
+        </section>
+
+        <nav class="related-section" aria-label="その他のスレッド">
+          <div class="section-header">
+            <h2 class="section-title">他のスレッド</h2>
+            <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
+          </div>
+          <ul class="related-list">
+            <li class="related-item"><a class="related-link" href="ocn_1549800.html">つまみ持ちでの手首の痛みを防ぐには？エルゴノミクスとマウスの持ち方の関係</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 17件</div></li><li class="related-item"><a class="related-link" href="ocn_1821637.html">AMD 9950X3D環境での入力遅延軽減とVAXEE 8Kの設定最適化ガイド</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 3件</div></li><li class="related-item"><a class="related-link" href="ocn_1815626.html">Logicool G502 Xの操作感が日によって変わる？センサー遅延とソフトウェアの影響を検証</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 6件</div></li><li class="related-item"><a class="related-link" href="ocn_1809240.html">Gravastarのマウスの評判や品質は？Overclock.netでの海外ユーザーの反応と購入時の注意点</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 3件</div></li><li class="related-item"><a class="related-link" href="ocn_1819146.html">VALORANTで急に感度が狂って浮遊感が出る原因と対策まとめ</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 7件</div></li>
+          </ul>
+        </nav>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
+        </form>
+
+        <section class="gear-section">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          <p class="analysis-para">このスレッドでは特定製品の指定はありません（エイム技術・設定中心の議論）。</p>
+        </section>
+
+        <section class="x-account-section"><div class="section-header"><h2 class="section-title">X (Twitter)</h2></div><div class="x-account-box"><a class="x-account-link" href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp ↗</a></div></section>
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview / Overclock.net / Blur Busters</div>
+        <div>UPDATED: 2026.12.25 · 548 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
+        <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {
+      const u = window.location.href;
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }
+    function copyPageUrl(btn) {
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+  </script>
+</body>
+</html>

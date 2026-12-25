@@ -5,10 +5,90 @@
   <id>https://aimswamp.com/</id>
   <link href="https://aimswamp.com/" rel="alternate" type="text/html"/>
   <link href="https://aimswamp.com/feed.xml" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-23T16:10:41Z</updated>
+  <updated>2026-12-25T02:30:16Z</updated>
   <author>
     <name>エイム沼の海外ログ</name>
   </author>
+  <entry>
+    <title>Logicool G502 Xの操作感が日によって変わる？センサー遅延とソフトウェアの影響を検証</title>
+    <id>https://aimswamp.com/articles/ocn_1815626.html</id>
+    <link href="https://aimswamp.com/articles/ocn_1815626.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-25T02:30:16Z</updated>
+    <category term="マウス"/>
+    <summary type="text">G502 X LIGHTSPEEDのセンサー挙動や追従性が日によって異なると悩む海外ユーザーのスレッド。ドライバ不具合、ポーリングレートの乱れ、誤操作など様々な原因と対策が議論されています。</summary>
+  </entry>
+  <entry>
+    <title>WindowsのPer-Monitor v1が入力遅延とスタッタリングの根本原因？レジストリ変更の是非を巡る議論</title>
+    <id>https://aimswamp.com/articles/bb_15802.html</id>
+    <link href="https://aimswamp.com/articles/bb_15802.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-25T02:29:32Z</updated>
+    <category term="AIM練習・理論"/>
+    <summary type="text">高リフレッシュレート環境での入力遅延やフレームの不安定さは、Windowsの古いDPIスケーリング仕様（Per-Monitor v1）が原因であるとする主張が投稿されました。しかし、海外ユーザーからは実測値の提示を求める声やプラシーボ（思い込み）だとする懐疑的な意見が相次いでいます。</summary>
+  </entry>
+  <entry>
+    <title>Gravastarのマウスの評判や品質は？Overclock.netでの海外ユーザーの反応と購入時の注意点</title>
+    <id>https://aimswamp.com/articles/ocn_1809240.html</id>
+    <link href="https://aimswamp.com/articles/ocn_1809240.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-25T02:29:14Z</updated>
+    <category term="マウス"/>
+    <summary type="text">ユニークなデザインで知られるGravastarのゲーミングマウスについて、Overclock.netのユーザーたちが信頼性やレビュー、保証制度について議論しています。</summary>
+  </entry>
+  <entry>
+    <title>VALORANTで急に感度が狂って浮遊感が出る原因と対策まとめ</title>
+    <id>https://aimswamp.com/articles/ocn_1819146.html</id>
+    <link href="https://aimswamp.com/articles/ocn_1819146.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-25T02:26:13Z</updated>
+    <category term="マウス"/>
+    <summary type="text">感度を80 eDPIまで落としてもマウスが速すぎたり浮遊感を感じる現象が発生。センサー仕様、プラセボ検証法、USB帯域やシステム干渉まで徹底議論されています。</summary>
+  </entry>
+  <entry>
+    <title>SteelSeries Senseiのホイール「8ノッチ目の逆ジャンプ」原因と自力分解修理法まとめ</title>
+    <id>https://aimswamp.com/articles/ocn_1485192.html</id>
+    <link href="https://aimswamp.com/articles/ocn_1485192.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-25T02:24:17Z</updated>
+    <category term="マウス"/>
+    <summary type="text">SteelSeries SenseiやRivalで多発するスクロールホイールの定期的な逆ジャンプ現象。保証対応の難しさと、分解清掃・ロータリーエンコーダーの接点修復による解決策を徹底解説します。</summary>
+  </entry>
+  <entry>
+    <title>Logicoolのホールエフェクト搭載新型マウスについての海外レビュー</title>
+    <id>https://aimswamp.com/articles/ocn_1819218.html</id>
+    <link href="https://aimswamp.com/articles/ocn_1819218.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-24T16:08:06Z</updated>
+    <category term="マウス"/>
+    <summary type="text">Logicool製の新しいホールエフェクトスイッチ搭載マウスについて、使用感や価格面での評価が議論されています。</summary>
+  </entry>
+  <entry>
+    <title>CS2の遅延・デシンク問題：電気のノイズ（ノイズ・アースループ）とソフト設定の真相</title>
+    <id>https://aimswamp.com/articles/bb_15344.html</id>
+    <link href="https://aimswamp.com/articles/bb_15344.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-24T16:07:51Z</updated>
+    <category term="AIM練習・理論"/>
+    <summary type="text">CS2で敵に反応できない「デシンク」や入力遅延の原因をめぐり、電源のグラウンドループ・光メディアコンバーター導入から、最新のG-SYNC/Reflex設定といったソフトウェア側の根本見直しまで多角的な検証が議論されています。</summary>
+  </entry>
+  <entry>
+    <title>つまみ持ちでの手首の痛みを防ぐには？エルゴノミクスとマウスの持ち方の関係</title>
+    <id>https://aimswamp.com/articles/ocn_1549800.html</id>
+    <link href="https://aimswamp.com/articles/ocn_1549800.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-24T16:05:45Z</updated>
+    <category term="マウス"/>
+    <summary type="text">つまみ持ちでのプレイ中に手首の痛みに悩むスレ主が、エルゴノミクスを考慮した持ち方やマウスの選択肢について海外コミュニティで議論を展開。手首への負担を減らすには、持ち方の変更だけでなく腕全体を使ったマウス操作やローセンシへの移行が重要視されています。</summary>
+  </entry>
+  <entry>
+    <title>マウス性能検証ソフト「MouseTester Software Reloaded」の機能拡張と不具合修正スレッド</title>
+    <id>https://aimswamp.com/articles/ocn_1590569.html</id>
+    <link href="https://aimswamp.com/articles/ocn_1590569.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-24T16:03:00Z</updated>
+    <category term="マウス"/>
+    <summary type="text">Microe氏によって開発が停止していたオープンソースの「MouseTester」を、有志開発者が大幅リローデッド。インプットラグ測定や加速チェック、各種グラフ出力機能の追加と、特定環境で発生するエラーの修正が行われています。</summary>
+  </entry>
+  <entry>
+    <title>AMD 9950X3D環境での入力遅延軽減とVAXEE 8Kの設定最適化ガイド</title>
+    <id>https://aimswamp.com/articles/ocn_1821637.html</id>
+    <link href="https://aimswamp.com/articles/ocn_1821637.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-24T16:01:57Z</updated>
+    <category term="マウス"/>
+    <summary type="text">Ryzen 9 9950X3DとVAXEE 8Kマウスを搭載した新構成において、入力遅延を最小化するための設定手順についての議論です。電源プランや8000Hzポーリングレートの注意点など、実用的な設定ノウハウが共有されています。</summary>
+  </entry>
   <entry>
     <title>入力遅延とデシンクの原因は静電気？海外フォーラムでの主張と厳しい反論</title>
     <id>https://aimswamp.com/articles/bb_15940.html</id>
@@ -4317,7 +4397,7 @@
     <title>デバイス別・海外評判まとめ一覧 | エイム沼の海外ログ</title>
     <id>https://aimswamp.com/devices/</id>
     <link href="https://aimswamp.com/devices/" rel="alternate" type="text/html"/>
-    <updated>2026-12-23T16:10:41Z</updated>
+    <updated>2026-12-25T02:30:16Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで複数回議論されたゲーミングマウス・マウスパッド・ソール全112機種の評判まとめ一覧。</summary>
   </entry>
@@ -4325,9 +4405,9 @@
     <title>Logicool G PRO X SUPERLIGHT 2 の海外評判・レビューまとめ</title>
     <id>https://aimswamp.com/devices/logicool-g-pro-x-superlight-2.html</id>
     <link href="https://aimswamp.com/devices/logicool-g-pro-x-superlight-2.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-18T00:00:00Z</updated>
+    <updated>2026-12-24T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで40件のスレッドに登場した Logicool G PRO X SUPERLIGHT 2 の評価・比較まとめ。</summary>
+    <summary type="text">海外Redditで41件のスレッドに登場した Logicool G PRO X SUPERLIGHT 2 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>Razer Viper V3 Pro の海外評判・レビューまとめ</title>
@@ -4682,6 +4762,14 @@
     <summary type="text">海外Redditで4件のスレッドに登場した WLmouse Beast X V2 の評価・比較まとめ。</summary>
   </entry>
   <entry>
+    <title>VXE Dragonfly R1 Pro の海外評判・レビューまとめ</title>
+    <id>https://aimswamp.com/devices/vxe-dragonfly-r1-pro.html</id>
+    <link href="https://aimswamp.com/devices/vxe-dragonfly-r1-pro.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <category term="デバイスまとめ"/>
+    <summary type="text">海外Redditで4件のスレッドに登場した VXE Dragonfly R1 Pro の評価・比較まとめ。</summary>
+  </entry>
+  <entry>
     <title>VAXEE NP-01 の海外評判・レビューまとめ</title>
     <id>https://aimswamp.com/devices/vaxee-np-01.html</id>
     <link href="https://aimswamp.com/devices/vaxee-np-01.html" rel="alternate" type="text/html"/>
@@ -4762,6 +4850,14 @@
     <summary type="text">海外Redditで4件のスレッドに登場した ATK A9 Mini の評価・比較まとめ。</summary>
   </entry>
   <entry>
+    <title>VXE Dragonfly R1 SE+ の海外評判・レビューまとめ</title>
+    <id>https://aimswamp.com/devices/vxe-dragonfly-r1-se-plus.html</id>
+    <link href="https://aimswamp.com/devices/vxe-dragonfly-r1-se-plus.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <category term="デバイスまとめ"/>
+    <summary type="text">海外Redditで4件のスレッドに登場した VXE Dragonfly R1 SE+ の評価・比較まとめ。</summary>
+  </entry>
+  <entry>
     <title>Skypad 3.0 の海外評判・レビューまとめ</title>
     <id>https://aimswamp.com/devices/skypad-3-0.html</id>
     <link href="https://aimswamp.com/devices/skypad-3-0.html" rel="alternate" type="text/html"/>
@@ -4784,6 +4880,14 @@
     <updated>2026-11-21T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで4件のスレッドに登場した Razer Atlas の評価・比較まとめ。</summary>
+  </entry>
+  <entry>
+    <title>Logicool G502 X LIGHTSPEED の海外評判・レビューまとめ</title>
+    <id>https://aimswamp.com/devices/logicool-g502-x-lightspeed.html</id>
+    <link href="https://aimswamp.com/devices/logicool-g502-x-lightspeed.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <category term="デバイスまとめ"/>
+    <summary type="text">海外Redditで4件のスレッドに登場した Logicool G502 X LIGHTSPEED の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>Keychron M6 の海外評判・レビューまとめ</title>
@@ -4898,14 +5002,6 @@
     <summary type="text">海外Redditで3件のスレッドに登場した VXE MAD R の評価・比較まとめ。</summary>
   </entry>
   <entry>
-    <title>VXE Dragonfly R1 Pro の海外評判・レビューまとめ</title>
-    <id>https://aimswamp.com/devices/vxe-dragonfly-r1-pro.html</id>
-    <link href="https://aimswamp.com/devices/vxe-dragonfly-r1-pro.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで3件のスレッドに登場した VXE Dragonfly R1 Pro の評価・比較まとめ。</summary>
-  </entry>
-  <entry>
     <title>Teevolution Terra の海外評判・レビューまとめ</title>
     <id>https://aimswamp.com/devices/teevolution-terra.html</id>
     <link href="https://aimswamp.com/devices/teevolution-terra.html" rel="alternate" type="text/html"/>
@@ -4986,14 +5082,6 @@
     <summary type="text">海外Redditで3件のスレッドに登場した Wallhack CR-005 の評価・比較まとめ。</summary>
   </entry>
   <entry>
-    <title>VXE Dragonfly R1 SE+ の海外評判・レビューまとめ</title>
-    <id>https://aimswamp.com/devices/vxe-dragonfly-r1-se-plus.html</id>
-    <link href="https://aimswamp.com/devices/vxe-dragonfly-r1-se-plus.html" rel="alternate" type="text/html"/>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで3件のスレッドに登場した VXE Dragonfly R1 SE+ の評価・比較まとめ。</summary>
-  </entry>
-  <entry>
     <title>Scyrox V6 の海外評判・レビューまとめ</title>
     <id>https://aimswamp.com/devices/scyrox-v6.html</id>
     <link href="https://aimswamp.com/devices/scyrox-v6.html" rel="alternate" type="text/html"/>
@@ -5048,14 +5136,6 @@
     <updated>2026-12-08T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで3件のスレッドに登場した Matrova Yin の評価・比較まとめ。</summary>
-  </entry>
-  <entry>
-    <title>Logicool G502 X LIGHTSPEED の海外評判・レビューまとめ</title>
-    <id>https://aimswamp.com/devices/logicool-g502-x-lightspeed.html</id>
-    <link href="https://aimswamp.com/devices/logicool-g502-x-lightspeed.html" rel="alternate" type="text/html"/>
-    <updated>2026-11-22T00:00:00Z</updated>
-    <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで3件のスレッドに登場した Logicool G502 X LIGHTSPEED の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>Logicool G403 の海外評判・レビューまとめ</title>

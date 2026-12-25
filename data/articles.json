@@ -187754,7 +187754,7 @@
         "text": "やあ、教えてくれてありがとう！ということは、デフォルトの「バランス」プランの設定もいじらない方がいいってことかな？\n普段はUSBの選択的サスペンドをオフにしたり、リンク状態の電力管理をオフにしたり、ハードディスクを常時オンにしたり、プロセッサの最小の状態を100%に引き上げたりしているんだけど。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.com/articles/ocn_1821637.html",
     "x_intent_url": "https://x.com/intent/tweet?text=9950X3D%E3%81%A8VAXEE%208K%E7%92%B0%E5%A2%83%E3%81%A7%E3%81%AE%E9%81%85%E5%BB%B6%E5%AF%BE%E7%AD%96%E3%81%AF%E8%A8%AD%E5%AE%9A%E3%81%AE%E7%BD%A0%E3%81%AB%E6%B3%A8%E6%84%8F%EF%BC%81%0A%E3%83%BB%E7%A9%B6%E6%A5%B5%E3%81%AE%E3%83%91%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%B3%E3%82%B9%E9%9B%BB%E6%BA%90%E3%83%97%E3%83%A9%E3%83%B3%E3%81%AF%E3%82%B3%E3%82%A2%E9%A7%90%E8%BB%8A%E3%82%92%E9%98%BB%E5%AE%B3%E3%81%97%E9%80%86%E5%8A%B9%E6%9E%9C%E3%80%81%E3%80%8C%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9%E3%80%8D%E3%81%8C%E6%8E%A8%E5%A5%A8%0A%E3%83%BB8000Hz%E3%81%AF%E3%83%AC%E3%82%B7%E3%83%BC%E3%83%90%E3%83%BC%E3%82%92%E8%83%8C%E9%9D%A2%E3%83%9D%E3%83%BC%E3%83%88%E7%9B%B4%E7%B5%90%EF%BC%86%E5%BB%B6%E9%95%B7%20cable%E5%BF%85%E9%A0%88%0A%E3%83%BB%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%82%BF%E3%82%A4%E3%83%A0%E3%81%AE%E4%B9%B1%E3%82%8C%E3%81%8C%E3%81%82%E3%82%8C%E3%81%B04000Hz%E9%81%8B%E7%94%A8%E3%81%8C%E5%AE%89%E5%BF%83%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1821637.html",
@@ -188382,7 +188382,7 @@
         "text": "SweetLowさん、ありがとうございます。ソースコードを見てほしいと頼もうと思っていたところでした。\nこれで修正されることを願っています。\nWin10やWin8.1 x64で.NET 4.6.1に変更して試してみたのですが、バグを再現できませんでした。なぜあなたのPCではコンストラクタが暗黙的にMousePlot_Resizeを呼び出し、私のPCでは呼び出さなかったのかは謎のままですが。\n添付ファイルを差し替えました。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.com/articles/ocn_1590569.html",
     "x_intent_url": "https://x.com/intent/tweet?text=%E3%83%9E%E3%82%A6%E3%82%B9%E6%A4%9C%E8%A8%BC%E3%83%84%E3%83%BC%E3%83%AB%E3%80%8CMouseTester%20Reloaded%E3%80%8D%E3%81%A7%E5%85%A5%E5%8A%9B%E9%81%85%E5%BB%B6%E3%82%84%E5%8A%A0%E9%80%9F%E3%81%AE%E6%AD%A3%E7%A2%BA%E3%81%AA%E6%B8%AC%E5%AE%9A%E3%81%8C%E5%8F%AF%E8%83%BD%E3%81%AB%EF%BC%81%0A%0A%E3%83%BB2%E5%8F%B0%E6%8E%A5%E7%B6%9A%E3%81%A7%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%97%E3%83%83%E3%83%88%E3%83%A9%E3%82%B0%E6%AF%94%E8%BC%83%E3%81%AB%E5%AF%BE%E5%BF%9C%0A%E3%83%BB%E7%89%B9%E5%AE%9A.NET%E7%92%B0%E5%A2%83%E3%81%A7%E3%81%AE%E3%82%AF%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E5%8E%9F%E5%9B%A0%E3%81%A8%E4%BF%AE%E6%AD%A3%E6%B3%95%0A%E3%83%BB%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E6%80%A7%E8%83%BD%E3%81%AE%E5%8F%AF%E8%A6%96%E5%8C%96%E3%81%A7%E3%82%88%E3%82%8A%E7%B2%BE%E5%AF%86%E3%81%AA%E6%A4%9C%E8%A8%BC%E3%81%B8%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1590569.html",
@@ -188859,7 +188859,7 @@
         "text": "これを試してみてよ。同価格帯で売られているそのへんの縦型モデルより、スイッチやセンサーといったオンボードハードウェアが本当に優れているからね。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.com/articles/ocn_1549800.html",
     "x_intent_url": "https://x.com/intent/tweet?text=%E3%81%A4%E3%81%BE%E3%81%BF%E6%8C%81%E3%81%A1%E3%81%A7%E3%81%AE%E6%89%8B%E9%A6%96%E3%81%AE%E7%97%9B%E3%81%BF%E3%82%92%E9%98%B2%E3%81%90%E6%96%B9%E6%B3%95%E3%81%A8%E3%81%AF%EF%BC%9F%E6%B5%B7%E5%A4%96%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%81%AE%E8%AD%B0%E8%AB%96%E3%81%BE%E3%81%A8%E3%82%81%0A%E3%83%BB%E6%89%8B%E9%A6%96%E3%81%AE%E7%97%9B%E3%81%BF%E3%81%AE%E5%8E%9F%E5%9B%A0%E3%81%AF%E6%8C%81%E3%81%A1%E6%96%B9%E3%82%88%E3%82%8A%E3%82%82%E6%89%8B%E9%A6%96%E3%81%AE%E8%A7%92%E5%BA%A6%E3%82%84%E9%81%8E%E5%89%B0%E3%81%AA%E9%96%A2%E7%AF%80%E3%81%AE%E5%8B%95%E3%81%8D%0A%E3%83%BB%E3%83%AD%E3%83%BC%E3%82%BB%E3%83%B3%E3%82%B7%E3%81%AB%E3%81%97%E3%81%A6%E8%85%95%E5%85%A8%E4%BD%93%E3%81%A7%E6%93%8D%E4%BD%9C%E3%81%97%E3%80%81%E6%89%8B%E9%A6%96%E3%81%AF%E5%BE%AE%E8%AA%BF%E6%95%B4%E3%81%AB%E7%95%99%E3%82%81%E3%82%8B%E3%81%AE%E3%81%8C%E5%8A%B9%E6%9E%9C%E7%9A%84%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1549800.html",
@@ -189245,7 +189245,7 @@
         "text": "全8ページを読みましたが、議論の多くが電源やEMIの領域に逸れてしまっていますね。LiFePO4バッテリーやインバーターにお金をかける前に、まずは退屈なソフトウェア設定から排除していく価値があります。私が見てきたCS2の「弾の出が遅く感じる」ケースのほとんどは、結局ソフトウェア側が原因だったからです。\n確認すべき順番は以下の通りです：\n1. G-SYNC/FreeSyncをオン、ドライバー側でV-SYNCをオン（ゲーム内はオフ）、リフレッシュレートより数fps低い上限フレームレートを設定。CS2でReflexを有効にしている場合、G-SYNC＋V-SYNCがオンであれば自動的に上限が適用されるため、2重にリミッターを重ねないようにする。\n2. CS2はウィンドウモード（全画面）ではなく、専用フルスクリーンで実行する。大きなアップデートのたびに設定がリセットされることがあるので再確認する。\n3. ゲーム内のパフォーマンス表示を有効にし、平均fpsではなくフレームタイムを観察する。フレームタイムのスパイクは、fpsカウンターが良好に見えてもまさに「デシンク」と同じ体感をもたらす。\n4. これらすべてをクリアしてもダメな場合は、予備のSSDにGPUドライバーとSteamだけを入れたクリーンなWindowsをインストールして試す。そこで遅延が消えるなら、原因は電源ではなくメイン環境のソフトウェアにある。\n私はCounterStrikeGOのガイドを執筆しており、CS2の最適な設定手順を動画設定ガイド（https://counterstrikego.com/guides/cs2-best-settings/）にまとめています。Reflex、G-SYNC、fps_maxの組み合わせについて詳細に解説しています。\n電力品質が一切関係ないと言っているわけではありませんが、検討リストの最初ではなく最後に置くべきです。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.com/articles/bb_15344.html",
     "x_intent_url": "https://x.com/intent/tweet?text=CS2%E3%81%AE%E9%81%85%E5%BB%B6%E3%82%84%E3%80%8C%E6%95%B5%E3%81%AE%E9%A3%9B%E3%81%B3%E5%87%BA%E3%81%97%E3%81%AB%E5%8F%8D%E5%BF%9C%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E3%80%8D%E3%83%87%E3%82%B7%E3%83%B3%E3%82%AF%E7%8F%BE%E8%B1%A1%E3%81%AE%E5%8E%9F%E5%9B%A0%E3%82%92%E5%BE%B9%E5%BA%95%E6%A4%9C%E8%A8%BC%E3%80%82%E9%9B%BB%E6%B0%97%E3%81%AE%E3%82%B0%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89%E3%83%AB%E3%83%BC%E3%83%97%E5%AF%BE%E7%AD%96%E3%81%A8%E3%81%97%E3%81%A6%E5%85%89%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%8C%E6%9C%89%E5%8A%B9%E3%81%AA%E4%B8%80%E6%96%B9%E3%80%81%E9%AB%98%E9%A1%8D%E3%81%AA%E9%9B%BB%E6%BA%90%E6%A9%9F%E5%99%A8%E3%82%92%E8%B2%B7%E3%81%86%E5%89%8D%E3%81%ABG-SYNC%EF%BC%8BReflex%E3%81%AE%E9%81%A9%E5%88%87%E3%81%AA%E8%A8%AD%E5%AE%9A%E3%82%84%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%82%BF%E3%82%A4%E3%83%A0%E3%81%AE%E7%A2%BA%E8%AA%8D%E3%81%AA%E3%81%A9%E3%80%81%E3%82%BD%E3%83%95%E3%83%88%E5%81%B4%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97%E3%81%8C%E6%9C%80%E2%80%A6%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_15344.html",
@@ -189506,7 +189506,7 @@
         "text": "私も持っていて大ファンだよ。左クリックを1、右クリックを2、ハプティックの強さを1に設定して使っている。自分の持ち方（つまみ持ち）に完璧に合っているし、ダブルクリックの誤作動や意図しない入力といった問題も起きていない。ただ、これは持ち方によってかなり変わるだろうね。\n価格が高いからこそ、競技系シューターなどをやっていて、かつ持ち方がマウスにしっかり合っている人にしかおすすめできない。メインスイッチはきちんとした進化を遂げているし、今後こういう種類のスイッチがもっと普及していくことを願っているよ。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.com/articles/ocn_1819218.html",
     "x_intent_url": "https://x.com/intent/tweet?text=Logicool%E3%81%AE%E3%83%9B%E3%83%BC%E3%83%AB%E3%82%A8%E3%83%95%E3%82%A7%E3%82%AF%E3%83%88%E6%90%AD%E8%BC%89%E6%96%B0%E5%9E%8B%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%B5%B7%E5%A4%96%E3%81%A7%E8%AD%B0%E8%AB%96%E4%B8%AD%EF%BC%81%0A%E3%83%BB%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%81%AE%E8%BB%BD%E3%81%95%E3%82%84%E5%8F%8D%E5%BF%9C%E9%80%9F%E5%BA%A6%E3%81%AE%E9%80%B2%E5%8C%96%E3%81%AF%E5%A5%BD%E8%A9%95%0A%E3%83%BB%E4%BE%A1%E6%A0%BC%E3%81%AE%E9%AB%98%E3%81%95%E3%82%84%E9%87%8D%E9%87%8F%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9%E3%80%81%E3%83%9B%E3%82%A4%E3%83%BC%E3%83%AB%E3%81%AE%E4%BB%95%E6%A7%98%E3%81%AB%E3%81%AF%E4%B8%8D%E6%BA%80%E3%81%AE%E5%A3%B0%E3%82%82%0A%E3%83%BBOnboard%20Memory%20Manager%E3%81%A7%E3%81%AE%E8%A8%AD%E5%AE%9A%E4%BF%9D%E5%AD%98%E3%81%8C%E4%BE%BF%E5%88%A9%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1819218.html",
@@ -190193,7 +190193,7 @@
         "text": "私のSS Sensei RAWも同じ挙動をしていたので、この裏技を試したら直りました。\n今後の参照用にメモ：黒い小さなホイール（2）の溝に向けて、小さな金属パーツ（3、画像の赤色部分）を配置するのを忘れないでください。これでスクロールにノッチ感が戻ります。パーツ（1）は基板にハンダ付けされた3本の金属脚を持つ黒いパーツです。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.com/articles/ocn_1485192.html",
     "x_intent_url": "https://x.com/intent/tweet?text=SteelSeries%20Sensei%E3%82%84Rival%E3%81%A7%E5%A4%9A%E7%99%BA%E3%81%99%E3%82%8B%E3%80%8C%E3%83%9B%E3%82%A4%E3%83%BC%E3%83%AB%E3%81%8C8%E3%83%8E%E3%83%83%E3%83%81%E3%81%94%E3%81%A8%E3%81%AB%E9%80%86%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%97%E3%81%99%E3%82%8B%E3%80%8D%E4%B8%8D%E5%85%B7%E5%90%88%E3%81%AE%E5%8E%9F%E5%9B%A0%E3%81%A8%E5%AF%BE%E5%87%A6%E6%B3%95%E3%82%92%E8%A7%A3%E8%AA%AC%EF%BC%81%0A%0A%E3%83%BB%E5%8E%9F%E5%9B%A0%E3%81%AF%E3%82%A8%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC%E5%86%85%E9%83%A8%E3%81%AE%E3%82%B0%E3%83%AA%E3%82%B9%E5%9B%BA%E7%9D%80%E3%81%A8%E3%83%94%E3%83%B3%E3%81%AE%E6%8E%A5%E8%A7%A6%E5%9C%A7%E4%BD%8E%E4%B8%8B%0A%E3%83%BB%E5%88%86%E8%A7%A3%E6%B8%85%E6%8E%83%E3%81%A8%E3%83%94%E3%83%B3%E3%81%AE%E5%BE%AE%E8%AA%BF%E6%95%B4%E3%81%A7%E5%AE%8C%E5%85%A8%E4%BF%AE%E5%BE%A9%E5%8F%AF%E8%83%BD%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1485192.html",
@@ -190444,7 +190444,7 @@
         "text": "言いたいことは分かるけど、このレジストリ変更は1箇所だけでめちゃくちゃ簡単だよ。現在の設定値をメモしておいて、さっき挙げた数値を試すだけ。違いが感じられなければ元に戻せばいい。開いて編集するのに2〜3分しかかからないし、再起動してゲームを起動するだけだ。試してみてダメならやめればいいだけで何の害もないよ。自分の環境では、ポーリングレート4000Hzでマウスのキビキビ感（スナップ感）が足りなく感じていたのがこれで本当に改善された。いくつか数値を試してみたけど、デフォルト設定からの変化はかなり明確だったよ。プラセボなんかじゃなくてフレンド何人かにも試してもらったけどみんな同じことを言っていた。選ぶ数値によって、流れるような滑らかさ（Smoothness）になるか、よりキレのあるスナップ感になるかのどちらかが得られるんだ。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.com/articles/ocn_1819146.html",
     "x_intent_url": "https://x.com/intent/tweet?text=VALORANT%E3%81%A7%E6%80%A5%E3%81%AB%E6%84%9F%E5%BA%A6%E3%81%8C%E9%80%9F%E3%81%8F%E6%84%9F%E3%81%98%E3%81%9F%E3%82%8A%E6%B5%AE%E9%81%8A%E6%84%9F%E3%81%8C%E5%87%BA%E3%82%8B%E5%8E%9F%E5%9B%A0%E3%81%A8%E5%AF%BE%E7%AD%96%0A%0A%E3%83%BB%E3%83%91%E3%83%83%E3%83%89%E7%AB%AF%E3%81%8B%E3%82%89%E7%AB%AF%E3%81%A7360%E5%BA%A6%E5%9B%9E%E3%82%8B%E7%89%A9%E7%90%86%E3%83%86%E3%82%B9%E3%83%88%E3%81%A7%E3%83%97%E3%83%A9%E3%82%BB%E3%83%9C%E3%81%8B%E5%88%A4%E5%88%A5%0A%E3%83%BB%E6%A0%BC%E5%AE%89%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AEPAW3395%20SE%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E7%89%B9%E6%9C%89%E3%81%AE%E6%8C%99%E5%8B%95%E3%83%96%E3%83%AC%0A%E3%83%BB%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%AE2.4GHz%E9%9B%BB%E6%B3%A2%E5%B9%B2%E6%B8%89%E3%82%84USB%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%E3%83%BC%E3%81%AE%E5%B8%AF%E5%9F%9F%E7%AB%B6%E5%90%88%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1819146.html",
@@ -190595,7 +190595,7 @@
         "text": "それで結局、誰かこのマウス買った人いる？気になっているのは、Amazonで商品を「カートに入れる」をクリックした時、保証会社による3年間の保険オプションが提示されないことなんだよね。でもAlseyeの冷却ファンみたいな他の製品をカートに入れると、自動的に保証会社による3年間保証（保険）のオプションが表示されるんだ。追加の保険がないとマウスは1年保証にしかならないけど、他のマウスブランドはたいてい2年保証だと思ってたよ。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.com/articles/ocn_1809240.html",
     "x_intent_url": "https://x.com/intent/tweet?text=%E6%B5%B7%E5%A4%96%E3%81%A7%E8%A9%B1%E9%A1%8C%E3%81%AE%E3%83%A1%E3%82%AB%E3%83%8B%E3%82%AB%E3%83%AB%E3%81%AA%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%83%9E%E3%82%A6%E3%82%B9%E3%80%8CGravastar%E3%80%8D%E3%81%AE%E8%A9%95%E5%88%A4%E3%81%A8%E3%81%AF%EF%BC%9F%E6%B5%B7%E5%A4%96%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%81%AE%E8%A9%95%E4%BE%A1%E3%82%92%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%EF%BC%81%0A%0A%E3%83%BB%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AB%E3%83%BC%E7%AD%89%E3%81%A7%E6%9C%89%E5%90%8D%E3%81%AA%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E3%81%AE%E3%83%9E%E3%82%A6%E3%82%B9%E5%8F%82%E5%85%A5%0A%E3%83%BB%E3%83%AC%E3%83%93%E3%83%A5%E3%82%A2%E3%83%BC%E3%81%AE%E8%A9%95%E4%BE%A1%E5%BE%85%E3%81%A1%E3%81%A7%E8%B3%BC%E5%85%A5%E3%82%92%E6%8E%A7%E3%81%88%E3%82%8B%E5%A3%B0%E5%A4%9A%E6%95%B0%0A%E3%83%BBAmazon%E3%81%A7%E3%81%AE%E5%BB%B6%E9%95%B7%E4%BF%9D%E8%A8%BC%E3%81%AE%E5%AF%BE%E8%B1%A1%E5%A4%96%E3%81%AB%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%82%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1809240.html",
@@ -190893,7 +190893,7 @@
         "text": "Microsoft自身のドキュメントは、PMv1がビットマップスケーリングを強制するというあなたの主張と矛盾しています。このハードコードされた60Hz制限という話は一体どこから得たのですか？さらに重要なこととして、これらの変更の前後で実際に表示されたフレームタイムや入力遅延を測定したのでしょうか、それともこの説明全体がゲームの体感に基づいているだけなのでしょうか？"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.com/articles/bb_15802.html",
     "x_intent_url": "https://x.com/intent/tweet?text=Windows%E3%81%AE%E3%80%8CPer-Monitor%20v1%E3%80%8D%E3%81%8C%E5%85%A5%E5%8A%9B%E9%81%85%E5%BB%B6%E3%81%A8%E3%82%B9%E3%82%BF%E3%83%83%E3%82%BF%E3%83%AA%E3%83%B3%E3%82%B0%E3%81%AE%E5%8E%9F%E5%9B%A0%E3%81%A8%E3%81%84%E3%81%86%E4%B8%BB%E5%BC%B5%E3%81%8C%E6%B5%B7%E5%A4%96%E3%81%A7%E8%A9%B1%E9%A1%8C%E3%81%AB%E3%80%82%0A%0A%E3%83%BB%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AA%E5%A4%89%E6%9B%B4%E3%81%A7v2%E3%81%AB%E5%BC%B7%E5%88%B6%E7%A7%BB%E8%A1%8C%E3%81%99%E3%82%8B%E6%89%8B%E6%B3%95%E3%81%8C%E6%8F%90%E6%A1%88%E3%81%95%E3%82%8C%E3%82%8B%0A%E3%83%BB%E3%81%97%E3%81%8B%E3%81%97%E3%80%8C%E3%83%97%E3%83%A9%E3%82%B7%E3%83%BC%E3%83%9C%E3%80%8D%E3%80%8C%E5%8A%B9%E6%9E%9C%E3%81%AA%E3%81%97%E3%80%8D%E3%81%A8%E6%87%90%E7%96%91%E7%9A%84%E3%81%AA%E5%A3%B0%E3%81%8C%E5%A4%9A%E6%95%B0%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_15802.html",
@@ -191122,10 +191122,1533 @@
         "text": "自分の場合はG HUBが勝手に終了することによって変化していることに気づきました。アンインストールしてからは問題が起きていません。G HUBの代替ソフトウェアを使ってからずっと快適です。"
       }
     ],
-    "status": "draft",
+    "status": "published",
     "x_posted": false,
     "article_url": "https://aimswamp.com/articles/ocn_1815626.html",
     "x_intent_url": "https://x.com/intent/tweet?text=%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AE%E6%84%9F%E8%A6%9A%E3%81%8C%E6%97%A5%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E5%A4%89%E3%82%8F%E3%82%8B%E5%8E%9F%E5%9B%A0%E3%81%A8%E3%81%AF%EF%BC%9FOverclock.net%E3%81%AE%E6%A4%9C%E8%A8%BC%E3%81%BE%E3%81%A8%E3%82%81%EF%BC%81%0A%0A%E3%83%BBG%20HUB%E3%81%AE%E3%83%90%E3%83%83%E3%82%AF%E3%82%B0%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89%E7%95%B0%E5%B8%B8%E7%B5%82%E4%BA%86%E3%82%84%E3%83%97%E3%83%AD%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E8%AA%A4%E5%88%87%E3%82%8A%E6%9B%BF%E3%81%88%0A%E3%83%BBUSB%E3%83%9D%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%88%E3%81%AE%E3%82%B8%E3%83%83%E3%82%BF%E3%83%BC%E3%82%84%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%AC%E3%82%B9%E5%B9%B2%E6%B8%89%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1815626.html",
     "created_at": "2026-12-25T02:30:16.755712+00:00"
+  },
+  {
+    "id": "ocn_1818809",
+    "subreddit": "MouseReview",
+    "source": "Overclock.net (Mice)",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "[Testing Data] Actual vs Advertised Polling Rates - 15 Popular Gaming Mice",
+    "selftext_en": "I've been testing polling rates on various mice using a browser-based\ntool I built (mousepollingratetest.com). Here's the data:\n| Mouse | Advertised | Actual Avg | Low 5% | Stability |\n|--------------------------|------------|------------|--------|-----------|\n| Logitech G Pro X SL 2 | 4000Hz | 3982Hz | 3845Hz | 99.2% |\n| Razer Viper V3 Pro | 8000Hz | 7845Hz | 7102Hz | 98.1% |\n| Razer DeathAdder V3 | 8000Hz | 7921Hz | 7650Hz...\n[Testing Data] Actual vs Advertised Polling Rates - 15 Popular Gaming Mice",
+    "image_urls": [],
+    "score": 5,
+    "num_comments": 5,
+    "permalink": "https://www.overclock.net/threads/testing-data-actual-vs-advertised-polling-rates-15-popular-gaming-mice.1818809/",
+    "comments": [
+      "[+1] So in other words, most companies report their polling rates accurately, within tolerance most likely.\nNice to know there isn't yet another group of companies ripping us all off.",
+      "[+1] Corsair is notorious for advertising fake high polling rate for some of their mice, like this and this , this , this , this , this . Also plain weirdness like this where RGB lighting screws with the polling.\nAlso shows that trusting these online polling \"tests\" is a waste of time.",
+      "[+1] My Lamzu Atlantis Mini 4k\ngets only 1k.\nOther test sides / programs are ok with 4k.",
+      "[+1] Yeah it also only offers a 1 year warranty.. Hmm I wonder why they don’t trust their products enough for atleast a 2 year warranty.",
+      "[+1] Weirdly enough I own 4 mice you tested and the mouse I love the most is the Logitech GPX Superlight 2. I only play CS2 which I used 8k hz for a good year before realizing 2k feels the same for me. Playing with 400DPI is a good reason why the difference is unnoticeable.\nFor CS2 pro’s, the most used mouse is Logitech GPX SP2 : 22.18% of pros(189 players) and #2 is Razer Viper V3 Pro : 14.91% of pros(127 players)"
+    ],
+    "comment_tree": [
+      {
+        "id": "ocn_p29555292",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "So in other words, most companies report their polling rates accurately, within tolerance most likely.\nNice to know there isn't yet another group of companies ripping us all off.",
+        "body_ja": "つまり、ほとんどの企業は許容誤差の範囲内で正確にポーリングレートを報告しているということだね。また別の企業グループに騙されているわけじゃないと知れてよかったよ。"
+      },
+      {
+        "id": "ocn_p29555391",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Corsair is notorious for advertising fake high polling rate for some of their mice, like this and this , this , this , this , this . Also plain weirdness like this where RGB lighting screws with the polling.\nAlso shows that trusting these online polling \"tests\" is a waste of time.",
+        "body_ja": "Corsairはこれとかこれ、これ、これ、これ、これみたいに、一部のマウスで偽りの高ポーリングレートを宣伝していることで悪名高いよ。それに、RGBライティングがポーリングレートに悪影響を及ぼすみたいな明らかにおかしな事例もある。\nあと、こういうオンラインのポーリングレート「テスト」を信用するのは時間の無駄だということも示しているね。"
+      },
+      {
+        "id": "ocn_p29555527",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "My Lamzu Atlantis Mini 4k\ngets only 1k.\nOther test sides / programs are ok with 4k.",
+        "body_ja": "自分のLamzu Atlantis Mini 4kだと1k（1000Hz）しか出ない。\n他のテストサイトやプログラムなら4k（4000Hz）がちゃんと出るんだけどね。"
+      },
+      {
+        "id": "ocn_p29556074",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Yeah it also only offers a 1 year warranty.. Hmm I wonder why they don’t trust their products enough for atleast a 2 year warranty.",
+        "body_ja": "ああ、それに保証期間も1年しか付けてないんだよね…うーん、なんで少なくとも2年保証を付けられるほど自社製品を信頼していないんだろうね。"
+      },
+      {
+        "id": "ocn_p29556072",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Weirdly enough I own 4 mice you tested and the mouse I love the most is the Logitech GPX Superlight 2. I only play CS2 which I used 8k hz for a good year before realizing 2k feels the same for me. Playing with 400DPI is a good reason why the difference is unnoticeable.\nFor CS2 pro’s, the most used mouse is Logitech GPX SP2 : 22.18% of pros(189 players) and #2 is Razer Viper V3 Pro : 14.91% of pros(127 players)",
+        "body_ja": "不思議なことに、テストされたマウスのうち4つを持っているんだけど、一番気に入っているのはLogicool G PRO X SUPERLIGHT 2だね。自分はCS2しかプレイしないんだけど、8000Hzを1年間しっかり使ったあとで、自分にとっては2000Hzと同じ感覚だと気づいたよ。400DPIでプレイしているのが、違いが分からない大きな理由だね。\nCS2のプロで最も使われているマウスはLogicool G PRO X SUPERLIGHT 2で22.18%（189人）、2位はRazer Viper V3 Proで14.91%（127人）だよ。"
+      }
+    ],
+    "title_ja": "ゲーミングマウス15機種の公称値vs実測ポーリングレート検証データと海外勢の反応",
+    "hook_ja": "自作のブラウザツールで人気ゲーミングマウス15機種の実測ポーリングレートを計測したデータがOverclock.netで共有された。多くのメーカーが公称値に近い数値を出す一方、ブラウザ計測の信頼性や、400DPI環境での8000Hzと2000Hzの体感差についても議論されている。",
+    "op_post_ja": "自作したブラウザベースのツール（mousepollingratetest.com）を使って、さまざまなマウスのポーリングレートをテストしてきました。以下がそのデータです：\n\n| マウス | 公称値 | 実測平均 | 下位5% | 安定性 |\n|--------------------------|------------|------------|--------|-----------|\n| Logicool G PRO X SUPERLIGHT 2 | 4000Hz | 3982Hz | 3845Hz | 99.2% |\n| Razer Viper V3 Pro | 8000Hz | 7845Hz | 7102Hz | 98.1% |\n| Razer DeathAdder V3 | 8000Hz | 7921Hz | 7650Hz...",
+    "consensus_points": [
+      "主要メーカーの多くは公称値どおり（誤差範囲内）のポーリングレートを出力している",
+      "ブラウザベースのオンライン計測ツールは環境やマウスによって正確に出ない場合があり、過信は禁物",
+      "400DPIなどのローセンシ環境では、8000Hzと2000Hzの体感差はほとんど分からないという声もある"
+    ],
+    "detailed_analysis_ja": "【1. 公称値と実測ポーリングレートの関係】\nスレ主（OP）が提示した検証データでは、Logicool G PRO X SUPERLIGHT 2（公称4000Hzに対し実測平均3982Hz、安定性99.2%）やRazer Viper V3 Pro（公称8000Hzに対し実測平均7845Hz、安定性98.1%）、Razer DeathAdder V3（公称8000Hzに対し実測平均7921Hz）など、主要ブランドのハイエンド機が公称値に非常に近い数値を記録している。これに対しコメント欄では「ほとんどのメーカーは許容誤差の範囲内で正確にポーリングレートを報告しており、不当に水増ししているわけではないと分かって安心した」という肯定的な反応が見られた。\n\n【2. ブラウザ計測ツールの限界と注意点】\n一方で、オンライン上のブラウザ計測ツールに対する懐疑的な意見も複数寄せられている。Lamzu Atlantis Mini 4kのユーザーからは「他のテストサイトや専用プログラムでは問題なく4000Hzが出るのに、このツールでは1000Hzしか出ない」という報告があり、ブラウザの仕様や環境によって高ポーリングレートが正しく計測されないケースが指摘された。また、Corsairの一部マウスが公称値どおりのポーリングレートを出せていない事例や、RGBライティングがポーリングレートに悪影響を与える事例を挙げつつ、「オンラインのポーリングレートテストを信用するのは時間の無駄だ」と厳しく評価する声もある。\n\n【3. 高ポーリングレートとDPI・競技シーンの実態】\n実際のプレイにおける体感差については、CS2（Counter-Strike 2）のみをプレイするユーザーから興味深い体験談が語られている。8000Hzを1年間使い続けた結果「2000Hzと変わらない」と感じるようになり、その理由として「400DPIでプレイしているため差が分かりにくい」点を挙げている。高ポーリングレートはセンサーが十分なデータ量を送れる高DPI環境ほど恩恵が出やすいため、400DPIのような低DPI設定では2000Hz以上にしても違いを体感しにくい。また同氏は、CS2プロシーンでの使用率データにも触れ、1位がLogicool G PRO X SUPERLIGHT 2（22.18%・189人）、2位がRazer Viper V3 Pro（14.91%・127人）であることを紹介している。",
+    "devices": [
+      {
+        "name": "Logicool G PRO X SUPERLIGHT 2",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "公称4000Hzに対して実測平均3982Hz・安定性99.2%と極めて優秀な数値を記録。CS2プロシーンで使用率1位（22.18%）を誇り、ユーザーからも最もお気に入りのマウスとして高く評価されている。"
+      },
+      {
+        "name": "Razer Viper V3 Pro",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "公称8000Hzに対して実測平均7845Hz・安定性98.1%を記録。CS2プロシーンでも使用率2位（14.91%）の人気モデルとして言及されている。"
+      },
+      {
+        "name": "Razer DeathAdder V3",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "公称8000Hzに対して実測平均7921Hzと公称値に非常に近い実測データを記録している。"
+      },
+      {
+        "name": "Lamzu Atlantis Mini 4k",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "他のテストサイトや専用プログラムでは4000Hzが正常に出るものの、今回紹介されたブラウザツールでは1000Hzしか計測されなかったと報告されている。"
+      }
+    ],
+    "x_main_post": "人気マウス15機種の公称vs実測ポーリングレート検証が話題。\n・GPX SL2は4000Hzに対し実測3982Hz（安定性99.2%）\n・Viper V3 Proは8000Hzに対し実測7845Hz\n・400DPIでは8000Hzと2000Hzの差が分からないとの声も",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "マウスの8000Hzって本当に数値どおりに出てるのだ？",
+        "caption": "8000Hzは本当に出てる？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "Overclock.netで人気マウス15機種の実測データが公開されたよ！",
+        "caption": "15機種の実測データが公開"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "おお！LogicoolやRazerはどうだったのだ？",
+        "caption": "大手メーカーの結果は？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "GPX SL2は4000Hzに対して実測3982Hz、Viper V3 Proは8000Hzに対して7845Hzで、ほぼ公称値どおりだったんだよね！",
+        "caption": "ほぼ公称値どおりの優秀さ"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ、400DPIで使ってる人からは8000Hzと2000Hzの違いが分からないって声もあるよ！",
+        "caption": "低DPIだと差が分かりにくい"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "なるほど！ブラウザの計測ツールは正確なのだ？",
+        "caption": "ブラウザ計測は正確？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "Lamzu Atlantis Mini 4kで1000Hzしか出ない報告もあるから、オンライン計測の過信には気をつけてね！",
+        "caption": "ブラウザ計測の過信に注意"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "ocn_p29555292",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "つまり、ほとんどの企業は許容誤差の範囲内で正確にポーリングレートを報告しているということだね。また別の企業グループに騙されているわけじゃないと知れてよかったよ。"
+      },
+      {
+        "id": "ocn_p29555391",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Corsairはこれとかこれ、これ、これ、これ、これみたいに、一部のマウスで偽りの高ポーリングレートを宣伝していることで悪名高いよ。それに、RGBライティングがポーリングレートに悪影響を及ぼすみたいな明らかにおかしな事例もある。\nあと、こういうオンラインのポーリングレート「テスト」を信用するのは時間の無駄だということも示しているね。"
+      },
+      {
+        "id": "ocn_p29555527",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "自分のLamzu Atlantis Mini 4kだと1k（1000Hz）しか出ない。\n他のテストサイトやプログラムなら4k（4000Hz）がちゃんと出るんだけどね。"
+      },
+      {
+        "id": "ocn_p29556074",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ああ、それに保証期間も1年しか付けてないんだよね…うーん、なんで少なくとも2年保証を付けられるほど自社製品を信頼していないんだろうね。"
+      },
+      {
+        "id": "ocn_p29556072",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "不思議なことに、テストされたマウスのうち4つを持っているんだけど、一番気に入っているのはLogicool G PRO X SUPERLIGHT 2だね。自分はCS2しかプレイしないんだけど、8000Hzを1年間しっかり使ったあとで、自分にとっては2000Hzと同じ感覚だと気づいたよ。400DPIでプレイしているのが、違いが分からない大きな理由だね。\nCS2のプロで最も使われているマウスはLogicool G PRO X SUPERLIGHT 2で22.18%（189人）、2位はRazer Viper V3 Proで14.91%（127人）だよ。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/ocn_1818809.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E4%BA%BA%E6%B0%97%E3%83%9E%E3%82%A6%E3%82%B915%E6%A9%9F%E7%A8%AE%E3%81%AE%E5%85%AC%E7%A7%B0vs%E5%AE%9F%E6%B8%AC%E3%83%9D%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%88%E6%A4%9C%E8%A8%BC%E3%81%8C%E8%A9%B1%E9%A1%8C%E3%80%82%0A%E3%83%BBGPX%20SL2%E3%81%AF4000Hz%E3%81%AB%E5%AF%BE%E3%81%97%E5%AE%9F%E6%B8%AC3982Hz%EF%BC%88%E5%AE%89%E5%AE%9A%E6%80%A799.2%25%EF%BC%89%0A%E3%83%BBViper%20V3%20Pro%E3%81%AF8000Hz%E3%81%AB%E5%AF%BE%E3%81%97%E5%AE%9F%E6%B8%AC7845Hz%0A%E3%83%BB400DPI%E3%81%A7%E3%81%AF8000Hz%E3%81%A82000Hz%E3%81%AE%E5%B7%AE%E3%81%8C%E5%88%86%E3%81%8B%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E3%81%AE%E5%A3%B0%E3%82%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1818809.html",
+    "created_at": "2026-12-25T16:05:27.863809+00:00"
+  },
+  {
+    "id": "ocn_1209888",
+    "subreddit": "MouseReview",
+    "source": "Overclock.net (Mice)",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Cyborg M.M.O.7 Gaming Mouse",
+    "selftext_en": "HELLO All,\nHas any one heard of this mouse, I need a new one and I love to play BF3 type game and do regular web surfing and things. This is the details of the mouse, if not, any recommendations on the best mouse out there...\nCyborg M.M.O.7 Gaming Mouse",
+    "image_urls": [],
+    "score": 8,
+    "num_comments": 8,
+    "permalink": "https://www.overclock.net/threads/cyborg-m-m-o-7-gaming-mouse.1209888/",
+    "comments": [
+      "[+1] Quote:\nThis is more for MMOs, if you want one for shooters you might want to look into the RAT 3 / 5 / 7",
+      "[+1] thanks bud, I don't mean to sound dumb, but I had no idea what an M M O is, lol I do like either the Logitech G700 or the CYBORG RAT 9",
+      "[+1] Quote:\ngo for the rat 7 over the 9, the 9 has had tons of connection problems, and poor battery life. I love my RAT 7\nthe mmo Massivly multiplayer online ( world of warcraft, starwars the old republic, etc ) are games where tons of extra mice buttons can help you out, for average FPS type games, you are fine with the standard rat.\nwas also comparing on buying the g700 or the rat, went with the rat, and glad i did. ( logitech has been dropping the ball on their mice recently IMO )",
+      "[+1] Quote:\nThanks,\nI can't stand the MMO games, and I think your right on the Logitech. I have used Logitech for years and they don't seem to last\nas they used too! I think I'll do the RAT 7, thanks again.\nMichael\nAny opinion on a great Case for my PC'c final build, part!",
+      "[+1] I just picked up a rat 7. I love the features, but honestly, I can't seem to find a configuration that's comfortable for me. Also, the software could be improved. Out of all the mouse software I've used, I like Razer's the best. It's a shame most of their mice don't stack up. They have some winners, but the majority are not that great. Logitech is number 2 in my software book.\nBasically you can set as many different profiles as you want, and within each profile, you have three different modes that are switched with a dedicated button. This button cannot be reprogrammed. It's nice, but you have to select profiles manually. Razer and Logitech both have the option to tie profiles to specific applications. Basically if I select a profile for firefox.exe, it knows when I'm using firefox and switches to that profile. The rat software doesn't do this.",
+      "[+1] Quote:\ndoes yours have the 6400 DPI\nhttp://www.amazon.com/Cyborg-T-7-Gaming-Mouse-MAC/dp/B003CP0BHM\nI just found out other sites are selling the RAT 7 with the 5600 DPI still.",
+      "[+1] Quote:\nIt does. Is there a difference?",
+      "[+1] Hi! We're Mad Catz. If anyone still around from this thread, come join us on our discord.\nWould be nice to reconnect with the brothers and talk about our new MMO 7+"
+    ],
+    "comment_tree": [
+      {
+        "id": "ocn_p16368684",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nThis is more for MMOs, if you want one for shooters you might want to look into the RAT 3 / 5 / 7",
+        "body_ja": "引用：\nこれはどちらかというとMMO向けのマウスだね。もしシューティングゲーム（FPS）向けのマウスが欲しいなら、RAT 3 / 5 / 7 あたりを検討したほうがいいと思うよ。"
+      },
+      {
+        "id": "ocn_p16368711",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "thanks bud, I don't mean to sound dumb, but I had no idea what an M M O is, lol I do like either the Logitech G700 or the CYBORG RAT 9",
+        "body_ja": "ありがとう！無知に聞こえたら申し訳ないんだけど、MMOが何なのか全然知らなかったんだ笑。Logicool G700かCYBORG RAT 9のどちらかが気になっているよ。"
+      },
+      {
+        "id": "ocn_p16368761",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\ngo for the rat 7 over the 9, the 9 has had tons of connection problems, and poor battery life. I love my RAT 7\nthe mmo Massivly multiplayer online ( world of warcraft, starwars the old republic, etc ) are games where tons of extra mice buttons can help you out, for average FPS type games, you are fine with the standard rat.\nwas also comparing on buying the g700 or the rat, went with the rat, and glad i did. ( logitech has been dropping the ball on their mice recently IMO )",
+        "body_ja": "引用：\n9よりもRAT 7を選んだほうがいいよ。9は接続の問題が頻繁に起きていて、バッテリー持ちも悪いんだ。俺はRAT 7をすごく気に入って使ってるよ。\nMMO（Massively Multiplayer Online：World of WarcraftやStar Wars: The Old Republicなど）は、大量の追加マウスボタンが役に立つゲームだけど、標準的なFPS系のゲームなら普通のRATで十分さ。\n俺もG700とRATのどちらを買うか比較検討していたんだけど、RATにして大正解だったよ。（個人的にLogicoolは最近マウスのクオリティが落ちていると思う）"
+      },
+      {
+        "id": "ocn_p16369281",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Quote:\nThanks,\nI can't stand the MMO games, and I think your right on the Logitech. I have used Logitech for years and they don't seem to last\nas they used too! I think I'll do the RAT 7, thanks again.\nMichael\nAny opinion on a great Case for my PC'c final build, part!",
+        "body_ja": "引用：\nありがとう！\nMMOゲームは全然ダメなんだ、それにLogicoolについての意見もその通りだと思う。何年もLogicoolを使ってきたけど、以前ほど長持ちしなくなった気がするよ！RAT 7にすると思う、重ねて感謝するよ。\nMichael\nあと、PCの最終ビルドパーツ用に素晴らしいPCケースの意見があれば教えてほしい！"
+      },
+      {
+        "id": "ocn_p16369353",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I just picked up a rat 7. I love the features, but honestly, I can't seem to find a configuration that's comfortable for me. Also, the software could be improved. Out of all the mouse software I've used, I like Razer's the best. It's a shame most of their mice don't stack up. They have some winners, but the majority are not that great. Logitech is number 2 in my software book.\nBasically you can set as many different profiles as you want, and within each profile, you have three different modes that are switched with a dedicated button. This button cannot be reprogrammed. It's nice, but you have to select profiles manually. Razer and Logitech both have the option to tie profiles to specific applications. Basically if I select a profile for firefox.exe, it knows when I'm using firefox and switches to that profile. The rat software doesn't do this.\nYou can also program the buttons for just about any keyboard key, but you can't have special functions like play/pause, mute, volume up and down, and a host of others that Logitech gives you. You'll either need a fancy work around if you want those functions (like I do) or you'll have to use one of their preset profiles. Don't get me wrong, the preset profiles are actually pretty darn good. They're available on the cyborg website for download, and there's dozens of them. I just wish you could get the special functions on your own, and have it switch automatically.\nIt's a fantastic mouse, but I think I might be returning mine for either a G700 or a G9x.",
+        "body_ja": "最近RAT 7を買ったばかりだよ。機能自体は気に入っているんだけど、正直なところ自分にとって快適と思えるセッティングが見つからないんだ。あと、ソフトウェアももっと改善できると思う。今まで使ってきたマウスソフトウェアの中では、Razerのものが一番好きだな。彼らのマウスの大部分が期待外れなのは残念だけどね。素晴らしいモデルもいくつかあるけど、大半はそこまで良くない。ソフトウェアの良さで言えばLogicoolが2位かな。\n基本的にプロファイルは好きなだけ作成できて、各プロファイル内で専用ボタンを使って3つの異なるモードを切り替えられる。このモード切り替えボタン自体は再割り当てできない。悪くはないんだけど、プロファイルを手動で選択しなきゃいけないんだよね。RazerやLogicoolは特定のアプリケーションにプロファイルを紐付けるオプションがある。つまり、firefox.exe用のプロファイルを選んでおけば、Firefoxを使っていることを認識して自動でそのプロファイルに切り替えてくれる。RATのソフトウェアはこれができないんだ。\nあと、キーボードのほぼすべてのキーをボタンに割り当てられるけど、再生/一時停止、ミュート、音量調節など、Logicoolが提供しているような特殊機能を割り当てることができない。そういう機能を使いたい場合は（俺みたいに）、かなり複雑な回避策を使うか、プリセットプロファイルを使うしかない。誤解しないでほしいんだけど、プリセットプロファイル自体はかなり出来が良いんだ。Cyborgのウェブサイトからダウンロードできて、何十種類も用意されている。ただ、自分好みの特殊機能を設定して、それを自動切り替えできればいいのになと思うよ。\n素晴らしいマウスではあるけど、G700かG9xに買い換えるために返品しようか考えているところだ。"
+      },
+      {
+        "id": "ocn_p16369378",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Quote:\ndoes yours have the 6400 DPI\nhttp://www.amazon.com/Cyborg-T-7-Gaming-Mouse-MAC/dp/B003CP0BHM\nI just found out other sites are selling the RAT 7 with the 5600 DPI still.",
+        "body_ja": "引用：\n君のマウスは6400 DPIのモデルかい？\nhttp://www.amazon.com/Cyborg-T-7-Gaming-Mouse-MAC/dp/B003CP0BHM\n他のサイトではまだ5600 DPIのRAT 7が売られているのを見つけたんだ。"
+      },
+      {
+        "id": "ocn_p16370004",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nIt does. Is there a difference?",
+        "body_ja": "引用：\n6400 DPIのモデルだよ。何か違いがあるの？"
+      },
+      {
+        "id": "ocn_p29555408",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Hi! We're Mad Catz. If anyone still around from this thread, come join us on our discord.\nWould be nice to reconnect with the brothers and talk about our new MMO 7+",
+        "body_ja": "こんにちは！Mad Catzです。このスレッドを見ている人がまだいたら、ぜひ私たちのDiscordに参加してください。\n昔からの仲間に再会して、新しいMMO 7+について話せたら嬉しいです。"
+      }
+    ],
+    "title_ja": "FPS用途でのCyborg M.M.O.7およびRAT 7の評価とLogicool G700との比較検討",
+    "hook_ja": "BF3やWebブラウジング用途でCyborg M.M.O.7を検討しているスレ主に対し、コミュニティがMMO向け多ボタンマウスとFPS向けマウス（RAT 7 / G700など）の違いやソフトウェアの仕様を解説しています。",
+    "op_post_ja": "皆さん、こんにちは。\nこのマウスについて聞いたことがある方はいますか？新しいマウスが必要で、BF3のようなゲームをプレイしたり通常のWebサーフィンなどを楽しむのが好きです。これがそのマウスの詳細ですが、もしご存知なければ、現在手に入る最高のマウスについておすすめはありますか？\nCyborg M.M.O.7 ゲーミングマウス",
+    "consensus_points": [
+      "MMO向けマウス（M.M.O.7など）の大量のボタンは一般的なFPS用途には不要であり、FPSにはRAT 7などの標準モデルが適している",
+      "RAT 9（ワイヤレス）は接続問題やバッテリー持ちに難があるため、有線のRAT 7を選ぶ方が推奨される",
+      "Mad Catz（Cyborg）の専用ソフトウェアは自動プロファイル切り替えや特定のメディア機能の割当においてLogicoolやRazerより機能面で劣る場合がある"
+    ],
+    "detailed_analysis_ja": "本スレッドでは、多角的なカスタマイズ性が特徴のCyborg（Mad Catz）製マウス「RAT」シリーズおよび「M.M.O.7」について、FPS（Battlefield 3等）や普段使いにおける適正が議論されています。\n\n【1. MMO向け多ボタンマウスとFPS向けマウスの機能的違い】\n「Cyborg M.M.O.7」は、Massively Multiplayer Online（MMO）ゲームでの使用を前提とした超多機能・多ボタンマウスです。しかし、Battlefield 3をはじめとするFPS用途においては、これほど多くのボタンはかえって誤操作の原因となりやすく、重量や形状のバランスからも標準的な「RAT 7」などのFPS向けモデルが適していると認識されています。\n\n【2. ワイヤレス（RAT 9）と有線（RAT 7）の信頼性比較】\n同シリーズのワイヤレスモデルである「RAT 9」については、当時のワイヤレス技術特有の接続の不安定さやバッテリー寿命の短さが指摘されています。そのため、競技的なプレイや長時間の使用においては、有線モデルである「RAT 7」を選択することがコミュニティ内で推奨されています。\n\n【3. ドライバ・ソフトウェアの機能面と形状適合性】\nマウスのハードウェア形状は可変式で魅力的であるものの、人によってはしっくりくる設定を見つけにくいというフィードバックがあります。また、ソフトウェア面においては、特定アプリケーションの起動に連動した自動プロファイル切り替え機能や、メディアキー（音量調整や再生/停止等）のカスタマイズ性において、Razer SynapseやLogicoolのソフトウェアに一歩譲ると評価されています。",
+    "devices": [
+      {
+        "name": "Mad Catz Cyborg M.M.O.7",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "多ボタンを備えたMMO向けのマウス。FPSゲーム用途においてはボタン数が過剰と評価されている。"
+      },
+      {
+        "name": "Mad Catz Cyborg R.A.T. 7",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "優れたカスタマイズ性を備えた有線マウス。FPS用途において高い評価を得ているが、ソフトウェアの仕様やフィット感には好みが分かれる。"
+      },
+      {
+        "name": "Mad Catz Cyborg R.A.T. 9",
+        "category": "mouse",
+        "sentiment": "negative",
+        "comment_ja": "ワイヤレスモデルだが、接続の不安定さやバッテリー寿命の短さが指摘されている。"
+      },
+      {
+        "name": "Mad Catz Cyborg R.A.T. 3",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "シューティングゲーム向けのエントリー選択肢として言及されている。"
+      },
+      {
+        "name": "Mad Catz Cyborg R.A.T. 5",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "FPS用途の候補として言及されている。"
+      },
+      {
+        "name": "Logicool G700",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "R.A.T. 7との比較対象として挙げられており、自動プロファイル切り替えなどのソフトウェア機能が評価されている。"
+      },
+      {
+        "name": "Logicool G9x",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "R.A.T. 7からの乗り換え先候補として名前が挙げられている。"
+      }
+    ],
+    "x_main_post": "FPS用途にMMO系多ボタンマウスは過剰？海外掲示板の議論まとめ\n・M.M.O.7の大量ボタンはFPS非推奨、RAT 7等の標準形状が最適\n・RAT 9等のワイヤレスは接続不具合やバッテリー持ちに難あり\n・自動プロファイル切替はLogicoolが有利",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "FPS用にMMOマウスって使えるのだ？",
+        "caption": "FPSにMMOマウス？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "結論から言うと、FPSなら普通のボタン数のマウスがおすすめだよ！",
+        "caption": "通常モデルがおすすめ"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "ボタンが多い方が便利そうなのだ？",
+        "caption": "ボタン多い方が良い？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "多すぎると誤操作しやすくて重くなっちゃうんだよね。",
+        "caption": "誤操作や重さの原因に"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "RAT 7みたいな有線モデルがFPSには適してるって言われてるよ！",
+        "caption": "有線のRAT 7が最適"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "なるほど、用途に合わせるのが大事なのだ！",
+        "caption": "用途に合わせるのが大切"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただソフトの使い勝手はLogicoolに軍配が上がるから気をつけてね！",
+        "caption": "ソフト機能に注意"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "ocn_p16368684",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "引用：\nこれはどちらかというとMMO向けのマウスだね。もしシューティングゲーム（FPS）向けのマウスが欲しいなら、RAT 3 / 5 / 7 あたりを検討したほうがいいと思うよ。"
+      },
+      {
+        "id": "ocn_p16368711",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "ありがとう！無知に聞こえたら申し訳ないんだけど、MMOが何なのか全然知らなかったんだ笑。Logicool G700かCYBORG RAT 9のどちらかが気になっているよ。"
+      },
+      {
+        "id": "ocn_p16368761",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "引用：\n9よりもRAT 7を選んだほうがいいよ。9は接続の問題が頻繁に起きていて、バッテリー持ちも悪いんだ。俺はRAT 7をすごく気に入って使ってるよ。\nMMO（Massively Multiplayer Online：World of WarcraftやStar Wars: The Old Republicなど）は、大量の追加マウスボタンが役に立つゲームだけど、標準的なFPS系のゲームなら普通のRATで十分さ。\n俺もG700とRATのどちらを買うか比較検討していたんだけど、RATにして大正解だったよ。（個人的にLogicoolは最近マウスのクオリティが落ちていると思う）"
+      },
+      {
+        "id": "ocn_p16369281",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "引用：\nありがとう！\nMMOゲームは全然ダメなんだ、それにLogicoolについての意見もその通りだと思う。何年もLogicoolを使ってきたけど、以前ほど長持ちしなくなった気がするよ！RAT 7にすると思う、重ねて感謝するよ。\nMichael\nあと、PCの最終ビルドパーツ用に素晴らしいPCケースの意見があれば教えてほしい！"
+      },
+      {
+        "id": "ocn_p16369353",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "最近RAT 7を買ったばかりだよ。機能自体は気に入っているんだけど、正直なところ自分にとって快適と思えるセッティングが見つからないんだ。あと、ソフトウェアももっと改善できると思う。今まで使ってきたマウスソフトウェアの中では、Razerのものが一番好きだな。彼らのマウスの大部分が期待外れなのは残念だけどね。素晴らしいモデルもいくつかあるけど、大半はそこまで良くない。ソフトウェアの良さで言えばLogicoolが2位かな。\n基本的にプロファイルは好きなだけ作成できて、各プロファイル内で専用ボタンを使って3つの異なるモードを切り替えられる。このモード切り替えボタン自体は再割り当てできない。悪くはないんだけど、プロファイルを手動で選択しなきゃいけないんだよね。RazerやLogicoolは特定のアプリケーションにプロファイルを紐付けるオプションがある。つまり、firefox.exe用のプロファイルを選んでおけば、Firefoxを使っていることを認識して自動でそのプロファイルに切り替えてくれる。RATのソフトウェアはこれができないんだ。\nあと、キーボードのほぼすべてのキーをボタンに割り当てられるけど、再生/一時停止、ミュート、音量調節など、Logicoolが提供しているような特殊機能を割り当てることができない。そういう機能を使いたい場合は（俺みたいに）、かなり複雑な回避策を使うか、プリセットプロファイルを使うしかない。誤解しないでほしいんだけど、プリセットプロファイル自体はかなり出来が良いんだ。Cyborgのウェブサイトからダウンロードできて、何十種類も用意されている。ただ、自分好みの特殊機能を設定して、それを自動切り替えできればいいのになと思うよ。\n素晴らしいマウスではあるけど、G700かG9xに買い換えるために返品しようか考えているところだ。"
+      },
+      {
+        "id": "ocn_p16369378",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "引用：\n君のマウスは6400 DPIのモデルかい？\nhttp://www.amazon.com/Cyborg-T-7-Gaming-Mouse-MAC/dp/B003CP0BHM\n他のサイトではまだ5600 DPIのRAT 7が売られているのを見つけたんだ。"
+      },
+      {
+        "id": "ocn_p16370004",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "引用：\n6400 DPIのモデルだよ。何か違いがあるの？"
+      },
+      {
+        "id": "ocn_p29555408",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "こんにちは！Mad Catzです。このスレッドを見ている人がまだいたら、ぜひ私たちのDiscordに参加してください。\n昔からの仲間に再会して、新しいMMO 7+について話せたら嬉しいです。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/ocn_1209888.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=FPS%E7%94%A8%E9%80%94%E3%81%ABMMO%E7%B3%BB%E5%A4%9A%E3%83%9C%E3%82%BF%E3%83%B3%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AF%E9%81%8E%E5%89%B0%EF%BC%9F%E6%B5%B7%E5%A4%96%E6%8E%B2%E7%A4%BA%E6%9D%BF%E3%81%AE%E8%AD%B0%E8%AB%96%E3%81%BE%E3%81%A8%E3%82%81%0A%E3%83%BBM.M.O.7%E3%81%AE%E5%A4%A7%E9%87%8F%E3%83%9C%E3%82%BF%E3%83%B3%E3%81%AFFPS%E9%9D%9E%E6%8E%A8%E5%A5%A8%E3%80%81RAT%207%E7%AD%89%E3%81%AE%E6%A8%99%E6%BA%96%E5%BD%A2%E7%8A%B6%E3%81%8C%E6%9C%80%E9%81%A9%0A%E3%83%BBRAT%209%E7%AD%89%E3%81%AE%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%AC%E3%82%B9%E3%81%AF%E6%8E%A5%E7%B6%9A%E4%B8%8D%E5%85%B7%E5%90%88%E3%82%84%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC%E6%8C%81%E3%81%A1%E3%81%AB%E9%9B%A3%E3%81%82%E3%82%8A%0A%E3%83%BB%E8%87%AA%E5%8B%95%E3%83%97%E3%83%AD%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E5%88%87%E6%9B%BF%E3%81%AFLogicool%E3%81%8C%E6%9C%89%E5%88%A9%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1209888.html",
+    "created_at": "2026-12-25T16:05:53.593854+00:00"
+  },
+  {
+    "id": "ocn_1818421",
+    "subreddit": "MousepadReview",
+    "source": "Overclock.net (Mice)",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "I’m looking for the ideal mouse for my unusual grip",
+    "selftext_en": "Hey, I’m looking for the ideal mouse for my unusual grip shown in the picture. My hand size is 18×9cm. I mainly play FPS games, especially CS2, where I use 800 DPI and 1.20 sensitivity. My mouse pad is the Artisan Type-99.\nI’m left-handed, but I don’t need side buttons at all. As you can see in the picture, is this some kind of unusual palm grip or something else? What mouse would you recommend? zowie fk2-dw? atk a9 air? or something else?\n[ATTACH...\nI’m looking for the ideal mouse for my unusual grip",
+    "image_urls": [],
+    "score": 13,
+    "num_comments": 13,
+    "permalink": "https://www.overclock.net/threads/i%E2%80%99m-looking-for-the-ideal-mouse-for-my-unusual-grip.1818421/",
+    "comments": [
+      "[+1] I don't think you need a special mouse for that grip. I think there are more important factors. Check the threads & reviews I posted here.",
+      "[+1] Live near a micro center? They have a whole row for mouse fondling.",
+      "[+1] Viper V2 Pro. No big hump in the way. Rather flat. White ones get faster issues with the scrollwheel, is my experience.",
+      "[+1] how about a \"vertical\" one, for example like this Amazon.com: BeWishes Ergonomic Left-Handed Wireless Vertical Mouse, 2.4G, 3 Adjustable DPI (800/1200/1600), Specially for Left Handers : Electronics",
+      "[+1] XRTFY MZ1",
+      "[+1] Feel lucky\nhttps://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fweburbanist.com%2Fwp-content%2Fuploads%2F2010%2F01%2FLobster.gif&f=1&ipt=96d4a1dea846fbac7e05f4b93dd2a7f0cf8effe4047861d2828c843cf1561a1a",
+      "[+1] I have the same grip as you my friend and the only mouse i could ever find to fit my (our) grip is the razr basilisk v3. The logitech g502 is similar, but the grip is better with the razr imho. Also the build quality on the logitech is trash, went though 3 mice and the left click button would go out after 2 months of use and the battery is not as good.\nAh just read the latter part of your post and saw your left handed. Its hard to find anything for your grip being left handed.\npossibly .",
+      "[+1] I actually stopped buying razor mice because of build quality. It was long ago though. I get the impression they fixed it. At issue were plastic springs (not fiberglass filled, but pure plastic which did not last. Having your $80 mouse die after a few months sucks) They don't use em anymore I understand. Non fatiguing fibreglass filled plastics are fine.",
+      "[+1] I saw this thing about the way a person uses a pen sometimes being sometimes indicative of stuff like autism or adhd. Might apply to mice too. I understand it’s not a direct enough correlation to be used as a diagnosis tool.",
+      "[+1] I like the shape of my steelseries sensei raw mouse, it's very flat so my writst is not torgued up (i do use a wrist bean bag too), great sensors and all, it does have side buttons but i don't use them. i've had it for at least 10 years, it's as good as ever.",
+      "[+1] Serious.......they are now using plastic springs instead of metal? What level of psyops is this? Usually it's spread by Russia or Chyna here but Razer now using plastic springs....... I am now trapped in a world of disbelief .\nMaybe this is because it's worth well below $100USD, hence they go extremely cheapo for the simps, wanting to own anything Made by Razer. I don't buy them anymore, especially after their DA V3 model.",
+      "[+1] No. They went FROM plastic TO metal. I’m an old."
+    ],
+    "comment_tree": [
+      {
+        "id": "ocn_p29537639",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I don't think you need a special mouse for that grip. I think there are more important factors. Check the threads & reviews I posted here.",
+        "body_ja": "その持ち方のために特別なマウスが必要だとは思わないな。もっと重要な要素があるはずだ。ここに投稿したスレッドやレビューをチェックしてみてくれ。"
+      },
+      {
+        "id": "ocn_p29537641",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Live near a micro center? They have a whole row for mouse fondling.",
+        "body_ja": "Micro Centerの近くに住んでいるかい？あそこにはマウスを触って試せるコーナーがずらりと並んでいるぞ。"
+      },
+      {
+        "id": "ocn_p29537846",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Viper V2 Pro. No big hump in the way. Rather flat. White ones get faster issues with the scrollwheel, is my experience.",
+        "body_ja": "Viper V2 Proはどうだ。邪魔になるような大きなコブがなくて、かなり平らだよ。自分の経験だと、白いモデルはスクロールホイールの不具合が早く起きやすいけどね。"
+      },
+      {
+        "id": "ocn_p29538681",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "how about a \"vertical\" one, for example like this Amazon.com: BeWishes Ergonomic Left-Handed Wireless Vertical Mouse, 2.4G, 3 Adjustable DPI (800/1200/1600), Specially for Left Handers : Electronics",
+        "body_ja": "「縦型」のマウスはどうだろう？例えばAmazonにあるこういう左利き用のワイヤレスエルゴノミクス垂直マウスみたいなやつさ。"
+      },
+      {
+        "id": "ocn_p29538722",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "XRTFY MZ1",
+        "body_ja": "XTRFY MZ1"
+      },
+      {
+        "id": "ocn_p29538738",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Feel lucky\nhttps://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fweburbanist.com%2Fwp-content%2Fuploads%2F2010%2F01%2FLobster.gif&f=1&ipt=96d4a1dea846fbac7e05f4b93dd2a7f0cf8effe4047861d2828c843cf1561a1a",
+        "body_ja": "運がいいと思ってくれよ。\nhttps://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fweburbanist.com%2Fwp-content%2Fuploads%2F2010%2F01%2FLobster.gif&f=1&ipt=96d4a1dea846fbac7e05f4b93dd2a7f0cf8effe4047861d2828c843cf1561a1a"
+      },
+      {
+        "id": "ocn_p29538959",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I have the same grip as you my friend and the only mouse i could ever find to fit my (our) grip is the razr basilisk v3. The logitech g502 is similar, but the grip is better with the razr imho. Also the build quality on the logitech is trash, went though 3 mice and the left click button would go out after 2 months of use and the battery is not as good.\nAh just read the latter part of your post and saw your left handed. Its hard to find anything for your grip being left handed.\npossibly .",
+        "body_ja": "友よ、自分も君と同じ持ち方をしていて、自分たちのその持ち方に合う唯一見つけられたマウスはRazer Basilisk V3なんだ。Logicool G502も似ているけど、個人的にはRazerの方が握り心地が良いね。それにLogicoolのビルドクオリティは最悪で、3台も買い替える羽目になって、左クリックボタンは2ヶ月使用しただけでダメになったしバッテリーの持ちも良くない。\nあ、投稿の後半を今読んで君が左利きだと気づいたよ。左利きでその持ち方に合うものを見つけるのは難しいね。たぶん……。"
+      },
+      {
+        "id": "ocn_p29539392",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I actually stopped buying razor mice because of build quality. It was long ago though. I get the impression they fixed it. At issue were plastic springs (not fiberglass filled, but pure plastic which did not last. Having your $80 mouse die after a few months sucks) They don't use em anymore I understand. Non fatiguing fibreglass filled plastics are fine.",
+        "body_ja": "自分はビルドクオリティの問題でRazer製マウスを買うのをやめたんだ。昔の話だけどね。今は改善されたという印象を持っているよ。当時はプラスチック製スプリング（グラスファイバー入りではなく、長持ちしない純粋なプラスチック）が問題だったんだ。80ドルもするマウスが数ヶ月で壊れるなんて最悪だからね。今はもうそれらは使っていないと理解しているよ。疲労感のないグラスファイバー入りのプラスチックなら問題ない。"
+      },
+      {
+        "id": "ocn_p29538998",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I saw this thing about the way a person uses a pen sometimes being sometimes indicative of stuff like autism or adhd. Might apply to mice too. I understand it’s not a direct enough correlation to be used as a diagnosis tool.",
+        "body_ja": "ペンの持ち方が自閉症やADHDの傾向を示すことがあるっていう話を見たことがあるよ。マウスにも当てはまるかもしれないね。診断ツールとして使えるほど直接的な相関関係ではないとは理解しているけどさ。"
+      },
+      {
+        "id": "ocn_p29539388",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I like the shape of my steelseries sensei raw mouse, it's very flat so my writst is not torgued up (i do use a wrist bean bag too), great sensors and all, it does have side buttons but i don't use them. i've had it for at least 10 years, it's as good as ever.",
+        "body_ja": "SteelSeries Sensei Rawの形が好きなんだ。すごく平らだから手首が変にねじれないし（手首用のビーンバッグも使っているけど）、センサーも素晴らしくてね。サイドボタンはあるけど使っていないよ。少なくとも10年使っているけど、今でも買った当時と同じように最高だよ。"
+      },
+      {
+        "id": "ocn_p29546163",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Serious.......they are now using plastic springs instead of metal? What level of psyops is this? Usually it's spread by Russia or Chyna here but Razer now using plastic springs....... I am now trapped in a world of disbelief .\nMaybe this is because it's worth well below $100USD, hence they go extremely cheapo for the simps, wanting to own anything Made by Razer. I don't buy them anymore, especially after their DA V3 model.",
+        "body_ja": "マジか……。彼らは今、金属の代わりにプラスチック製スプリングを使っているのか？一体何の心理戦だよ？普段こういうのはロシアや中国の仕業だが、Razerがプラスチック製スプリングを使っているとは……。信じられない世界に閉じ込められてしまった気分だ。\nひょっとすると100米ドルを大きく下回る価値しかないからで、Razer製なら何でも欲しがる信者向けに極限までコストカットしているせいかもしれないね。自分はもう買わないよ、特にDA V3モデルが出てからはね。"
+      },
+      {
+        "id": "ocn_p29546321",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "No. They went FROM plastic TO metal. I’m an old.",
+        "body_ja": "いや違うよ。プラスチックから金属に移行したんだ。私は古い人間だからね。"
+      }
+    ],
+    "title_ja": "特殊な握り方をする左利きプレイヤーに最適なゲーミングマウスの選び方",
+    "hook_ja": "特殊な持ち方と左利きという条件に悩むユーザーに対し、Overclock.netのメンバーが実体験をもとにアドバイスを寄せました。平らな形状のマウスやエルゴノミクス製品の可能性について議論されています。",
+    "op_post_ja": "やあ、画像に載せたような自分の変わった持ち方にぴったりの理想的なマウスを探しているんだ。手のサイズは18×9cm。主にFPSをプレイしていて、特にCS2では800 DPI、感度1.20を使っている。マウスパッドはARTISAN 99式だよ。\n僕は左利きなんだけど、サイドボタンは一切必要ないんだ。写真で見てもらえる通り、これはいわゆる特殊なかぶせ持ちなのか、それとも別の持ち方なんだろうか？どのマウスがおすすめかな？ZOWIE FK2-DW？ATK A9 Air？それとも他のやつが良いかな？\n[添付画像...]\n自分の変わった持ち方にぴったりの理想的なマウスを探しているんだ。",
+    "consensus_points": [
+      "特殊な持ち方だからといって必ずしも専用マウスが必要とは限らない点",
+      "背中のこんもりした隆起がなく、比較的平らな形状のマウスが選択肢になること",
+      "左利きかつ特殊な持ち方に対応するマウス選びの難しさ"
+    ],
+    "detailed_analysis_ja": "【1. 特殊な持ち方と左利きにおけるマウス選びの難しさ】\nFPSコミュニティにおいて、手のサイズ（今回は18×9cm）や感度設定（CS2で800 DPI / 1.20）に加え、独自の持ち方をするユーザーのギア選びは常に難航します。特に左利きである場合、左右対称モデルやエルゴノミクスモデルの選択肢が限られるため、海外フォーラムでは長年議論の種となっています。\n\n【2. フラットな形状とエルゴノミクスデザインの比較】\nスレッド内では、背中の隆起が少なく平らな形状を持つRazer Viper V2 ProやSteelSeries Sensei Rawといったモデルが挙げられています。これらは手首への負担や独特な接触面を持つグリップに対して適応しやすい特徴があります。一方で、多ボタンエルゴノミクス形状であるRazer Basilisk V3やLogicool G502を引き合いに出す声もありましたが、左利きという制約や耐久性・ビルドクオリティに関する議論も交わされています。\n\n【3. 実店舗での試用とビルドクオリティの変遷】\n北米であればMicro Centerのような実店舗で実際にマウスに触れてみる（Mouse fondling）ことが強く推奨されています。また、ゲーミングマウスの内部パーツ（メカニカルスイッチやスプリング構造の材質変更など）の歴史についても言及され、ブランドごとの信頼性や個人の経験に基づく意見が交わされました。",
+    "devices": [
+      {
+        "name": "ARTISAN 99式",
+        "category": "mousepad",
+        "sentiment": "neutral",
+        "comment_ja": "ユーザーが使用しているマウスパッドとして言及されている。"
+      },
+      {
+        "name": "Razer Viper V2 Pro",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "大きな隆起がなく比較的平らな形状をしており、フラットな握りを好むユーザーの選択肢として挙げられている。"
+      },
+      {
+        "name": "XTRFY MZ1",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "特殊な形状を持つマウスの候補として名前が挙げられている。"
+      },
+      {
+        "name": "Razer Basilisk V3",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "特殊な持ち方にフィットする形状として評価されているが、左利き用ではない点が課題とされる。"
+      },
+      {
+        "name": "Logicool G502",
+        "category": "mouse",
+        "sentiment": "negative",
+        "comment_ja": "形状はRazer Basilisk V3に似ているものの、ビルドクオリティや耐久性、バッテリー性能面で否定的な意見が寄せられている。"
+      },
+      {
+        "name": "SteelSeries Sensei Raw",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "手首がねじれにくい非常に平らな形状や優れたセンサーを備えており、長期間高く評価されている。"
+      }
+    ],
+    "x_main_post": "海外フォーラムで特殊な持ち方と左利きにおけるマウス選びが話題に！\n・背中のコブが少ないフラットな形状の活用\n・エルゴノミクス形状や実店舗での試用の重要性\n・耐久性やビルドクオリティに関するユーザーの経験談",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "特殊な持ち方をする左利きに合うマウスってあるのだ？",
+        "caption": "左利きのマウス選び"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "背中がフラットな形状のマウスが候補に挙がっているよ！",
+        "caption": "フラット形状が人気"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "具体的にどんなモデルがおすすめされているのだ？",
+        "caption": "おすすめモデルは？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "Viper V2 Proみたいな平らなマウスがいいって言われてるんだ！",
+        "caption": "Viper V2 Pro"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "あと実店舗で実際に触って確かめるのも推奨されてるよ！",
+        "caption": "実店舗で試そう"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "左利きだと選択肢が限られて大変なのだ！",
+        "caption": "選択肢がシビア"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ビルドクオリティや耐久性にも気をつけないとだね！",
+        "caption": "耐久性もチェック"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "ocn_p29537639",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "その持ち方のために特別なマウスが必要だとは思わないな。もっと重要な要素があるはずだ。ここに投稿したスレッドやレビューをチェックしてみてくれ。"
+      },
+      {
+        "id": "ocn_p29537641",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Micro Centerの近くに住んでいるかい？あそこにはマウスを触って試せるコーナーがずらりと並んでいるぞ。"
+      },
+      {
+        "id": "ocn_p29537846",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Viper V2 Proはどうだ。邪魔になるような大きなコブがなくて、かなり平らだよ。自分の経験だと、白いモデルはスクロールホイールの不具合が早く起きやすいけどね。"
+      },
+      {
+        "id": "ocn_p29538681",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "「縦型」のマウスはどうだろう？例えばAmazonにあるこういう左利き用のワイヤレスエルゴノミクス垂直マウスみたいなやつさ。"
+      },
+      {
+        "id": "ocn_p29538722",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "XTRFY MZ1"
+      },
+      {
+        "id": "ocn_p29538738",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "運がいいと思ってくれよ。\nhttps://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fweburbanist.com%2Fwp-content%2Fuploads%2F2010%2F01%2FLobster.gif&f=1&ipt=96d4a1dea846fbac7e05f4b93dd2a7f0cf8effe4047861d2828c843cf1561a1a"
+      },
+      {
+        "id": "ocn_p29538959",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "友よ、自分も君と同じ持ち方をしていて、自分たちのその持ち方に合う唯一見つけられたマウスはRazer Basilisk V3なんだ。Logicool G502も似ているけど、個人的にはRazerの方が握り心地が良いね。それにLogicoolのビルドクオリティは最悪で、3台も買い替える羽目になって、左クリックボタンは2ヶ月使用しただけでダメになったしバッテリーの持ちも良くない。\nあ、投稿の後半を今読んで君が左利きだと気づいたよ。左利きでその持ち方に合うものを見つけるのは難しいね。たぶん……。"
+      },
+      {
+        "id": "ocn_p29539392",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "自分はビルドクオリティの問題でRazer製マウスを買うのをやめたんだ。昔の話だけどね。今は改善されたという印象を持っているよ。当時はプラスチック製スプリング（グラスファイバー入りではなく、長持ちしない純粋なプラスチック）が問題だったんだ。80ドルもするマウスが数ヶ月で壊れるなんて最悪だからね。今はもうそれらは使っていないと理解しているよ。疲労感のないグラスファイバー入りのプラスチックなら問題ない。"
+      },
+      {
+        "id": "ocn_p29538998",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ペンの持ち方が自閉症やADHDの傾向を示すことがあるっていう話を見たことがあるよ。マウスにも当てはまるかもしれないね。診断ツールとして使えるほど直接的な相関関係ではないとは理解しているけどさ。"
+      },
+      {
+        "id": "ocn_p29539388",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "SteelSeries Sensei Rawの形が好きなんだ。すごく平らだから手首が変にねじれないし（手首用のビーンバッグも使っているけど）、センサーも素晴らしくてね。サイドボタンはあるけど使っていないよ。少なくとも10年使っているけど、今でも買った当時と同じように最高だよ。"
+      },
+      {
+        "id": "ocn_p29546163",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "マジか……。彼らは今、金属の代わりにプラスチック製スプリングを使っているのか？一体何の心理戦だよ？普段こういうのはロシアや中国の仕業だが、Razerがプラスチック製スプリングを使っているとは……。信じられない世界に閉じ込められてしまった気分だ。\nひょっとすると100米ドルを大きく下回る価値しかないからで、Razer製なら何でも欲しがる信者向けに極限までコストカットしているせいかもしれないね。自分はもう買わないよ、特にDA V3モデルが出てからはね。"
+      },
+      {
+        "id": "ocn_p29546321",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "いや違うよ。プラスチックから金属に移行したんだ。私は古い人間だからね。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/ocn_1818421.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E6%B5%B7%E5%A4%96%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0%E3%81%A7%E7%89%B9%E6%AE%8A%E3%81%AA%E6%8C%81%E3%81%A1%E6%96%B9%E3%81%A8%E5%B7%A6%E5%88%A9%E3%81%8D%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%83%9E%E3%82%A6%E3%82%B9%E9%81%B8%E3%81%B3%E3%81%8C%E8%A9%B1%E9%A1%8C%E3%81%AB%EF%BC%81%0A%E3%83%BB%E8%83%8C%E4%B8%AD%E3%81%AE%E3%82%B3%E3%83%96%E3%81%8C%E5%B0%91%E3%81%AA%E3%81%84%E3%83%95%E3%83%A9%E3%83%83%E3%83%88%E3%81%AA%E5%BD%A2%E7%8A%B6%E3%81%AE%E6%B4%BB%E7%94%A8%0A%E3%83%BB%E3%82%A8%E3%83%AB%E3%82%B4%E3%83%8E%E3%83%9F%E3%82%AF%E3%82%B9%E5%BD%A2%E7%8A%B6%E3%82%84%E5%AE%9F%E5%BA%97%E8%88%97%E3%81%A7%E3%81%AE%E8%A9%A6%E7%94%A8%E3%81%AE%E9%87%8D%E8%A6%81%E6%80%A7%0A%E3%83%BB%E8%80%90%E4%B9%85%E6%80%A7%E3%82%84%E3%83%93%E3%83%AB%E3%83%89%E3%82%AF%E3%82%AA%E3%83%AA%E3%83%86%E3%82%A3%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%81%AE%E7%B5%8C%E9%A8%93%E8%AB%87%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_1818421.html",
+    "created_at": "2026-12-25T16:06:15.495175+00:00"
+  },
+  {
+    "id": "bb_15920",
+    "subreddit": "FPSAimTrainer",
+    "source": "Blur Busters Forums",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "CS2 Mouse issues, need guru, BEGGING FOR HELP!",
+    "selftext_en": "Hi,\nNeed help regarding gaming mice problems.\nI play CS2 competetively and have done for 20+ years.\nIm having an issue where I setup any gaming mice in either desktop software or online software, it works great for 2/3 days, feels sharp and responsive and after that it just feels slightly delayed not 100% responsive. Almost like ive got a tiny bit less sensitivity, just doesnt feel natural anymore.\nThe only thing that will fix it is opening the software and reconnecting the mouse, then the sharpness is back but then 2/3 days later back to feeling crap again…\nIts almost like something windows or hardware stops my mouse profile from loading up properly even when onboard, or something that resets the profile on the mouse.\nIt happens to multiple mice ive used, VV4P, VV3P, GPX2, Pulsar ES xlite, Pulsar Xlite V3/V4, Beast X max etc etc\nI know for a fact its not a mouse issue, it must come from somwhere else.\nIve got a UPS as read a few people that had this issue regarding electricity fluctuations but that hasnt fix my issues....\nIve also just replaced my motherboard.\nAny ideas would be greatly appreciated please\nruining my gaming experience...\nHeres my specs:\n-Ryzen 7 9800x3d\n-INNO3D RTX 5070 TWIN X2 OC\n-ASUS ROG STRIX X870E-A GAMING WIFI7 NEO\n-Lian Li 011 Dynamic Mini Snow Edition\n-CORSAIR Vengeance White 32GB 6000MHz\n-CORSAIR NAUTILUS 360 RS ARGB\n-CORSAIR RS120 ARGB 120mm PWM Fans x6\n-CORSAIR SF Series (2024) 850W\n-Crucial P310 2TB M.2\n-Windows 11",
+    "image_urls": [],
+    "score": 8,
+    "num_comments": 8,
+    "permalink": "https://forums.blurbusters.com/viewtopic.php?t=15920",
+    "comments": [
+      "[+1] Check that the GPU is fully seated in the PCIe slot and isn’t tilted… If you’re using a riser cable, make sure it’s fully seated in the slot as well.\nI had the exact same problem, and it took me months to figure it out… The issue was related to PCIe error correction.\nBecause error correction doesn’t give you any indication that something is wrong. It simply retransmits the data, which causes the desync and makes the mouse feel like it’s moving through mud.\nI had to remove the GPU’s I/O bracket because the motherboard was sitting too low. So I had to bend the part of the bracket where the screws go upwards to make sure the GPU was properly seated in the PCIe slot.",
+      "[+1] Any chance you can post a picture of the modificaiton you had to do (bending part of the bracket) --> Just curious what you mean.",
+      "[+1] Question, are you able to actually fix the feeling/issue for 2-3 days at a time consistantly? Or does that only sometimes help. Because if you can actually correct it temporarily - I'd be interested in hearing hte exact steps you do to achieve that (even if temporarily).",
+      "[+1] Hi mate, thanks for your reply.\nIve literally just had my mobo replaced by a proffesional and he said everything seemed fine in terms of hardware.\nIts definitely sat properly.",
+      "[+1] Question, are you able to actually fix the feeling/issue for 2-3 days at a time consistantly? Or does that only sometimes help. Because if you can actually correct it temporarily - I'd be interested in hearing hte exact steps you do to achieve that (even if temporarily).\nYes so basically to fix the issue “temporarily” I have to connect to web software, reset mouse and re-apply all my settings, and then that works fine for about 48hours.\nBut for exemple when I was using Synapse, just opening the software closing it up and restarting pc would fix the issue, but again would only last 2/3days…",
+      "[+1] I tried disabling DCOM, never felt mouse sensitivity changing after\nTo disable Distributed COM: hit the Windows key, type dcomcnfg, Component Services > Computers > My Computer > Properties > Default Properties > uncheck Enable Distributed COM on this computer > Apply > Reboot.\nI have also had problems with Razer mice, they're pretty awful when it comes to software, last time I had something more egregious such as mouse click spamming\ncausing the mouse to freeze the image briefly and buffering the last click action until I stopped it by clicking again, I have fixed it by installing a 2017 Razer mouse driver manually through Device Manager, I do not have that driver on hand as I am on a phone typing this. The affected mouse was a Razer Deathadder V3.\nDo try disabling DCOM, one of the few settings that I found that wasn't some placebo bullshit, it's old enterprise management stuff and useless for CS and does affect mouse sensitivity, 2D or 3D environment.",
+      "[+1] Question, are you able to actually fix the feeling/issue for 2-3 days at a time consistantly? Or does that only sometimes help. Because if you can actually correct it temporarily - I'd be interested in hearing hte exact steps you do to achieve that (even if temporarily).\nYes so basically to fix the issue “temporarily” I have to connect to web software, reset mouse and re-apply all my settings, and then that works fine for about 48hours.\nBut for exemple when I was using Synapse, just opening the software closing it up and restarting pc would fix the issue, but again would only last 2/3days…\nWhich mouse are you currently using, and which web software are you referring to? Also, when you say you reset the mouse, do you mean a full factory reset followed by manually reapplying all your settings, or simply reloading your saved onboard profile?",
+      "[+1] You made a fatal mistake by asking experts for help—it’s like asking an expert for help in a mental hospital. Let me put it this way: within the scope of this forum and its topics, no tweak or program will help you. If you go to the “Electricity” subtopic, things aren’t all that great there either! No one has proven anything or solved anything in the past 15–16 years—and certainly not now—so if you’re expecting someone to help you, well, good luck!"
+    ],
+    "comment_tree": [
+      {
+        "id": "bb_p129396",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Check that the GPU is fully seated in the PCIe slot and isn’t tilted… If you’re using a riser cable, make sure it’s fully seated in the slot as well.\nI had the exact same problem, and it took me months to figure it out… The issue was related to PCIe error correction.\nBecause error correction doesn’t give you any indication that something is wrong. It simply retransmits the data, which causes the desync and makes the mouse feel like it’s moving through mud.\nI had to remove the GPU’s I/O bracket because the motherboard was sitting too low. So I had to bend the part of the bracket where the screws go upwards to make sure the GPU was properly seated in the PCIe slot.",
+        "body_ja": "GPUがPCIeスロットに完全に挿さっているか、傾いていないか確認してください…。ライザーケーブルを使っている場合は、スロットに完全に挿さっているかも確認を。\n全く同じ問題に直面し、突き止めるのに何ヶ月もかかりました…原因はPCIeのエラー訂正に関連するものでした。\nエラー訂正機能は、何かがおかしいという兆候を何も示しません。単にデータを再送するだけなので、それがデスインクを引き起こし、マウスが泥の中を動いているような感覚にさせます。\nマザーボードの位置が低すぎたため、GPUのI/Oブラケットを取り外す必要がありました。そのため、GPUがPCIeスロットに正しく挿さるように、ネジ留めするブラケットの部分を上向きに曲げなければなりませんでした。"
+      },
+      {
+        "id": "bb_p129399",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Any chance you can post a picture of the modificaiton you had to do (bending part of the bracket) --> Just curious what you mean.",
+        "body_ja": "あなたが行った改造（ブラケットの一部を曲げること）の写真の写真を投稿することは可能ですか？ --> どういう意味なのか気になります。"
+      },
+      {
+        "id": "bb_p129400",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Question, are you able to actually fix the feeling/issue for 2-3 days at a time consistantly? Or does that only sometimes help. Because if you can actually correct it temporarily - I'd be interested in hearing hte exact steps you do to achieve that (even if temporarily).",
+        "body_ja": "質問ですが、その違和感や問題を一度に2〜3日程度、一貫して直すことは実際に可能ですか？それとも、うまくいくのは時々だけでしょうか。もし一時的にでも実際に修正できるのであれば、それを達成するためにどのような正確な手順を踏んでいるのか聞いてみたいです（たとえ一時的であっても）。"
+      },
+      {
+        "id": "bb_p129409",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Hi mate, thanks for your reply.\nIve literally just had my mobo replaced by a proffesional and he said everything seemed fine in terms of hardware.\nIts definitely sat properly.",
+        "body_ja": "こんにちは、返信ありがとうございます。\nマザーボードはプロに交換してもらったばかりで、ハードウェアの観点からはすべて問題ないと言われました。\n確実に正しく装着されています。"
+      },
+      {
+        "id": "bb_p129410",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Question, are you able to actually fix the feeling/issue for 2-3 days at a time consistantly? Or does that only sometimes help. Because if you can actually correct it temporarily - I'd be interested in hearing hte exact steps you do to achieve that (even if temporarily).\nYes so basically to fix the issue “temporarily” I have to connect to web software, reset mouse and re-apply all my settings, and then that works fine for about 48hours.\nBut for exemple when I was using Synapse, just opening the software closing it up and restarting pc would fix the issue, but again would only last 2/3days…",
+        "body_ja": "質問ですが、その違和感や問題を一度に2〜3日程度、一貫して直すことは実際に可能でしょうか？それとも時々しか改善しませんか？もし一時的にでも修正できるなら、その正確な手順を聞いてみたいです。\nはい、基本的に問題を「一時的」に直すには、ウェブソフトに接続し、マウスをリセットして全設定を再適用する必要があり、そうすると約48時間はうまく機能します。\nしかし例えばSynapseを使っていた時は、ソフトを開いて閉じてPCを再起動するだけで直りましたが、やはり2、3日しか持ちませんでした…"
+      },
+      {
+        "id": "bb_p129424",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I tried disabling DCOM, never felt mouse sensitivity changing after\nTo disable Distributed COM: hit the Windows key, type dcomcnfg, Component Services > Computers > My Computer > Properties > Default Properties > uncheck Enable Distributed COM on this computer > Apply > Reboot.\nI have also had problems with Razer mice, they're pretty awful when it comes to software, last time I had something more egregious such as mouse click spamming\ncausing the mouse to freeze the image briefly and buffering the last click action until I stopped it by clicking again, I have fixed it by installing a 2017 Razer mouse driver manually through Device Manager, I do not have that driver on hand as I am on a phone typing this. The affected mouse was a Razer Deathadder V3.\nDo try disabling DCOM, one of the few settings that I found that wasn't some placebo bullshit, it's old enterprise management stuff and useless for CS and does affect mouse sensitivity, 2D or 3D environment.",
+        "body_ja": "DCOMを無効化したところ、その後マウス感度が変わる感覚は一切なくなりました。\nDistributed COMを無効にするには：Windowsキーを押して「dcomcnfg」と入力し、コンポーネントサービス > コンピューター > マイ コンピューター > プロパティ > 既定のプロパティ > 「このコンピューターで分散COMを有効にする」のチェックを外す > 適用 > 再起動します。\nRazerのマウスでも問題が起きたことがあり、ソフトウェアの出来がかなりひどいです。以前は、マウスのクリック連打によって画像が一時的にフリーズし、クリックをやめて再度クリックするまで最後のクリックアクションがバッファリングされるという、さらにひどい問題がありました。これはデバイスマネージャー経由で2017年のRazerマウスドライバーを手動でインストールして解決しました。スマホから打っているので、そのドライバーを手元には持っていません。影響を受けたマウスはRazer Deathadder V3でした。\nDCOMの無効化はぜひ試してみてください。気休めのプラシーボではない数少ない設定の一つで、古い企業向け管理機能でありCSや2D/3D環境にとって無意味でありながらマウス感度に影響を与えます。"
+      },
+      {
+        "id": "bb_p129492",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Question, are you able to actually fix the feeling/issue for 2-3 days at a time consistantly? Or does that only sometimes help. Because if you can actually correct it temporarily - I'd be interested in hearing hte exact steps you do to achieve that (even if temporarily).\nYes so basically to fix the issue “temporarily” I have to connect to web software, reset mouse and re-apply all my settings, and then that works fine for about 48hours.\nBut for exemple when I was using Synapse, just opening the software closing it up and restarting pc would fix the issue, but again would only last 2/3days…\nWhich mouse are you currently using, and which web software are you referring to? Also, when you say you reset the mouse, do you mean a full factory reset followed by manually reapplying all your settings, or simply reloading your saved onboard profile?",
+        "body_ja": "質問ですが、その違和感や問題を一度に2〜3日程度、一貫して直すことは実際に可能でしょうか？それとも時々しか改善しませんか？もし一時的にでも修正できるなら、その正確な手順を聞いてみたいです。\nはい、基本的に問題を「一時的」に直すには、ウェブソフトに接続し、マウスをリセットして全設定を再適用する必要があり、そうすると約48時間はうまく機能します。\nしかし例えばSynapseを使っていた時は、ソフトを開いて閉じてPCを再起動するだけで直りましたが、やはり2、3日しか持ちませんでした…\n現在どのマウスを使用しており、どのウェブソフトを指していますか？また、マウスをリセットすると言う場合、それはすべての設定を手動で再適用するフルファクトリーリセットのことですか、それとも単に保存されたオンボードプロファイルを再読み込みしているだけですか？"
+      },
+      {
+        "id": "bb_p129628",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "You made a fatal mistake by asking experts for help—it’s like asking an expert for help in a mental hospital. Let me put it this way: within the scope of this forum and its topics, no tweak or program will help you. If you go to the “Electricity” subtopic, things aren’t all that great there either! No one has proven anything or solved anything in the past 15–16 years—and certainly not now—so if you’re expecting someone to help you, well, good luck!",
+        "body_ja": "専門家に助けを求めるという致命的な間違いを犯しましたね—それは精神病院で専門家に助けを求めるようなものです。こう言い換えましょう。このフォーラムやトピックの範囲内では、どんな調整やプログラムもあなたを助けません。「電力」のサブトピックに行っても、そちらの状況もあまり良くありません！過去15〜16年の間、誰も何も証明したことはないし解決もしていません—現在も間違いなくそうです—ですから、誰かがあなたを助けてくれるのを期待しているなら、まあ、健闘を祈りますよ！"
+      }
+    ],
+    "title_ja": "数日でマウスの反応や感度が劣化する謎の不具合と、その対策について",
+    "hook_ja": "CS2を長年プレイするユーザーが、数日おきにマウスの挙動がおかしくなる現象に直面し、海外フォーラムで解決策を求めています。ソフトウェアの再接続やDCOMの無効化など、ハード・ソフト両面からの検証が行われています。",
+    "op_post_ja": "こんにちは。\nゲーミングマウスのトラブルについて助けを求めています。\n私はCS2を競技レベルで20年以上プレイしています。\n\nどんなゲーミングマウスを使っても、デスクトップアプリやウェブソフトで設定を行うと、最初の2、3日はキレが良くて応答性も完璧なのですが、それを過ぎるとわずかに遅延しているように感じられ、100%の応答性がなくなってしまうという問題に悩まされています。感度が少し落ちたような感じで、もう自然には感じられません。\n\nこれを直す唯一の方法は、ソフトウェアを開いてマウスを再接続することです。そうするとキレが戻るのですが、また2、3日経つとクソみたいなフィーリングに戻ってしまいます…。\n\nオンボードメモリを使用している時ですら、Windowsかハードウェアのどちらかがマウスプロファイルを正しく読み込めなくしているか、マウス上のプロファイルをリセットしてしまうような挙動です。\n\nこれは使用してきた複数のマウス（Razer Viper V4 Pro、Razer Viper V3 Pro、Logicool G PRO X SUPERLIGHT 2、Pulsar ES Xlite、Pulsar Xlite V3/V4、WLmouse Beast X Maxなどなど）で発生しています。\n\nマウス自体の問題ではないことは確実で、どこか別の原因から来ているはずです。\n電力の変動が原因だという書き込みを見たのでUPS（無停電電源装置）も導入しましたが、問題は解決しませんでした…。\nマザーボードも交換したばかりです。\n\n何かアイデアがあれば本当にありがたいです。\nゲーム体験が台無しになっています…。\n\n以下が私のスペックです：\n- Ryzen 7 9800X3D\n- INNO3D RTX 5070 TWIN X2 OC\n- ASUS ROG STRIX X870E-A GAMING WIFI7 NEO\n- Lian Li O11 Dynamic Mini Snow Edition\n- CORSAIR Vengeance White 32GB 6000MHz\n- CORSAIR NAUTILUS 360 RS ARGB\n- CORSAIR RS120 ARGB 120mm PWM Fans x6\n- CORSAIR SF Series (2024) 850W\n- Crucial P310 2TB M.2\n- Windows 11",
+    "consensus_points": [
+      "GPUがPCIeスロットに完全に挿さっていない、またはライザーケーブルの接続不良によるPCIeのエラー訂正（データ再送）が原因で、マウスの動作が重くなる（ぬるぬる動くような）現象が起きる場合がある。",
+      "WindowsのDCOM（Distributed COM）機能を無効化することで、マウス感度の変化を防げたという報告がある。",
+      "周辺機器の専用ソフト（Razer Synapseなど）やプロファイルの読み込み不具合が、数日おきの動作劣化を引き起こしている可能性がある。"
+    ],
+    "detailed_analysis_ja": "【1. ハードウェアの接続不良とPCIeエラー訂正の影響】\nスレッド内では、GPUやライザーケーブルの物理的な挿し込み不良が原因で、PCIeのエラー訂正機能が働き、データ再送によるデスインク（同期ズレ）を引き起こす可能性が指摘されています。エラー訂正はエラーの兆候を直接通知しないため、気づかないうちにマウスの動きが重く感じられる原因となります。\n\n【2. WindowsのDCOM機能による干渉】\n古い企業向け管理機能であるDCOM（Distributed COM）が、競技シューターの環境やマウス感度、2D/3D環境に悪影響を及ぼしているという指摘があります。実際にDCOMを無効化することで、マウス感度の変化が改善されたというユーザーが存在します。\n\n【3. ソフトウェアとプロファイルの挙動】\n多くのハイエンドマウス（Logicool G PRO X SUPERLIGHT 2やRazer Viper V3 Proなど）を使用しているにもかかわらず、数日おきにフィーリングが劣化する現象は、常駐ソフトやオンボードプロファイルの読み込みエラーが絡んでいる可能性が高いと議論されています。",
+    "devices": [
+      {
+        "name": "Logicool G PRO X SUPERLIGHT 2",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "複数のマウスと同様に、数日おきにマウスのレスポンスや感度が劣化する不具合が発生する環境で使用されている。"
+      },
+      {
+        "name": "Razer Viper V3 Pro",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "他のハイエンドマウスと同様に、ソフトウェアやプロファイルの読み込みに関連するとみられる遅延・感度の違和感の症状が報告されている。"
+      },
+      {
+        "name": "Razer Viper V4 Pro",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "数日おきにマウスの挙動が変化する環境において使用されている複数のマウスの一つとして言及されている。"
+      },
+      {
+        "name": "Pulsar Xlite V3",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "マウス自体の故障ではなく、PC環境やソフトウェアの要因が疑われる中で使用されている。"
+      },
+      {
+        "name": "WLmouse Beast X Max",
+        "category": "mouse",
+        "sentiment": "neutral",
+        "comment_ja": "環境起因の入力遅延や感度の違和感が発生する検証において使用された。"
+      }
+    ],
+    "x_main_post": "数日でマウスの感度や反応が劣化する謎の不具合と対策について\n・GPUのPCIeスロットの挿し込み不良やエラー訂正によるデスインクの可能性\n・WindowsのDCOM機能無効化による改善報告",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\nhttps://example.com/article",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "マウスの調子が良いのは最初だけで数日経つと悪くなるのだ…なにか解決策はないものか？",
+        "caption": "マウスの挙動がおかしい？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "海外のフォーラムでは、ハードの接続不良やWindowsの設定が原因として挙げられているんだよね！",
+        "caption": "海外猛者の結論"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "ハードの接続不良ってどういうことなのだ？",
+        "caption": "なぜそうなる？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "GPUがPCIeスロットにしっかり挿さっていないとエラー訂正が起きてマウスが重くなるからなんだよね！",
+        "caption": "ポイント①"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "あとはWindowsのDCOM機能を無効化するのも対策としておすすめされてるよ！",
+        "caption": "ポイント②"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "ソフトだけじゃなくてパーツの物理的な挿し込みも大事なんだな！",
+        "caption": "目からウロコ！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ、環境によっては根本的な解決が難しい問題もあるから気をつけてね！",
+        "caption": "注意点"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "bb_p129396",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "GPUがPCIeスロットに完全に挿さっているか、傾いていないか確認してください…。ライザーケーブルを使っている場合は、スロットに完全に挿さっているかも確認を。\n全く同じ問題に直面し、突き止めるのに何ヶ月もかかりました…原因はPCIeのエラー訂正に関連するものでした。\nエラー訂正機能は、何かがおかしいという兆候を何も示しません。単にデータを再送するだけなので、それがデスインクを引き起こし、マウスが泥の中を動いているような感覚にさせます。\nマザーボードの位置が低すぎたため、GPUのI/Oブラケットを取り外す必要がありました。そのため、GPUがPCIeスロットに正しく挿さるように、ネジ留めするブラケットの部分を上向きに曲げなければなりませんでした。"
+      },
+      {
+        "id": "bb_p129399",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "あなたが行った改造（ブラケットの一部を曲げること）の写真の写真を投稿することは可能ですか？ --> どういう意味なのか気になります。"
+      },
+      {
+        "id": "bb_p129400",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "質問ですが、その違和感や問題を一度に2〜3日程度、一貫して直すことは実際に可能ですか？それとも、うまくいくのは時々だけでしょうか。もし一時的にでも実際に修正できるのであれば、それを達成するためにどのような正確な手順を踏んでいるのか聞いてみたいです（たとえ一時的であっても）。"
+      },
+      {
+        "id": "bb_p129409",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "こんにちは、返信ありがとうございます。\nマザーボードはプロに交換してもらったばかりで、ハードウェアの観点からはすべて問題ないと言われました。\n確実に正しく装着されています。"
+      },
+      {
+        "id": "bb_p129410",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "質問ですが、その違和感や問題を一度に2〜3日程度、一貫して直すことは実際に可能でしょうか？それとも時々しか改善しませんか？もし一時的にでも修正できるなら、その正確な手順を聞いてみたいです。\nはい、基本的に問題を「一時的」に直すには、ウェブソフトに接続し、マウスをリセットして全設定を再適用する必要があり、そうすると約48時間はうまく機能します。\nしかし例えばSynapseを使っていた時は、ソフトを開いて閉じてPCを再起動するだけで直りましたが、やはり2、3日しか持ちませんでした…"
+      },
+      {
+        "id": "bb_p129424",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "DCOMを無効化したところ、その後マウス感度が変わる感覚は一切なくなりました。\nDistributed COMを無効にするには：Windowsキーを押して「dcomcnfg」と入力し、コンポーネントサービス > コンピューター > マイ コンピューター > プロパティ > 既定のプロパティ > 「このコンピューターで分散COMを有効にする」のチェックを外す > 適用 > 再起動します。\nRazerのマウスでも問題が起きたことがあり、ソフトウェアの出来がかなりひどいです。以前は、マウスのクリック連打によって画像が一時的にフリーズし、クリックをやめて再度クリックするまで最後のクリックアクションがバッファリングされるという、さらにひどい問題がありました。これはデバイスマネージャー経由で2017年のRazerマウスドライバーを手動でインストールして解決しました。スマホから打っているので、そのドライバーを手元には持っていません。影響を受けたマウスはRazer Deathadder V3でした。\nDCOMの無効化はぜひ試してみてください。気休めのプラシーボではない数少ない設定の一つで、古い企業向け管理機能でありCSや2D/3D環境にとって無意味でありながらマウス感度に影響を与えます。"
+      },
+      {
+        "id": "bb_p129492",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "質問ですが、その違和感や問題を一度に2〜3日程度、一貫して直すことは実際に可能でしょうか？それとも時々しか改善しませんか？もし一時的にでも修正できるなら、その正確な手順を聞いてみたいです。\nはい、基本的に問題を「一時的」に直すには、ウェブソフトに接続し、マウスをリセットして全設定を再適用する必要があり、そうすると約48時間はうまく機能します。\nしかし例えばSynapseを使っていた時は、ソフトを開いて閉じてPCを再起動するだけで直りましたが、やはり2、3日しか持ちませんでした…\n現在どのマウスを使用しており、どのウェブソフトを指していますか？また、マウスをリセットすると言う場合、それはすべての設定を手動で再適用するフルファクトリーリセットのことですか、それとも単に保存されたオンボードプロファイルを再読み込みしているだけですか？"
+      },
+      {
+        "id": "bb_p129628",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "専門家に助けを求めるという致命的な間違いを犯しましたね—それは精神病院で専門家に助けを求めるようなものです。こう言い換えましょう。このフォーラムやトピックの範囲内では、どんな調整やプログラムもあなたを助けません。「電力」のサブトピックに行っても、そちらの状況もあまり良くありません！過去15〜16年の間、誰も何も証明したことはないし解決もしていません—現在も間違いなくそうです—ですから、誰かがあなたを助けてくれるのを期待しているなら、まあ、健闘を祈りますよ！"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/bb_15920.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=%E6%95%B0%E6%97%A5%E3%81%A7%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AE%E6%84%9F%E5%BA%A6%E3%82%84%E5%8F%8D%E5%BF%9C%E3%81%8C%E5%8A%A3%E5%8C%96%E3%81%99%E3%82%8B%E8%AC%8E%E3%81%AE%E4%B8%8D%E5%85%B7%E5%90%88%E3%81%A8%E5%AF%BE%E7%AD%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%0A%E3%83%BBGPU%E3%81%AEPCIe%E3%82%B9%E3%83%AD%E3%83%83%E3%83%88%E3%81%AE%E6%8C%BF%E3%81%97%E8%BE%BC%E3%81%BF%E4%B8%8D%E8%89%AF%E3%82%84%E3%82%A8%E3%83%A9%E3%83%BC%E8%A8%82%E6%AD%A3%E3%81%AB%E3%82%88%E3%82%8B%E3%83%87%E3%82%B9%E3%82%A4%E3%83%B3%E3%82%AF%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%0A%E3%83%BBWindows%E3%81%AEDCOM%E6%A9%9F%E8%83%BD%E7%84%A1%E5%8A%B9%E5%8C%96%E3%81%AB%E3%82%88%E3%82%8B%E6%94%B9%E5%96%84%E5%A0%B1%E5%91%8A%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_15920.html",
+    "created_at": "2026-12-25T16:06:31.182931+00:00"
+  },
+  {
+    "id": "ocn_532835",
+    "subreddit": "MouseReview",
+    "source": "Overclock.net (Mice)",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Microsoft Sidewinder Mouse and X6 Keyboard Review",
+    "selftext_en": "Well hello there. I've decided to do a review on the Microsoft Sidewinder X6 keyboard and Sidewinder Mouse since I've been using the mouse for a while, and the keyboard for a few days. I have used the Highest end Razer mouse/keybaord (Lycosa/Lachesis) and although they are good, I much prefer the Microsoft set. First of all I'll review the Keyboard, then move on to the mouse.\nTHE KEYBOARD\n...\nMicrosoft Sidewinder Mouse and X6 Keyboard Review",
+    "image_urls": [],
+    "score": 12,
+    "num_comments": 12,
+    "permalink": "https://www.overclock.net/threads/microsoft-sidewinder-mouse-and-x6-keyboard-review.532835/",
+    "comments": [
+      "[+1] Why am I the only post? This was a great review.",
+      "[+1] I researched the X8 wireless Sidewinder mouse (I am assuming that is what you are talking about as you do not state what sidewinder mouse you are reviewing which is very odd) and came to the conclusion that it is too big and camps most people's hands after a reasonable gaming session, the bluetrack technology is really bad and does not track on many common surfaces and it lacks dpi compared to other mice in its price range.\nI went with the G500 as I had the G5 last and LOVED the design. I have never looked back.",
+      "[+1] Quote:\nOriginally Posted by xdanisx\nWhy am I the only post? This was a great review.\nThanks! Glad someone appreciates it\nQuote:\nOriginally Posted by Exostenza\nI researched the X8 wireless Sidewinder mouse (I am assuming that is what you are talking about as you do not state what sidewinder mouse you are reviewing which is very odd) and came to the conclusion that it is too big and camps most people's hands after a reasonable gaming session, the bluetrack technology is really bad and does not track on many common surfaces and it lacks dpi compared to other mice in its price range.\nI went with the G500 as I had the G5 last and LOVED the design. I have never looked back.\nThe mouse I reviewed is literally called the Microsoft Sidewinder Mouse..there are others called the X8 which is basically the same but wireless I think, the X5 and X3 which are not as nice as the X8 or the regular sidewinder. I thought it was weird but this mouse doesn't have any numbers associated it..it's just called the Sidewinder.",
+      "[+1] Not a fan of the sidwinder. Much to large of mouse. Side buttons are too far forward, and it's a laser. Like I said in other threads, feels like I'm using a brick.",
+      "[+1] Quote:\nOriginally Posted by dkev\nNot a fan of the sidwinder. Much to large of mouse. Side buttons are too far forward, and it's a laser. Like I said in other threads, feels like I'm using a brick.\nFair enough, I can see how one would come to that conclusion..my friends have said similar things. I like the button position, good for people with big hands\n. You know what they say about people with big hands...\nBig gloves. Sorry - had to\n.",
+      "[+1] I was bothered by your comment \"maybe it doesn't have 4000dpi like some of the newer ones, but 2000dpi is enough for most people out there.\" nobody needs more than 2000 CPI not even if you had a panel that could display over 4 or 5 million pixels which is greater than the largest IPS panels newegg carries in stock.\nyou have nothing to compare the brightness of the back lighting to, you didn't test the rollover, force or if the keycaps were laser etched, sub-dye or pad printed.\nyou didn't test the lift off distance, negative acceleration, prediction, center of gravity or mention if the buttons were tactile or clicky on the Sidewinder which is important for example on the Razer Diamondback series the side buttons are one piece and too tactile, they require a high amount of force to depress which results in the mouse moving because it only weighs 100 grams.\nyou made a couple statements about aesthetics which makes you sound biased so how can anyone take you seriously? who are you? people don't want to know about your experience and how aesthetically pleasing it is to you they want to know specifications. all these tests take a whole 5 minutes.",
+      "[+1] I just got the X6 and have had the Sidewinder mouse for some times and i love it. The keyboard compare to my G11 feel much better and i love the backlight but like you said its a bit cramped.",
+      "[+1] Quote:\nOriginally Posted by lmnop\nI was bothered by your comment \"maybe it doesn't have 4000dpi like some of the newer ones, but 2000dpi is enough for most people out there.\" nobody needs more than 2000 CPI not even if you had a panel that could display over 4 or 5 million pixels which is greater than the largest IPS panels newegg carries in stock.\nyou have nothing to compare the brightness of the back lighting to, you didn't test the rollover, force or if the keycaps were laser etched, sub-dye or pad printed.\nyou didn't test the lift off distance, negative acceleration, prediction, center of gravity or mention if the buttons were tactile or clicky on the Sidewinder which is important for example on the Razer Diamondback series the side buttons are one piece and too tactile, they require a high amount of force to depress which results in the mouse moving because it only weighs 100 grams.\nyou made a couple statements about aesthetics which makes you sound biased so how can anyone take you seriously? who are you? people don't want to know about your experience and how aesthetically pleasing it is to you they want to know specifications. all these tests take a whole 5 minutes.",
+      "[+1] Quote:\nOriginally Posted by lmnop\nI was bothered by your comment \"maybe it doesn't have 4000dpi like some of the newer ones, but 2000dpi is enough for most people out there.\" nobody needs more than 2000 CPI not even if you had a panel that could display over 4 or 5 million pixels which is greater than the largest IPS panels newegg carries in stock.\nyou have nothing to compare the brightness of the back lighting to, you didn't test the rollover, force or if the keycaps were laser etched, sub-dye or pad printed.\nyou didn't test the lift off distance, negative acceleration, prediction, center of gravity or mention if the buttons were tactile or clicky on the Sidewinder which is important for example on the Razer Diamondback series the side buttons are one piece and too tactile, they require a high amount of force to depress which results in the mouse moving because it only weighs 100 grams.\nyou made a couple statements about aesthetics which makes you sound biased so how can anyone take you seriously? who are you? people don't want to know about your experience and how aesthetically pleasing it is to you they want to know specifications. all these tests take a whole 5 minutes.",
+      "[+1] just buy logitech K260 or higher level maybe and shut up",
+      "[+1] nice!\nI will sure get one of this if I see it locally.",
+      "[+1] I’m not very sure how I ended up here. But I’m sitting in my Room right now. I in fact don’t even think u guys have ur accounts anymore. Still, I was born back in 2009. July to be exact. And I’ve got the Sidewinder Cable mouse for my pc setup. It’s my father’s, but he doesn’t have the time to play games anymore. I really like this mouse. Just found it yesterday, after not seeing it for like 3,5 Years. I love it and i didn’t even know that the Buttons were programmeble. Thanks very much tho. Maybe you’ll see this reply. And Merry Christmas!"
+    ],
+    "comment_tree": [
+      {
+        "id": "ocn_p7967167",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Why am I the only post? This was a great review.",
+        "body_ja": "なんで俺の投稿が唯一なんだ？これは素晴らしいレビューだったよ。"
+      },
+      {
+        "id": "ocn_p7967249",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I researched the X8 wireless Sidewinder mouse (I am assuming that is what you are talking about as you do not state what sidewinder mouse you are reviewing which is very odd) and came to the conclusion that it is too big and camps most people's hands after a reasonable gaming session, the bluetrack technology is really bad and does not track on many common surfaces and it lacks dpi compared to other mice in its price range.\nI went with the G500 as I had the G5 last and LOVED the design. I have never looked back.",
+        "body_ja": "X8ワイヤレスSidewinderマウスについて調べたんだけど（どのSidewinderマウスのレビューをしているか明記されていないので、おそらくそれのことだと思うけど）、妥当なゲームセッションのあとには大きすぎてほとんどの人の手に負担がかかるという結論に至ったよ。Bluetrackテクノロジーは本当に出来が悪くて多くの一般的な表面でトラッキングできないし、同価格帯の他のマウスに比べてDPIが不足している。\n私はG5の最後に使っていたデザインが大好きだったのでG500にしたよ。後悔したことは一度もないね。"
+      },
+      {
+        "id": "ocn_p7967384",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Quote:\nOriginally Posted by xdanisx\nWhy am I the only post? This was a great review.\nThanks! Glad someone appreciates it\nQuote:\nOriginally Posted by Exostenza\nI researched the X8 wireless Sidewinder mouse (I am assuming that is what you are talking about as you do not state what sidewinder mouse you are reviewing which is very odd) and came to the conclusion that it is too big and camps most people's hands after a reasonable gaming session, the bluetrack technology is really bad and does not track on many common surfaces and it lacks dpi compared to other mice in its price range.\nI went with the G500 as I had the G5 last and LOVED the design. I have never looked back.\nThe mouse I reviewed is literally called the Microsoft Sidewinder Mouse..there are others called the X8 which is basically the same but wireless I think, the X5 and X3 which are not as nice as the X8 or the regular sidewinder. I thought it was weird but this mouse doesn't have any numbers associated it..it's just called the Sidewinder.",
+        "body_ja": "引用：\nxdanisxの投稿\nなんで俺の投稿が唯一なんだ？これは素晴らしいレビューだったよ。\n\nありがとう！誰かが評価してくれて嬉しいよ。\n\n引用：\nExostenzaの投稿\nI researched the X8 wireless Sidewinder mouse...\n\n私がレビューしたマウスは文字通り「Microsoft Sidewinder Mouse」という名前なんだ…。X8と呼ばれる別のモデルもあるけど、あれは基本的に同じものでワイヤレスだと思う。X5やX3もあるけど、それらはX8や通常のSidewinderほど良くはないね。変だと思ったんだけど、このマウスには数字が一切ついていなくて、ただ「Sidewinder」と呼ばれているんだよ。"
+      },
+      {
+        "id": "ocn_p7970576",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Not a fan of the sidwinder. Much to large of mouse. Side buttons are too far forward, and it's a laser. Like I said in other threads, feels like I'm using a brick.",
+        "body_ja": "Sidewinderのファンじゃないな。マウスが大きすぎる。サイドボタンが前方に寄りすぎだし、レーザーセンサーだしね。他のスレッドでも言ったけど、レンガを使っているような気分になるよ。"
+      },
+      {
+        "id": "ocn_p7971387",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "Quote:\nOriginally Posted by dkev\nNot a fan of the sidwinder. Much to large of mouse. Side buttons are too far forward, and it's a laser. Like I said in other threads, feels like I'm using a brick.\nFair enough, I can see how one would come to that conclusion..my friends have said similar things. I like the button position, good for people with big hands\n. You know what they say about people with big hands...\nBig gloves. Sorry - had to\n.",
+        "body_ja": "引用：\ndkevの投稿\nNot a fan of the sidwinder. Much to large of mouse...\n\nもっともだね、そういう結論に至る人がいるのも分かるよ…。私の友人たちも似たようなことを言っていた。私はボタンの位置が気に入っているし、手の大きい人には向いているね。\n手の大きい人について何と言われているか知っているかい…？\n大きな手袋さ。すまない、言わずにはいられなかったよ。"
+      },
+      {
+        "id": "ocn_p7971706",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I was bothered by your comment \"maybe it doesn't have 4000dpi like some of the newer ones, but 2000dpi is enough for most people out there.\" nobody needs more than 2000 CPI not even if you had a panel that could display over 4 or 5 million pixels which is greater than the largest IPS panels newegg carries in stock.\nyou have nothing to compare the brightness of the back lighting to, you didn't test the rollover, force or if the keycaps were laser etched, sub-dye or pad printed.\nyou didn't test the lift off distance, negative acceleration, prediction, center of gravity or mention if the buttons were tactile or clicky on the Sidewinder which is important for example on the Razer Diamondback series the side buttons are one piece and too tactile, they require a high amount of force to depress which results in the mouse moving because it only weighs 100 grams.\nyou made a couple statements about aesthetics which makes you sound biased so how can anyone take you seriously? who are you? people don't want to know about your experience and how aesthetically pleasing it is to you they want to know specifications. all these tests take a whole 5 minutes.",
+        "body_ja": "「最近の新しいマウスみたいに4000DPIはないかもしれないけど、2000DPIで大半の人にとっては十分だ」というあなたのコメントにはちょっと引っかかったね。Neweggが在庫で抱えている最大のIPSパネルよりも大きな、400〜500万画素を超えるパネルを持っていたとしても、誰も2000CPI以上なんて必要としていないんだから。\nバックライトの明るさを比較するものもないし、ロールオーバーや荷重、キーキャップがレーザー刻印かサブダイ（昇華印刷）かパッド印刷かもテストしていない。\nリフトオフディスタンス、ネガティブアクセラレーション、prediction（予測機能）、重心もテストしていないし、Sidewinderのボタンがタクタイル感のあるものかカチカチしたものかも触れていない。これは例えばRazer Diamondbackシリーズだとサイドボタンが一体型でタクタイル感が強すぎ、重量が100グラムしかないために押し込むのに高い加重が必要になってマウス自体が動いてしまうような場合に重要なんだ。\nあなたは美観についていくつか発言していて偏った印象を受けるから、どうして誰が書いたかも分からないあなたの意見を真面目に受け取れるというのかい？みんなあなたの経験やそれがどれほど見た目に優れているかなんて知りたいわけじゃなくて、スペックを知りたいんだ。こうしたテストなんて全部合わせても5分で終わるだろ。"
+      },
+      {
+        "id": "ocn_p7971743",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I just got the X6 and have had the Sidewinder mouse for some times and i love it. The keyboard compare to my G11 feel much better and i love the backlight but like you said its a bit cramped.",
+        "body_ja": "X6を手に入れたばかりで、Sidewinderマウスもしばらく使っているけどすごく気に入っているよ。キーボードはG11と比べるとすごく使い心地が良いし、バックライトも好きだけど、あなたが言っているように少し手狭な感じはするね。"
+      },
+      {
+        "id": "ocn_p7974013",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nOriginally Posted by lmnop\nI was bothered by your comment \"maybe it doesn't have 4000dpi like some of the newer ones, but 2000dpi is enough for most people out there.\" nobody needs more than 2000 CPI not even if you had a panel that could display over 4 or 5 million pixels which is greater than the largest IPS panels newegg carries in stock.\nyou have nothing to compare the brightness of the back lighting to, you didn't test the rollover, force or if the keycaps were laser etched, sub-dye or pad printed.\nyou didn't test the lift off distance, negative acceleration, prediction, center of gravity or mention if the buttons were tactile or clicky on the Sidewinder which is important for example on the Razer Diamondback series the side buttons are one piece and too tactile, they require a high amount of force to depress which results in the mouse moving because it only weighs 100 grams.\nyou made a couple statements about aesthetics which makes you sound biased so how can anyone take you seriously? who are you? people don't want to know about your experience and how aesthetically pleasing it is to you they want to know specifications. all these tests take a whole 5 minutes.\nWhoa dude, calm down. You want that kind of information, get it from a pro review site. He's just posting his own view of the hardware.",
+        "body_ja": "引用：\nlmnopの投稿\nI was bothered by your comment...\n\nおいおい、落ち着きなよ。そういう情報が欲しいならプロのレビューサイトから得ればいいだろ。彼は単に自分のハードウェアの意見を投稿しているだけなんだからさ。"
+      },
+      {
+        "id": "ocn_p10491274",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Quote:\nOriginally Posted by lmnop\nI was bothered by your comment \"maybe it doesn't have 4000dpi like some of the newer ones, but 2000dpi is enough for most people out there.\" nobody needs more than 2000 CPI not even if you had a panel that could display over 4 or 5 million pixels which is greater than the largest IPS panels newegg carries in stock.\nyou have nothing to compare the brightness of the back lighting to, you didn't test the rollover, force or if the keycaps were laser etched, sub-dye or pad printed.\nyou didn't test the lift off distance, negative acceleration, prediction, center of gravity or mention if the buttons were tactile or clicky on the Sidewinder which is important for example on the Razer Diamondback series the side buttons are one piece and too tactile, they require a high amount of force to depress which results in the mouse moving because it only weighs 100 grams.\nyou made a couple statements about aesthetics which makes you sound biased so how can anyone take you seriously? who are you? people don't want to know about your experience and how aesthetically pleasing it is to you they want to know specifications. all these tests take a whole 5 minutes.\nSorry to rez this thread, but this post was really rude.\nThanks for the review dude, I'm set on this keyboard!!",
+        "body_ja": "引用：\nlmnopの投稿\nI was bothered by your comment...\n\n古いスレッドを掘り起こして申し訳ないけど、この投稿は本当に失礼だったよ。\nレビューありがとう、このキーボードに決めたよ！！"
+      },
+      {
+        "id": "ocn_p17704570",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "just buy logitech K260 or higher level maybe and shut up",
+        "body_ja": "LogicoolのK260かそれ以上のランクのものを買って黙っていればいいんだよ"
+      },
+      {
+        "id": "ocn_p18257876",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "nice!\nI will sure get one of this if I see it locally.",
+        "body_ja": "いいね！近くで見つけたら絶対に買うよ。"
+      },
+      {
+        "id": "ocn_p29541167",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I’m not very sure how I ended up here. But I’m sitting in my Room right now. I in fact don’t even think u guys have ur accounts anymore. Still, I was born back in 2009. July to be exact. And I’ve got the Sidewinder Cable mouse for my pc setup. It’s my father’s, but he doesn’t have the time to play games anymore. I really like this mouse. Just found it yesterday, after not seeing it for like 3,5 Years. I love it and i didn’t even know that the Buttons were programmeble. Thanks very much tho. Maybe you’ll see this reply. And Merry Christmas!",
+        "body_ja": "どうやってここにたどり着いたのか自分でもよくわからないんだけどさ。いま自分の部屋に座っているんだ。実際、みんなもうアカウントすら持ってないんじゃないかと思う。それでも、私は2009年生まれなんだ。正確には7月生まれ。それで、PCセットアップ用に有線のSidewinderマウスを手に入れたんだ。父のものなんだけど、父はもうゲームをする時間がないんだよね。このマウスが本当に気に入っているよ。3年半ほど見かけなくて、昨日ちょうど見つけたんだ。大好きだし、ボタンがプログラムできることすら知らなかったよ。本当にありがとう。この返信を見るかもしれないね。メリークリスマス！"
+      }
+    ],
+    "title_ja": "Microsoft SidewinderマウスとX6キーボードの海外レビュー議論",
+    "hook_ja": "Overclock.netにて投稿されたMicrosoft Sidewinder製ハードウェアのレビューと、当時のユーザー間による仕様検証や使用感を巡る議論を全訳・解説します。",
+    "op_post_ja": "やあ、皆さんこんにちは。Microsoft Sidewinder X6キーボードとSidewinderマウスのレビューを書くことにしたよ。マウスはしばらく使っていて、キーボードは数日間使っているからね。これまでハイエンドのRazer製マウスやキーボード（LycosaやLachesisなど）も使ってきたけれど、それらも良い製品だった一方で、私はMicrosoftのセットの方が断然気に入っているんだ。まずはキーボードのレビューから始めて、そのあとにマウスへ移るとしよう。\nキーボードについて\n...\nMicrosoft Sidewinder Mouse and X6 Keyboard Review",
+    "consensus_points": [
+      "Sidewinderマウスはサイズが大きめで、人によっては手が疲れるという意見がある一方で、手の大きいユーザーにはフィットしやすいという評価がある。",
+      "レビュー内容の正確さ（リフトオフディスタンスや重心、キーキャップの印刷方式などの詳細なスペック検証が不足している点）を巡って議論が行われた。",
+      "個人による使用感の共有を評価する声がある一方で、専門的なベンチマークテストや客観的数値を求める意見も寄せられた。"
+    ],
+    "detailed_analysis_ja": "Overclock.netのフォーラムスレッドでは、MicrosoftのレトロなゲーミングデバイスであるSidewinderシリーズ（マウスおよびX6キーボード）の使用感をめぐって議論が交わされています。【1. デバイスのサイズ感と評価】Sidewinderマウスはその独特な形状と大きさが特徴であり、大型マウスを好むユーザーからは一定の支持を集める一方で、「まるでレンガを使っているようだ」と表現されるほど大きすぎると感じるユーザーも少なくありません。【2. レビュー手法に対する議論】詳細なスペック検証や客観的なテスト（リフトオフディスタンス、ネガティブアクセラレーション、キーキャップの印字方式など）を求める声が挙がっており、個人の主観に基づく感想だけでなく、より厳密なハードウェア評価を重視するコミュニティの一面もうかがえます。【3. 時代を超えたデバイスの継承】スレッド内では、親から譲り受けたSidewinderマウスを数年ぶりに発見して愛用しているといったコメントも寄せられており、往年のゲーミングデバイスに対するノスタルジーや世代を超えた愛着が語られています。",
+    "devices": [
+      {
+        "name": "Logicool G500",
+        "category": "mouse",
+        "sentiment": "positive",
+        "comment_ja": "Sidewinderマウスの大きさとデザインに満足できなかったユーザーが移行先として選択し、そのデザインと使い心地が高く評価されている。"
+      }
+    ],
+    "x_main_post": "Microsoft SidewinderマウスとX6キーボードの海外レビュー議論\n・大型マウスのサイズ感やセンサー性能を巡る議論\n・スペック検証の有無や主観的レビューに対する意見の衝突",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "昔のマイクロソフト製マウスの評価が気になるのだ！",
+        "caption": "昔のMS製マウス"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "Microsoft Sidewinderのレビューを巡って海外でアツい議論があったんだよね！",
+        "caption": "海外フォーラムの議論"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "どんな意見が交わされてるのだ？",
+        "caption": "議論の内容は？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "サイズが大きくて好みが分かれるって意見が多いんだよ！",
+        "caption": "サイズ感の評価"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "スペック検証が足りないってツッコミも入っててリアルな雰囲気なんだよね！",
+        "caption": "スペックの検証"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "個人の感想と厳密なテストで意見が分かれたのだ！",
+        "caption": "意見の食い違い"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただ、愛着を持って使ってるファンもいるから面白いよね！",
+        "caption": "根強いファン"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "ocn_p7967167",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "なんで俺の投稿が唯一なんだ？これは素晴らしいレビューだったよ。"
+      },
+      {
+        "id": "ocn_p7967249",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "X8ワイヤレスSidewinderマウスについて調べたんだけど（どのSidewinderマウスのレビューをしているか明記されていないので、おそらくそれのことだと思うけど）、妥当なゲームセッションのあとには大きすぎてほとんどの人の手に負担がかかるという結論に至ったよ。Bluetrackテクノロジーは本当に出来が悪くて多くの一般的な表面でトラッキングできないし、同価格帯の他のマウスに比べてDPIが不足している。\n私はG5の最後に使っていたデザインが大好きだったのでG500にしたよ。後悔したことは一度もないね。"
+      },
+      {
+        "id": "ocn_p7967384",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "引用：\nxdanisxの投稿\nなんで俺の投稿が唯一なんだ？これは素晴らしいレビューだったよ。\n\nありがとう！誰かが評価してくれて嬉しいよ。\n\n引用：\nExostenzaの投稿\nI researched the X8 wireless Sidewinder mouse...\n\n私がレビューしたマウスは文字通り「Microsoft Sidewinder Mouse」という名前なんだ…。X8と呼ばれる別のモデルもあるけど、あれは基本的に同じものでワイヤレスだと思う。X5やX3もあるけど、それらはX8や通常のSidewinderほど良くはないね。変だと思ったんだけど、このマウスには数字が一切ついていなくて、ただ「Sidewinder」と呼ばれているんだよ。"
+      },
+      {
+        "id": "ocn_p7970576",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Sidewinderのファンじゃないな。マウスが大きすぎる。サイドボタンが前方に寄りすぎだし、レーザーセンサーだしね。他のスレッドでも言ったけど、レンガを使っているような気分になるよ。"
+      },
+      {
+        "id": "ocn_p7971387",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "引用：\ndkevの投稿\nNot a fan of the sidwinder. Much to large of mouse...\n\nもっともだね、そういう結論に至る人がいるのも分かるよ…。私の友人たちも似たようなことを言っていた。私はボタンの位置が気に入っているし、手の大きい人には向いているね。\n手の大きい人について何と言われているか知っているかい…？\n大きな手袋さ。すまない、言わずにはいられなかったよ。"
+      },
+      {
+        "id": "ocn_p7971706",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "「最近の新しいマウスみたいに4000DPIはないかもしれないけど、2000DPIで大半の人にとっては十分だ」というあなたのコメントにはちょっと引っかかったね。Neweggが在庫で抱えている最大のIPSパネルよりも大きな、400〜500万画素を超えるパネルを持っていたとしても、誰も2000CPI以上なんて必要としていないんだから。\nバックライトの明るさを比較するものもないし、ロールオーバーや荷重、キーキャップがレーザー刻印かサブダイ（昇華印刷）かパッド印刷かもテストしていない。\nリフトオフディスタンス、ネガティブアクセラレーション、prediction（予測機能）、重心もテストしていないし、Sidewinderのボタンがタクタイル感のあるものかカチカチしたものかも触れていない。これは例えばRazer Diamondbackシリーズだとサイドボタンが一体型でタクタイル感が強すぎ、重量が100グラムしかないために押し込むのに高い加重が必要になってマウス自体が動いてしまうような場合に重要なんだ。\nあなたは美観についていくつか発言していて偏った印象を受けるから、どうして誰が書いたかも分からないあなたの意見を真面目に受け取れるというのかい？みんなあなたの経験やそれがどれほど見た目に優れているかなんて知りたいわけじゃなくて、スペックを知りたいんだ。こうしたテストなんて全部合わせても5分で終わるだろ。"
+      },
+      {
+        "id": "ocn_p7971743",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "X6を手に入れたばかりで、Sidewinderマウスもしばらく使っているけどすごく気に入っているよ。キーボードはG11と比べるとすごく使い心地が良いし、バックライトも好きだけど、あなたが言っているように少し手狭な感じはするね。"
+      },
+      {
+        "id": "ocn_p7974013",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "引用：\nlmnopの投稿\nI was bothered by your comment...\n\nおいおい、落ち着きなよ。そういう情報が欲しいならプロのレビューサイトから得ればいいだろ。彼は単に自分のハードウェアの意見を投稿しているだけなんだからさ。"
+      },
+      {
+        "id": "ocn_p10491274",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "引用：\nlmnopの投稿\nI was bothered by your comment...\n\n古いスレッドを掘り起こして申し訳ないけど、この投稿は本当に失礼だったよ。\nレビューありがとう、このキーボードに決めたよ！！"
+      },
+      {
+        "id": "ocn_p17704570",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "LogicoolのK260かそれ以上のランクのものを買って黙っていればいいんだよ"
+      },
+      {
+        "id": "ocn_p18257876",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "いいね！近くで見つけたら絶対に買うよ。"
+      },
+      {
+        "id": "ocn_p29541167",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "どうやってここにたどり着いたのか自分でもよくわからないんだけどさ。いま自分の部屋に座っているんだ。実際、みんなもうアカウントすら持ってないんじゃないかと思う。それでも、私は2009年生まれなんだ。正確には7月生まれ。それで、PCセットアップ用に有線のSidewinderマウスを手に入れたんだ。父のものなんだけど、父はもうゲームをする時間がないんだよね。このマウスが本当に気に入っているよ。3年半ほど見かけなくて、昨日ちょうど見つけたんだ。大好きだし、ボタンがプログラムできることすら知らなかったよ。本当にありがとう。この返信を見るかもしれないね。メリークリスマス！"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/ocn_532835.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=Microsoft%20Sidewinder%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%A8X6%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%81%AE%E6%B5%B7%E5%A4%96%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E8%AD%B0%E8%AB%96%0A%E3%83%BB%E5%A4%A7%E5%9E%8B%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AE%E3%82%B5%E3%82%A4%E3%82%BA%E6%84%9F%E3%82%84%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E6%80%A7%E8%83%BD%E3%82%92%E5%B7%A1%E3%82%8B%E8%AD%B0%E8%AB%96%0A%E3%83%BB%E3%82%B9%E3%83%9A%E3%83%83%E3%82%AF%E6%A4%9C%E8%A8%BC%E3%81%AE%E6%9C%89%E7%84%A1%E3%82%84%E4%B8%BB%E8%A6%B3%E7%9A%84%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E6%84%8F%E8%A6%8B%E3%81%AE%E8%A1%9D%E7%AA%81%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_532835.html",
+    "created_at": "2026-12-25T16:09:15.029078+00:00"
   }
 ]

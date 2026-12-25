@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CS2の遅延・デシンク問題：電気のノイズ（ノイズ・アースループ）とソフト設定の真相 | エイム沼の海外ログ</title>
+  <meta name="description" content="CS2で敵に反応できない「デシンク」や入力遅延の原因をめぐり、電源のグラウンドループ・光メディアコンバーター導入から、最新のG-SYNC/Reflex設定といったソフトウェア側の根本見直しまで多角的な検証が議論されています。 絶縁トランス等の電源対策を行う際、LANケーブル経由で家庭用アースを参照してグラウ…">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GVJ6WP67D7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GVJ6WP67D7');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
+      var itemName = a.dataset.itemName || '';
+      if (!itemName) {
+        var card = a.closest('.gear-row, .rank-row, .device-summary-box, .device-index-row');
+        var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hero-name, .device-index-name') : null;
+        itemName = nameEl ? nameEl.textContent.trim() : '';
+      }
+      gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
+    });
+  </script>
+  <link rel="canonical" href="https://aimswamp.com/articles/bb_15344.html">
+  <link rel="alternate" type="application/atom+xml" title="エイム沼の海外ログ Atom Feed" href="https://aimswamp.com/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="CS2の遅延・デシンク問題：電気のノイズ（ノイズ・アースループ）とソフト設定の真相 | エイム沼の海外ログ">
+  <meta property="og:description" content="CS2で敵に反応できない「デシンク」や入力遅延の原因をめぐり、電源のグラウンドループ・光メディアコンバーター導入から、最新のG-SYNC/Reflex設定といったソフトウェア側の根本見直しまで多角的な検証が議論されています。 絶縁トランス等の電源対策を行う際、LANケーブル経由で家庭用アースを参照してグラウ…">
+  <meta property="og:url" content="https://aimswamp.com/articles/bb_15344.html">
+  <meta property="og:image" content="https://aimswamp.com/ogp/ogp-aim.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.com/ogp/ogp-aim.png">
+  <meta name="twitter:site" content="@aimswamp">
+  <meta name="twitter:title" content="CS2の遅延・デシンク問題：電気のノイズ（ノイズ・アースループ）とソフト設定の真相 | エイム沼の海外ログ">
+  <meta name="twitter:description" content="CS2で敵に反応できない「デシンク」や入力遅延の原因をめぐり、電源のグラウンドループ・光メディアコンバーター導入から、最新のG-SYNC/Reflex設定といったソフトウェア側の根本見直しまで多角的な検証が議論されています。 絶縁トランス等の電源対策を行う際、LANケーブル経由で家庭用アースを参照してグラウ…">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "CS2の遅延・デシンク問題：電気のノイズ（ノイズ・アースループ）とソフト設定の真相", "text": "ああ、その問題は人によって現れ方が違うんだ。LANケーブルを抜いても、僕の場合はラグや画質の低下などが起きる。\n僕がトランス（絶縁トランス）も使っているって書いた部分を読んでくれたかい？ PCを壁コンセントに直接接続している時は、LANケーブルを抜いても何も変わらない。絶縁トランスを使っている最中にLANケーブルが絶縁されていないと問題が発生するんだ。LANケーブル単体が問題なのではなく、トランスとLANケーブルが組み合わさることでグラウンドループを引き起こしていたのが原因だった。\nトランスなしのLAN接続が完全に問題なかったと断言できる？ もしかしたらノイズの比率が不均衡で（例えば汚い壁電源から80%、LANのグラウンドループ/ノイズから20%とか）、一番大きなノイズ源を解消したことで初めてその20%が目立つようになったんじゃない？", "description": "CS2で敵に反応できない「デシンク」や入力遅延の原因をめぐり、電源のグラウンドループ・光メディアコンバーター導入から、最新のG-SYNC/Reflex設定といったソフトウェア側の根本見直しまで多角的な検証が議論されています。 絶縁トランス等の電源対策を行う際、LANケーブル経由で家庭用アースを参照してグラウ…", "inLanguage": "ja", "url": "https://aimswamp.com/articles/bb_15344.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.com/articles/bb_15344.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "datePublished": "2026-12-24T16:07:51.923286+00:00", "dateModified": "2026-12-24T16:07:51.923286+00:00", "commentCount": 14, "articleSection": "AIM練習・理論", "image": "https://aimswamp.com/ogp/ogp-aim.png", "comment": [{"@type": "Comment", "text": "僕がトランスも使っているって書いた部分を読んでくれたかい？ PCを壁コンセントに直接接続している時は、LANケーブルを抜いても何も変わらない。トランスを使っている最中にLANケーブルが絶縁されていないと問題が発生するんだ。LANケーブル単体が問題なのではなく、トランスとLANケーブルが組み合わさることでグラウンドループを引き起こしていたのが原因だった。\nトランスなしのLAN接続が完全に問題なかったと断言できる？ もしかしたらノイズの比率が不均衡で（例えば汚い壁電源から80%、LANのグラウンドループ/ノイズから20%とか）、一番大きなノイズ源を解消したことで初めてその20%が目立つようになったんじゃない？\nパーセンテージまでは分からないし、「トランスなしのLAN」が何を意味しているのかも分からない。壁から直接供給されるものはすべて劣悪だ。LANケーブルが悪影響を及ぼしていたのは、絶縁トランスを使用していた（または使用している）時だけだ。なぜなら、アース付きコンセントに接続されたルーターから、LANケーブルを介してPCが宅内アースを参照するもう一つの経路ができてしまい、ループが生じたから", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/bb_15344.html"}, "datePublished": "2026-12-24T16:07:51.923286+00:00"}, {"@type": "Comment", "text": "上記で言及していたLANの対策をやろうか考えています。トランスやダブルコンバージョンなしでも大きな改善になりますか？ ありがとう。\n現在ダブルコンバージョンは使っていません。その正弦波は僕の電力網が生成するものより劣っているから（少なくとも僕のPCがUPSの20%の負荷しか達成できない時は）。でも、僕がこのLANグラウンドループを経験したのは、PCが絶縁トランスとLANケーブル経由の宅内アースの両方を参照していたからなんだ。だから、効果を得るにはLANの絶縁とトランスの絶縁の両方を一緒に試す必要がある。それが、僕にとってトランス使用時にLANを抜くと快適で、挿すとダメだった理由だ。\n子供に説明するように分かりやすく説明してもらえますか？ 自分も同じ問題を抱えていると思うのですが、母国語が英語ではないので理解するのに苦労しています。現在動作させるためにどんな構成にしていますか？ できれば画像付きだと嬉しいです。ありがとう <3", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/bb_15344.html"}, "datePublished": "2026-12-24T16:07:51.923286+00:00"}, {"@type": "Comment", "text": "現在ダブルコンバージョンは使っていません。その正弦波は僕の電力網が生成するものより劣っているから（少なくとも僕のPCがUPSの20%の負荷しか達成できない時は）。でも、僕がこのLANグラウンドループを経験したのは、PCが絶縁トランスとLANケーブル経由の宅内アースの両方を参照していたからなんだ。だから、効果を得るにはLANの絶縁とトランスの絶縁の両方を一緒に試す必要がある。それが、僕にとってトランス使用時にLANを抜くと快適で、挿すとダメだった理由だ。\n子供に説明するように分かりやすく説明してもらえますか？ 自分も同じ問題を抱えていると思うのですが、母国語が英語ではないので理解するのに苦労しています。現在動作させるためにどんな構成にしていますか？ できれば画像付きだと嬉しいです。ありがとう <3", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/bb_15344.html"}, "datePublished": "2026-12-24T16:07:51.923286+00:00"}, {"@type": "Comment", "text": "子供に説明するように分かりやすく説明してもらえますか？ 自分も同じ問題を抱えていると思うのですが、母国語が英語ではないので理解するのに苦労しています。現在動作させるためにどんな構成にしていますか？ できれば画像付きだと嬉しいです。ありがとう <3\n関係ないよ。オシロスコープを借りて調べたら、僕のTHD%（全高調波歪）理論は間違いだった。ディファレンシャルモードノイズはおそらく犯人じゃない。うちの家は普段2〜5%のTHDを出していて、UPSは0.9%のTHDを出していたけど、プレイ感は悪化した。僕のこの問題はおそらくアース関連で、家の配線が壊れているんだと思う。\n自分の問題を一つずつ解決したいです。特定のドライバーとWindowsレベルの調整＋OpenWrtを使うことで、デシンク（フェラーリピーク／敵に反応する猶予がない現象）はかなり良くなりました。言ったようにバニラのWindowsよりは遙かにマシですが、以前の状態やプロゲーマーの環境には程遠いです。光メディアコンバーターでグラウンドループを直すことで大きな違いが出るのか知りたいです。正直、無駄な調整や買い物に時間とお金を投資するのに疲", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/bb_15344.html"}, "datePublished": "2026-12-24T16:07:51.923286+00:00"}, {"@type": "Comment", "text": "僕がトランスも使っているって書いた部分を読んでくれたかい？ PCを壁コンセントに直接接続している時は、LANケーブルを抜いても何も変わらない。トランスを使っている最中にLANケーブルが絶縁されていないと問題が発生するんだ。LANケーブル単体が問題なのではなく、トランスとLANケーブルが組み合わさることでグラウンドループを引き起こしていたのが原因だった。\nトランスなしのLAN接続が完全に問題なかったと断言できる？ もしかしたらノイズの比率が不均衡で（例えば汚い壁電源から80%、LANのグラウンドループ/ノイズから20%とか）、一番大きなノイズ源を解消したことで初めてその20%が目立つようになったんじゃない？\nパーセンテージまでは分からないし、「トランスなしのLAN」が何を意味しているのかも分からない。壁から直接供給されるものはすべて劣悪だ。LANケーブルが悪影響を及ぼしていたのは、絶縁トランスを使用していた（または使用している）時だけだ。なぜなら、アース付きコンセントに接続されたルーターから、LANケーブルを介してPCが宅内アースを参照するもう一つの経路ができてしまい、ループが生じたから", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/bb_15344.html"}, "datePublished": "2026-12-24T16:07:51.923286+00:00"}, {"@type": "Comment", "text": "関係ないよ。オシロスコープを借りて調べたら、僕のTHD%（全高調波歪）理論は間違いだった。ディファレンシャルモードノイズはおそらく犯人じゃない。うちの家は普段2〜5%のTHDを出していて、UPSは0.9%のTHDを出していたけど、プレイ感は悪化した。僕のこの問題はおそらくアース関連で、家の配線が壊れているんだと思う。\n自分の問題を一つずつ解決したいです。特定のドライバーとWindowsレベルの調整＋OpenWrtを使うことで、デシンク（フェラーリピーク／敵に反応する猶予がない現象）はかなり良くなりました。言ったようにバニラのWindowsよりは遙かにマシですが、以前の状態やプロゲーマーの環境には程遠いです。光メディアコンバーターでグラウンドループを直すことで大きな違いが出るのか知りたいです。正直、無駄な調整や買い物に時間とお金を投資するのに疲れました。UPSやインバーター、トランスなどの類いは試したことがありません。それがデシンクの改善に大きく役立つかどうか知ることができれば大変助かります。@Iyar 投稿ありがとう。\nデシンクの問題を改善するために具体的に何を行いましたか？", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/bb_15344.html"}, "datePublished": "2026-12-24T16:07:51.923286+00:00"}, {"@type": "Comment", "text": "Windowsで具体的に何を行ったのか、もう少し詳しく説明していただけますか？", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/bb_15344.html"}, "datePublished": "2026-12-24T16:07:51.923286+00:00"}, {"@type": "Comment", "text": "自分の問題を一つずつ解決したいです。特定のドライバーとWindowsレベルの調整＋OpenWrtを使うことで、デシンク（フェラーリピーク／敵に反応する猶予がない現象）はかなり良くなりました。言ったようにバニラのWindowsよりは遙かにマシですが、以前の状態やプロゲーマーの環境には程遠いです。光メディアコンバーターでグラウンドループを直すことで大きな違いが出るのか知りたいです。正直、無駄な調整や買い物に時間とお金を投資するのに疲れました。UPSやインバーター、トランスなどの類いは試したことがありません。それがデシンクの改善に大きく役立つかどうか知ることができれば大変助かります。@Iyar 投稿ありがとう。\nデシンクの問題を改善するために具体的に何を行いましたか？", "author": {"@type": "Person", "name": "海外ユーザー4", "url": "https://aimswamp.com/articles/bb_15344.html"}, "datePublished": "2026-12-24T16:07:51.923286+00:00"}, {"@type": "Comment", "text": "超低インピーダンスのLiFePO4（リン酸鉄リチウムイオン）バッテリーと純粋正弦波の低周波インバーターの組み合わせは、鉛蓄電池と高周波インバーターを使用する従来のダブルコンバージョンUPSよりも遥かに優れていると私は考えています。\n理論上、ダブルコンバージョンUPSは電力品質の問題のほとんどから機器を隔離するはずです。しかし、市販のダブルコンバージョンUPSの多くには2つの大きな限界があります。第一に鉛蓄電池を使用しているため、高品質なLiFePO4バッテリーよりも内部抵抗が高く、大きな突発的電流を供給する能力が低いこと。第二に高周波インバーターを使用しているため、かなりの量の伝導EMIノイズを発生させる可能性があることです。\n一部の高周波純粋正弦波インバーターは、低いTHDで綺麗な正弦波を供給しているにもかかわらず、2,000mV以上の伝導EMIノイズを発生させることがあります。正弦波のTHDが低いからといって、必ずしもEMIノイズが低いことを意味しません。", "author": {"@type": "Person", "name": "海外ユーザー5", "url": "https://aimswamp.com/articles/bb_15344.html"}, "datePublished": "2026-12-24T16:07:51.923286+00:00"}, {"@type": "Comment", "text": "画像のソーラー電源構成でデバイスを試してみましたが、問題は解決しませんでした。\nまた、あなたが説明された技術用語には詳しくありません。\n画像に示されている構成：\nhttps://cdn.imagetourls.com/uploads/tyImg/10YlY84WV.jpg", "author": {"@type": "Person", "name": "海外ユーザー6", "url": "https://aimswamp.com/articles/bb_15344.html"}, "datePublished": "2026-12-24T16:07:51.923286+00:00"}], "isBasedOn": "https://forums.blurbusters.com/viewtopic.php?t=15344"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.com/"}, {"@type": "ListItem", "position": 2, "name": "AIM練習・理論", "item": "https://aimswamp.com/index.html?sub=FPSAimTrainer"}, {"@type": "ListItem", "position": 3, "name": "CS2の遅延・デシンク問題：電気のノイズ（ノイズ・アースループ）とソフト設定の真相", "item": "https://aimswamp.com/articles/bb_15344.html"}]}]</script>
+  <link rel="stylesheet" href="../style.css?v=a3cdbdc8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=optional" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">スレッド一覧</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a>
+            <span class="meta-sep">/</span>
+            <span>コメント 14件</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">CS2の遅延・デシンク問題：電気のノイズ（ノイズ・アースループ）とソフト設定の真相</h1>
+          <p class="thread-source-line">
+            元スレッド: <a href="https://forums.blurbusters.com/viewtopic.php?t=15344" target="_blank" rel="noopener">cs2 input delay</a>
+          </p>
+        </header>
+
+        <section class="consensus-sheet">
+          <p class="consensus-hook">CS2で敵に反応できない「デシンク」や入力遅延の原因をめぐり、電源のグラウンドループ・光メディアコンバーター導入から、最新のG-SYNC/Reflex設定といったソフトウェア側の根本見直しまで多角的な検証が議論されています。</p>
+          <div class="consensus-head">スレッドの要点</div>
+          <ul class="consensus-list"><li>絶縁トランス等の電源対策を行う際、LANケーブル経由で家庭用アースを参照してグラウンドループが発生する場合があり、光メディアコンバーターによる絶縁が有効な場合がある</li><li>安価なオンライン（ダブルコンバージョン）UPSや高周波インバーターは伝導ノイズ（EMI）を発生させるリスクがあり、純粋正弦波や超低インピーダンスな電源構成（LiFePO4＋低周波インバーター等）が理論上好ましい</li><li>電磁波や電源ノイズを疑って高額な機材を購入する前に、G-SYNC/Reflexの設定最適化、フルスクリーン表示、クリーンインストール等の基本的なソフトウェア環境の検証を優先すべき</li></ul>
+        </section>
+
+        <section class="thread-log-section">
+          <div class="section-header">
+            <h2 class="section-title">コメント（14件）</h2>
+          </div>
+          <div class="rc-op-post" id="op-post"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span></div><div class="rc-body">ああ、その問題は人によって現れ方が違うんだ。LANケーブルを抜いても、僕の場合はラグや画質の低下などが起きる。<br>僕がトランス（絶縁トランス）も使っているって書いた部分を読んでくれたかい？ PCを壁コンセントに直接接続している時は、LANケーブルを抜いても何も変わらない。絶縁トランスを使っている最中にLANケーブルが絶縁されていないと問題が発生するんだ。LANケーブル単体が問題なのではなく、トランスとLANケーブルが組み合わさることでグラウンドループを引き起こしていたのが原因だった。<br>トランスなしのLAN接続が完全に問題なかったと断言できる？ もしかしたらノイズの比率が不均衡で（例えば汚い壁電源から80%、LANのグラウンドループ/ノイズから20%とか）、一番大きなノイズ源を解消したことで初めてその20%が目立つようになったんじゃない？</div></div>
+<div class="rc-tree">
+<div class="rc-node" id="c-bb_p123598"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">僕がトランスも使っているって書いた部分を読んでくれたかい？ PCを壁コンセントに直接接続している時は、LANケーブルを抜いても何も変わらない。トランスを使っている最中にLANケーブルが絶縁されていないと問題が発生するんだ。LANケーブル単体が問題なのではなく、トランスとLANケーブルが組み合わさることでグラウンドループを引き起こしていたのが原因だった。<br>トランスなしのLAN接続が完全に問題なかったと断言できる？ もしかしたらノイズの比率が不均衡で（例えば汚い壁電源から80%、LANのグラウンドループ/ノイズから20%とか）、一番大きなノイズ源を解消したことで初めてその20%が目立つようになったんじゃない？<br>パーセンテージまでは分からないし、「トランスなしのLAN」が何を意味しているのかも分からない。壁から直接供給されるものはすべて劣悪だ。LANケーブルが悪影響を及ぼしていたのは、絶縁トランスを使用していた（または使用している）時だけだ。なぜなら、アース付きコンセントに接続されたルーターから、LANケーブルを介してPCが宅内アースを参照するもう一つの経路ができてしまい、ループが生じたからだ。Tripp Liteの絶縁トランスを使用する際、光ファイバーは電気を通さないため、LANケーブルを一度光ファイバーに変換してから再びLANケーブルに戻すことで、トランスの効果を妨げる宅内アース参照問題を解決した。その後は、家の中で電力を大量に消費するものがなければ、ゲームの挙動が良くなったよ。まさか同じ説明を何百万回も投稿しなきゃいけないわけじゃないよね。</div></div></div>
+<div class="rc-node" id="c-bb_p123600"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">上記で言及していたLANの対策をやろうか考えています。トランスやダブルコンバージョンなしでも大きな改善になりますか？ ありがとう。<br>現在ダブルコンバージョンは使っていません。その正弦波は僕の電力網が生成するものより劣っているから（少なくとも僕のPCがUPSの20%の負荷しか達成できない時は）。でも、僕がこのLANグラウンドループを経験したのは、PCが絶縁トランスとLANケーブル経由の宅内アースの両方を参照していたからなんだ。だから、効果を得るにはLANの絶縁とトランスの絶縁の両方を一緒に試す必要がある。それが、僕にとってトランス使用時にLANを抜くと快適で、挿すとダメだった理由だ。<br>子供に説明するように分かりやすく説明してもらえますか？ 自分も同じ問題を抱えていると思うのですが、母国語が英語ではないので理解するのに苦労しています。現在動作させるためにどんな構成にしていますか？ できれば画像付きだと嬉しいです。ありがとう &lt;3<br>関係ないよ。オシロスコープを借りて調べたら、僕のTHD%（全高調波歪）理論は間違いだった。ディファレンシャルモードノイズはおそらく犯人じゃない。うちの家は普段2〜5%のTHDを出していて、UPSは0.9%のTHDを出していたけど、プレイ感は悪化した。僕のこの問題はおそらくアース関連で、家の配線が壊れているんだと思う。</div></div></div>
+<div class="rc-node" id="c-bb_p123603"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">現在ダブルコンバージョンは使っていません。その正弦波は僕の電力網が生成するものより劣っているから（少なくとも僕のPCがUPSの20%の負荷しか達成できない時は）。でも、僕がこのLANグラウンドループを経験したのは、PCが絶縁トランスとLANケーブル経由の宅内アースの両方を参照していたからなんだ。だから、効果を得るにはLANの絶縁とトランスの絶縁の両方を一緒に試す必要がある。それが、僕にとってトランス使用時にLANを抜くと快適で、挿すとダメだった理由だ。<br>子供に説明するように分かりやすく説明してもらえますか？ 自分も同じ問題を抱えていると思うのですが、母国語が英語ではないので理解するのに苦労しています。現在動作させるためにどんな構成にしていますか？ できれば画像付きだと嬉しいです。ありがとう &lt;3<br>関係ないよ。オシロスコープを借りて調べたら、僕のTHD%（全高調波歪）理論は間違いだった。ディファレンシャルモードノイズはおそらく犯人じゃない。うちの家は普段2〜5%のTHDを出していて、UPSは0.9%のTHDを出していたけど、プレイ感は悪化した。僕のこの問題はおそらくアース関連で、家の配線が壊れているんだと思う。<br>自分の問題を一つずつ解決したいです。特定のドライバーとWindowsレベルの調整＋OpenWrtを使うことで、デシンク（フェラーリピーク／敵に反応する猶予がない現象）はかなり良くなりました。言ったようにバニラのWindowsよりは遙かにマシですが、以前の状態やプロゲーマーの環境には程遠いです。光メディアコンバーターでグラウンドループを直すことで大きな違いが出るのか知りたいです。正直、無駄な調整や買い物に時間とお金を投資するのに疲れました。UPSやインバーター、トランスなどの類いは試したことがありません。それがデシンクの改善に大きく役立つかどうか知ることができれば大変助かります。@Iyar 投稿ありがとう。</div></div></div>
+<div class="rc-node" id="c-bb_p123627"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">子供に説明するように分かりやすく説明してもらえますか？ 自分も同じ問題を抱えていると思うのですが、母国語が英語ではないので理解するのに苦労しています。現在動作させるためにどんな構成にしていますか？ できれば画像付きだと嬉しいです。ありがとう &lt;3<br>関係ないよ。オシロスコープを借りて調べたら、僕のTHD%（全高調波歪）理論は間違いだった。ディファレンシャルモードノイズはおそらく犯人じゃない。うちの家は普段2〜5%のTHDを出していて、UPSは0.9%のTHDを出していたけど、プレイ感は悪化した。僕のこの問題はおそらくアース関連で、家の配線が壊れているんだと思う。<br>自分の問題を一つずつ解決したいです。特定のドライバーとWindowsレベルの調整＋OpenWrtを使うことで、デシンク（フェラーリピーク／敵に反応する猶予がない現象）はかなり良くなりました。言ったようにバニラのWindowsよりは遙かにマシですが、以前の状態やプロゲーマーの環境には程遠いです。光メディアコンバーターでグラウンドループを直すことで大きな違いが出るのか知りたいです。正直、無駄な調整や買い物に時間とお金を投資するのに疲れました。UPSやインバーター、トランスなどの類いは試したことがありません。それがデシンクの改善に大きく役立つかどうか知ることができれば大変助かります。@Iyar 投稿ありがとう。<br>デシンクの問題を改善するために具体的に何を行いましたか？</div></div></div>
+<div class="rc-node" id="c-bb_p123628"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">僕がトランスも使っているって書いた部分を読んでくれたかい？ PCを壁コンセントに直接接続している時は、LANケーブルを抜いても何も変わらない。トランスを使っている最中にLANケーブルが絶縁されていないと問題が発生するんだ。LANケーブル単体が問題なのではなく、トランスとLANケーブルが組み合わさることでグラウンドループを引き起こしていたのが原因だった。<br>トランスなしのLAN接続が完全に問題なかったと断言できる？ もしかしたらノイズの比率が不均衡で（例えば汚い壁電源から80%、LANのグラウンドループ/ノイズから20%とか）、一番大きなノイズ源を解消したことで初めてその20%が目立つようになったんじゃない？<br>パーセンテージまでは分からないし、「トランスなしのLAN」が何を意味しているのかも分からない。壁から直接供給されるものはすべて劣悪だ。LANケーブルが悪影響を及ぼしていたのは、絶縁トランスを使用していた（または使用している）時だけだ。なぜなら、アース付きコンセントに接続されたルーターから、LANケーブルを介してPCが宅内アースを参照するもう一つの経路ができてしまい、ループが生じたからだ。Tripp Liteの絶縁トランスを使用する際、光ファイバーは電気を通さないため、LANケーブルを一度光ファイバーに変換してから再びLANケーブルに戻すことで、トランスの効果を妨げる宅内アース参照問題を解決した。その後は、家の中で電力を大量に消費するものがなければ、ゲームの挙動が良くなったよ。まさか同じ説明を何百万回も投稿しなきゃいけないわけじゃないよね。<br>尋ねたのは、僕自身が光ファイバーへの変換だけでモニターの滑らかさを改善できたからです。LANケーブルの有無でテストし、BIOSでLANを無効化してソフトウェアやマザーボードのオーバーヘッドの問題を除外することで診断しました。非常に再現性の高い違いが観察され、光ファイバーで安定し、今は滑らか（より滑らか）になりました。パズルを完成させるために、次は絶縁トランスへの投資を考えています。</div></div></div>
+<div class="rc-node" id="c-bb_p123647"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">関係ないよ。オシロスコープを借りて調べたら、僕のTHD%（全高調波歪）理論は間違いだった。ディファレンシャルモードノイズはおそらく犯人じゃない。うちの家は普段2〜5%のTHDを出していて、UPSは0.9%のTHDを出していたけど、プレイ感は悪化した。僕のこの問題はおそらくアース関連で、家の配線が壊れているんだと思う。<br>自分の問題を一つずつ解決したいです。特定のドライバーとWindowsレベルの調整＋OpenWrtを使うことで、デシンク（フェラーリピーク／敵に反応する猶予がない現象）はかなり良くなりました。言ったようにバニラのWindowsよりは遙かにマシですが、以前の状態やプロゲーマーの環境には程遠いです。光メディアコンバーターでグラウンドループを直すことで大きな違いが出るのか知りたいです。正直、無駄な調整や買い物に時間とお金を投資するのに疲れました。UPSやインバーター、トランスなどの類いは試したことがありません。それがデシンクの改善に大きく役立つかどうか知ることができれば大変助かります。@Iyar 投稿ありがとう。<br>デシンクの問題を改善するために具体的に何を行いましたか？<br>Windowsでの大量のソフトウェアレベルの調整と、OpenWrtルーターによるダブルNATの組み合わせです。ダブルNATにしている唯一の理由は、プロバイダが連絡なしでのルーター追加を許可していないためで、2つをLANケーブルで接続し、OpenWrtルーターからPCへ接続しています。これでバッファブロートを大幅に削減できました。残念ながらプロバイダのルーティングなどは変更できません。最も大きかった変化は、適切なLANドライバーとWindowsレベルの調整でした。</div></div></div>
+<div class="rc-node" id="c-bb_p123671"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">Windowsで具体的に何を行ったのか、もう少し詳しく説明していただけますか？</div></div></div>
+<div class="rc-node" id="c-bb_p123673"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー4</span><span class="rc-score">+1 pts</span></div><div class="rc-body">自分の問題を一つずつ解決したいです。特定のドライバーとWindowsレベルの調整＋OpenWrtを使うことで、デシンク（フェラーリピーク／敵に反応する猶予がない現象）はかなり良くなりました。言ったようにバニラのWindowsよりは遙かにマシですが、以前の状態やプロゲーマーの環境には程遠いです。光メディアコンバーターでグラウンドループを直すことで大きな違いが出るのか知りたいです。正直、無駄な調整や買い物に時間とお金を投資するのに疲れました。UPSやインバーター、トランスなどの類いは試したことがありません。それがデシンクの改善に大きく役立つかどうか知ることができれば大変助かります。@Iyar 投稿ありがとう。<br>デシンクの問題を改善するために具体的に何を行いましたか？<br>Windowsでの大量のソフトウェアレベルの調整と、OpenWrtルーターによるダブルNATの組み合わせです。ダブルNATにしている唯一の理由は、プロバイダが連絡なしでのルーター追加を許可していないためで、2つをLANケーブルで接続し、OpenWrtルーターからPCへ接続しています。これでバッファブロートを大幅に削減できました。残念ながらプロバイダのルーティングなどは変更できません。最も大きかった変化は、適切なLANドライバーとWindowsレベルの調整でした。<br>ええ、あなたが何をしたのか僕も興味があります。自分もOpenWrtファームウェアのルーターを使っています。</div></div></div>
+<div class="rc-node" id="c-bb_p129316"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー5</span><span class="rc-score">+1 pts</span></div><div class="rc-body">超低インピーダンスのLiFePO4（リン酸鉄リチウムイオン）バッテリーと純粋正弦波の低周波インバーターの組み合わせは、鉛蓄電池と高周波インバーターを使用する従来のダブルコンバージョンUPSよりも遥かに優れていると私は考えています。<br>理論上、ダブルコンバージョンUPSは電力品質の問題のほとんどから機器を隔離するはずです。しかし、市販のダブルコンバージョンUPSの多くには2つの大きな限界があります。第一に鉛蓄電池を使用しているため、高品質なLiFePO4バッテリーよりも内部抵抗が高く、大きな突発的電流を供給する能力が低いこと。第二に高周波インバーターを使用しているため、かなりの量の伝導EMIノイズを発生させる可能性があることです。<br>一部の高周波純粋正弦波インバーターは、低いTHDで綺麗な正弦波を供給しているにもかかわらず、2,000mV以上の伝導EMIノイズを発生させることがあります。正弦波のTHDが低いからといって、必ずしもEMIノイズが低いことを意味しません。<br>低周波純粋正弦波インバーターは大型のトランスを使用しており、適切に設計されていれば伝導EMIノイズを大幅に低減できます。これこそが、ゲーミングPC、モニター、ルーター、光回線終端装置などの精密機器に対して私たちが求めているものです。<br>あいにく、高品質なLiFePO4バッテリーと低周波トランス式純粋正弦波インバーターを組み合わせた市販のダブルコンバージョンUPSを見つけるのは極めて困難です。<br>代替案としては、適切に設計されたシステムをご自身で構築することです。EVE、Vatrer、LiTimeなどの信頼できるメーカーの高品質な24Vまたは48V 200Ah LiFePO4バッテリーと、定格2,000Wの低周波純粋正弦波インバーターを組み合わせることができます。<br>適切なLiFePO4充電器を使用してバッテリーを個別に充電するか、互換性のあるMPPT充電コントローラーを備えたソーラーパネルを使用して充電できます。ただし、電気的危険を回避し逆流を防ぐために、充電配置、インバーターの設置、アース接続、切替スイッチは適切に設計されなければなりません。<br>このアプローチにより、バッテリーインピーダンス、インバータートポロジー、電力品質をより高度に制御できるようになります。問題のある電力網供給から機器を適切に孤立させてもなお電気関連の問題が発生する場合は、他の原因を探ることができます。</div></div></div>
+<div class="rc-node" id="c-bb_p129326"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー6</span><span class="rc-score">+1 pts</span></div><div class="rc-body">画像のソーラー電源構成でデバイスを試してみましたが、問題は解決しませんでした。<br>また、あなたが説明された技術用語には詳しくありません。<br>画像に示されている構成：<br>https://cdn.imagetourls.com/uploads/tyImg/10YlY84WV.jpg</div></div></div>
+<div class="rc-node" id="c-bb_p129337"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー5</span><span class="rc-score">+1 pts</span></div><div class="rc-body">画像のソーラー電源構成でデバイスを試してみましたが、問題は解決しませんでした。<br>また、あなたが説明された技術用語には詳しくありません。<br>画像に示されている構成：<br>https://cdn.imagetourls.com/uploads/tyImg/10YlY84WV.jpg<br>以下のコンポーネントを使用してオフグリッド電源システムを構築すべきです：<br>・Vatrer 24V 200Ah 自己加熱機能付きLiFePO4バッテリー：https://share.google/ca4LZnH8wXGlZzGF2<br>・3000W 24V AC充電器付き純粋正弦波パワーインバーター：https://share.google/nCxBs7Q1Gsytdzj4J<br>・2〜3枚のTier-1 600Wソーラーパネル<br>Blur Bustersや世界中のほぼすべての人が、高周波純粋正弦波インバーターとペアにした鉛蓄電池、あるいは高周波インバーターとペアにした安価なLiFePO4バッテリーしか試していません。<br>私たちは、超低インピーダンスのLiFePO4バッテリーと低周波純粋正弦波インバーターの組み合わせを実験する必要があります。この組み合わせにより、従来のダブルコンバージョンUPSシステムが苦戦する様々な電力品質の問題を解決できる可能性があります。</div></div></div>
+<div class="rc-node" id="c-bb_p129343"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー6</span><span class="rc-score">+1 pts</span></div><div class="rc-body">画像のソーラー電源構成でデバイスを試してみましたが、問題は解決しませんでした。<br>また、あなたが説明された技術用語には詳しくありません。<br>画像に示されている構成：<br>https://cdn.imagetourls.com/uploads/tyImg/10YlY84WV.jpg<br>以下のコンポーネントを使用してオフグリッド電源システムを構築すべきです：<br>・Vatrer 24V 200Ah 自己加熱機能付きLiFePO4バッテリー：https://share.google/ca4LZnH8wXGlZzGF2<br>・3000W 24V AC充電器付き純粋正弦波パワーインバーター：https://share.google/nCxBs7Q1Gsytdzj4J<br>・2〜3枚のTier-1 600Wソーラーパネル<br>Blur Bustersや世界中のほぼすべての人が、高周波純粋正弦波インバーターとペアにした鉛蓄電池、あるいは高周波インバーターとペアにした安価なLiFePO4バッテリーしか試していません。<br>私たちは、超低インピーダンスのLiFePO4バッテリーと低周波純粋正弦波インバーターの組み合わせを実験する必要があります。この組み合わせにより、従来のダブルコンバージョンUPSシステムが苦戦する様々な電力品質の問題を解決できる可能性があります。<br>あなたの意見では、一部の人々が遅延の問題を経験せず、私たちが経験しているという事実の裏にある秘密は何だと思いますか？ 原因は何でしょうか。例えば電力会社からの外部電力供給に関連しているのでしょうか？</div></div></div>
+<div class="rc-node" id="c-bb_p129344"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー5</span><span class="rc-score">+1 pts</span></div><div class="rc-body">画像のソーラー電源構成でデバイスを試してみましたが、問題は解決しませんでした。<br>また、あなたが説明された技術用語には詳しくありません。<br>画像に示されている構成：<br>https://cdn.imagetourls.com/uploads/tyImg/10YlY84WV.jpg<br>以下のコンポーネントを使用してオフグリッド電源システムを構築すべきです：<br>・Vatrer 24V 200Ah 自己加熱機能付きLiFePO4バッテリー：https://share.google/ca4LZnH8wXGlZzGF2<br>・3000W 24V AC充電器付き純粋正弦波パワーインバーター：https://share.google/nCxBs7Q1Gsytdzj4J<br>・2〜3枚のTier-1 600Wソーラーパネル<br>Blur Bustersや世界中のほぼすべての人が、高周波純粋正弦波インバーターとペアにした鉛蓄電池、あるいは高周波インバーターとペアにした安価なLiFePO4バッテリーしか試していません。<br>私たちは、超低インピーダンスのLiFePO4バッテリーと低周波純粋正弦波インバーターの組み合わせを実験する必要があります。この組み合わせにより、従来のダブルコンバージョンUPSシステムが苦戦する様々な電力品質の問題を解決できる可能性があります。<br>あなたの意見では、一部の人々が遅延の問題を経験せず、私たちが経験しているという事実の裏にある秘密は何だと思いますか？ 原因は何でしょうか。例えば電力会社からの外部電力供給に関連しているのでしょうか？<br>AC電源には、定常的なマイクロ秒単位の電圧スパイク、マイクロ秒単位の電圧降下、極めて高いコモンモードEMI、ディファレンシャルモードEMI、アースEMI、非正弦波電力、高インピーダンス、過剰な中性線-アース間電圧など、多数の問題が存在する可能性があります。また、家の配線にグラウンドループがあるかもしれず、分電盤からACコンセントへの配線径が不足している可能性もあります。<br>600W以上を消費するPCを使用する場合、分電盤とACコンセントの間の配線は適切なサイズでなければなりません。平均600Wを消費するPCでも、一瞬で1,200W以上を引き込むことがあります。したがって、AC主電源は超低インピーダンスである必要があり、適宜少なくとも12 AWGの配線を使用すべきです。<br>これらすべての問題を解決するには別々の装置が必要となり、かなりのコストがかかる上、さらなるインピーダンスをもたらす可能性があります。<br>これらすべての問題を合理的コストで完全に解決する唯一の方法は、24Vまたは48Vの超低インピーダンスLiFePO4バッテリーと、互換性のある低周波純粋正弦波インバーターを使用することです。<br>なぜこの構成で問題が解決するのか？<br>この構成は劣悪な電力網から隔離されているためです。正しく設定されれば、ほぼゼロの中性線-アース間電圧を提供できます。理想的には、中性線-アース間電圧はゼロに近い必要があります。過剰な中性線-アース間電圧は、精密電子機器に影響を与える可能性のある配線やアースの問題を示唆しています。<br>また、LiFePO4バッテリーと低周波純粋正弦波インバーターにより超低インピーダンスを実現します。従来のAC電源システムに影響を与えるような電力網由来の電圧降下やサージなしに、安定した電圧を供給します。さらに、コモンモード、ディファレンシャルモード、およびアースEMIを大幅に低減できます。<br>高周波純粋正弦波インバーターを使用した場合、高周波SwitchingによるDC-AC変換のため、相当なコモンモードおよびディファレンシャルモードEMIが発生する可能性があります。<br>この構成を使用してもなお問題が発生する場合、その問題はもはや電気的要因ではない可能性があります。<br>その他の潜在的問題<br>1. 空間伝播EMI（電磁波）<br>もう一つの問題は、極めて高い空間伝播EMIです。これに対処するには、厚い編組シールドが施されたAC電源ケーブルを使用する必要があるかもしれません。シールドは適切な端末処理を施して保護接地（アース）に接続する必要があります。電源ユニットやモニター用にこの構成のAC電源ケーブルを探すか、自作のシールド付きAC電源ケーブルを作成できます。<br>2. Windowsの自動ドライバーインストール</div></div></div>
+<div class="rc-node" id="c-bb_p129616"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー7</span><span class="rc-score">+1 pts</span></div><div class="rc-body">全8ページを読みましたが、議論の多くが電源やEMIの領域に逸れてしまっていますね。LiFePO4バッテリーやインバーターにお金をかける前に、まずは退屈なソフトウェア設定から排除していく価値があります。私が見てきたCS2の「弾の出が遅く感じる」ケースのほとんどは、結局ソフトウェア側が原因だったからです。<br>確認すべき順番は以下の通りです：<br>1. G-SYNC/FreeSyncをオン、ドライバー側でV-SYNCをオン（ゲーム内はオフ）、リフレッシュレートより数fps低い上限フレームレートを設定。CS2でReflexを有効にしている場合、G-SYNC＋V-SYNCがオンであれば自動的に上限が適用されるため、2重にリミッターを重ねないようにする。<br>2. CS2はウィンドウモード（全画面）ではなく、専用フルスクリーンで実行する。大きなアップデートのたびに設定がリセットされることがあるので再確認する。<br>3. ゲーム内のパフォーマンス表示を有効にし、平均fpsではなくフレームタイムを観察する。フレームタイムのスパイクは、fpsカウンターが良好に見えてもまさに「デシンク」と同じ体感をもたらす。<br>4. これらすべてをクリアしてもダメな場合は、予備のSSDにGPUドライバーとSteamだけを入れたクリーンなWindowsをインストールして試す。そこで遅延が消えるなら、原因は電源ではなくメイン環境のソフトウェアにある。<br>私はCounterStrikeGOのガイドを執筆しており、CS2の最適な設定手順を動画設定ガイド（https://counterstrikego.com/guides/cs2-best-settings/）にまとめています。Reflex、G-SYNC、fps_maxの組み合わせについて詳細に解説しています。<br>電力品質が一切関係ないと言っているわけではありませんが、検討リストの最初ではなく最後に置くべきです。</div></div></div>
+</div>
+        </section>
+
+        <section class="analysis-section">
+          <div class="section-header">
+            <h2 class="section-title">ひとことノート</h2>
+          </div>
+          <div class="analysis-prose">
+            <p class="analysis-para">海外コミュニティ（Blur Busters Forums）におけるCS2の入力遅延（Input Lag）および敵の飛び出しに反応できない「デシンク」現象に関する議論では、ハードウェア電気環境（ノイズ・アース）派とソフトウェア・ネットワーク最適化派の間で深い検証が行われています。</p>
+<h3 class="analysis-subhead">1. 電源ノイズとグラウンドループのメカニズム</h3>
+<p class="analysis-para">壁コンセントからの汚れた電力（高周波ノイズや歪み）を遮断するために絶縁トランス（Tripp Lite等）やUPSを導入するユーザーが多いですが、ルーター側のLANケーブルを通じてPCが家庭用アースと電気的に接続されてしまう「グラウンドループ」現象が発生することが指摘されています。これを回避するため、金属線を含まない光ファイバーへ一度変換する「光メディアコンバーター」を用いてLAN配線を電気的に完全絶縁する手法が推奨されています。</p>
+<h3 class="analysis-subhead">2. 電源機器（UPS・インバーター・LiFePO4）の選定</h3>
+<p class="analysis-para">高調波歪み率（THD）が低くても、高周波インバーターを用いた一般的なダブルコンバージョンUPSでは伝導EMIノイズが増大するリスクがあります。コミュニティでは、内部抵抗が極めて低いリン酸鉄リチウムイオン（LiFePO4）バッテリーと大型トランスを備えた低周波純粋正弦波インバーターを組み合わせるオフグリッド電源構築などが理論的解決策として議論されています。</p>
+<h3 class="analysis-subhead">3. ソフトウェア・OSレベルでの切り分けの重要性</h3>
+<p class="analysis-para">電源環境への過度な投資を行う前に、CS2におけるG-SYNC/FreeSync＋V-SYNC＋Reflexの適切な組み合わせ、画面表示の専用フルスクリーン設定、Windowsのクリーンインストールによる切り分けが最優先課題として提示されています。特にフレームタイムのスパイクはデシンクと全く同じ体感をもたらすため、まずソフト面での設定確認が不可欠です。</p>
+          </div>
+        </section>
+
+        <nav class="related-section" aria-label="その他のスレッド">
+          <div class="section-header">
+            <h2 class="section-title">他のスレッド</h2>
+            <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
+          </div>
+          <ul class="related-list">
+            <li class="related-item"><a class="related-link" href="ocn_1819218.html">Logicoolのホールエフェクト搭載新型マウスについての海外レビュー</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 8件</div></li><li class="related-item"><a class="related-link" href="ocn_1549800.html">つまみ持ちでの手首の痛みを防ぐには？エルゴノミクスとマウスの持ち方の関係</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 17件</div></li><li class="related-item"><a class="related-link" href="bb_15802.html">WindowsのPer-Monitor v1が入力遅延とスタッタリングの根本原因？レジストリ変更の是非を巡る議論</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 10件</div></li><li class="related-item"><a class="related-link" href="bb_15940.html">入力遅延とデシンクの原因は静電気？海外フォーラムでの主張と厳しい反論</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 7件</div></li><li class="related-item"><a class="related-link" href="bb_15943.html">ゲーム操作が重く遅くなる謎の現象はモニタのコンセント抜差しで一時改善？電磁波や静電気の影響か</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 10件</div></li>
+          </ul>
+        </nav>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
+        </form>
+
+        <section class="gear-section">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          <p class="analysis-para">このスレッドでは特定製品の指定はありません（エイム技術・設定中心の議論）。</p>
+        </section>
+
+        <section class="x-account-section"><div class="section-header"><h2 class="section-title">X (Twitter)</h2></div><div class="x-account-box"><a class="x-account-link" href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp ↗</a></div></section>
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview / Overclock.net / Blur Busters</div>
+        <div>UPDATED: 2026.12.25 · 548 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
+        <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {
+      const u = window.location.href;
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }
+    function copyPageUrl(btn) {
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+  </script>
+</body>
+</html>
