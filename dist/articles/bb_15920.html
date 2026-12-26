@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>数日でマウスの反応や感度が劣化する謎の不具合と、その対策について | エイム沼の海外ログ</title>
+  <meta name="description" content="CS2を長年プレイするユーザーが、数日おきにマウスの挙動がおかしくなる現象に直面し、海外フォーラムで解決策を求めています。ソフトウェアの再接続やDCOMの無効化など、ハード・ソフト両面からの検証が行われています。 GPUがPCIeスロットに完全に挿さっていない、またはライザーケーブルの接続不良によるPCIe…">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GVJ6WP67D7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GVJ6WP67D7');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
+      var itemName = a.dataset.itemName || '';
+      if (!itemName) {
+        var card = a.closest('.gear-row, .rank-row, .device-summary-box, .device-index-row');
+        var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hero-name, .device-index-name') : null;
+        itemName = nameEl ? nameEl.textContent.trim() : '';
+      }
+      gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
+    });
+  </script>
+  <link rel="canonical" href="https://aimswamp.com/articles/bb_15920.html">
+  <link rel="alternate" type="application/atom+xml" title="エイム沼の海外ログ Atom Feed" href="https://aimswamp.com/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="数日でマウスの反応や感度が劣化する謎の不具合と、その対策について | エイム沼の海外ログ">
+  <meta property="og:description" content="CS2を長年プレイするユーザーが、数日おきにマウスの挙動がおかしくなる現象に直面し、海外フォーラムで解決策を求めています。ソフトウェアの再接続やDCOMの無効化など、ハード・ソフト両面からの検証が行われています。 GPUがPCIeスロットに完全に挿さっていない、またはライザーケーブルの接続不良によるPCIe…">
+  <meta property="og:url" content="https://aimswamp.com/articles/bb_15920.html">
+  <meta property="og:image" content="https://aimswamp.com/ogp/ogp-aim.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.com/ogp/ogp-aim.png">
+  <meta name="twitter:site" content="@aimswamp">
+  <meta name="twitter:title" content="数日でマウスの反応や感度が劣化する謎の不具合と、その対策について | エイム沼の海外ログ">
+  <meta name="twitter:description" content="CS2を長年プレイするユーザーが、数日おきにマウスの挙動がおかしくなる現象に直面し、海外フォーラムで解決策を求めています。ソフトウェアの再接続やDCOMの無効化など、ハード・ソフト両面からの検証が行われています。 GPUがPCIeスロットに完全に挿さっていない、またはライザーケーブルの接続不良によるPCIe…">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "数日でマウスの反応や感度が劣化する謎の不具合と、その対策について", "text": "こんにちは。\nゲーミングマウスのトラブルについて助けを求めています。\n私はCS2を競技レベルで20年以上プレイしています。\n\nどんなゲーミングマウスを使っても、デスクトップアプリやウェブソフトで設定を行うと、最初の2、3日はキレが良くて応答性も完璧なのですが、それを過ぎるとわずかに遅延しているように感じられ、100%の応答性がなくなってしまうという問題に悩まされています。感度が少し落ちたような感じで、もう自然には感じられません。\n\nこれを直す唯一の方法は、ソフトウェアを開いてマウスを再接続することです。そうするとキレが戻るのですが、また2、3日経つとクソみたいなフィーリングに戻ってしまいます…。\n\nオンボードメモリを使用している時ですら、Windowsかハードウェアのどちらかがマウスプロファイルを正しく読み込めなくしているか、マウス上のプロファイルをリセットしてしまうような挙動です。\n\nこれは使用してきた複数のマウス（Razer Viper V4 Pro、Razer Viper V3 Pro、Logicool G PRO X SUPERLIGHT 2、Pulsar ES Xlite、Pulsar Xlite V3/V4、WLmouse Beast X Maxなどなど）で発生しています。\n\nマウス自体の問題ではないことは確実で、どこか別の原因から来ているはずです。\n電力の変動が原因だという書き込みを見たのでUPS（無停電電源装置）も導入しましたが、問題は解決しませんでした…。\nマザーボードも交換したばかりです。\n\n何かアイデアがあれば本当にありがたいです。\nゲーム体験が台無しになっています…。\n\n以下が私のスペックです：\n- Ryzen 7 9800X3D\n- INNO3D RTX 5070 TWIN X2 OC\n- ASUS ROG STRIX X870E-A GAMING WIFI7 NEO\n- Lian Li O11 Dynamic Mini Snow Edition\n- CORSAIR Vengeance White 32GB 6000MHz\n- CORSAIR NAUTILUS 360 RS ARGB\n- CORSAIR RS120 ARGB 120mm PWM Fans x6\n- CORSAIR SF Series (2024) 850W\n- Crucial P310 2TB M.2\n- Windows 11", "description": "CS2を長年プレイするユーザーが、数日おきにマウスの挙動がおかしくなる現象に直面し、海外フォーラムで解決策を求めています。ソフトウェアの再接続やDCOMの無効化など、ハード・ソフト両面からの検証が行われています。 GPUがPCIeスロットに完全に挿さっていない、またはライザーケーブルの接続不良によるPCIe…", "inLanguage": "ja", "url": "https://aimswamp.com/articles/bb_15920.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.com/articles/bb_15920.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "datePublished": "2026-12-25T16:06:31.182931+00:00", "dateModified": "2026-12-25T16:06:31.182931+00:00", "commentCount": 8, "articleSection": "AIM練習・理論", "image": "https://aimswamp.com/ogp/ogp-aim.png", "comment": [{"@type": "Comment", "text": "GPUがPCIeスロットに完全に挿さっているか、傾いていないか確認してください…。ライザーケーブルを使っている場合は、スロットに完全に挿さっているかも確認を。\n全く同じ問題に直面し、突き止めるのに何ヶ月もかかりました…原因はPCIeのエラー訂正に関連するものでした。\nエラー訂正機能は、何かがおかしいという兆候を何も示しません。単にデータを再送するだけなので、それがデスインクを引き起こし、マウスが泥の中を動いているような感覚にさせます。\nマザーボードの位置が低すぎたため、GPUのI/Oブラケットを取り外す必要がありました。そのため、GPUがPCIeスロットに正しく挿さるように、ネジ留めするブラケットの部分を上向きに曲げなければなりませんでした。", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/bb_15920.html"}, "datePublished": "2026-12-25T16:06:31.182931+00:00"}, {"@type": "Comment", "text": "あなたが行った改造（ブラケットの一部を曲げること）の写真の写真を投稿することは可能ですか？ --> どういう意味なのか気になります。", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/bb_15920.html"}, "datePublished": "2026-12-25T16:06:31.182931+00:00"}, {"@type": "Comment", "text": "質問ですが、その違和感や問題を一度に2〜3日程度、一貫して直すことは実際に可能ですか？それとも、うまくいくのは時々だけでしょうか。もし一時的にでも実際に修正できるのであれば、それを達成するためにどのような正確な手順を踏んでいるのか聞いてみたいです（たとえ一時的であっても）。", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/bb_15920.html"}, "datePublished": "2026-12-25T16:06:31.182931+00:00"}, {"@type": "Comment", "text": "こんにちは、返信ありがとうございます。\nマザーボードはプロに交換してもらったばかりで、ハードウェアの観点からはすべて問題ないと言われました。\n確実に正しく装着されています。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/bb_15920.html"}, "datePublished": "2026-12-25T16:06:31.182931+00:00"}, {"@type": "Comment", "text": "質問ですが、その違和感や問題を一度に2〜3日程度、一貫して直すことは実際に可能でしょうか？それとも時々しか改善しませんか？もし一時的にでも修正できるなら、その正確な手順を聞いてみたいです。\nはい、基本的に問題を「一時的」に直すには、ウェブソフトに接続し、マウスをリセットして全設定を再適用する必要があり、そうすると約48時間はうまく機能します。\nしかし例えばSynapseを使っていた時は、ソフトを開いて閉じてPCを再起動するだけで直りましたが、やはり2、3日しか持ちませんでした…", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/bb_15920.html"}, "datePublished": "2026-12-25T16:06:31.182931+00:00"}, {"@type": "Comment", "text": "DCOMを無効化したところ、その後マウス感度が変わる感覚は一切なくなりました。\nDistributed COMを無効にするには：Windowsキーを押して「dcomcnfg」と入力し、コンポーネントサービス > コンピューター > マイ コンピューター > プロパティ > 既定のプロパティ > 「このコンピューターで分散COMを有効にする」のチェックを外す > 適用 > 再起動します。\nRazerのマウスでも問題が起きたことがあり、ソフトウェアの出来がかなりひどいです。以前は、マウスのクリック連打によって画像が一時的にフリーズし、クリックをやめて再度クリックするまで最後のクリックアクションがバッファリングされるという、さらにひどい問題がありました。これはデバイスマネージャー経由で2017年のRazerマウスドライバーを手動でインストールして解決しました。スマホから打っているので、そのドライバーを手元には持っていません。影響を受けたマウスはRazer Deathadder V3でした。", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/bb_15920.html"}, "datePublished": "2026-12-25T16:06:31.182931+00:00"}, {"@type": "Comment", "text": "質問ですが、その違和感や問題を一度に2〜3日程度、一貫して直すことは実際に可能でしょうか？それとも時々しか改善しませんか？もし一時的にでも修正できるなら、その正確な手順を聞いてみたいです。\nはい、基本的に問題を「一時的」に直すには、ウェブソフトに接続し、マウスをリセットして全設定を再適用する必要があり、そうすると約48時間はうまく機能します。\nしかし例えばSynapseを使っていた時は、ソフトを開いて閉じてPCを再起動するだけで直りましたが、やはり2、3日しか持ちませんでした…\n現在どのマウスを使用しており、どのウェブソフトを指していますか？また、マウスをリセットすると言う場合、それはすべての設定を手動で再適用するフルファクトリーリセットのことですか、それとも単に保存されたオンボードプロファイルを再読み込みしているだけですか？", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/bb_15920.html"}, "datePublished": "2026-12-25T16:06:31.182931+00:00"}, {"@type": "Comment", "text": "専門家に助けを求めるという致命的な間違いを犯しましたね—それは精神病院で専門家に助けを求めるようなものです。こう言い換えましょう。このフォーラムやトピックの範囲内では、どんな調整やプログラムもあなたを助けません。「電力」のサブトピックに行っても、そちらの状況もあまり良くありません！過去15〜16年の間、誰も何も証明したことはないし解決もしていません—現在も間違いなくそうです—ですから、誰かがあなたを助けてくれるのを期待しているなら、まあ、健闘を祈りますよ！", "author": {"@type": "Person", "name": "海外ユーザー4", "url": "https://aimswamp.com/articles/bb_15920.html"}, "datePublished": "2026-12-25T16:06:31.182931+00:00"}], "keywords": "Logicool G PRO X SUPERLIGHT 2, Razer Viper V3 Pro, Razer Viper V4 Pro, Pulsar Xlite V3, WLmouse Beast X Max", "isBasedOn": "https://forums.blurbusters.com/viewtopic.php?t=15920"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.com/"}, {"@type": "ListItem", "position": 2, "name": "AIM練習・理論", "item": "https://aimswamp.com/index.html?sub=FPSAimTrainer"}, {"@type": "ListItem", "position": 3, "name": "数日でマウスの反応や感度が劣化する謎の不具合と、その対策について", "item": "https://aimswamp.com/articles/bb_15920.html"}]}]</script>
+  <link rel="stylesheet" href="../style.css?v=a3cdbdc8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=optional" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">スレッド一覧</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a>
+            <span class="meta-sep">/</span>
+            <span>コメント 8件</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">数日でマウスの反応や感度が劣化する謎の不具合と、その対策について</h1>
+          <p class="thread-source-line">
+            元スレッド: <a href="https://forums.blurbusters.com/viewtopic.php?t=15920" target="_blank" rel="noopener">CS2 Mouse issues, need guru, BEGGING FOR HELP!</a>
+          </p>
+        </header>
+
+        <section class="consensus-sheet">
+          <p class="consensus-hook">CS2を長年プレイするユーザーが、数日おきにマウスの挙動がおかしくなる現象に直面し、海外フォーラムで解決策を求めています。ソフトウェアの再接続やDCOMの無効化など、ハード・ソフト両面からの検証が行われています。</p>
+          <div class="consensus-head">スレッドの要点</div>
+          <ul class="consensus-list"><li>GPUがPCIeスロットに完全に挿さっていない、またはライザーケーブルの接続不良によるPCIeのエラー訂正（データ再送）が原因で、マウスの動作が重くなる（ぬるぬる動くような）現象が起きる場合がある。</li><li>WindowsのDCOM（Distributed COM）機能を無効化することで、マウス感度の変化を防げたという報告がある。</li><li>周辺機器の専用ソフト（Razer Synapseなど）やプロファイルの読み込み不具合が、数日おきの動作劣化を引き起こしている可能性がある。</li></ul>
+        </section>
+        <section class="gear-section gear-section-mobile-top">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/logicool-g-pro-x-superlight-2.html">Logicool G PRO X SUPERLIGHT 2</a></h3>
+              <p class="gear-desc">複数のマウスと同様に、数日おきにマウスのレスポンスや感度が劣化する不具合が発生する環境で使用されている。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/logicool-g-pro-x-superlight-2.html">海外評判まとめ（42スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G PRO X SUPERLIGHT 2" href="https://www.amazon.co.jp/s?k=Logicool+G+PRO+X+SUPERLIGHT+2&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G PRO X SUPERLIGHT 2" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G%2520PRO%2520X%2520SUPERLIGHT%25202%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/razer-viper-v3-pro.html">Razer Viper V3 Pro</a></h3>
+              <p class="gear-desc">他のハイエンドマウスと同様に、ソフトウェアやプロファイルの読み込みに関連するとみられる遅延・感度の違和感の症状が報告されている。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/razer-viper-v3-pro.html">海外評判まとめ（37スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Razer Viper V3 Pro" href="https://www.amazon.co.jp/s?k=Razer+Viper+V3+Pro&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Razer Viper V3 Pro" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRazer%2520Viper%2520V3%2520Pro%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/razer-viper-v4-pro.html">Razer Viper V4 Pro</a></h3>
+              <p class="gear-desc">数日おきにマウスの挙動が変化する環境において使用されている複数のマウスの一つとして言及されている。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/razer-viper-v4-pro.html">海外評判まとめ（15スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Razer Viper V4 Pro" href="https://www.amazon.co.jp/s?k=Razer+Viper+V4+Pro&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Razer Viper V4 Pro" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRazer%2520Viper%2520V4%2520Pro%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/pulsar-xlite-v3.html">Pulsar Xlite V3</a></h3>
+              <p class="gear-desc">マウス自体の故障ではなく、PC環境やソフトウェアの要因が疑われる中で使用されている。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/pulsar-xlite-v3.html">海外評判まとめ（3スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Pulsar Xlite V3" href="https://www.amazon.co.jp/s?k=Pulsar+Xlite+V3&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Pulsar Xlite V3" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FPulsar%2520Xlite%2520V3%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/wlmouse-beast-x-max.html">WLmouse Beast X Max</a></h3>
+              <p class="gear-desc">環境起因の入力遅延や感度の違和感が発生する検証において使用された。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/wlmouse-beast-x-max.html">海外評判まとめ（4スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="WLmouse Beast X Max" href="https://www.amazon.co.jp/s?k=WLmouse+Beast+X+Max&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="WLmouse Beast X Max" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWLmouse%2520Beast%2520X%2520Max%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="thread-log-section">
+          <div class="section-header">
+            <h2 class="section-title">コメント（8件）</h2>
+          </div>
+          <div class="rc-op-post" id="op-post"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span></div><div class="rc-body">こんにちは。<br>ゲーミングマウスのトラブルについて助けを求めています。<br>私はCS2を競技レベルで20年以上プレイしています。<br><br>どんなゲーミングマウスを使っても、デスクトップアプリやウェブソフトで設定を行うと、最初の2、3日はキレが良くて応答性も完璧なのですが、それを過ぎるとわずかに遅延しているように感じられ、100%の応答性がなくなってしまうという問題に悩まされています。感度が少し落ちたような感じで、もう自然には感じられません。<br><br>これを直す唯一の方法は、ソフトウェアを開いてマウスを再接続することです。そうするとキレが戻るのですが、また2、3日経つとクソみたいなフィーリングに戻ってしまいます…。<br><br>オンボードメモリを使用している時ですら、Windowsかハードウェアのどちらかがマウスプロファイルを正しく読み込めなくしているか、マウス上のプロファイルをリセットしてしまうような挙動です。<br><br>これは使用してきた複数のマウス（Razer Viper V4 Pro、Razer Viper V3 Pro、Logicool G PRO X SUPERLIGHT 2、Pulsar ES Xlite、Pulsar Xlite V3/V4、WLmouse Beast X Maxなどなど）で発生しています。<br><br>マウス自体の問題ではないことは確実で、どこか別の原因から来ているはずです。<br>電力の変動が原因だという書き込みを見たのでUPS（無停電電源装置）も導入しましたが、問題は解決しませんでした…。<br>マザーボードも交換したばかりです。<br><br>何かアイデアがあれば本当にありがたいです。<br>ゲーム体験が台無しになっています…。<br><br>以下が私のスペックです：<br>・Ryzen 7 9800X3D<br>・INNO3D RTX 5070 TWIN X2 OC<br>・ASUS ROG STRIX X870E-A GAMING WIFI7 NEO<br>・Lian Li O11 Dynamic Mini Snow Edition<br>・CORSAIR Vengeance White 32GB 6000MHz<br>・CORSAIR NAUTILUS 360 RS ARGB<br>・CORSAIR RS120 ARGB 120mm PWM Fans x6<br>・CORSAIR SF Series (2024) 850W<br>・Crucial P310 2TB M.2<br>・Windows 11</div></div>
+<div class="rc-tree">
+<div class="rc-node" id="c-bb_p129396"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">GPUがPCIeスロットに完全に挿さっているか、傾いていないか確認してください…。ライザーケーブルを使っている場合は、スロットに完全に挿さっているかも確認を。<br>全く同じ問題に直面し、突き止めるのに何ヶ月もかかりました…原因はPCIeのエラー訂正に関連するものでした。<br>エラー訂正機能は、何かがおかしいという兆候を何も示しません。単にデータを再送するだけなので、それがデスインクを引き起こし、マウスが泥の中を動いているような感覚にさせます。<br>マザーボードの位置が低すぎたため、GPUのI/Oブラケットを取り外す必要がありました。そのため、GPUがPCIeスロットに正しく挿さるように、ネジ留めするブラケットの部分を上向きに曲げなければなりませんでした。</div></div></div>
+<div class="rc-node" id="c-bb_p129399"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">あなたが行った改造（ブラケットの一部を曲げること）の写真の写真を投稿することは可能ですか？ --&gt; どういう意味なのか気になります。</div></div></div>
+<div class="rc-node" id="c-bb_p129400"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">質問ですが、その違和感や問題を一度に2〜3日程度、一貫して直すことは実際に可能ですか？それとも、うまくいくのは時々だけでしょうか。もし一時的にでも実際に修正できるのであれば、それを達成するためにどのような正確な手順を踏んでいるのか聞いてみたいです（たとえ一時的であっても）。</div></div></div>
+<div class="rc-node" id="c-bb_p129409"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">こんにちは、返信ありがとうございます。<br>マザーボードはプロに交換してもらったばかりで、ハードウェアの観点からはすべて問題ないと言われました。<br>確実に正しく装着されています。</div></div></div>
+<div class="rc-node" id="c-bb_p129410"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">質問ですが、その違和感や問題を一度に2〜3日程度、一貫して直すことは実際に可能でしょうか？それとも時々しか改善しませんか？もし一時的にでも修正できるなら、その正確な手順を聞いてみたいです。<br>はい、基本的に問題を「一時的」に直すには、ウェブソフトに接続し、マウスをリセットして全設定を再適用する必要があり、そうすると約48時間はうまく機能します。<br>しかし例えばSynapseを使っていた時は、ソフトを開いて閉じてPCを再起動するだけで直りましたが、やはり2、3日しか持ちませんでした…</div></div></div>
+<div class="rc-node" id="c-bb_p129424"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">DCOMを無効化したところ、その後マウス感度が変わる感覚は一切なくなりました。<br>Distributed COMを無効にするには：Windowsキーを押して「dcomcnfg」と入力し、コンポーネントサービス &gt; コンピューター &gt; マイ コンピューター &gt; プロパティ &gt; 既定のプロパティ &gt; 「このコンピューターで分散COMを有効にする」のチェックを外す &gt; 適用 &gt; 再起動します。<br>Razerのマウスでも問題が起きたことがあり、ソフトウェアの出来がかなりひどいです。以前は、マウスのクリック連打によって画像が一時的にフリーズし、クリックをやめて再度クリックするまで最後のクリックアクションがバッファリングされるという、さらにひどい問題がありました。これはデバイスマネージャー経由で2017年のRazerマウスドライバーを手動でインストールして解決しました。スマホから打っているので、そのドライバーを手元には持っていません。影響を受けたマウスはRazer Deathadder V3でした。<br>DCOMの無効化はぜひ試してみてください。気休めのプラシーボではない数少ない設定の一つで、古い企業向け管理機能でありCSや2D/3D環境にとって無意味でありながらマウス感度に影響を与えます。</div></div></div>
+<div class="rc-node" id="c-bb_p129492"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">質問ですが、その違和感や問題を一度に2〜3日程度、一貫して直すことは実際に可能でしょうか？それとも時々しか改善しませんか？もし一時的にでも修正できるなら、その正確な手順を聞いてみたいです。<br>はい、基本的に問題を「一時的」に直すには、ウェブソフトに接続し、マウスをリセットして全設定を再適用する必要があり、そうすると約48時間はうまく機能します。<br>しかし例えばSynapseを使っていた時は、ソフトを開いて閉じてPCを再起動するだけで直りましたが、やはり2、3日しか持ちませんでした…<br>現在どのマウスを使用しており、どのウェブソフトを指していますか？また、マウスをリセットすると言う場合、それはすべての設定を手動で再適用するフルファクトリーリセットのことですか、それとも単に保存されたオンボードプロファイルを再読み込みしているだけですか？</div></div></div>
+<div class="rc-node" id="c-bb_p129628"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー4</span><span class="rc-score">+1 pts</span></div><div class="rc-body">専門家に助けを求めるという致命的な間違いを犯しましたね—それは精神病院で専門家に助けを求めるようなものです。こう言い換えましょう。このフォーラムやトピックの範囲内では、どんな調整やプログラムもあなたを助けません。「電力」のサブトピックに行っても、そちらの状況もあまり良くありません！過去15〜16年の間、誰も何も証明したことはないし解決もしていません—現在も間違いなくそうです—ですから、誰かがあなたを助けてくれるのを期待しているなら、まあ、健闘を祈りますよ！</div></div></div>
+</div>
+        </section>
+
+        <section class="analysis-section">
+          <div class="section-header">
+            <h2 class="section-title">ひとことノート</h2>
+          </div>
+          <div class="analysis-prose">
+            <h3 class="analysis-subhead">1. ハードウェアの接続不良とPCIeエラー訂正の影響</h3>
+<p class="analysis-para">スレッド内では、GPUやライザーケーブルの物理的な挿し込み不良が原因で、PCIeのエラー訂正機能が働き、データ再送によるデスインク（同期ズレ）を引き起こす可能性が指摘されています。エラー訂正はエラーの兆候を直接通知しないため、気づかないうちにマウスの動きが重く感じられる原因となります。</p>
+<h3 class="analysis-subhead">2. WindowsのDCOM機能による干渉</h3>
+<p class="analysis-para">古い企業向け管理機能であるDCOM（Distributed COM）が、競技シューターの環境やマウス感度、2D/3D環境に悪影響を及ぼしているという指摘があります。実際にDCOMを無効化することで、マウス感度の変化が改善されたというユーザーが存在します。</p>
+<h3 class="analysis-subhead">3. ソフトウェアとプロファイルの挙動</h3>
+<p class="analysis-para">多くのハイエンドマウス（Logicool G PRO X SUPERLIGHT 2やRazer Viper V3 Proなど）を使用しているにもかかわらず、数日おきにフィーリングが劣化する現象は、常駐ソフトやオンボードプロファイルの読み込みエラーが絡んでいる可能性が高いと議論されています。</p>
+          </div>
+        </section>
+
+        <nav class="related-section" aria-label="その他のスレッド">
+          <div class="section-header">
+            <h2 class="section-title">他のスレッド</h2>
+            <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
+          </div>
+          <ul class="related-list">
+            <li class="related-item"><a class="related-link" href="ocn_532835.html">Microsoft SidewinderマウスとX6キーボードの海外レビュー議論</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 12件</div></li><li class="related-item"><a class="related-link" href="ocn_1818421.html">特殊な握り方をする左利きプレイヤーに最適なゲーミングマウスの選び方</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MousepadReview">マウスパッド・ソール</a> · コメント 12件</div></li><li class="related-item"><a class="related-link" href="1yg37r0.html">手の幅が広いとエイムで不利？大柄な手向けのゲーミングマウス選びと持ち方の議論</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 5件</div></li><li class="related-item"><a class="related-link" href="1xewgwe.html">手頃な価格帯で買える軽量エルゴノミクス無線マウスのすすめ</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=FPSAimTrainer">AIM練習・理論</a> · コメント 5件</div></li><li class="related-item"><a class="related-link" href="1ymmfgh.html">エルゴマウス探しの沼から抜け出す！Pulsar eS Xliteで気づいたシンプルな結論</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 25件</div></li>
+          </ul>
+        </nav>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
+        </form>
+
+        <section class="gear-section gear-section-has-items">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/logicool-g-pro-x-superlight-2.html">Logicool G PRO X SUPERLIGHT 2</a></h3>
+              <p class="gear-desc">複数のマウスと同様に、数日おきにマウスのレスポンスや感度が劣化する不具合が発生する環境で使用されている。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/logicool-g-pro-x-superlight-2.html">海外評判まとめ（42スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G PRO X SUPERLIGHT 2" href="https://www.amazon.co.jp/s?k=Logicool+G+PRO+X+SUPERLIGHT+2&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G PRO X SUPERLIGHT 2" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G%2520PRO%2520X%2520SUPERLIGHT%25202%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/razer-viper-v3-pro.html">Razer Viper V3 Pro</a></h3>
+              <p class="gear-desc">他のハイエンドマウスと同様に、ソフトウェアやプロファイルの読み込みに関連するとみられる遅延・感度の違和感の症状が報告されている。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/razer-viper-v3-pro.html">海外評判まとめ（37スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Razer Viper V3 Pro" href="https://www.amazon.co.jp/s?k=Razer+Viper+V3+Pro&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Razer Viper V3 Pro" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRazer%2520Viper%2520V3%2520Pro%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/razer-viper-v4-pro.html">Razer Viper V4 Pro</a></h3>
+              <p class="gear-desc">数日おきにマウスの挙動が変化する環境において使用されている複数のマウスの一つとして言及されている。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/razer-viper-v4-pro.html">海外評判まとめ（15スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Razer Viper V4 Pro" href="https://www.amazon.co.jp/s?k=Razer+Viper+V4+Pro&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Razer Viper V4 Pro" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRazer%2520Viper%2520V4%2520Pro%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/pulsar-xlite-v3.html">Pulsar Xlite V3</a></h3>
+              <p class="gear-desc">マウス自体の故障ではなく、PC環境やソフトウェアの要因が疑われる中で使用されている。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/pulsar-xlite-v3.html">海外評判まとめ（3スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Pulsar Xlite V3" href="https://www.amazon.co.jp/s?k=Pulsar+Xlite+V3&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Pulsar Xlite V3" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FPulsar%2520Xlite%2520V3%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/wlmouse-beast-x-max.html">WLmouse Beast X Max</a></h3>
+              <p class="gear-desc">環境起因の入力遅延や感度の違和感が発生する検証において使用された。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/wlmouse-beast-x-max.html">海外評判まとめ（4スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="WLmouse Beast X Max" href="https://www.amazon.co.jp/s?k=WLmouse+Beast+X+Max&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="WLmouse Beast X Max" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWLmouse%2520Beast%2520X%2520Max%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="x-account-section"><div class="section-header"><h2 class="section-title">X (Twitter)</h2></div><div class="x-account-box"><a class="x-account-link" href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp ↗</a></div></section>
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview / Overclock.net / Blur Busters</div>
+        <div>UPDATED: 2026.12.27 · 557 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
+        <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {
+      const u = window.location.href;
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }
+    function copyPageUrl(btn) {
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+  </script>
+</body>
+</html>

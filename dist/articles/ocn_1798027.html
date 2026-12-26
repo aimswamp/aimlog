@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HID Remapperを使用したマウスのポーリングレートオーバークロック（最大1000Hz）の仕組みと構築方法 | エイム沼の海外ログ</title>
+  <meta name="description" content="Raspberry Pi Picoを使い、古いマウスや低ポーリングレートのマウスを1000HzまでオーバークロックするDIYプロジェクトの全容。ハードウェアベースの変換器でOSを問わず設定が可能。 Raspberry Pi Picoを活用することで、ドライバ不要のハードウェアレベルでマウスのポーリングレート…">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GVJ6WP67D7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GVJ6WP67D7');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
+      var itemName = a.dataset.itemName || '';
+      if (!itemName) {
+        var card = a.closest('.gear-row, .rank-row, .device-summary-box, .device-index-row');
+        var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hero-name, .device-index-name') : null;
+        itemName = nameEl ? nameEl.textContent.trim() : '';
+      }
+      gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
+    });
+  </script>
+  <link rel="canonical" href="https://aimswamp.com/articles/ocn_1798027.html">
+  <link rel="alternate" type="application/atom+xml" title="エイム沼の海外ログ Atom Feed" href="https://aimswamp.com/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="HID Remapperを使用したマウスのポーリングレートオーバークロック（最大1000Hz）の仕組みと構築方法 | エイム沼の海外ログ">
+  <meta property="og:description" content="Raspberry Pi Picoを使い、古いマウスや低ポーリングレートのマウスを1000HzまでオーバークロックするDIYプロジェクトの全容。ハードウェアベースの変換器でOSを問わず設定が可能。 Raspberry Pi Picoを活用することで、ドライバ不要のハードウェアレベルでマウスのポーリングレート…">
+  <meta property="og:url" content="https://aimswamp.com/articles/ocn_1798027.html">
+  <meta property="og:image" content="https://aimswamp.com/ogp/ogp-mouse.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.com/ogp/ogp-mouse.png">
+  <meta name="twitter:site" content="@aimswamp">
+  <meta name="twitter:title" content="HID Remapperを使用したマウスのポーリングレートオーバークロック（最大1000Hz）の仕組みと構築方法 | エイム沼の海外ログ">
+  <meta name="twitter:description" content="Raspberry Pi Picoを使い、古いマウスや低ポーリングレートのマウスを1000HzまでオーバークロックするDIYプロジェクトの全容。ハードウェアベースの変換器でOSを問わず設定が可能。 Raspberry Pi Picoを活用することで、ドライバ不要のハードウェアレベルでマウスのポーリングレート…">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "HID Remapperを使用したマウスのポーリングレートオーバークロック（最大1000Hz）の仕組みと構築方法", "text": "皆さん、興味があるかもしれないと思い共有します。私は「HID Remapper」と呼ばれるUSBドングルを自作しました。主な目的はマウスやキーボードの入力リマッピングですが、接続したデバイスのポーリングレートを上書きして、最大1000Hzまでオーバークロックすることも可能です。\n\nこのドングルは安価で簡単に製作でき、Raspberry Pi PicoとUSB延長ケーブルを使用し、少しの簡単なはんだ付け作業だけで済みます。ハードウェアレベルで完全に動作します。", "description": "Raspberry Pi Picoを使い、古いマウスや低ポーリングレートのマウスを1000HzまでオーバークロックするDIYプロジェクトの全容。ハードウェアベースの変換器でOSを問わず設定が可能。 Raspberry Pi Picoを活用することで、ドライバ不要のハードウェアレベルでマウスのポーリングレート…", "inLanguage": "ja", "url": "https://aimswamp.com/articles/ocn_1798027.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.com/articles/ocn_1798027.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "datePublished": "2026-12-26T15:36:55.547997+00:00", "dateModified": "2026-12-26T15:36:55.547997+00:00", "commentCount": 30, "articleSection": "マウス", "image": "https://aimswamp.com/ogp/ogp-mouse.png", "comment": [{"@type": "Comment", "text": "1000Hzを超える計画はありますか？それとも現在の実装上の制限でしょうか？", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/ocn_1798027.html"}, "datePublished": "2026-12-26T15:36:55.547997+00:00"}, {"@type": "Comment", "text": "残念ながらハードウェア上の制限です。RP2040のネイティブUSBインターフェースをPC接続に使用しており、それがFull Speedに制限されているためです。マウス側（bit-banged実装を使用）で1000Hzを超えられたとしても、PC側で恩恵を受けられません。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1798027.html"}, "datePublished": "2026-12-26T15:36:55.547997+00:00"}, {"@type": "Comment", "text": "こんにちは、ありがとうございます。製作してみましたが（Microsoft IE 3.0を500Hzにオーバークロックしたい）、マウスのライトは点灯するもののカーソルが動きません。USBに接続し、BIOSをロードしてウェブリンクから設定しました。HID remapper -> Unmapped inputs passthrough: ON -> Partial scroll timeout 1000ms -> Override polling rate 500Hz -> Save to deviceという手順です。", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/ocn_1798027.html"}, "datePublished": "2026-12-26T15:36:55.547997+00:00"}, {"@type": "Comment", "text": "MX518とMX510では動作しますが、Microsoft IntelliMouseシリーズでは動作しません。修正方法に心当たりはありますか？", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/ocn_1798027.html"}, "datePublished": "2026-12-26T15:36:55.547997+00:00"}, {"@type": "Comment", "text": "「Overrideしない」設定も試しましたか？現在、デバイス接続側のライブラリが特定のデバイスとうまくいっていないようです。残念ながらIntelliMouseのバリエーションはその対象のようです。修正の目処は立っていませんが、Picoを2つ使う方式に変えるなど、より成熟したハードウェアUSBを活用したバージョンを検討中です。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1798027.html"}, "datePublished": "2026-12-26T15:36:55.547997+00:00"}, {"@type": "Comment", "text": "実験的なファームウェアを元のファームウェアに戻し、再度実験的なものに書き換えたら、すべてのMicrosoft製マウスが反応しなくなりました。修正方法はありますか？", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/ocn_1798027.html"}, "datePublished": "2026-12-26T15:36:55.547997+00:00"}, {"@type": "Comment", "text": "残念ながら、現時点では信頼性が低いようです。元の安定版に戻してから再度書き換えたことは関係なく、単に動作したりしなかったりするという状況です。作者と協力して信頼性を高めるよう取り組んでいるところですので、しばらくお待ちください。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1798027.html"}, "datePublished": "2026-12-26T15:36:55.547997+00:00"}, {"@type": "Comment", "text": "RP2040のネイティブUSBホストを使い、pio-usbでUSBデバイスを実装してはどうですか？その方が互換性が向上するかもしれません。", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/ocn_1798027.html"}, "datePublished": "2026-12-26T15:36:55.547997+00:00"}, {"@type": "Comment", "text": "良い指摘です。最低限試すべきですね。ホスト側でタイミングを制御する都合上、一方の制限を別の制限とトレードオフすることになるかもしれませんが。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1798027.html"}, "datePublished": "2026-12-26T15:36:55.547997+00:00"}, {"@type": "Comment", "text": "あまり意味がないように思えます。どこでボトルネックが発生しようと1kHzの制限があるなら同じことですよね。両方のサイドをbit-bangして、ボトルネックを完全になくすことはリソース的に可能でしょうか？", "author": {"@type": "Person", "name": "海外ユーザー4", "url": "https://aimswamp.com/articles/ocn_1798027.html"}, "datePublished": "2026-12-26T15:36:55.547997+00:00"}], "keywords": "Raspberry Pi Pico, Microsoft IntelliMouse 3.0, Logicool MX518, Wheel Mouse Optical, Adafruit Feather RP2040", "isBasedOn": "https://www.overclock.net/threads/usb-dongle-overclocks-mice-up-to-1000-hz.1798027/"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.com/"}, {"@type": "ListItem", "position": 2, "name": "マウス", "item": "https://aimswamp.com/index.html?sub=MouseReview"}, {"@type": "ListItem", "position": 3, "name": "HID Remapperを使用したマウスのポーリングレートオーバークロック（最大1000Hz）の仕組みと構築方法", "item": "https://aimswamp.com/articles/ocn_1798027.html"}]}]</script>
+  <link rel="stylesheet" href="../style.css?v=a3cdbdc8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=optional" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">スレッド一覧</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a>
+            <span class="meta-sep">/</span>
+            <span>コメント 30件</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">HID Remapperを使用したマウスのポーリングレートオーバークロック（最大1000Hz）の仕組みと構築方法</h1>
+          <p class="thread-source-line">
+            元スレッド: <a href="https://www.overclock.net/threads/usb-dongle-overclocks-mice-up-to-1000-hz.1798027/" target="_blank" rel="noopener">USB dongle, overclocks mice up to 1000 Hz</a>
+          </p>
+        </header>
+
+        <section class="consensus-sheet">
+          <p class="consensus-hook">Raspberry Pi Picoを使い、古いマウスや低ポーリングレートのマウスを1000HzまでオーバークロックするDIYプロジェクトの全容。ハードウェアベースの変換器でOSを問わず設定が可能。</p>
+          <div class="consensus-head">スレッドの要点</div>
+          <ul class="consensus-list"><li>Raspberry Pi Picoを活用することで、ドライバ不要のハードウェアレベルでマウスのポーリングレートを1000Hzへ引き上げ可能。</li><li>初期は互換性の問題があったが、デュアルPico構成やカスタムPCBにより、多くのレガシーマウス（Microsoft IE 3.0やWMOなど）で安定動作を実現。</li><li>はんだ付け不要な「Adafruit Feather RP2040」を用いたビルド方法も確立され、参入障壁が大幅に低下している。</li></ul>
+        </section>
+        <section class="gear-section gear-section-mobile-top">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-pos">高評価</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Raspberry%20Pi%20Pico">Raspberry Pi Pico</a></h3>
+              <p class="gear-desc">マウスのポーリングレートを物理的にオーバークロックするための核となるマイコンボード。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Raspberry Pi Pico" href="https://www.amazon.co.jp/s?k=Raspberry+Pi+Pico&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Raspberry Pi Pico" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRaspberry%2520Pi%2520Pico%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Microsoft%20IntelliMouse%203.0">Microsoft IntelliMouse 3.0</a></h3>
+              <p class="gear-desc">初期ビルドでは互換性に課題があったが、改良版ファームウェアで対応が進んでいるレガシーマウス。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Microsoft IntelliMouse 3.0" href="https://www.amazon.co.jp/s?k=Microsoft+IntelliMouse+3.0&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Microsoft IntelliMouse 3.0" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FMicrosoft%2520IntelliMouse%25203.0%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-pos">高評価</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Logicool%20MX518">Logicool MX518</a></h3>
+              <p class="gear-desc">HID Remapperを用いて問題なくオーバークロック動作が確認されているマウス。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool MX518" href="https://www.amazon.co.jp/s?k=Logicool+MX518&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool MX518" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520MX518%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-pos">高評価</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Wheel%20Mouse%20Optical">Wheel Mouse Optical</a></h3>
+              <p class="gear-desc">1000Hzでの安定動作がユーザーから報告されているFPSプレイヤーに人気の名機。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Wheel Mouse Optical" href="https://www.amazon.co.jp/s?k=Wheel+Mouse+Optical&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Wheel Mouse Optical" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWheel%2520Mouse%2520Optical%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-pos">高評価</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Adafruit%20Feather%20RP2040">Adafruit Feather RP2040</a></h3>
+              <p class="gear-desc">はんだ付けなしでHID Remapperを構築可能な、導入難易度を下げる最適な選択肢。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Adafruit Feather RP2040" href="https://www.amazon.co.jp/s?k=Adafruit+Feather+RP2040&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Adafruit Feather RP2040" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FAdafruit%2520Feather%2520RP2040%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="thread-log-section">
+          <div class="section-header">
+            <h2 class="section-title">コメント（30件）</h2>
+          </div>
+          <div class="rc-op-post" id="op-post"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span></div><div class="rc-body">皆さん、興味があるかもしれないと思い共有します。私は「HID Remapper」と呼ばれるUSBドングルを自作しました。主な目的はマウスやキーボードの入力リマッピングですが、接続したデバイスのポーリングレートを上書きして、最大1000Hzまでオーバークロックすることも可能です。<br><br>このドングルは安価で簡単に製作でき、Raspberry Pi PicoとUSB延長ケーブルを使用し、少しの簡単なはんだ付け作業だけで済みます。ハードウェアレベルで完全に動作します。</div></div>
+<div class="rc-tree">
+<div class="rc-node" id="c-ocn_p28974923"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">1000Hzを超える計画はありますか？それとも現在の実装上の制限でしょうか？</div></div></div>
+<div class="rc-node" id="c-ocn_p28974952"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">残念ながらハードウェア上の制限です。RP2040のネイティブUSBインターフェースをPC接続に使用しており、それがFull Speedに制限されているためです。マウス側（bit-banged実装を使用）で1000Hzを超えられたとしても、PC側で恩恵を受けられません。</div></div></div>
+<div class="rc-node" id="c-ocn_p28978762"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">こんにちは、ありがとうございます。製作してみましたが（Microsoft IE 3.0を500Hzにオーバークロックしたい）、マウスのライトは点灯するもののカーソルが動きません。USBに接続し、BIOSをロードしてウェブリンクから設定しました。HID remapper -&gt; Unmapped inputs passthrough: ON -&gt; Partial scroll timeout 1000ms -&gt; Override polling rate 500Hz -&gt; Save to deviceという手順です。</div></div></div>
+<div class="rc-node" id="c-ocn_p28978774"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">MX518とMX510では動作しますが、Microsoft IntelliMouseシリーズでは動作しません。修正方法に心当たりはありますか？</div></div></div>
+<div class="rc-node" id="c-ocn_p28978878"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">「Overrideしない」設定も試しましたか？現在、デバイス接続側のライブラリが特定のデバイスとうまくいっていないようです。残念ながらIntelliMouseのバリエーションはその対象のようです。修正の目処は立っていませんが、Picoを2つ使う方式に変えるなど、より成熟したハードウェアUSBを活用したバージョンを検討中です。</div></div></div>
+<div class="rc-node" id="c-ocn_p28983690"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">実験的なファームウェアを元のファームウェアに戻し、再度実験的なものに書き換えたら、すべてのMicrosoft製マウスが反応しなくなりました。修正方法はありますか？</div></div></div>
+<div class="rc-node" id="c-ocn_p28986240"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">残念ながら、現時点では信頼性が低いようです。元の安定版に戻してから再度書き換えたことは関係なく、単に動作したりしなかったりするという状況です。作者と協力して信頼性を高めるよう取り組んでいるところですので、しばらくお待ちください。</div></div></div>
+<div class="rc-node" id="c-ocn_p28986759"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">RP2040のネイティブUSBホストを使い、pio-usbでUSBデバイスを実装してはどうですか？その方が互換性が向上するかもしれません。</div></div></div>
+<div class="rc-node" id="c-ocn_p28987311"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">良い指摘です。最低限試すべきですね。ホスト側でタイミングを制御する都合上、一方の制限を別の制限とトレードオフすることになるかもしれませんが。</div></div></div>
+<div class="rc-node" id="c-ocn_p28987339"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー4</span><span class="rc-score">+1 pts</span></div><div class="rc-body">あまり意味がないように思えます。どこでボトルネックが発生しようと1kHzの制限があるなら同じことですよね。両方のサイドをbit-bangして、ボトルネックを完全になくすことはリソース的に可能でしょうか？</div></div></div>
+<div class="rc-node" id="c-ocn_p28987344"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">両側をbit-bangすることは可能ですが、このライブラリで高速インターフェースを扱うことはできないため、どちらにせよ1000Hzが限界です。</div></div></div>
+<div class="rc-node" id="c-ocn_p28989742"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">RP2040はオーバークロック等で372Mbpsをbit-bangできます。480Mbpsは厳しいですが、PIOを使って60Mbpsデータを8ピンで出力し、USB3300のような高速トランシーバーを使う方法なら可能性はあるかもしれません。</div></div></div>
+<div class="rc-node" id="c-ocn_p29000083"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">皆さんへ。互換性に問題があった方向けに新バージョンを作りました。両側のホスト・デバイス通信にRP2040のネイティブUSBインターフェースを使うため、以前より多くのデバイスで動くはずです。Picoを2つシリアル接続する仕様です。</div></div></div>
+<div class="rc-node" id="c-ocn_p29022769"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー5</span><span class="rc-score">+1 pts</span></div><div class="rc-body">HIDUSBFと比べてどのような利点がありますか？</div></div></div>
+<div class="rc-node" id="c-ocn_p29022772"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">OSを選びません。ソフトウェアをインストールできないPCでも使えますし、ボタンのリマップなども可能です。</div></div></div>
+<div class="rc-node" id="c-ocn_p29023262"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">Jfedorさん、ありがとうございます。どの配線を使用し、はんだ付けが必要ですか？</div></div></div>
+<div class="rc-node" id="c-ocn_p29023293"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">一般的な26AWGのシリコン被覆撚り線を使いました。はんだ付けを避けるなら、ヘッダー付きのPicoとブレッドボード、ジャンパーワイヤーを使うのが良いでしょう。</div></div></div>
+<div class="rc-node" id="c-ocn_p29023315"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">Raspberry Pi Pico H - RP2040 ARM Cortex M0+ は使えますか？</div></div></div>
+<div class="rc-node" id="c-ocn_p29023316"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">はい、それです。</div></div></div>
+<div class="rc-node" id="c-ocn_p29055081"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー6</span><span class="rc-score">+1 pts</span></div><div class="rc-body">まだ動きますか？もしそうなら、一つ売ってもらえませんか？WMOを使っていて、少なくとも500Hz、できれば1000Hzにしたいんです。</div></div></div>
+<div class="rc-node" id="c-ocn_p29057214"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">素晴らしいですよ。私もWMO使いですが、1000Hzで安定しています。</div></div></div>
+<div class="rc-node" id="c-ocn_p29069864"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">はんだ付けなしで作れる方法を報告します。GitHubにあるファイルをJLCPCBにアップロードするだけで注文できるカスタムPCBを設計しました。以前のデュアルPico版と同等の性能です。</div></div></div>
+<div class="rc-node" id="c-ocn_p29074017"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー6</span><span class="rc-score">+1 pts</span></div><div class="rc-body">1000Hzにするとマウスにネガティブアクセルが発生しますか？また、FaceitやLAN大会でBAN対象になりますか？</div></div></div>
+<div class="rc-node" id="c-ocn_p29095703"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー7</span><span class="rc-score">+1 pts</span></div><div class="rc-body">これを完成品として買う方法はありますか？いくらでも払います。</div></div></div>
+<div class="rc-node" id="c-ocn_p29096014"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー4</span><span class="rc-score">+1 pts</span></div><div class="rc-body">JLCPCBで組み立て済みを注文して、GitHubの指示通りにファームウェアを書き込むことができますよ。</div></div></div>
+<div class="rc-node" id="c-ocn_p29140488"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー8</span><span class="rc-score">+1 pts</span></div><div class="rc-body">はんだ付けができないのですが、より安く注文できるところはありますか？JLCPCBだと60ドルほどかかるようです。</div></div></div>
+<div class="rc-node" id="c-ocn_p29140642"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">JLCPCBより安いところはないと思います。はんだ付けしたくないなら、ピンが実装済みのUSB Type-Aブレイクアウトボードを使うか、デュアルPico版でヘッダー付きPicoを使うのがベストです。</div></div></div>
+<div class="rc-node" id="c-ocn_p29172706"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー4</span><span class="rc-score">+1 pts</span></div><div class="rc-body">広告になってしまいますが、Adafruitが組み立て済みのPCB（Adafruit Feather RP2040）を販売し始めましたよ。</div></div></div>
+<div class="rc-node" id="c-ocn_p29172735"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">はい！はんだ付けやPCB注文の手間なしにHID Remapperを試すには最高の方法ですね。ピン配置が異なるため専用ビルドが必要ですが、すぐに対応します。</div></div></div>
+<div class="rc-node" id="c-ocn_p29178221"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー9</span><span class="rc-score">+1 pts</span></div><div class="rc-body">プロジェクトに感謝します！LogicoolのMX Ergoトラックボールのポーリングレートを上げたいのですが、ハードウェア自体が対応していない可能性はありますか？</div></div></div>
+</div>
+        </section>
+
+        <section class="analysis-section">
+          <div class="section-header">
+            <h2 class="section-title">ひとことノート</h2>
+          </div>
+          <div class="analysis-prose">
+            <p class="analysis-para">1. <strong>プロジェクトの背景と目的</strong>: 本スレッドは、古いゲーミングマウスやトラックボールが抱える「低いポーリングレート」という制約を、汎用マイコン（Raspberry Pi Pico）を用いて解消しようとする試みです。ソフトウェアによるオーバークロック（HIDUSBF等）と異なり、ハードウェアを介在させるためOSの影響を受けず、あらゆる環境で使用可能です。</p>
+<p class="analysis-para">2. <strong>技術的な進化</strong>: 初期はbit-bangingによる実装で互換性に難がありましたが、RP2040のネイティブUSBを活用するデュアルPico構成、さらにはカスタムPCB設計へと進化しました。これにより、安定性が向上し、現在ではWMO（Wheel Mouse Optical）などの名機でも安定した1000Hz駆動が可能となっています。</p>
+<p class="analysis-para">3. <strong>ユーザー層と用途</strong>: 主にFPSプレイヤーや、古くから愛用しているマウスを現代のタックシューターでも通用するスペックまで引き上げたい層がメインです。トラックボール愛好家からの関心も高く、MX Ergoなどのデバイスをゲーミング用途へ昇華させる試みも見られます。</p>
+<p class="analysis-para">4. <strong>懸念事項</strong>: ポーリングレートを上げた際に発生する可能性のある「ネガティブアクセル」や、Faceit等の強力なアンチチートにおける動作可否は依然として議論の対象です。基本的にはマウスの挙動を調整するデバイスですが、競技シーンでの使用には慎重な姿勢が求められます。</p>
+          </div>
+        </section>
+
+        <nav class="related-section" aria-label="その他のスレッド">
+          <div class="section-header">
+            <h2 class="section-title">他のスレッド</h2>
+            <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
+          </div>
+          <ul class="related-list">
+            <li class="related-item"><a class="related-link" href="ocn_1794122.html">MouseDataQueueSizeレジストリ調整で入力遅延は減るのか？海外スレッド徹底検証</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 30件</div></li><li class="related-item"><a class="related-link" href="ocn_1658841.html">布製マウスパッドの帯電と静電気パチパチ音問題！原因と海外の有効な解決策まとめ</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MousepadReview">マウスパッド・ソール</a> · コメント 22件</div></li><li class="related-item"><a class="related-link" href="1yjgh57.html">大型マウスDAV4でも親指がはみ出る？持ち方と形状の不一致を海外勢が検証</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 16件</div></li><li class="related-item"><a class="related-link" href="ocn_1722524.html">競技用マウス開発アンケートに海外勢が本音「大きい手向けの形状と乾燥肌用コーティングが足りない」</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 23件</div></li><li class="related-item"><a class="related-link" href="ocn_1818028.html">大手中向けワイヤレスFPSマウスの選定：DeathAdder V2 Proからの乗り換え候補</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 3件</div></li>
+          </ul>
+        </nav>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
+        </form>
+
+        <section class="gear-section gear-section-has-items">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-pos">高評価</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Raspberry%20Pi%20Pico">Raspberry Pi Pico</a></h3>
+              <p class="gear-desc">マウスのポーリングレートを物理的にオーバークロックするための核となるマイコンボード。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Raspberry Pi Pico" href="https://www.amazon.co.jp/s?k=Raspberry+Pi+Pico&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Raspberry Pi Pico" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRaspberry%2520Pi%2520Pico%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Microsoft%20IntelliMouse%203.0">Microsoft IntelliMouse 3.0</a></h3>
+              <p class="gear-desc">初期ビルドでは互換性に課題があったが、改良版ファームウェアで対応が進んでいるレガシーマウス。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Microsoft IntelliMouse 3.0" href="https://www.amazon.co.jp/s?k=Microsoft+IntelliMouse+3.0&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Microsoft IntelliMouse 3.0" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FMicrosoft%2520IntelliMouse%25203.0%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-pos">高評価</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Logicool%20MX518">Logicool MX518</a></h3>
+              <p class="gear-desc">HID Remapperを用いて問題なくオーバークロック動作が確認されているマウス。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool MX518" href="https://www.amazon.co.jp/s?k=Logicool+MX518&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool MX518" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520MX518%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-pos">高評価</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Wheel%20Mouse%20Optical">Wheel Mouse Optical</a></h3>
+              <p class="gear-desc">1000Hzでの安定動作がユーザーから報告されているFPSプレイヤーに人気の名機。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Wheel Mouse Optical" href="https://www.amazon.co.jp/s?k=Wheel+Mouse+Optical&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Wheel Mouse Optical" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FWheel%2520Mouse%2520Optical%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-pos">高評価</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Adafruit%20Feather%20RP2040">Adafruit Feather RP2040</a></h3>
+              <p class="gear-desc">はんだ付けなしでHID Remapperを構築可能な、導入難易度を下げる最適な選択肢。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Adafruit Feather RP2040" href="https://www.amazon.co.jp/s?k=Adafruit+Feather+RP2040&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Adafruit Feather RP2040" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FAdafruit%2520Feather%2520RP2040%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="x-account-section"><div class="section-header"><h2 class="section-title">X (Twitter)</h2></div><div class="x-account-box"><a class="x-account-link" href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp ↗</a></div></section>
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview / Overclock.net / Blur Busters</div>
+        <div>UPDATED: 2026.12.27 · 557 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
+        <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {
+      const u = window.location.href;
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }
+    function copyPageUrl(btn) {
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+  </script>
+</body>
+</html>

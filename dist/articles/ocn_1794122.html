@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MouseDataQueueSizeレジストリ調整で入力遅延は減るのか？海外スレッド徹底検証 | エイム沼の海外ログ</title>
+  <meta name="description" content="Windowsのレジストリ「MouseDataQueueSize」を変更してマウスドライバのバッファサイズを最小化し、遅延を減らす裏技の是非がOverclock.netで議論されました。センサーやPCIe仕様に応じた数値算出が提案される一方、過度な低減によるエラーやクリック不具合のリスクも報告されています。…">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mBwlxE-mCu8uyHY1TJvAby2LsLN4M9UuW1B3FWfhbdw">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GVJ6WP67D7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GVJ6WP67D7');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a.shop-btn') : null;
+      if (!a || typeof gtag !== 'function') return;
+      var store = a.classList.contains('shop-btn-amzn') ? 'amazon' : (a.classList.contains('shop-btn-rktn') ? 'rakuten' : 'other');
+      var itemName = a.dataset.itemName || '';
+      if (!itemName) {
+        var card = a.closest('.gear-row, .rank-row, .device-summary-box, .device-index-row');
+        var nameEl = card ? card.querySelector('.gear-title, .rank-name, .device-hero-name, .device-index-name') : null;
+        itemName = nameEl ? nameEl.textContent.trim() : '';
+      }
+      gtag('event', 'affiliate_click', { store: store, item_name: itemName, link_url: a.href });
+    });
+  </script>
+  <link rel="canonical" href="https://aimswamp.com/articles/ocn_1794122.html">
+  <link rel="alternate" type="application/atom+xml" title="エイム沼の海外ログ Atom Feed" href="https://aimswamp.com/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="エイム沼の海外ログ">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="MouseDataQueueSizeレジストリ調整で入力遅延は減るのか？海外スレッド徹底検証 | エイム沼の海外ログ">
+  <meta property="og:description" content="Windowsのレジストリ「MouseDataQueueSize」を変更してマウスドライバのバッファサイズを最小化し、遅延を減らす裏技の是非がOverclock.netで議論されました。センサーやPCIe仕様に応じた数値算出が提案される一方、過度な低減によるエラーやクリック不具合のリスクも報告されています。…">
+  <meta property="og:url" content="https://aimswamp.com/articles/ocn_1794122.html">
+  <meta property="og:image" content="https://aimswamp.com/ogp/ogp-mouse.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aimswamp.com/ogp/ogp-mouse.png">
+  <meta name="twitter:site" content="@aimswamp">
+  <meta name="twitter:title" content="MouseDataQueueSizeレジストリ調整で入力遅延は減るのか？海外スレッド徹底検証 | エイム沼の海外ログ">
+  <meta name="twitter:description" content="Windowsのレジストリ「MouseDataQueueSize」を変更してマウスドライバのバッファサイズを最小化し、遅延を減らす裏技の是非がOverclock.netで議論されました。センサーやPCIe仕様に応じた数値算出が提案される一方、過度な低減によるエラーやクリック不具合のリスクも報告されています。…">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "DiscussionForumPosting", "headline": "MouseDataQueueSizeレジストリ調整で入力遅延は減るのか？海外スレッド徹底検証", "text": "これは最近あまり話題にならなくなった古いチューニング手法の一つですが、実際に効果があるのかどうかについての具体的な証拠を目にしたことがありません。\n関心のある方のためにやり方を書いておきます...\nRegeditを開く\nコンピューター\\HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\mouclass\\Parameters へ移動する\nDWORD (32ビット) 値を作成し、名前を「MouseDataQueueSize」とする\n最も重要な点として、値のデータを「10進数」に切り替え、100（最高）から20（最低）の間で10刻みで変更します。スイートスポットは30〜60の間です。一部の値は...\nMouseDataQueueSizeレジストリ調整による入力遅延の低減：事実か、都市伝説か？", "description": "Windowsのレジストリ「MouseDataQueueSize」を変更してマウスドライバのバッファサイズを最小化し、遅延を減らす裏技の是非がOverclock.netで議論されました。センサーやPCIe仕様に応じた数値算出が提案される一方、過度な低減によるエラーやクリック不具合のリスクも報告されています。…", "inLanguage": "ja", "url": "https://aimswamp.com/articles/ocn_1794122.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://aimswamp.com/articles/ocn_1794122.html"}, "author": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "publisher": {"@type": "Organization", "name": "エイム沼の海外ログ", "url": "https://aimswamp.com/"}, "datePublished": "2026-12-26T15:42:40.593408+00:00", "dateModified": "2026-12-26T15:42:40.593408+00:00", "commentCount": 30, "articleSection": "マウス", "image": "https://aimswamp.com/ogp/ogp-mouse.png", "comment": [{"@type": "Comment", "text": "マウスのグラフなどによってこれが何かを改善するという証拠を提示した人は見たことがありません。しかし興味深いことに、値を1（1個）に設定すると一定時間後にクリックが一切機能しなくなり、OSが復旧しなくなるようです。\n私のGitHub研究ページ（GamingPCSetup/README.md）より：\nQ: mouclassイベントプロバイダが示すmouclass.sysとkbdclass.sysの*dataqueuesizeパラメータのデフォルトの非ページプール割当量は？\nkeyboarddataqueuesizeのデフォルト非ページプール割当量は1200バイト、mousedataqueuesizeは2400バイトです。mousedataqueuesizeの値は、レジストリで指定された値に、NTDDMOU.Hで定義されている構造体MOUSE_INPUT_DATAのサイズ（24バイト）を掛けたものになります（100 x 24 =", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/ocn_1794122.html"}, "datePublished": "2026-12-26T15:42:40.593408+00:00"}, {"@type": "Comment", "text": "表示させるにはどうすればいいですか？", "author": {"@type": "Person", "name": "海外ユーザー2", "url": "https://aimswamp.com/articles/ocn_1794122.html"}, "datePublished": "2026-12-26T15:42:40.593408+00:00"}, {"@type": "Comment", "text": "要するに、マウスドライバがバッファリングするマウスイベントを減らし、非ページメモリプール内のドライバ内部バッファを削減することです。想定される結果としては、バッファ自体が小さくなることで遅延が減ることになります。しかし、値が小さすぎるとシステムイベントログにオーバーフローエラーが表示される可能性があります。\n例：\n「受信マウスデータを格納するリングバッファがオーバーフローしました（バッファサイズはレジストリで設定可能です）。」のようなエラーです。\nあるいは、マウス自体が誤動作する結果になることもあります。例：クリックが認識されなくなる、など。\nこれを行う最大の目的は、何らかの理由でデフォルトのバッファが大きすぎると考える人がいるからです。それが正しいと言っているわけではありません。しかし、Win95以来Microsoftによって対処されていない部分でもあります。\n本当かどうかは別として、これを下げることで好ましい結果が得られたという決定的な報告は読んだことがありません。ただし、値を小さくしすぎると悪影響が出るのは事実です。timecardが指摘した通りです。", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1794122.html"}, "datePublished": "2026-12-26T15:42:40.593408+00:00"}, {"@type": "Comment", "text": "私の観察に基づくと、非常に低い値でカーソルは動くのにクリックが反応しなくなるケースがあることから、これはカーソルの移動ではなく、マウスクリックのバッファにしか影響しない可能性が高いのではないでしょうか？", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/ocn_1794122.html"}, "datePublished": "2026-12-26T15:42:40.593408+00:00"}, {"@type": "Comment", "text": "なるほど、クリックだけなんですね...", "author": {"@type": "Person", "name": "スレ主", "url": "https://aimswamp.com/articles/ocn_1794122.html"}, "datePublished": "2026-12-26T15:42:40.593408+00:00"}, {"@type": "Comment", "text": "テストしてからしばらく経ちますが、私の記憶ではそうだったはずです。", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/ocn_1794122.html"}, "datePublished": "2026-12-26T15:42:40.593408+00:00"}, {"@type": "Comment", "text": "次のお題👀\n奇妙なレイテンシーを遂に修正するためにオンボードLANカードのプロセッサを有効化する", "author": {"@type": "Person", "name": "海外ユーザー3", "url": "https://aimswamp.com/articles/ocn_1794122.html"}, "datePublished": "2026-12-26T15:42:40.593408+00:00"}, {"@type": "Comment", "text": "ここでそれについて少し投稿したことがありますが、taskoffloadが有効になっていてもすべてのオンボードNICがインダイレクションテーブルを表示するわけではありません。再起動ごとに結果が一定しないと言っている知人も何人かいます。\nレジストリ設定 DisableTaskOffload、RSS、およびインダイレクション...\nここに書き残しておきます。DisableTaskOffloadレジストリキー、RSS機能、およびインダイレクションテーブルに関連しています。テストしていたIntelドライバによって偶然これが無効化されていたことがありました...", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/ocn_1794122.html"}, "datePublished": "2026-12-26T15:42:40.593408+00:00"}, {"@type": "Comment", "text": "IntelベースのPCI-eネットワークアダプタでは機能します（私のスクリーンショット/投稿に関連）。", "author": {"@type": "Person", "name": "海外ユーザー1", "url": "https://aimswamp.com/articles/ocn_1794122.html"}, "datePublished": "2026-12-26T15:42:40.593408+00:00"}, {"@type": "Comment", "text": "考えられる仮説の一つとして、OSのバッファをマウスのハードウェアバッファにあるRAWデータフレームサイズに一致させるため、という可能性があります。\n例えば、PixArt PMW3360センサーを搭載したマウスを使用している場合、内部ハードウェアは1フレームあたり1296バイトのRAWデータを保存します。\n（出典：製品データシート）\n54という値を使用し、NTDDMOU.Hの24バイトを掛けると、ちょうど1296になります。これによりマウスのハードウェアと完全に一致し、フレーム全体を処理するにはキューが小さすぎるというリスクを回避しつつ、バッファサイズを最小化することでOSにバッファリングされたデータによる余計な遅延を防げる可能性があります。\nこれが実際に機能するのか、あるいはパフォーマンス向上につながるのかは分かりませんが、テストしてみたい場合には言及しておく価値があると思いました。", "author": {"@type": "Person", "name": "海外ユーザー4", "url": "https://aimswamp.com/articles/ocn_1794122.html"}, "datePublished": "2026-12-26T15:42:40.593408+00:00"}], "keywords": "Razer Viper 8K, Razer DeathAdder V2 Pro, Razer DeathAdder V3 Wired, Logicool G PRO Wireless, Logicool G502 HERO", "isBasedOn": "https://www.overclock.net/threads/mousedataqueuesize-registry-tweak-to-reduce-input-delay-fact-or-fiction.1794122/"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "エイム沼の海外ログ", "item": "https://aimswamp.com/"}, {"@type": "ListItem", "position": 2, "name": "マウス", "item": "https://aimswamp.com/index.html?sub=MouseReview"}, {"@type": "ListItem", "position": 3, "name": "MouseDataQueueSizeレジストリ調整で入力遅延は減るのか？海外スレッド徹底検証", "item": "https://aimswamp.com/articles/ocn_1794122.html"}]}]</script>
+  <link rel="stylesheet" href="../style.css?v=a3cdbdc8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Shippori+Mincho+B1:wght@700;800&display=optional" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="masthead-Compact">
+      <a href="../index.html" class="masthead-Compact-brand">エイム沼の海外ログ</a>
+      <a href="../index.html" class="back-index-link">← スレッド一覧へ戻る</a>
+    </div>
+  </header>
+  <main class="article-wrap">
+    <div class="article-grid">
+      <div class="article-main">
+        <header class="thread-header">
+          <div class="thread-meta-bar">
+            <a class="sub-tag" href="../index.html">スレッド一覧</a>
+            <span class="meta-sep">/</span>
+            <a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a>
+            <span class="meta-sep">/</span>
+            <span>コメント 30件</span>
+            <span class="share-group">
+              <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+              <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+            </span>
+          </div>
+          <h1 class="thread-title">MouseDataQueueSizeレジストリ調整で入力遅延は減るのか？海外スレッド徹底検証</h1>
+          <p class="thread-source-line">
+            元スレッド: <a href="https://www.overclock.net/threads/mousedataqueuesize-registry-tweak-to-reduce-input-delay-fact-or-fiction.1794122/" target="_blank" rel="noopener">MouseDataQueueSize Registry Tweak To Reduce Input Delay: Fact or Fiction?</a>
+          </p>
+        </header>
+
+        <section class="consensus-sheet">
+          <p class="consensus-hook">Windowsのレジストリ「MouseDataQueueSize」を変更してマウスドライバのバッファサイズを最小化し、遅延を減らす裏技の是非がOverclock.netで議論されました。センサーやPCIe仕様に応じた数値算出が提案される一方、過度な低減によるエラーやクリック不具合のリスクも報告されています。</p>
+          <div class="consensus-head">スレッドの要点</div>
+          <ul class="consensus-list"><li>MouseDataQueueSizeを極端に小さくしすぎると、イベントログにオーバーフローエラーが記録されたり、クリックが反応しなくなったり動作不良を起こすリスクがある。</li><li>PixArt PMW3360やPAW3399等の1296バイトセンサーや、Logicool HERO 25Kセンサー等のハードウェアバッファ容量（1288〜1296バイト）を構造体サイズ（24バイト）で割った「54」付近が理論上の最適値候補として提示された。</li><li>実際の入力遅延低減効果については客観的な測定データによる実証が乏しく、不具合リスクとのバランスを考慮する必要がある。</li></ul>
+        </section>
+        <section class="gear-section gear-section-mobile-top">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Razer%20Viper%208K">Razer Viper 8K</a></h3>
+              <p class="gear-desc">高リフレッシュレート環境におけるバッファサイズ検証の対象として話題に挙げられた。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Razer Viper 8K" href="https://www.amazon.co.jp/s?k=Razer+Viper+8K&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Razer Viper 8K" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRazer%2520Viper%25208K%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Razer%20DeathAdder%20V2%20Pro">Razer DeathAdder V2 Pro</a></h3>
+              <p class="gear-desc">Windows 10のデバイスマネージャーでHIDプロトコルを無効化すると動作しなくなる例として挙げられた。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Razer DeathAdder V2 Pro" href="https://www.amazon.co.jp/s?k=Razer+DeathAdder+V2+Pro&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Razer DeathAdder V2 Pro" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRazer%2520DeathAdder%2520V2%2520Pro%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Razer%20DeathAdder%20V3%20Wired">Razer DeathAdder V3 Wired</a></h3>
+              <p class="gear-desc">搭載されているPAW3950センサーのバッファサイズ調査対象として言及された。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Razer DeathAdder V3 Wired" href="https://www.amazon.co.jp/s?k=Razer+DeathAdder+V3+Wired&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Razer DeathAdder V3 Wired" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRazer%2520DeathAdder%2520V3%2520Wired%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/logicool-g-pro-wireless.html">Logicool G PRO Wireless</a></h3>
+              <p class="gear-desc">搭載されたHEROセンサーのバッファキュー容量（2576バイト）から最適値「54」を算出する検証に使用された。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/logicool-g-pro-wireless.html">海外評判まとめ（3スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G PRO Wireless" href="https://www.amazon.co.jp/s?k=Logicool+G+PRO+Wireless&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G PRO Wireless" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G%2520PRO%2520Wireless%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/logicool-g502-hero.html">Logicool G502 HERO</a></h3>
+              <p class="gear-desc">ユーザー環境においてMouseDataQueueSizeを「64」に設定して使用している例として報告された。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/logicool-g502-hero.html">海外評判まとめ（6スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G502 HERO" href="https://www.amazon.co.jp/s?k=Logicool+G502+HERO&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G502 HERO" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G502%2520HERO%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="thread-log-section">
+          <div class="section-header">
+            <h2 class="section-title">コメント（30件）</h2>
+          </div>
+          <div class="rc-op-post" id="op-post"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span></div><div class="rc-body">これは最近あまり話題にならなくなった古いチューニング手法の一つですが、実際に効果があるのかどうかについての具体的な証拠を目にしたことがありません。<br>関心のある方のためにやり方を書いておきます...<br>Regeditを開く<br>コンピューター\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\mouclass\Parameters へ移動する<br>DWORD (32ビット) 値を作成し、名前を「MouseDataQueueSize」とする<br>最も重要な点として、値のデータを「10進数」に切り替え、100（最高）から20（最低）の間で10刻みで変更します。スイートスポットは30〜60の間です。一部の値は...<br>MouseDataQueueSizeレジストリ調整による入力遅延の低減：事実か、都市伝説か？</div></div>
+<div class="rc-tree">
+<div class="rc-node" id="c-ocn_p28866271"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">マウスのグラフなどによってこれが何かを改善するという証拠を提示した人は見たことがありません。しかし興味深いことに、値を1（1個）に設定すると一定時間後にクリックが一切機能しなくなり、OSが復旧しなくなるようです。<br>私のGitHub研究ページ（GamingPCSetup/README.md）より：<br>Q: mouclassイベントプロバイダが示すmouclass.sysとkbdclass.sysの*dataqueuesizeパラメータのデフォルトの非ページプール割当量は？<br>keyboarddataqueuesizeのデフォルト非ページプール割当量は1200バイト、mousedataqueuesizeは2400バイトです。mousedataqueuesizeの値は、レジストリで指定された値に、NTDDMOU.Hで定義されている構造体MOUSE_INPUT_DATAのサイズ（24バイト）を掛けたものになります（100 x 24 = 2400）。同様にkeyboarddataqueuesizeも、レジストリ指定値にNTDDKBD.HのKEYBOARD_INPUT_DATAのサイズ（12バイト）を掛けたものです（100 x 12 = 1200）。<br>検証と分析<br>レジストリパス：<br>HKEY_LOCAL_MACHINE\SYSTEM\ControlSet001\Services\kbdclass\Parameters\KeyboardDataQueueSize<br>デフォルト値: 100 (0x64)<br>HKEY_LOCAL_MACHINE\SYSTEM\ControlSet001\Services\mouclass\Parameters\MouseDataQueueSize<br>デフォルト値: 100 (0x64)<br>この設定はWindows 10のレジストリにはデフォルトで存在しません。<br>参考文献：<br>Keyboard and mouse HID client drivers - Windows drivers<br>Keyboard and mouse class drivers - Windows drivers<br>PS/2 (i8042prt) driver - Windows drivers<br>MOUSE_INPUT_DATA (ntddmou.h) - Win32 apps<br>KEYBOARD_INPUT_DATA (ntddkbd.h) - Win32 apps<br>Q: keyboarddataqueuesizeとmousedataqueuesizeの値は非ページプールメモリ割当にどう影響しますか？どうやって確認できますか？<br>これらの値は、システムに登録された各デバイスオブジェクトごとの非ページメモリプール内におけるドライバ内部バッファサイズを指定します。これらのバッファはUSBデバイスの接続/切断時に動的に割り当ておよび削除されます。MicrosoftはWindows Driver Kit (WDK)の一部としてpoolmonというツールを提供しており、使用・処理されるページおよび非ページプール領域のドライバメモリ割当を確認できます。Windows Performance AnalyzerやRecorderのキャプチャでも同様の変更を確認できます。<br>検証と分析<br>poolmonを使用すると、接続されているデバイスごとに各ドライバが割り当てた総バッファ領域を表示できます。デフォルト値で物理マウス1個と物理キーボード1個が接続されている状態です。<br>この場合、2つのキーボードデバイス（デバイスマネージャー上のHIDキーボードデバイス）が登録されており（1つはマウス機能の一部、もう1つはキーボード自体）、およそ2400バイト（1200 x 2）のバッファ領域が割り当てられ、残りの領域は通常のデバイスオブジェクト構造体に割り当てられます。<br>マウスに関しても同様の挙動が見られ、1つのマウス（HID準拠マウス）が登録されていることで、およそ2400バイト（2400 x 1）と他のデータ構造体に関連するバイト群が確保されます。<br>Q: マウスを動かしたときにページ/非ページプールバッファの割当や解放は発生しますか？<br>はい、マウスを動かすと、USBドライバであるhidusb.sysとusbhub3.sysが処理データ量に応じてバイトの割当と解放を動的に行います。マウスを動かせば動かすほど、割当と解放が行われるバイト数が多く観察されます。これはUSB3とUSB2など、デバイスの種類やサポートされているドライバによって異なる場合があります。<br>poolmonによるマウス操作時のバイト割当スクリーンショット</div></div></div>
+<div class="rc-node" id="c-ocn_p29172187"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">表示させるにはどうすればいいですか？</div></div></div>
+<div class="rc-node" id="c-ocn_p28866408"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">要するに、マウスドライバがバッファリングするマウスイベントを減らし、非ページメモリプール内のドライバ内部バッファを削減することです。想定される結果としては、バッファ自体が小さくなることで遅延が減ることになります。しかし、値が小さすぎるとシステムイベントログにオーバーフローエラーが表示される可能性があります。<br>例：<br>「受信マウスデータを格納するリングバッファがオーバーフローしました（バッファサイズはレジストリで設定可能です）。」のようなエラーです。<br>あるいは、マウス自体が誤動作する結果になることもあります。例：クリックが認識されなくなる、など。<br>これを行う最大の目的は、何らかの理由でデフォルトのバッファが大きすぎると考える人がいるからです。それが正しいと言っているわけではありません。しかし、Win95以来Microsoftによって対処されていない部分でもあります。<br>本当かどうかは別として、これを下げることで好ましい結果が得られたという決定的な報告は読んだことがありません。ただし、値を小さくしすぎると悪影響が出るのは事実です。timecardが指摘した通りです。<br>もう一つの注意点として、バッファを減らした際にどのような特定の挙動（クリック、追従性、またはその両方）を調査すべきかという点です。<br>もう一つの疑問は、適当なFPS（例えばCoDなど）をこの調整なしとあり（例えば値50）でプレイした際、ごく僅かでも違いを感じ取れるかどうかです。それが良い変化であれ、そうでない変化であれ。</div></div></div>
+<div class="rc-node" id="c-ocn_p28866410"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">私の観察に基づくと、非常に低い値でカーソルは動くのにクリックが反応しなくなるケースがあることから、これはカーソルの移動ではなく、マウスクリックのバッファにしか影響しない可能性が高いのではないでしょうか？</div></div></div>
+<div class="rc-node" id="c-ocn_p28866530"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">なるほど、クリックだけなんですね...</div></div></div>
+<div class="rc-node" id="c-ocn_p28866544"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">テストしてからしばらく経ちますが、私の記憶ではそうだったはずです。</div></div></div>
+<div class="rc-node" id="c-ocn_p28867202"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー3</span><span class="rc-score">+1 pts</span></div><div class="rc-body">次のお題👀<br>奇妙なレイテンシーを遂に修正するためにオンボードLANカードのプロセッサを有効化する</div></div></div>
+<div class="rc-node" id="c-ocn_p28867344"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ここでそれについて少し投稿したことがありますが、taskoffloadが有効になっていてもすべてのオンボードNICがインダイレクションテーブルを表示するわけではありません。再起動ごとに結果が一定しないと言っている知人も何人かいます。<br>レジストリ設定 DisableTaskOffload、RSS、およびインダイレクション...<br>ここに書き残しておきます。DisableTaskOffloadレジストリキー、RSS機能、およびインダイレクションテーブルに関連しています。テストしていたIntelドライバによって偶然これが無効化されていたことがありました...</div></div></div>
+<div class="rc-node" id="c-ocn_p28868039"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">IntelベースのPCI-eネットワークアダプタでは機能します（私のスクリーンショット/投稿に関連）。</div></div></div>
+<div class="rc-node" id="c-ocn_p28881476"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー4</span><span class="rc-score">+1 pts</span></div><div class="rc-body">考えられる仮説の一つとして、OSのバッファをマウスのハードウェアバッファにあるRAWデータフレームサイズに一致させるため、という可能性があります。<br>例えば、PixArt PMW3360センサーを搭載したマウスを使用している場合、内部ハードウェアは1フレームあたり1296バイトのRAWデータを保存します。<br>（出典：製品データシート）<br>54という値を使用し、NTDDMOU.Hの24バイトを掛けると、ちょうど1296になります。これによりマウスのハードウェアと完全に一致し、フレーム全体を処理するにはキューが小さすぎるというリスクを回避しつつ、バッファサイズを最小化することでOSにバッファリングされたデータによる余計な遅延を防げる可能性があります。<br>これが実際に機能するのか、あるいはパフォーマンス向上につながるのかは分かりませんが、テストしてみたい場合には言及しておく価値があると思いました。</div></div></div>
+<div class="rc-node" id="c-ocn_p28881626"><div class="rc-comment"><div class="rc-head"><span class="rc-author">スレ主</span><span class="rc-badge-op">OP</span><span class="rc-score">+1 pts</span></div><div class="rc-body">素晴らしい情報ですね。使用すべき数値の範囲を説明できる非常に洞察に満ちた内容です。新しいセンサーでの1フレームあたりのデータ量は分かりますか？</div></div></div>
+<div class="rc-node" id="c-ocn_p29148323"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー5</span><span class="rc-score">+1 pts</span></div><div class="rc-body">古い投稿ですが、Logicool HEROセンサーのバッファキューサイズが約2576バイトであることを確認できました（Logicool G PRO Wirelessを所有しており、Visual Studio経由でPoolMonを設定しました）。<br>計算：<br>2576を2で割ると = 1288<br>これで内部ハードウェアが1288バイトのRAWデータを保存することが分かりました。<br>MouseDataQueueSizeの最適なサイズを計算：<br>1288を24で割ると = 53.6（繰り上げて54）<br>したがって、MouseDataQueueSizeレジストリ調整を適用する場合、G PRO Wirelessのセンサーには10進数で54が完璧です！<br>これはHERO 25Kセンサーを使用しているすべてのLogicoolマウスに当てはまります。</div></div></div>
+<div class="rc-node" id="c-ocn_p29170001"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー6</span><span class="rc-score">+1 pts</span></div><div class="rc-body">すみません、なぜ2576を2で割る必要があるのか理解できません。</div></div></div>
+<div class="rc-node" id="c-ocn_p29151165"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー7</span><span class="rc-score">+1 pts</span></div><div class="rc-body">次はPAW3399（Razer 8k / Focus+）センサーのフレームキューサイズが必要ですね。</div></div></div>
+<div class="rc-node" id="c-ocn_p29151169"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー8</span><span class="rc-score">+1 pts</span></div><div class="rc-body">Razer Viper 8K用ですか？</div></div></div>
+<div class="rc-node" id="c-ocn_p29160264"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー9</span><span class="rc-score">+1 pts</span></div><div class="rc-body">銅を探しに来たら金を見つけてしまった、ありがとう友よ &lt;3</div></div></div>
+<div class="rc-node" id="c-ocn_p29170007"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー6</span><span class="rc-score">+1 pts</span></div><div class="rc-body">「HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\mouclass」はPS/2タイプのマウスやキーボードの操作に使用され、「HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\mouhid」がHIDデバイスを操作する方法であることを発見しました。<br>新しいマウスは現在HIDプロトコルを使用しているのではないでしょうか？<br>例えば、私が現在使用しているRazer DeathAdder V2 Proは、Windows 10のデバイスマネージャーでHIDプロトコルを無効にするとマウスが無効化されます。<br>そのため、mouclassのレジストリキーを変更することがHIDデバイスに効果的かどうか疑問に思っています。</div></div></div>
+<div class="rc-node" id="c-ocn_p29170622"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">キーボードおよびマウスのHIDクライアントドライバの開発 - Windows drivers<br>キーボードおよびマウスのHIDクライアントドライバは、HIDマッパードライバの形式で実装されています。</div></div></div>
+<div class="rc-node" id="c-ocn_p29172133"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー6</span><span class="rc-score">+1 pts</span></div><div class="rc-body">PixArtにPAW3399センサーのハードウェアバッファサイズを問い合わせたところ、PMW3360と同じ1296バイトでした。<br>RazerのFocus+センサーはカスタマイズされたPAW3399なので、同じく1296バイトであると推測されます。</div></div></div>
+<div class="rc-node" id="c-ocn_p29519858"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー10</span><span class="rc-score">+1 pts</span></div><div class="rc-body">どのようにして問い合わせましたか？PAW3950（Razer DeathAdder V3 Wired）のバッファサイズを調べようとしているので非常に気になります。</div></div></div>
+<div class="rc-node" id="c-ocn_p29172436"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー1</span><span class="rc-score">+1 pts</span></div><div class="rc-body">mouclassの下に「Parameters」キーを作成し、その中にDWORD (32ビット) のMouseDataQueueSizeを作成して値を100にしてください。</div></div></div>
+<div class="rc-node" id="c-ocn_p29172516"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー2</span><span class="rc-score">+1 pts</span></div><div class="rc-body">マウスデータを前方に送信する前に、コンピューターにキュー領域を限界まで使わせる方法はありますか？<br>友達へのいたずらとして、マウスの反応速度を意図的に遅らせようとしています。</div></div></div>
+<div class="rc-node" id="c-ocn_p29189824"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー11</span><span class="rc-score">+1 pts</span></div><div class="rc-body">10進数で10に設定しました。システムをシャットダウンし、マウスを再接続してシステムを起動しました。完璧に動作しました。</div></div></div>
+<div class="rc-node" id="c-ocn_p29189835"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー6</span><span class="rc-score">+1 pts</span></div><div class="rc-body">お使いのマウスにはどのような種類のセンサーが搭載されていますか？</div></div></div>
+<div class="rc-node" id="c-ocn_p29192983"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー12</span><span class="rc-score">+1 pts</span></div><div class="rc-body">彼は荒らし投稿でBANされたのかな？</div></div></div>
+<div class="rc-node" id="c-ocn_p29203517"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー6</span><span class="rc-score">+1 pts</span></div><div class="rc-body">「Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\mouclass\Parameters」の下に、<br>「MouseQueueSize」の他に「MouseQueueSizeLow」と「MouseQueueSizeHigh」という2つのキー値があることを発見しました。</div></div></div>
+<div class="rc-node" id="c-ocn_p29230957"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー13</span><span class="rc-score">+1 pts</span></div><div class="rc-body">私のLogicool G502 HEROのMouseDataQueueSizeは64に設定されています。</div></div></div>
+<div class="rc-node" id="c-ocn_p29276694"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー14</span><span class="rc-score">+1 pts</span></div><div class="rc-body">USBコントローラのPCI-e Payload sizeに基づいた、少し異なる計算方法を提示したいと思います。<br>Payload sizeはPCI-eバスを通じて送信されるデータ量です。例えば、私のUSBコントローラの1つは512バイトのペイロードを持ち、もう1つは256バイトのペイロードを持ち、後者にマウスが接続されています。<br>単一の256バイトペイロードは、24バイトサイズのマウスリクエストを最大10.6個輸送できます。<br>したがって、正常に機能するための絶対的な最小値としてMouseDataQueueSizeは11となり、512ペイロードサイズでは22になるはずです。<br>しかしバッファサイズ11ではすでにデータ損失が測定されたため、16（1.5倍）のバッファサイズではそのような問題は発生しなくなりました。<br>また、私のRAT 6+がPMW3360を搭載していることを考えると、54（1296バイト）のキューサイズが要求される絶対的な最大値になるはずです。<br>MouseQueueバッファに輸送されたデータはそのまま留まるわけではありません。すぐに、そして非常に高速に処理され始めます。そのため、PCI-eがマウスリクエストで限界まで満たされた次のペイロードを届けても、別の11個のキューがあれば十分なはずです。<br>したがって、256バイトペイロードのUSBコントローラにはキュー22、512バイトサイズペイロードにはキューサイズ44を推奨し、マウスのバッファに基づいて設定したい場合は最大54までをお勧めします。</div></div></div>
+<div class="rc-node" id="c-ocn_p29292421"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー15</span><span class="rc-score">+1 pts</span></div><div class="rc-body">これはどのように測定していたのですか？</div></div></div>
+<div class="rc-node" id="c-ocn_p29292420"><div class="rc-comment"><div class="rc-head"><span class="rc-author">海外ユーザー15</span><span class="rc-score">+1 pts</span></div><div class="rc-body">ご参考までに、これを低く設定しすぎるとマウスが反応しなくなり、抜き差しが必要になります。ただしこれは非常に長いUSB延長ケーブルを使用しているマウスでのみ発生するので、参考程度にしてください。</div></div></div>
+</div>
+        </section>
+
+        <section class="analysis-section">
+          <div class="section-header">
+            <h2 class="section-title">ひとことノート</h2>
+          </div>
+          <div class="analysis-prose">
+            <h3 class="analysis-subhead">1. レジストリ調整の概要と仕組み</h3>
+<p class="analysis-para">Windowsにおける <code>MouseDataQueueSize</code> は、カーネルモードのクラスドライバ（<code>mouclass.sys</code>）が非ページプールメモリ内に確保する入力バッファのキュー数を指定する設定です。デフォルト値は「100」であり、1イベント構造体（<code>MOUSE_INPUT_DATA</code>）のサイズである24バイトと乗算され、計2400バイトのバッファが確保されます。チューニングの意図は、このバッファサイズを極力小さく（30〜60程度）設定することで、OS側のドライババッファ内にデータが滞留する時間を最小限に抑え、理論上の入力遅延（インプットラグ）を削減するというものです。</p>
+<h3 class="analysis-subhead">2. センサーハードウェア仕様に基づく最適値の試算</h3>
+<p class="analysis-para">議論の中で注目を集めたのが、搭載センサーのハードウェアバッファ容量から数値を導き出す理論です。PixArt PMW3360やPAW3399（Razer Focus+）、Logicool HERO 25Kセンサーなどは、内部のRAWデータフレームサイズが約1288〜1296バイトとされます。これを <code>NTDDMOU.H</code> の構造体サイズ（24バイト）で除算すると「1296 ÷ 24 = 54」となり、レジストリ値を「54」に設定することでOSバッファとセンサー側のフレームサイズを完全に同期させ、溢れや余計な遅延を防げるという説が提唱されました。さらに、USBコントローラのPCIe Payload size（256〜512バイト）に依存する転送効率から、最低11〜22、安全係数を考慮して44〜54を推奨する意見も上がっています。</p>
+<h3 class="analysis-subhead">3. 実用上のリスクと検証の課題</h3>
+<p class="analysis-para">一方で、この調整にはリスクが伴います。値を「10」以下などの極端な数値に設定すると、バッファオーバーフローが発生し、クリックが受け付けなくなったり、USB機器の再接続が必要になる現象が報告されています。また、現在のWindowsにおけるHIDデバイス制御（<code>mouhid.sys</code>）との兼ね合いや、実際の描画・操作遅延が改善されているかを定量的に測定したデータが存在しない点から、プラシーボ効果の範疇を出ないという慎重な見方も根強く存在します。</p>
+          </div>
+        </section>
+
+        <nav class="related-section" aria-label="その他のスレッド">
+          <div class="section-header">
+            <h2 class="section-title">他のスレッド</h2>
+            <a class="section-archive-link" href="../archive.html">全スレッド索引 →</a>
+          </div>
+          <ul class="related-list">
+            <li class="related-item"><a class="related-link" href="ocn_1818028.html">大手中向けワイヤレスFPSマウスの選定：DeathAdder V2 Proからの乗り換え候補</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 3件</div></li><li class="related-item"><a class="related-link" href="ocn_1798027.html">HID Remapperを使用したマウスのポーリングレートオーバークロック（最大1000Hz）の仕組みと構築方法</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 30件</div></li><li class="related-item"><a class="related-link" href="1ylo5cg.html">予算50ドル前後のおすすめゲーミングマウス選び！手の大きさ18×9cmに最適なモデル</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 8件</div></li><li class="related-item"><a class="related-link" href="1ydy1eq.html">Logicool G PRO Wirelessのソール交換と買い替え判断｜寿命の目安とおすすめ最新マウス</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 4件</div></li><li class="related-item"><a class="related-link" href="1y67epu.html">Razer Basilisk V3は今でも使える？15ユーロで入手したユーザーへの評価</a><div class="section-sub"><a class="sub-tag" href="../index.html?sub=MouseReview">マウス</a> · コメント 4件</div></li>
+          </ul>
+        </nav>
+      </div>
+
+      <aside class="ledger-aside">
+        <div class="section-header">
+          <h2 class="section-title">スレッド・機材検索</h2>
+        </div>
+        <form class="search-box-wrap" action="../index.html" method="get">
+          <input type="search" name="q" class="search-input" placeholder="記事番号(#12)やマウス名・悩みで検索..." aria-label="スレッド検索">
+        </form>
+
+        <section class="gear-section gear-section-has-items">
+          <div class="section-header">
+            <h2 class="section-title">登場デバイス</h2>
+          </div>
+          
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Razer%20Viper%208K">Razer Viper 8K</a></h3>
+              <p class="gear-desc">高リフレッシュレート環境におけるバッファサイズ検証の対象として話題に挙げられた。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Razer Viper 8K" href="https://www.amazon.co.jp/s?k=Razer+Viper+8K&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Razer Viper 8K" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRazer%2520Viper%25208K%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Razer%20DeathAdder%20V2%20Pro">Razer DeathAdder V2 Pro</a></h3>
+              <p class="gear-desc">Windows 10のデバイスマネージャーでHIDプロトコルを無効化すると動作しなくなる例として挙げられた。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Razer DeathAdder V2 Pro" href="https://www.amazon.co.jp/s?k=Razer+DeathAdder+V2+Pro&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Razer DeathAdder V2 Pro" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRazer%2520DeathAdder%2520V2%2520Pro%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../index.html?q=Razer%20DeathAdder%20V3%20Wired">Razer DeathAdder V3 Wired</a></h3>
+              <p class="gear-desc">搭載されているPAW3950センサーのバッファサイズ調査対象として言及された。</p>
+              
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Razer DeathAdder V3 Wired" href="https://www.amazon.co.jp/s?k=Razer+DeathAdder+V3+Wired&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Razer DeathAdder V3 Wired" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRazer%2520DeathAdder%2520V3%2520Wired%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/logicool-g-pro-wireless.html">Logicool G PRO Wireless</a></h3>
+              <p class="gear-desc">搭載されたHEROセンサーのバッファキュー容量（2576バイト）から最適値「54」を算出する検証に使用された。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/logicool-g-pro-wireless.html">海外評判まとめ（3スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G PRO Wireless" href="https://www.amazon.co.jp/s?k=Logicool+G+PRO+Wireless&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G PRO Wireless" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G%2520PRO%2520Wireless%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+            <div class="gear-row">
+              <div class="gear-meta-line">
+                <span class="gear-cat-code">マウス</span>
+                <span class="status-tag status-neu">比較・言及</span>
+              </div>
+              <h3 class="gear-title"><a class="gear-title-link" href="../devices/logicool-g502-hero.html">Logicool G502 HERO</a></h3>
+              <p class="gear-desc">ユーザー環境においてMouseDataQueueSizeを「64」に設定して使用している例として報告された。</p>
+              <div class="gear-hub-link-row"><a class="gear-hub-link" href="../devices/logicool-g502-hero.html">海外評判まとめ（6スレッド集計） →</a></div>
+              <div class="shop-actions">
+                <a class="shop-btn shop-btn-amzn" data-item-name="Logicool G502 HERO" href="https://www.amazon.co.jp/s?k=Logicool+G502+HERO&amp;tag=earphonemgmg-22" target="_blank" rel="nofollow sponsored noopener">Amazonで見る ↗</a>
+                <a class="shop-btn shop-btn-rktn" data-item-name="Logicool G502 HERO" href="https://hb.afl.rakuten.co.jp/hgc/58ca1df4.25975046.58ca1df5.fd9d0173/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FLogicool%2520G502%2520HERO%2F" target="_blank" rel="nofollow sponsored noopener">楽天で見る ↗</a>
+              </div>
+            </div>
+            
+        </section>
+
+        <section class="x-account-section"><div class="section-header"><h2 class="section-title">X (Twitter)</h2></div><div class="x-account-box"><a class="x-account-link" href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp ↗</a></div></section>
+      </aside>
+    </div>
+
+    <div class="back-to-top-wrap">
+      <div class="share-group">
+        <button type="button" class="share-btn" onclick="shareToX()">Xでシェア ↗</button>
+        <button type="button" class="share-btn" onclick="copyPageUrl(this)">URLコピー</button>
+      </div>
+      <button type="button" class="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ 一番上へ戻る</button>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <div>
+        <p class="colophon-title">エイム沼の海外ログ</p>
+        <p>海外フォーラムの議論スレッドを翻訳・編纂しているアーカイブサイトです。Amazonのアソシエイトおよび楽天アフィリエイトプログラムに参加しています。</p>
+      </div>
+      <div class="colophon-mono">
+        <div>SOURCES: r/FPSAimTrainer / r/MouseReview / r/MousepadReview / Overclock.net / Blur Busters</div>
+        <div>UPDATED: 2026.12.27 · 557 THREADS</div>
+        <div>INDEX: <a href="../archive.html">全スレッド索引</a> / <a href="../devices/index.html">デバイス別評判一覧</a></div>
+        <div>X: <a href="https://x.com/aimswamp" target="_blank" rel="noopener">@aimswamp</a></div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function shareToX() {
+      const u = window.location.href;
+      const rawT = document.title || '';
+      const t = rawT.length > 105 ? rawT.slice(0, 104) + '…' : rawT;
+      window.open('https://x.com/intent/tweet?text=' + encodeURIComponent(t) + '&url=' + encodeURIComponent(u), '_blank', 'noopener');
+    }
+    function copyPageUrl(btn) {
+      const u = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(u);
+      }
+      const orig = btn.textContent;
+      btn.textContent = 'コピー完了';
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    }
+  </script>
+</body>
+</html>
