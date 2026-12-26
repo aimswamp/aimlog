@@ -21,7 +21,7 @@ if "%EXIT_CODE%"=="2" (
 )
 if not "%EXIT_CODE%"=="0" (
     echo ======================================================================
-    echo  [WARN] Finished with errors (code %EXIT_CODE%). Check messages above.
+    echo  [WARN] Finished with errors [code %EXIT_CODE%]. Check messages above.
     echo ======================================================================
     pause
     exit /b %EXIT_CODE%
