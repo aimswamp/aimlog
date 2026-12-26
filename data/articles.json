@@ -192680,5 +192680,215 @@
     "article_url": "https://aimswamp.com/articles/ocn_532835.html",
     "x_intent_url": "https://x.com/intent/tweet?text=Microsoft%20Sidewinder%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%A8X6%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%81%AE%E6%B5%B7%E5%A4%96%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E8%AD%B0%E8%AB%96%0A%E3%83%BB%E5%A4%A7%E5%9E%8B%E3%83%9E%E3%82%A6%E3%82%B9%E3%81%AE%E3%82%B5%E3%82%A4%E3%82%BA%E6%84%9F%E3%82%84%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E6%80%A7%E8%83%BD%E3%82%92%E5%B7%A1%E3%82%8B%E8%AD%B0%E8%AB%96%0A%E3%83%BB%E3%82%B9%E3%83%9A%E3%83%83%E3%82%AF%E6%A4%9C%E8%A8%BC%E3%81%AE%E6%9C%89%E7%84%A1%E3%82%84%E4%B8%BB%E8%A6%B3%E7%9A%84%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E6%84%8F%E8%A6%8B%E3%81%AE%E8%A1%9D%E7%AA%81%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/ocn_532835.html",
     "created_at": "2026-12-25T16:09:15.029078+00:00"
+  },
+  {
+    "id": "bb_15951",
+    "subreddit": "FPSAimTrainer",
+    "source": "Blur Busters Forums",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "I found a fix... What is the best way to monetize it?",
+    "selftext_en": "Okay, so after 6500+ hours (9 years of on and off gaming) of griding faceit and trying different tweaks (hardstuck at 2-2.5k elo EU faceit because I was unable to outgun the enemy often enough), I've finally found a consistent fix, you can instantly feel it in how much lower and manageable the recoil is, how it takes half as much time to counterstrafe and bullets finally register without having to play with a stupidly low sens.\nI want to get a fair amount of compensation for the fix because of how much blood, sweat and tears it took me to get this fix. I had to endure people shit talking me for my stats, and I had to endure the indignation of losing thousands of duels (and yes, it's pretty infuriating) that I should have had a higher chance to win. What's more, is how crazy this shit can drive you because sometimes the system works fine for a game or two, thinking that you finally found the solution even though it was plain, fleeting luck and you are back to square one.\nIf I don't get the money, I can just get up to 3-4k elo and stream and live off that.\nWindows is ultimately the culprit (remember how the game used to be smooth after a fresh windows install, but this was more prominent in CSGO than CS2, but I think it's in Nvidia's/AMD's best interests to have the fix out there as well.\nI'm on a low end system (ryzen 5600x/1660super), but since I only play CS2 on a 4:3 resolution, the fps has never really bothered me, it was the goddamn desync.\nWhat would be the most reasonable way for me to get compensated?",
+    "image_urls": [],
+    "score": 6,
+    "num_comments": 6,
+    "permalink": "https://forums.blurbusters.com/viewtopic.php?t=15951",
+    "comments": [
+      "[+1] If Windows is the problem, how is it that professionals—using a completely standard version of Windows without tweaks, packed with bloatware—are still able to play games without any issues whatsoever?",
+      "[+1] If Windows is the problem, how is it that professionals—using a completely standard version of Windows without tweaks, packed with bloatware—are still able to play games without any issues whatsoever?\nValid question.\nI never had the money for an over-the-top system, so I upgraded different parts here and there (monitor;switched from intel and AMD mobos back and forth; tried different sets of RAM; you know, simple stuff like that).\nI think there are compatibility bugs with a lot of hardware which cause this desync, some kids just get lucky with builds that don't have it, but once they reach a high enough level, they pay some guys to set their systems up properly.\nFor example, here's a https://www.avito.ru/moskva/predlozheni ... PCe1j8AAAA\nlink where a guy has set up PCs for many pros. It might not work if you're not from Russla, but it's basically a Russlan equivalent of craigslist where the guy has hundreds of reviews, even from pros/big streamers.",
+      "[+1] Not windows, the same issue happens on phones and consoles too if you have it, the changing bluriness and color intensity throughout the day, input lag, audio quality etc",
+      "[+1] Hi man, what did you do there? The price of the question? Guarantees? Maybe there are some videos? I'm from Russla myself",
+      "[+1] give us a hint at least",
+      "[+1] As someone who's been dealing with this issue for years, I completely understand where you're coming from, especially the part about thinking you've finally fixed it only for the issue to come back a few games later. I'm personally a bit more optimistic than most people here. Just because major companies and countless individuals haven't figured out this particular issue yet doesn't mean someone on this forum can't. I always try to give people the benefit of the doubt and take their findings seriously.\nThat being said, being willing to try something is very different from being willing to pay for something that hasn't been independently verified. We've seen countless people over the years genuinely believe they've found a fix, only for it to turn out to be temporary or specific to their system. I actually think releasing it publicly and setting up a donation link might be the best approach for everyone, including yourself. You'd have plenty of people here willing to test it across different hardware configurations and report back over an extended period of time."
+    ],
+    "comment_tree": [
+      {
+        "id": "bb_p129639",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "If Windows is the problem, how is it that professionals—using a completely standard version of Windows without tweaks, packed with bloatware—are still able to play games without any issues whatsoever?",
+        "body_ja": "Windowsが問題だと言うなら、完全に標準的なWindowsのバージョンを使い、何の調整もせず、余計な常駐ソフトやブルートウェアが詰まった状態でプロたちはどうやって何の問題もなくゲームをプレイできているんだ？"
+      },
+      {
+        "id": "bb_p129640",
+        "parent_id": null,
+        "depth": 0,
+        "author": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "body_en": "If Windows is the problem, how is it that professionals—using a completely standard version of Windows without tweaks, packed with bloatware—are still able to play games without any issues whatsoever?\nValid question.\nI never had the money for an over-the-top system, so I upgraded different parts here and there (monitor;switched from intel and AMD mobos back and forth; tried different sets of RAM; you know, simple stuff like that).\nI think there are compatibility bugs with a lot of hardware which cause this desync, some kids just get lucky with builds that don't have it, but once they reach a high enough level, they pay some guys to set their systems up properly.\nFor example, here's a https://www.avito.ru/moskva/predlozheni ... PCe1j8AAAA\nlink where a guy has set up PCs for many pros. It might not work if you're not from Russla, but it's basically a Russlan equivalent of craigslist where the guy has hundreds of reviews, even from pros/big streamers.\nAn over-the-top system might minimize these effects, that's why a lot of pros/people with money might have never even had the issue in the first place. (As a side note, Chief Blurbuster has previously mentioned that some pros/ex-pros that wish to stay anonymous who have been battling with desync, they just don't want to openly talk about it so people don't label them as schizos, so the problem is definitely there).\nBut don't you think it's ridiculous that you need a $3k+ setup to have actually smooth gameplay when my $1000 PC is more than enough for CS2? I literally get 200-300 fps, but I still experienced the horrible desync.\nMoreover, engineers that design and release the hardware never even test for desync, as long as the PC pumps out the FPS, they think everything's hunky-dory and don't even bother looking into it. And they physically can't test thousands of different hardware combos to ensure that everything works flawlessly for everyone. Most gamers just want 60/144fps on a AAA title @2k/4k res and they don't care if it doesn't perform well in multiplayer games.",
+        "body_ja": "ごもっともな質問だ。\n自分には高額なハイエンドシステムを買うお金がなかったから、モニターを換えたり、IntelとAMDのマザーボードを行ったり来たりしたり、色々なメモリの組み合わせを試したりと、あちこちのパーツをアップグレードしてきたんだよ。まあ、そういう簡単なことさ。\n多くのハードウェアには、このデスシンクを引き起こす互換性のバグがあるんだと思う。運良くこれが発生しない構成を引き当てたキッズもいるけど、一定以上の高いレベルに達すると、連中は専門家に金を払ってシステムをちゃんとセットアップしてもらうんだ。\n例えば、ここにある（https://www.avito.ru/moskva/predlozheni ... PCe1j8AAAA）のリンクは、ある人物が多くのプロのためにPCをセットアップしているページだ。ロシア出身じゃないと機能しないかもしれないけど、要するにロシア版Craigslistみたいなもので、その人物にはプロや大物ストリーマーからのレビューも含めて何百もの評価がついている。\n超ハイエンドなシステムならこうした悪影響を最小限に抑えられるかもしれないから、金持ちのプロや一般人がそもそもこの問題に直面したことがない理由もそこにあるんだろう。（余談だが、Chief Blurbusterが以前に語っていたところによると、匿名を希望するプロや元プロの中にもデスシンクと戦っている者たちがいて、変人扱いされたくないから公に話したくないだけだと言っていた。だから問題は確実に存在しているんだ）\nだが、俺の1000ドルのPCですらCS2には十分すぎる性能で、文字通り200〜300 FPSも出ているのに、それでもあの恐ろしいデスシンクを経験したんだぞ。本当に滑らかなゲームプレイを体験するために3000ドル超のセットアップが必要だなんて、バカげていると思わないか？\nしかも、ハードウェアを設計・リリースするエンジニアたちは、デスシンクのテストなんて一度もしていない。PCからFPSが出さえすればすべて順調だと考え、この問題の調査すらしようとしないんだ。それに、何千もの異なるハードウェアの組み合わせを物理的にテストして、すべての人にとって完璧に動作することを保証するなんて不可能だ。ほとんどのゲーマーはAAAタイトルで60/144fpsが出て、2kや4kの解像度であればそれで満足し、マルチプレイヤーゲームでうまく動作しなくても気にしないからね。"
+      },
+      {
+        "id": "bb_p129641",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Not windows, the same issue happens on phones and consoles too if you have it, the changing bluriness and color intensity throughout the day, input lag, audio quality etc",
+        "body_ja": "Windowsのせいじゃないぞ。もし持っているなら、スマホやコンソールでも同じ問題が起きている。一日の時間帯によって変わるぼやけ具合や色の濃さ、入力遅延、オーディオの品質などね。"
+      },
+      {
+        "id": "bb_p129642",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Hi man, what did you do there? The price of the question? Guarantees? Maybe there are some videos? I'm from Russla myself",
+        "body_ja": "おいおい、そこで一体何をしたんだい？ その情報の値段はいくらなんだ？ 保証はあるのか？ もしかして動画とかもあるのか？ 自分もロシア出身なんだ。"
+      },
+      {
+        "id": "bb_p129643",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "give us a hint at least",
+        "body_ja": "せめてヒントだけでも教えてくれよ。"
+      },
+      {
+        "id": "bb_p129644",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "As someone who's been dealing with this issue for years, I completely understand where you're coming from, especially the part about thinking you've finally fixed it only for the issue to come back a few games later. I'm personally a bit more optimistic than most people here. Just because major companies and countless individuals haven't figured out this particular issue yet doesn't mean someone on this forum can't. I always try to give people the benefit of the doubt and take their findings seriously.\nThat being said, being willing to try something is very different from being willing to pay for something that hasn't been independently verified. We've seen countless people over the years genuinely believe they've found a fix, only for it to turn out to be temporary or specific to their system. I actually think releasing it publicly and setting up a donation link might be the best approach for everyone, including yourself. You'd have plenty of people here willing to test it across different hardware configurations and report back over an extended period of time.\nIf it really works, I think you'd be surprised by how many people would willingly compensate you for your time and effort, myself included. Considering how much time and money many of us have already spent trying to solve this issue, I don't think that's an unreasonable expectation. I really do hope you've figured something out here. It would be pretty incredible to finally see someone from this community solve an issue that has frustrated so many of us for years.",
+        "body_ja": "何年もの間この問題に対処してきた者として、あなたが言いたいことは痛いほどよく分かるよ。ようやく直ったと思ったのに、数試合後にはまた問題がぶり返してくるという部分なんて特にね。自分はここの他の人たちよりも少し楽観的かもしれない。主要企業や数え切れないほどの個人がこの特定の問題を見つけられていないからといって、このフォーラムの誰にも解決できないとは限らないからね。自分はいつも人を信じるようにしているし、彼らの発見を真剣に受け止めたいと思っている。\nとはいえ、何かを試してみる気があるのと、まだ第三者による検証がされていないものに対してお金を払う気があるのとでは大違いだ。ここ長年、自分こそが修正方法を見つけたと本気で信じ込んでいたものの、それが一時的なものだったり特定のシステム環境だけに特化したものだったりした事例を数え切れないほど見てきたからね。\n実際に情報を公開して寄付リンクを設置するのが、あなた自身を含めて全員にとって一番良いアプローチなんじゃないかと思う。ここには、さまざまなハードウェア構成でそれをテストし、長期間にわたってフィードバックを報告してくれる人がたくさんいるはずだ。\nもしそれが本当に効果があるなら、自分を含めて、どれほど多くの人があなたの時間と労力に対して喜んで対価を支払うか、驚くことになると思うよ。私たちの多くがこの問題を解決するためにすでにどれほどの時間と金を費やしてきたかを考えれば、それは無理な期待ではないはずだ。あなたが何か本当にすごいものを見つけ出していてくれたらいいなと心から願っている。長年多くの人を悩ませてきた問題を、このコミュニティの誰かがついに解決するのを見るのは本当に素晴らしいことだからね。"
+      }
+    ],
+    "title_ja": "CS2のデスリンクやヒットレジの不具合を解消する「神の修正」を発見したと主張するスレッド",
+    "hook_ja": "長年CS2のデスシンクやヒットレジの悪さに悩まされたスレ主が、ついに完璧な修正方法を発見したとして対価を求めている。しかし、コミュニティからは効果の検証や情報の公開を慎重に求める声が上がっている。",
+    "op_post_ja": "よし、FACEITで6500時間以上（オンオフを繰り返して9年間）プレイし、様々な調整を試して（2000〜2500 EloのEU FACEITの沼から抜け出せなかった。敵の火力に撃ち負けることが多すぎたからだ）、ついに一貫性のある修正方法を見つけたんだ。反動がどれほど少なく、コントロールしやすくなったか、カウンターレイスにかかる時間が半分になったか、そしてバカみたいに低い感度でプレイしなくても弾がしっかりヒットするようになったかを即座に実感できる。 \n\nこの修正方法を見つけるまでに費やした血と汗と涙の量を考えると、それ相応の報酬を受け取りたい。自分のスタッツについて悪口を言う連中に耐えなければならなかったし、勝つべきだった何千ものデュエルを落とす屈辱（本当に腹立たしいことだ）に耐えなければならなかったからね。さらに、この問題は本当に頭がおかしくなりそうで、システムが1、2試合はうまく機能して「ついに解決策を見つけたぞ」と思っても、それは単なる一時の気まぐれな運で、結局振り出しに戻ってしまうことがあるんだ。\n\nもしお金がもらえるわけじゃないなら、単にEloを3000〜4000まで上げて配信してそれで生活していけばいいさ。\n\n結局のところ元凶はWindowsなんだ（Windowsをクリーンインストールした後はゲームがスムーズになっていたのを覚えているだろうか、これはCS2よりもCSGOで顕著だったが）。でも、NvidiaやAMDにとっても、この修正が世に出ることは利益になるはずだ。\n\n自分の環境はローエンド（Ryzen 5600X / GTX 1660 Super）だけど、CS2は4:3の解像度でしかプレイしないから、FPS自体に不満を持ったことは一度もない。問題だったのはあのクソみたいなデスシンクだ。\n\nどうすれば一番合理的に報酬を受け取れるだろうか？",
+    "consensus_points": [
+      "プロ選手が標準的なWindows環境で問題なくプレイできていることに対し、ハードウェアの相性問題や個体差が原因ではないかと指摘されている。",
+      "過去にも「解決策を見つけた」と主張しては一時的なものに終わったケースが数多く存在するため、金銭を支払う前の第三者による検証が必要不可欠である。",
+      "情報を完全に隠して対価を要求するのではなく、まずは公開して寄付リンクを設置する方が現実的かつ多くの賛同を得られるという意見で一致している。"
+    ],
+    "detailed_analysis_ja": "【1. デスシンクとヒットレジ問題の背景】\n本スレッドの最大の焦点は、高スペックではない一般的なPC構成（Ryzen 5600XとGTX 1660 Superなど）で発生する深刻なデスシンク（同期ズレ）とヒットレジ（弾抜け）の不具合である。スレ主は長年のFACEITプレイの中でこの問題に直面し、弾のヒット感やカウンターレイスの挙動に異常を感じていた。PCのフレームレート（FPS）自体は十分に確保できているにもかかわらず、ゲーム内の当たり判定や同期のズレに悩まされる現象は、多くの競技プレイヤーやOverclock.net等のコミュニティでも長年議論されてきたテーマである。\n\n【2. プロ環境と一般環境の乖離に関する議論】\nコメント欄では「プロ選手は標準的なWindows環境で何の問題もなくプレイしているではないか」という根本的な疑問が呈されている。これに対しスレ主は、ハードウェアの組み合わせによる隠れた相性バグや、トッププロが裏で専門家にシステムセットアップを依頼している実態を挙げている。また、Blur Bustersの創設者であるChief Blurbusterが過去に言及したように、匿名を希望するプロ選手や元プロも同様のデスシンク問題に密かに悩まされているという指摘もあり、単なる個人の勘違いとして片付けられない根深い問題として捉えられている。\n\n【3. 修正情報の非公開とマネタイズに対する慎重論】\nスレ主が発見したとされる「修正方法」に対して金銭的な対価を要求している点については、コミュニティから非常に慎重な目が向けられている。長年にわたり「これが解決策だ」と主張しては一時的なプラシーボや偶然に過ぎず、数試合後には再発したという事例が過去に無数に存在するためである。そのため、実際の効果が第三者によって広く検証されるまでは誰も安易にお金を払わないという意見が主流であり、まずは情報をオープンにしてコミュニティでテストしてもらい、その上で寄付を募る手法が最も信頼を得やすいという結論に落ち着いている。",
+    "devices": [],
+    "x_main_post": "CS2のデスシンクやヒットレジの不具合を解消する修正方法を発見したとして対価を求める海外スレッド。高スペックPCでも発生する同期ズレへの対策や、第三者による検証の必要性が議論に。",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "CS2で高スペックなのにデスシンクが起きる謎を解決した人がいるのだ？",
+        "caption": "デスシンクの謎"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "なんと独自の修正方法を見つけたって主張して報酬を求めているんだよね！",
+        "caption": "独自の修正方法"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "でも本当にそんな方法があるのか疑わしいのだ…。",
+        "caption": "効果はあるの？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "過去にも一時的なプラシーボだったことが多いからなんだよね！",
+        "caption": "過去の事例"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "まずは情報を公開してテストしてもらうのが一番なのだ！",
+        "caption": "まずは公開が鉄則"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "本当に効果があればみんな喜んでお金を払うはずって言われてるよ！",
+        "caption": "検証が不可欠"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "ハードウェアの相性問題は本当に厄介なのだ……。",
+        "caption": "相性問題の闇"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "bb_p129639",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Windowsが問題だと言うなら、完全に標準的なWindowsのバージョンを使い、何の調整もせず、余計な常駐ソフトやブルートウェアが詰まった状態でプロたちはどうやって何の問題もなくゲームをプレイできているんだ？"
+      },
+      {
+        "id": "bb_p129640",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "スレ主",
+        "flair": "",
+        "is_op": true,
+        "score": 1,
+        "text": "ごもっともな質問だ。\n自分には高額なハイエンドシステムを買うお金がなかったから、モニターを換えたり、IntelとAMDのマザーボードを行ったり来たりしたり、色々なメモリの組み合わせを試したりと、あちこちのパーツをアップグレードしてきたんだよ。まあ、そういう簡単なことさ。\n多くのハードウェアには、このデスシンクを引き起こす互換性のバグがあるんだと思う。運良くこれが発生しない構成を引き当てたキッズもいるけど、一定以上の高いレベルに達すると、連中は専門家に金を払ってシステムをちゃんとセットアップしてもらうんだ。\n例えば、ここにある（https://www.avito.ru/moskva/predlozheni ... PCe1j8AAAA）のリンクは、ある人物が多くのプロのためにPCをセットアップしているページだ。ロシア出身じゃないと機能しないかもしれないけど、要するにロシア版Craigslistみたいなもので、その人物にはプロや大物ストリーマーからのレビューも含めて何百もの評価がついている。\n超ハイエンドなシステムならこうした悪影響を最小限に抑えられるかもしれないから、金持ちのプロや一般人がそもそもこの問題に直面したことがない理由もそこにあるんだろう。（余談だが、Chief Blurbusterが以前に語っていたところによると、匿名を希望するプロや元プロの中にもデスシンクと戦っている者たちがいて、変人扱いされたくないから公に話したくないだけだと言っていた。だから問題は確実に存在しているんだ）\nだが、俺の1000ドルのPCですらCS2には十分すぎる性能で、文字通り200〜300 FPSも出ているのに、それでもあの恐ろしいデスシンクを経験したんだぞ。本当に滑らかなゲームプレイを体験するために3000ドル超のセットアップが必要だなんて、バカげていると思わないか？\nしかも、ハードウェアを設計・リリースするエンジニアたちは、デスシンクのテストなんて一度もしていない。PCからFPSが出さえすればすべて順調だと考え、この問題の調査すらしようとしないんだ。それに、何千もの異なるハードウェアの組み合わせを物理的にテストして、すべての人にとって完璧に動作することを保証するなんて不可能だ。ほとんどのゲーマーはAAAタイトルで60/144fpsが出て、2kや4kの解像度であればそれで満足し、マルチプレイヤーゲームでうまく動作しなくても気にしないからね。"
+      },
+      {
+        "id": "bb_p129641",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "Windowsのせいじゃないぞ。もし持っているなら、スマホやコンソールでも同じ問題が起きている。一日の時間帯によって変わるぼやけ具合や色の濃さ、入力遅延、オーディオの品質などね。"
+      },
+      {
+        "id": "bb_p129642",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "おいおい、そこで一体何をしたんだい？ その情報の値段はいくらなんだ？ 保証はあるのか？ もしかして動画とかもあるのか？ 自分もロシア出身なんだ。"
+      },
+      {
+        "id": "bb_p129643",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "せめてヒントだけでも教えてくれよ。"
+      },
+      {
+        "id": "bb_p129644",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "何年もの間この問題に対処してきた者として、あなたが言いたいことは痛いほどよく分かるよ。ようやく直ったと思ったのに、数試合後にはまた問題がぶり返してくるという部分なんて特にね。自分はここの他の人たちよりも少し楽観的かもしれない。主要企業や数え切れないほどの個人がこの特定の問題を見つけられていないからといって、このフォーラムの誰にも解決できないとは限らないからね。自分はいつも人を信じるようにしているし、彼らの発見を真剣に受け止めたいと思っている。\nとはいえ、何かを試してみる気があるのと、まだ第三者による検証がされていないものに対してお金を払う気があるのとでは大違いだ。ここ長年、自分こそが修正方法を見つけたと本気で信じ込んでいたものの、それが一時的なものだったり特定のシステム環境だけに特化したものだったりした事例を数え切れないほど見てきたからね。\n実際に情報を公開して寄付リンクを設置するのが、あなた自身を含めて全員にとって一番良いアプローチなんじゃないかと思う。ここには、さまざまなハードウェア構成でそれをテストし、長期間にわたってフィードバックを報告してくれる人がたくさんいるはずだ。\nもしそれが本当に効果があるなら、自分を含めて、どれほど多くの人があなたの時間と労力に対して喜んで対価を支払うか、驚くことになると思うよ。私たちの多くがこの問題を解決するためにすでにどれほどの時間と金を費やしてきたかを考えれば、それは無理な期待ではないはずだ。あなたが何か本当にすごいものを見つけ出していてくれたらいいなと心から願っている。長年多くの人を悩ませてきた問題を、このコミュニティの誰かがついに解決するのを見るのは本当に素晴らしいことだからね。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/bb_15951.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=CS2%E3%81%AE%E3%83%87%E3%82%B9%E3%82%B7%E3%83%B3%E3%82%AF%E3%82%84%E3%83%92%E3%83%83%E3%83%88%E3%83%AC%E3%82%B8%E3%81%AE%E4%B8%8D%E5%85%B7%E5%90%88%E3%82%92%E8%A7%A3%E6%B6%88%E3%81%99%E3%82%8B%E4%BF%AE%E6%AD%A3%E6%96%B9%E6%B3%95%E3%82%92%E7%99%BA%E8%A6%8B%E3%81%97%E3%81%9F%E3%81%A8%E3%81%97%E3%81%A6%E5%AF%BE%E4%BE%A1%E3%82%92%E6%B1%82%E3%82%81%E3%82%8B%E6%B5%B7%E5%A4%96%E3%82%B9%E3%83%AC%E3%83%83%E3%83%89%E3%80%82%E9%AB%98%E3%82%B9%E3%83%9A%E3%83%83%E3%82%AFPC%E3%81%A7%E3%82%82%E7%99%BA%E7%94%9F%E3%81%99%E3%82%8B%E5%90%8C%E6%9C%9F%E3%82%BA%E3%83%AC%E3%81%B8%E3%81%AE%E5%AF%BE%E7%AD%96%E3%82%84%E3%80%81%E7%AC%AC%E4%B8%89%E8%80%85%E3%81%AB%E3%82%88%E3%82%8B%E6%A4%9C%E8%A8%BC%E3%81%AE%E5%BF%85%E8%A6%81%E6%80%A7%E3%81%8C%E8%AD%B0%E8%AB%96%E3%81%AB%E3%80%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_15951.html",
+    "created_at": "2026-12-26T02:14:13.655401+00:00"
   }
 ]
