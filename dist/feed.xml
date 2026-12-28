@@ -5,10 +5,26 @@
   <id>https://aimswamp.com/</id>
   <link href="https://aimswamp.com/" rel="alternate" type="text/html"/>
   <link href="https://aimswamp.com/feed.xml" rel="self" type="application/atom+xml"/>
-  <updated>2026-12-26T15:46:34Z</updated>
+  <updated>2026-12-28T02:00:52Z</updated>
   <author>
     <name>エイム沼の海外ログ</name>
   </author>
+  <entry>
+    <title>ExitLAGは不公平な優位性を生むのか？デシンクとPing安定化の仕組みを議論</title>
+    <id>https://aimswamp.com/articles/bb_14694.html</id>
+    <link href="https://aimswamp.com/articles/bb_14694.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-28T02:00:52Z</updated>
+    <category term="AIM練習・理論"/>
+    <summary type="text">FPSなどで発生する「デシンク（同期ズレ）」はプラシーボではなく実在するのか、そしてExitLAGのようなゲーミングVPNが本当に有利に働くのかを海外勢が議論。ルーティングやジッター（Pingの揺らぎ）を平準化する仕組みに注目が集まっています。</summary>
+  </entry>
+  <entry>
+    <title>伝説の名機Logicool MX518の平均寿命は？海外ユーザーの驚異的な使用年数と耐久性を語るスレッド</title>
+    <id>https://aimswamp.com/articles/ocn_588029.html</id>
+    <link href="https://aimswamp.com/articles/ocn_588029.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-27T15:52:35Z</updated>
+    <category term="マウス"/>
+    <summary type="text">長年愛され続けている名作マウスLogicool MX518の実際の寿命について、世界中のユーザーが使用期間や耐久性を語り合っています。6年以上使い込んでいるという声もあり、その圧倒的な頑丈さが改めて浮き彫りになりました。</summary>
+  </entry>
   <entry>
     <title>競技用マウス開発アンケートに海外勢が本音「大きい手向けの形状と乾燥肌用コーティングが足りない」</title>
     <id>https://aimswamp.com/articles/ocn_1722524.html</id>
@@ -4469,9 +4485,9 @@
     <title>デバイス別・海外評判まとめ一覧 | エイム沼の海外ログ</title>
     <id>https://aimswamp.com/devices/</id>
     <link href="https://aimswamp.com/devices/" rel="alternate" type="text/html"/>
-    <updated>2026-12-26T15:46:34Z</updated>
+    <updated>2026-12-28T02:00:52Z</updated>
     <category term="デバイスまとめ"/>
-    <summary type="text">海外Redditで複数回議論されたゲーミングマウス・マウスパッド・ソール全119機種の評判まとめ一覧。</summary>
+    <summary type="text">海外Redditで複数回議論されたゲーミングマウス・マウスパッド・ソール全120機種の評判まとめ一覧。</summary>
   </entry>
   <entry>
     <title>Logicool G PRO X SUPERLIGHT 2 の海外評判・レビューまとめ</title>
@@ -5120,6 +5136,14 @@
     <updated>2026-12-09T00:00:00Z</updated>
     <category term="デバイスまとめ"/>
     <summary type="text">海外Redditで3件のスレッドに登場した Mad Catz R.A.T. 8+ の評価・比較まとめ。</summary>
+  </entry>
+  <entry>
+    <title>Logicool MX518 の海外評判・レビューまとめ</title>
+    <id>https://aimswamp.com/devices/logicool-mx518.html</id>
+    <link href="https://aimswamp.com/devices/logicool-mx518.html" rel="alternate" type="text/html"/>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="デバイスまとめ"/>
+    <summary type="text">海外Redditで3件のスレッドに登場した Logicool MX518 の評価・比較まとめ。</summary>
   </entry>
   <entry>
     <title>EsportsTiger Ice V2 の海外評判・レビューまとめ</title>
