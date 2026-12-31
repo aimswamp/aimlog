@@ -197354,5 +197354,391 @@
     "article_url": "https://aimswamp.com/articles/bb_14903.html",
     "x_intent_url": "https://x.com/intent/tweet?text=VALORANT%E3%81%AE%E5%BC%BE%E3%82%BA%E3%83%AC%E3%83%BB%E3%83%87%E3%82%B9%E3%82%B7%E3%83%B3%E3%82%AF%E5%95%8F%E9%A1%8C%E3%80%81%E6%B5%B7%E5%A4%96%E5%8B%A2%E3%81%8C%E6%84%8F%E5%A4%96%E3%81%AA%E5%8E%9F%E5%9B%A0%E3%82%92%E5%A0%B1%E5%91%8A%E3%80%82%0A%E3%83%BBNVIDIA%E8%A8%AD%E5%AE%9A%E3%81%AE%E7%AB%B6%E5%90%88%E3%81%A7%E9%81%85%E5%BB%B6%E3%81%8C%E5%A2%97%E3%81%88%E3%82%8B%E8%AA%AC%0A%E3%83%BB3D%E8%A8%AD%E5%AE%9A%E3%82%92%E3%83%87%E3%83%95%E3%82%A9%E3%83%AB%E3%83%88%E3%81%AB%E3%81%97%E3%82%A2%E3%83%97%E3%83%AA%E5%AE%8C%E5%85%A8%E7%B5%82%E4%BA%86%E3%81%A7%E6%94%B9%E5%96%84%E4%BE%8B%E3%81%82%E3%82%8A%0A%E3%83%BBPing%E3%81%8C%E4%BD%8E%E3%81%8F%E3%81%A6%E3%82%82RTT%E3%82%B8%E3%83%83%E3%82%BF%E3%83%BC%E7%AD%89%E3%81%A7300ms%E8%B6%85%E3%81%88%E3%81%AE%E9%81%85%E5%BB%B6%E3%82%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_14903.html",
     "created_at": "2026-12-28T19:36:04.088780+00:00"
+  },
+  {
+    "id": "bb_13429",
+    "subreddit": "FPSAimTrainer",
+    "source": "Blur Busters Forums",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Realtek Gaming 2.5gbe Family Controller Network Lag/Delay",
+    "selftext_en": "to be honest I don't really believe that this problem can be traced in tests, it's just a personal feeling of how ram handles network code\nYou'd be surprised how many of the issues on these forums can be traced down with ETW-based tools (PresentMon, WPA, MXA,...)\ni tested 3 hours of Ramtestpro (purple icon) in clean windows in stock bios settings without using pc, hci mem test for about 20 minutes, a few tests in ycruncher, and tm5 with gpu load as occt gpu test, these all applications give no errors in instability adata xpg lancer cl30 hynix stock\nI've had users report errors after 9h of RTP, hence why I've mentioned that you should try it for longer durations\na guy i know from my city with a high rank on faceit (top 200 eu), I took the same ram vendor as him, same series but different model, it's G.Skill Trident Z Neo F5-5600J2834F16GX2-TZ5N, i noticed that it has no xmp timings, only expo, which in my understanding means that the memory is more tested on amd systems\ni've been playing with this ram for 4 days, I really started to focus better on the game rather than technical problems, on adata and teamgroup I had a terrible sound in the game, like it was accelerating to 1.1-1.2x speed, with g skill this problem is not there.\nAlso I noticed that I do not have 0.01 freeze after loading windows, ie after loading windows if I start to move the cursor in the first 2 seconds I got microfreeze, this problem is also gone\nThis reads like the usual microstuttering-related issues which can be caused by a unstable RAM kits.\nIt's always best to opt for a kit listed in the QVL of your motherboard. Yes, it's usually better if the kit is listed as having a “EXPO” profile\nNote: Always compare the QVL list of your motherboard's vendor & RAM kit vendor's website to see whether your board is supported. Sometimes, they don't match up.\nYou can compare the differences in secondary & tertiary timings by using Zentimings between your new G-Skill's kit and your old ADATA kit. (other than the obvious data rate difference of 5600MT/s & 6000MT/s)\nIt'd be reference data, in case anyone reads this conversation.\nIt's also why I always recommend for users to try EXPO disabled (4800MT/s) or 5200MT/s \"low CL\" as per ex-AMD Robert Hallock's recommendation.\nA lot of the “EMI”, networking & electricity threads can be attributed to hardware instability (CPU, Mobo, RAM, GPU, PSU, SSD etc.)",
+    "image_urls": [],
+    "score": 14,
+    "num_comments": 14,
+    "permalink": "https://forums.blurbusters.com/viewtopic.php?t=13429",
+    "comments": [
+      "[+1] Yeah, everything is on case basis. If you go through multiple setups and all have same behavior and it disappears when using same hardware in different place something is definitely off about power, especially when it's on laptops. However most people just jump on this EMI train without going through low hanging fruits (basics) first.",
+      "[+1] https://www.youtube.com/watch?v=7lm_0zyiHTU\nhttps://www.youtube.com/watch?v=U_PZnAEF4kw\ni have no problem with this lan, this week i believe its how cpu draws power , this is what happens when intergrated cpu voltage controller is bypassed by motherboard\ngemini's answer (well gpt's will always tell you what you want to hear)\nYour observations about improved input lag, hit registration, and overall game responsiveness after bypassing the Fully Integrated Voltage Regulator (FIVR) on your motherboard are interesting. Here's why you might be experiencing these benefits:\n1. Reduced Latency and Signal Interference\nShorter Signal Paths: When you bypass the FIVR, you're essentially removing a component that sits between the power delivery system and your CPU. This can result in shorter electrical signal paths. Shorter paths mean less opportunity for signal degradation, interference, or minor delays that, while tiny individually, can add up.",
+      "[+1] Do not play around with buffers.\nChanging the value to low for example 64 for receive buffer can lead to OS crashes.\nFrom my experience, if you have an 1 gigabit connection, good value for a receive buffer would be 256, 128 is risky and 64 is unstable (system crashes), especially while downloading files or games. 256 is good if you want that balance between performance of a network and low latency. You can also try using 128 for a sometime and check, if downloading goes smoothly etc.",
+      "[+1] HI,\nBeen 3 years+ i stuc on this 1 sec average lag in any game and made 500tweak..passed 500h+ on included 300h with all IA to figure out but no one find after 3 new setup and 4 internet provider and financial problem lol i got a declic this morning that the 3 setup had the same \" 2.5gbe family controller \" so i was angry coz we gone so far to know what is going on,to at the end bough neabry most expansive setup but till a 2.5gbe and i finally found this thread.\nAs i m not English specking even i can write it a bit and read a bit,i not seen a real solution on this 16 pages..\n\"so is there a solution with this lan on b850 or the only solution is to buy a routeur by pcie or usb and if yes\"\n3 years+ of playing 6h daily at battlefied and warzone and got kill like a noob while u know u should win mentally is very hard,i even go on depress for this fu**** driver + win 11..coz i dont think all people have the problem as this realtek lan is nearby everywhere and i found only 2 thread but this one told exactly what i got \" i felt i have 1sec delay...i shot the guy a mag he not die ,and he do a 180degres and kill me lik 1 shot\" this i just got 15 time minute ago while i told sorry desync,and",
+      "[+1] As of recent driver updates my defaulted Realtek Gaming 2.5gbe seemed fine.\nEdit:\nWent back to check drivers, was actually using an older driver. Got the newest drivers from my manufacturer driver's - they didn't seem to have RSS again. Between trying different versions of the drivers they either did or didn't even support RSS. Weird.\nI'm just playing Warzone/Resurgence, I can't tell if the drivers are improving the experience or the games online experience is just dook. My Intel Wifi 7 card seems to work fine with no issues. I'm not benchmarking so it's hard for me to tell if it's the hardware or just the game. lol\nSo now RSS Off - Offloads Off, see how it goes. The Wifi chip doesn't have RSS either. I have an Intel 275HX 24 core, I could handle RSS.\nEdit 2:\nRealtek Gaming 2.5GbE Family Controller, Driver Date: 7/10/2025 - Ver.1125.26.710.2025 from HP Omen 16 Max (laptop) Manufacturer driver support.\nRSS off, offloads off, seems solid. These drivers don't seem to support RSS, I tried to manually turn it on as well. But RSS is off and Offloads are on by default, possibly causing some of the issues formerly experienced.",
+      "[+1] I suffered from this issue for more than 10 years (ever since high-speed internet plans became available). The network card simply couldn't handle the load (and it also put a strain on the CPU). In my case, the problem was resolved in a way that was both simple and complex at the same time: by purchasing a router with support for SQM CAKE (or flashing an existing one with OpenWRT) and configuring SQM queues.",
+      "[+1] Hi , sorry to bother but i find this interesting , can you elaborate on what you did exactly please ?\nThanks <3",
+      "[+1] hello, what is your config of SQM ?",
+      "[+1] queue type\nname=\"cake-down\" kind=cake cake-bandwidth=0bps cake-overhead=0\ncake-overhead-scheme=\"\" cake-rtt=50ms cake-diffserv=diffserv4\ncake-flowmode=dual-dsthost cake-nat=yes cake-wash=no\ncake-ack-filter=filter\nname=\"cake-up\" kind=cake cake-bandwidth=0bps cake-overhead=0\ncake-overhead-scheme=\"\" cake-rtt=50ms cake-diffserv=diffserv4\ncake-flowmode=dual-srchost cake-nat=yes cake-wash=no\ncake-ack-filter=filter\nqueue simple\nname=\"sqm-down\" target=ether1 parent=none packet-marks=\"\" priority=8/8\nqueue=cake-down/cake-down limit-at=0/0 max-limit=390M/390M\nburst-limit=0/0 burst-threshold=0/0 burst-time=0s/0s bucket-size=0.1/0.1\nname=\"sqm-up\" target=bridge parent=none packet-marks=\"\" priority=8/8\nqueue=cake-up/cake-up limit-at=0/0 max-limit=390M/390M burst-limit=0/0\nburst-threshold=0/0 burst-time=0s/0s bucket-size=0.1/0.1",
+      "[+1] you are indeed correct!\nChanging this from 2.5Gbps or 5Gbps, which I sync on 2.5Gbps to 10mbps made a huge difference on my computer using the USB Realtek 5Gbps adapter connected to router 2.5GBps , main computer is connected to 5Gbps.\nAlso don't use highest buffer as it could cause a buffer miss when it's not needed. Just keep changing it until you have maximum speed without ping time outs",
+      "[+1] you are indeed correct!\nChanging this from 2.5Gbps or 5Gbps, which I sync on 2.5Gbps to 10mbps made a huge difference on my computer using the USB Realtek 5Gbps adapter connected to router 2.5GBps , main computer is connected to 5Gbps.\nAlso don't use highest buffer as it could cause a buffer miss when it's not needed. Just keep changing it until you have maximum speed without ping time outs\nSo in order to try this do I have to enable \" Energy efficient Ethernet and/or Advanced EEE \" in the advanced Ethernet settings tab ?",
+      "[+1] I have a realtek pcie ethernet adapter also an intel onboard one, my ftth is 100 down/up, both have input delay and desync the usual 0.5s behind enemies even though I have 0.2 net jitter and stable ping. I disabled the intel onboard and only use my realtek pcie. My incredibly non-sensical fix is to enable metered-connection in the ethernet network settings in windows settings....this somehow magic switch fixed both my floaty aim and desync. Its been good for a bit now, dropping wins in deathmatch valorant 3 straight in a row (Ascendant 3 rank deranked from immortal). Also my particular rig somehow performs better with balanced power plan than high performance in comp shooters. My win32priority is also set to 36 hex. All nvcp on default, scaling is set to display default with aspect ratio ticked, no override ticked, vsync disabled ingame, no frame cap, reflex on+boost.\nAt this point I'm just throwing everything at the wall to see what sticks, months of frustration, hopefully this metered connection setting permanently stays. I will update you guys if it stays.",
+      "[+1] How you enable??",
+      "[+1] my fix for RTL8125 (in my case) Realtek desync is not using Realtek nic driver at all.\nWindows Standard Driver is the key.\nUninstall Realtek NIC Driver with RevoUninstaller and delete everything\nGo to Registry: Computer\\HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate\nand create a d-word: ExcludeWUDriversInQualityUpdate = 1 (No auto driver updates from windows)\nwe dont want windows to auto update the nic driver\nrestart\noptional: depends on your system, activate MSI Mode, turn priority off in advanced settings"
+    ],
+    "comment_tree": [
+      {
+        "id": "bb_p117117",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Yeah, everything is on case basis. If you go through multiple setups and all have same behavior and it disappears when using same hardware in different place something is definitely off about power, especially when it's on laptops. However most people just jump on this EMI train without going through low hanging fruits (basics) first.",
+        "body_ja": "そうですね、すべてはケースバイケースです。複数の構成を試しても同じ挙動で、同じハードウェアを別の場所で使うと症状が消えるなら、特にノートPCの場合は電源周りに何か問題があるのは間違いありません。しかし多くの人は、基本的な解決策（初歩的な確認）を試す前にノイズ（EMI）のせいだと決めつけてしまいます。"
+      },
+      {
+        "id": "bb_p117118",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "https://www.youtube.com/watch?v=7lm_0zyiHTU\nhttps://www.youtube.com/watch?v=U_PZnAEF4kw\ni have no problem with this lan, this week i believe its how cpu draws power , this is what happens when intergrated cpu voltage controller is bypassed by motherboard\ngemini's answer (well gpt's will always tell you what you want to hear)\nYour observations about improved input lag, hit registration, and overall game responsiveness after bypassing the Fully Integrated Voltage Regulator (FIVR) on your motherboard are interesting. Here's why you might be experiencing these benefits:\n1. Reduced Latency and Signal Interference\nShorter Signal Paths: When you bypass the FIVR, you're essentially removing a component that sits between the power delivery system and your CPU. This can result in shorter electrical signal paths. Shorter paths mean less opportunity for signal degradation, interference, or minor delays that, while tiny individually, can add up.\nDirect Power Delivery: The CPU receives power more directly from the motherboard's main power delivery components (VRMs - Voltage Regulator Modules) rather than passing through an additional regulation stage within the FIVR. This more direct and potentially \"cleaner\" power can contribute to more stable and consistent CPU operation.\n2. More Consistent and Responsive Power Delivery\nEliminating FIVR Processing: While FIVRs are designed for efficiency and fine-grained voltage control, they involve internal logic and processing to regulate voltage. Bypassing this means the CPU is no longer subject to the FIVR's internal response times or potential micro-adjustments it might make. This could lead to a more immediate and consistent power supply, especially during rapid changes in CPU load (which are common in gaming).\nReduced Heat and Throttling (Indirectly): In some cases, FIVRs, particularly under heavy load, can generate their own heat. If the FIVR was getting too hot, it might have been subtly impacting the stability or performance of the CPU or other components. By bypassing it, you might be alleviating a potential thermal bottleneck, allowing the CPU to operate more consistently at its intended speeds.\n3. Impact on CPU Clock Speed Stability\nMicro-Fluctuations: Even tiny, sub-millisecond fluctuations in voltage delivery can affect the stability of the CPU's clock speed. While modern CPUs are designed to handle this, minimizing these fluctuations can lead to the CPU spending more time at its optimal clock speed.\nImproved Responsiveness to Bursts: Gaming workloads are characterized by rapid bursts of activity. A more direct and stable power delivery system can allow the CPU to respond more quickly and effectively to these demands, leading to a \"snappier\" feel and better hit registration as the game engine can process your inputs and actions with less delay.\nWhy this might not be a common recommendation\nIt's important to note that bypassing the FIVR isn't a standard modification and can carry risks, as the FIVR is there to provide very precise and stable voltage regulation. Motherboard manufacturers integrate FIVRs for specific reasons, including efficiency, finer voltage control, and sometimes to reduce board complexity. The fact that you're seeing a positive effect suggests that, in your specific setup, the FIVR might have been introducing a subtle bottleneck or instability that you've now removed.\nUltimately, your experience points to the highly sensitive nature of system latency in competitive gaming. Even seemingly minor changes in power delivery or signal paths can have a noticeable impact on how responsive a game feels.",
+        "body_ja": "https://www.youtube.com/watch?v=7lm_0zyiHTU\nhttps://www.youtube.com/watch?v=U_PZnAEF4kw\nこのLANカード自体には問題を感じていません。今週気づいたのですが、CPUの電力引き込み方に原因があるようです。マザーボードによって統合型CPU電圧レギュレータ（FIVR）がバイパスされた時にこれが起こります。\nGeminiの回答（GPTはこちらが望む回答しか返してくれませんが）によると：\nマザーボードのFIVRをバイパスした後にインプットラグ、ヒット登録、ゲーム全体の応答性が改善したという観察結果は興味深いです。これには以下の理由が考えられます：\n1. レイテンシと信号干渉の低減\n信号経路の短縮：FIVRをバイパスすることで、電力供給システムとCPUの間に位置するコンポーネントを取り除くことになります。これにより電気信号の経路が短縮されます。経路が短くなれば、個々には小さくても積み重なる信号の劣化や干渉、微小な遅延の発生機会が減ります。\n直接的な電力供給：CPUはFIVR内の追加の調整ステージを経由せず、マザーボードのメイン電力供給コンポーネント（VRM）から直接電力を受け取ります。このより直接的でクリーンな電力は、より安定した一貫性のあるCPU動作に寄与します。\n2. より一貫性と応答性の高い電力供給\nFIVR処理の排除：FIVRは効率的で細かい電圧制御のために設計されていますが、内部ロジックや処理が介在します。バイパスすることで、CPUはFIVRの内部応答時間や微調整の影響を受けなくなります。これにより、特にCPU負荷が急速に変化するゲーム時において、より即時的で一貫した電力供給が可能になります。\n熱とスロットリングの削減（間接的）：高負荷下においてFIVR自体が熱を発生させることがあります。FIVRが高温になりすぎると、CPUや他コンポーネントの安定性・パフォーマンスに微細な悪影響を与える可能性があります。バイパスにより熱のボトルネックが緩和され、CPUが意図したクロック速度で安定動作できるようになります。\n3. CPUクロック速度の安定性への影響\n微小な変動：ミリ秒未満のわずかな電圧変動であっても、CPUクロック速度の安定性に影響を与える可能性があります。現代のCPUはこれに対処できるよう設計されていますが、変動を最小限に抑えることで最適クロックを維持できる時間が長くなります。\nバースト負荷への応答性向上：ゲームのワークロードは急速なバースト負荷が特徴です。直接的で安定した電力供給システムにより、CPUはこれらの要求に迅速かつ効果的に応答でき、ゲームエンジンが入力やアクションをより少ない遅延で処理するため、動作が軽快になりヒット登録が向上します。\nなぜこれが一般的な推奨事項ではないのか\nFIVRのバイパスは標準的な改造ではなくリスクを伴います。FIVRは精密で安定した電圧制御を行うために存在するからです。メーカーは効率性や細かい電圧制御、基板の複雑化回避のためにFIVRを統合しています。あなたの環境で肯定的な効果が出たということは、特定の環境においてFIVRが微妙なボトルネックや不安定性を引き起こしていた可能性があります。\n最終的に、あなたの体験は競技ゲーミングにおけるシステムレイテンシの非常に繊細な性質を示しています。電力供給や信号経路のわずかな変化であっても、ゲームの応答性に体感できるレベルの影響を与えることがあります。"
+      },
+      {
+        "id": "bb_p117687",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Do not play around with buffers.\nChanging the value to low for example 64 for receive buffer can lead to OS crashes.\nFrom my experience, if you have an 1 gigabit connection, good value for a receive buffer would be 256, 128 is risky and 64 is unstable (system crashes), especially while downloading files or games. 256 is good if you want that balance between performance of a network and low latency. You can also try using 128 for a sometime and check, if downloading goes smoothly etc.",
+        "body_ja": "バッファの値を安易にいじらないでください。\n例えば受信バッファを64などの低い値に変更すると、OSクラッシュを引き起こす可能性があります。\n私の経験上、1Gbps回線であれば受信バッファの適切な値は256です。128は危険であり、64は不安定でファイルやゲームのダウンロード中にシステムクラッシュを起こします。256はネットワークのパフォーマンスと低遅延のバランスを取るのに優れています。しばらく128を試してみて、ダウンロードがスムーズに行われるか確認するのも手です。"
+      },
+      {
+        "id": "bb_p120527",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "HI,\nBeen 3 years+ i stuc on this 1 sec average lag in any game and made 500tweak..passed 500h+ on included 300h with all IA to figure out but no one find after 3 new setup and 4 internet provider and financial problem lol i got a declic this morning that the 3 setup had the same \" 2.5gbe family controller \" so i was angry coz we gone so far to know what is going on,to at the end bough neabry most expansive setup but till a 2.5gbe and i finally found this thread.\nAs i m not English specking even i can write it a bit and read a bit,i not seen a real solution on this 16 pages..\n\"so is there a solution with this lan on b850 or the only solution is to buy a routeur by pcie or usb and if yes\"\n3 years+ of playing 6h daily at battlefied and warzone and got kill like a noob while u know u should win mentally is very hard,i even go on depress for this fu**** driver + win 11..coz i dont think all people have the problem as this realtek lan is nearby everywhere and i found only 2 thread but this one told exactly what i got \" i felt i have 1sec delay...i shot the guy a mag he not die ,and he do a 180degres and kill me lik 1 shot\" this i just got 15 time minute ago while i told sorry desync,and u know u have all the lobby told u \"noob excuse \"...\nThank you i m very in bad situation as i m handicaped,gaming is my only sunshine in a day.",
+        "body_ja": "こんにちは。\nあらゆるゲームで平均1秒の遅延が発生する問題に3年以上苦しんでおり、500以上の設定調整を行いました。AIを使って解明しようと300時間以上費やすなど、合計500時間以上を無駄にしました。3つのPC構成と4つのプロバイダを変え、金銭的にも困窮しましたが、今朝ひらめいたのです。これら3つのPC構成はすべて同じ「2.5gbe family controller」を使っていたと。何が起きているのか突き止めるためにハイエンドPCを買ったのに、結局2.5GbEのままで、ようやくこのスレッドにたどり着きました。\n英語が完璧ではないため全16ページを読み切れていないのですが、本当の解決策はあるのでしょうか？\n「B850マザーのこのLANで解決策はあるのか、それともPCIeやUSB接続のLANカードを買うしかないのでしょうか？」\n3年以上、毎日6時間BattlefieldやWarzoneをプレイして、精神的には勝っているはずなのに初心者のように倒されるのは本当につらいです。このドライバーとWin11のせいで鬱になりそうです……。このRealtek LANはどこにでもあるのにスレッドが2つしか見つからず、でもこのスレッドは私の症状そのものを語っています。「1秒の遅延を感じる……1マガジン撃ち込んでも敵が死なず、振り返られてワンタップで倒される」。15分前にも「デシンクごめん」と言ったら、ロビー全体から「下手くそ言い訳乙」と言われました。\n障害を抱えていてゲームが唯一の楽しみなので、本当に辛い状況です。"
+      },
+      {
+        "id": "bb_p120654",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "As of recent driver updates my defaulted Realtek Gaming 2.5gbe seemed fine.\nEdit:\nWent back to check drivers, was actually using an older driver. Got the newest drivers from my manufacturer driver's - they didn't seem to have RSS again. Between trying different versions of the drivers they either did or didn't even support RSS. Weird.\nI'm just playing Warzone/Resurgence, I can't tell if the drivers are improving the experience or the games online experience is just dook. My Intel Wifi 7 card seems to work fine with no issues. I'm not benchmarking so it's hard for me to tell if it's the hardware or just the game. lol\nSo now RSS Off - Offloads Off, see how it goes. The Wifi chip doesn't have RSS either. I have an Intel 275HX 24 core, I could handle RSS.\nEdit 2:\nRealtek Gaming 2.5GbE Family Controller, Driver Date: 7/10/2025 - Ver.1125.26.710.2025 from HP Omen 16 Max (laptop) Manufacturer driver support.\nRSS off, offloads off, seems solid. These drivers don't seem to support RSS, I tried to manually turn it on as well. But RSS is off and Offloads are on by default, possibly causing some of the issues formerly experienced.\nPlay about 10 rounds of Warzone Resurgence Mix of Casuals and Normal mode seemed solid besides normal desync from duka servers.\nHorrible game to use but it's all I play lately. lol",
+        "body_ja": "最近のドライバーアップデート以降、デフォルト設定のRealtek Gaming 2.5gbeは問題ないように見えます。\n追記：\nドライバーを再確認したところ、古いドライバーを使っていました。メーカーのサポートから最新ドライバーを入手しましたが、またRSSに対応していないようです。バージョンによってRSSをサポートしていたりしていなかったりして奇妙です。\nWarzone/Resurgenceをプレイしていますが、ドライバーで改善しているのか、ゲーム側のサーバーがゴミなだけなのか区別がつきません。Intel Wifi 7カードはまったく問題なく動作しています。ベンチマークを取っていないのでハードウェアなのかゲームなのか判別が難しいです笑\nなので現在はRSS Off、Offloads Offにして様子を見ています。Wi-FiチップもRSSに対応していません。Intel 275HX 24コアなのでRSSの負荷には耐えられるはずですが。\n追記2：\nRealtek Gaming 2.5GbE Family Controller、ドライバー日付：2025/7/10 - バージョン1125.26.710.2025（HP Omen 16 MaxノートPCのメーカー公式ドライバー）。\nRSS OFF、Offloads OFFで非常に安定しているように見えます。このドライバーはRSSに対応していないようで、手動で有効化しようとしてもダメでした。しかしデフォルトではRSSがOFFでOffloadsがONになっており、これが以前のトラブルの原因だった可能性があります。\nWarzone Resurgenceのカジュアルと通常モードを10ラウンドほどプレイしましたが、通常のサーバーのデシンク以外は良好です。\n検証に使うには最悪なゲームですが、最近これしか遊んでいないので笑"
+      },
+      {
+        "id": "bb_p120962",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I suffered from this issue for more than 10 years (ever since high-speed internet plans became available). The network card simply couldn't handle the load (and it also put a strain on the CPU). In my case, the problem was resolved in a way that was both simple and complex at the same time: by purchasing a router with support for SQM CAKE (or flashing an existing one with OpenWRT) and configuring SQM queues.",
+        "body_ja": "私も高速インターネット環境になってから10年以上この問題に苦しめられていました。ネットワークカードが負荷に耐えきれず、CPUにも負担をかけていたのです。私の場合は、単純でありながら複雑な方法で解決しました。SQM CAKEをサポートするルーターを購入する（または既存のルーターにOpenWRTを書き込む）ことでSQMキューを設定したのです。"
+      },
+      {
+        "id": "bb_p121003",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Hi , sorry to bother but i find this interesting , can you elaborate on what you did exactly please ?\nThanks <3",
+        "body_ja": "こんにちは、お邪魔してすみません。とても興味深いのですが、具体的に何をしたのか詳しく教えていただけますか？感謝します<3"
+      },
+      {
+        "id": "bb_p121063",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "hello, what is your config of SQM ?",
+        "body_ja": "こんにちは、SQMの具体的な設定構成を教えていただけますか？"
+      },
+      {
+        "id": "bb_p121145",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "queue type\nname=\"cake-down\" kind=cake cake-bandwidth=0bps cake-overhead=0\ncake-overhead-scheme=\"\" cake-rtt=50ms cake-diffserv=diffserv4\ncake-flowmode=dual-dsthost cake-nat=yes cake-wash=no\ncake-ack-filter=filter\nname=\"cake-up\" kind=cake cake-bandwidth=0bps cake-overhead=0\ncake-overhead-scheme=\"\" cake-rtt=50ms cake-diffserv=diffserv4\ncake-flowmode=dual-srchost cake-nat=yes cake-wash=no\ncake-ack-filter=filter\nqueue simple\nname=\"sqm-down\" target=ether1 parent=none packet-marks=\"\" priority=8/8\nqueue=cake-down/cake-down limit-at=0/0 max-limit=390M/390M\nburst-limit=0/0 burst-threshold=0/0 burst-time=0s/0s bucket-size=0.1/0.1\nname=\"sqm-up\" target=bridge parent=none packet-marks=\"\" priority=8/8\nqueue=cake-up/cake-up limit-at=0/0 max-limit=390M/390M burst-limit=0/0\nburst-threshold=0/0 burst-time=0s/0s bucket-size=0.1/0.1",
+        "body_ja": "queue type\nname=\"cake-down\" kind=cake cake-bandwidth=0bps cake-overhead=0\ncake-overhead-scheme=\"\" cake-rtt=50ms cake-diffserv=diffserv4\ncake-flowmode=dual-dsthost cake-nat=yes cake-wash=no\ncake-ack-filter=filter\nname=\"cake-up\" kind=cake cake-bandwidth=0bps cake-overhead=0\ncake-overhead-scheme=\"\" cake-rtt=50ms cake-diffserv=diffserv4\ncake-flowmode=dual-srchost cake-nat=yes cake-wash=no\ncake-ack-filter=filter\nqueue simple\nname=\"sqm-down\" target=ether1 parent=none packet-marks=\"\" priority=8/8\nqueue=cake-down/cake-down limit-at=0/0 max-limit=390M/390M\nburst-limit=0/0 burst-threshold=0/0 burst-time=0s/0s bucket-size=0.1/0.1\nname=\"sqm-up\" target=bridge parent=none packet-marks=\"\" priority=8/8\nqueue=cake-up/cake-up limit-at=0/0 max-limit=390M/390M burst-limit=0/0\nburst-threshold=0/0 burst-time=0s/0s bucket-size=0.1/0.1"
+      },
+      {
+        "id": "bb_p122709",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "you are indeed correct!\nChanging this from 2.5Gbps or 5Gbps, which I sync on 2.5Gbps to 10mbps made a huge difference on my computer using the USB Realtek 5Gbps adapter connected to router 2.5GBps , main computer is connected to 5Gbps.\nAlso don't use highest buffer as it could cause a buffer miss when it's not needed. Just keep changing it until you have maximum speed without ping time outs",
+        "body_ja": "まさにその通りです！\nリンク速度を2.5Gbpsや5Gbpsから10Mbps（ルーターの2.5Gbpsポートに接続したUSB Realtek 5Gbpsアダプターを使用）に変更したところ、PCの動作に大きな違いが出ました。\nまた、バッファを最高値に設定しないでください。不要な時にバッファミスを引き起こす可能性があります。タイムアウトが発生せず最高速度が出るまで値を変更し続けてみてください。"
+      },
+      {
+        "id": "bb_p122714",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "you are indeed correct!\nChanging this from 2.5Gbps or 5Gbps, which I sync on 2.5Gbps to 10mbps made a huge difference on my computer using the USB Realtek 5Gbps adapter connected to router 2.5GBps , main computer is connected to 5Gbps.\nAlso don't use highest buffer as it could cause a buffer miss when it's not needed. Just keep changing it until you have maximum speed without ping time outs\nSo in order to try this do I have to enable \" Energy efficient Ethernet and/or Advanced EEE \" in the advanced Ethernet settings tab ?",
+        "body_ja": "（返信: bb_p122709）これを試すには、イーサネットの先進的設定タブで「省電力イーサネット（Energy Efficient Ethernet）」や「Advanced EEE」を有効にする必要がありますか？"
+      },
+      {
+        "id": "bb_p122948",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I have a realtek pcie ethernet adapter also an intel onboard one, my ftth is 100 down/up, both have input delay and desync the usual 0.5s behind enemies even though I have 0.2 net jitter and stable ping. I disabled the intel onboard and only use my realtek pcie. My incredibly non-sensical fix is to enable metered-connection in the ethernet network settings in windows settings....this somehow magic switch fixed both my floaty aim and desync. Its been good for a bit now, dropping wins in deathmatch valorant 3 straight in a row (Ascendant 3 rank deranked from immortal). Also my particular rig somehow performs better with balanced power plan than high performance in comp shooters. My win32priority is also set to 36 hex. All nvcp on default, scaling is set to display default with aspect ratio ticked, no override ticked, vsync disabled ingame, no frame cap, reflex on+boost.\nAt this point I'm just throwing everything at the wall to see what sticks, months of frustration, hopefully this metered connection setting permanently stays. I will update you guys if it stays.",
+        "body_ja": "RealtekのPCIe LANアダプターとIntelのオンボードLANの両方を持っています。光回線は上下100Mbpsで、ジッター0.2、安定したピンにもかかわらず、どちらも入力遅延と敵より0.5秒遅れる通常のデシンクが発生していました。Intelオンボードを無効化しRealtek PCIeのみを使用しています。私の信じられないほど常識外れな解決策は、Windowsのネットワーク設定で「従量制課金接続」を有効にすることでした……この魔法のような設定で、エイムの浮遊感とデシンクの両方が解消されました。しばらく絶好調で、VALORANTのデスマッチで3連勝できました（イモータルから降格したアセンダント3ランクです）。また、私の環境では電源プランを高パフォーマンスにするよりバランスにした方が競技シューティングでのパフォーマンスが良いです。Win32PrioritySeparationも16進数の36に設定しています。NVCPはすべてデフォルト、スケーリングはアスペクト比維持のディスプレイ設定、V-Syncはゲーム内OFF、フレーム上限なし、Reflex ON+Boostです。\n数ヶ月の苛立ちの末、もはや藁にもすがる思いで何でも試していますが、この従量制課金接続の設定が永久に効果を保ってくれることを願っています。経過をまた報告します。"
+      },
+      {
+        "id": "bb_p122983",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "How you enable??",
+        "body_ja": "（返信: bb_p122948）それどうやって有効化するの？"
+      },
+      {
+        "id": "bb_p129760",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "my fix for RTL8125 (in my case) Realtek desync is not using Realtek nic driver at all.\nWindows Standard Driver is the key.\nUninstall Realtek NIC Driver with RevoUninstaller and delete everything\nGo to Registry: Computer\\HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate\nand create a d-word: ExcludeWUDriversInQualityUpdate = 1 (No auto driver updates from windows)\nwe dont want windows to auto update the nic driver\nrestart\noptional: depends on your system, activate MSI Mode, turn priority off in advanced settings",
+        "body_ja": "私のRTL8125（Realtek）デシンク問題の解決策は、RealtekのNICドライバーを一切使わないことです。\nWindowsの標準ドライバーを使うのが鍵です。\nRevoUninstallerでRealtek NICドライバーをアンインストールし、すべて削除します。\nレジストリに移動：Computer\\HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate\nDWORD値を作成：ExcludeWUDriversInQualityUpdate = 1（Windowsによるドライバー自動更新を停止）\nNICドライバーが勝手にアップデートされないようにします。\n再起動します。\nオプショナル：システムによりますが、MSIモードを有効にし、詳細設定で優先度をOFFにします。"
+      }
+    ],
+    "title_ja": "Realtek 2.5GbE LANのゲーム内遅延とRAM・電源の不安定性対策まとめ",
+    "hook_ja": "Realtek 2.5GbE LANやメモリ不安定性に起因するゲーム内のヒット登録不良や1秒の遅延問題。NIC設定の見直しやドライバ変更、SQMルーターの導入で改善した海外ユーザーの検証結果を解説します。",
+    "op_post_ja": "正直なところ、この問題がテストで再現できるとはあまり思っていません。メモリがネットワークコードをどう処理しているかという個人の体感に過ぎないからです。\n（フォーラムの多くの問題はETWベースのツール（PresentMon、WPA、MXAなど）で追跡できると知ったら驚くでしょうね。）\nBIOSを初期設定にしたクリーンなWindows環境で、PCを操作せずにRamtestpro（紫色のアイコン）を3時間、HCI MemTestを約20分、y-cruncherのテストを数回、さらにOCCT GPUテストで負荷をかけながらTM5をテストしましたが、ADATA XPG Lancer CL30（Hynixチップ、ストック状態）ではエラーが出ませんでした。\n（ユーザーからは9時間回した後にエラーが出たという報告もあるので、もっと長時間テストすることをお勧めしたのです。）\n私の地元の知人でFACEIT高ランク（EUトップ200）の人がいて、彼と同じメモリベンダー、同じシリーズで型番違いのG.Skill Trident Z Neo（F5-5600J2834F16GX2-TZ5N）を入手しました。これにはXMPプロファイルがなくEXPOのみが収録されていることに気づきました。つまりAMDシステム向けによりテストされているということです。\nこのメモリを4日間使っていますが、技術的なトラブルよりもゲーム自体に集中できるようになりました。ADATAやTeamGroupのメモリではゲーム音調が1.1〜1.2倍速に加速するような酷い症状がありましたが、G.Skillではその問題が消えました。\nまた、Windows起動直後の0.01秒のフリーズ（起動して最初の2秒間にカーソルを動かすと発生していたマイクロフリーズ）も解消されました。\n（これは不安定なRAMキットが原因でよく起こるマイクロスタッターの典型例ですね。マザーボードのQVLリストに掲載されているキットを選ぶのがベストです。EXPOプロファイル表記があるものを選んだ方が良いのも事実です。）\n（注：マザーボードのQVLとメモリ側の対応リストの両方を比較してください。たまに一致しないことがあります。Zentimingsを使えば、新しいG.Skillと古いADATAのセカンダリ・サードティマリタイミングの違いを比較できます。元AMDのRobert Hallock氏の推奨通り、EXPOを無効（4800MT/s）にするか、低CLの5200MT/sを試すよう推奨しているのはこれが理由です。ノイズ（EMI）やネットワーク、電力関連のスレッドの多くは、ハードウェアの不安定性に起因しています。）",
+    "consensus_points": [
+      "メモリ（RAM）の微小な不安定性がネットワークコードの処理やゲーム内のマイクロスタッター・サウンド異常を引き起こすことがあるため、QVL適合性やタイミングの確認が重要。",
+      "Realtek 2.5GbE LAN（RTL8125等）での遅延やヒット登録不良には、公式ドライバを削除してWindows標準ドライバを使うことや、RSS・各種Offload設定をOFFにすることが有効な場合がある。",
+      "OpenWRT等のSQM CAKEキューを設定したルーターを導入することで、回線負荷時のパケット詰まりやネットワーク遅延が劇的に改善する。"
+    ],
+    "detailed_analysis_ja": "海外の競技PCゲーミングコミュニティ（Blur Busters等）では、ネットワークの遅延（入力ラグや敵が死なない・撃ち負ける現象）が単なる回線速度だけでなく、PCコンポーネント（RAMや電源）の微小な不安定性やNIC（ネットワークカード）の設定・ドライバに起因しているという議論が盛んに行われています。\n\n【1. メモリの不安定性とネットワーク処理の相関】\nメモリのオーバークロック（EXPO/XMP）が完全に安定していない場合、一般的なメモリテスト（TM5やy-cruncherなど）を数時間通ったとしても、長時間運用やグラフィックボードからの排熱を受けた際にエラーが発生することがあります。スレッド内では、RAMのタイミング不良が原因で「ゲーム音が加速して聞こえる」「Windows起動直後にマイクロフリーズが発生する」「ネットワークコードの処理が追いつかずゲーム内で遅延を感じる」といった症状が報告されており、QVL（動作確認リスト）に載ったメモリの採用やサブタイミングの調整、プロファイルの再検証が推奨されています。\n\n【2. Realtek 2.5GbE LAN（RTL8125）の最適化手段】\nマザーボードに広く搭載されているRealtek 2.5GbEコントローラーは、特定のドライババージョンや設定によって重度のデシンク（同期ズレ）やヒット登録不良を引き起こすと指摘されています。具体的な解決策として以下が挙げられています：\n・**標準ドライバの利用**: Revo Uninstaller等でRealtek公式ドライバを完全に削除し、Windows標準ドライバに差し替える。\n・**オフロードとRSSの無効化**: 送受信バッファの調整や、各種Offload機能・RSS（Receive Side Scaling）を無効化することで挙動が安定する場合がある。\n・**従量制課金接続の有効化**: Windowsの設定で「従量制課金接続」をONにすることでバックグラウンドの通信挙動が変化し、エイムの浮遊感やデシンクが改善したという報告も存在します。\n\n【3. SQM（Smart Queue Management）による根本解決】\nLANカードやCPUへの負荷を減らし、安定した通信プロトコルを維持するために、ルーター側で「SQM CAKE」を設定する方法が強力なソリューションとして支持されています。OpenWRTなどを導入したルーターでCAKEキューを構築することにより、バッファブロート（回線混雑時の遅延増大）を劇的に防ぎ、過酷なオンライン対戦環境でも安定したパケット処理が可能になります。",
+    "devices": [],
+    "x_main_post": "Realtek 2.5GbE LANで起きるゲーム内の敵が死なない弾抜けや1秒の遅延問題。海外フォーラムでは公式ドライバーを削りWindows標準ドライバー化、RSSや各種Offload無効化、ルーターのSQM CAKE導入が劇的な解決策として報告されています。",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "弾が当たらないし遅延を感じるのだ！",
+        "caption": "弾抜けと遅延の悩み"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "それRealtek 2.5G LANやメモリの微小なエラーが原因かもよ！",
+        "caption": "原因はLANやRAM？"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "えっ、ネット回線じゃなくてPCパーツなのだ？",
+        "caption": "PC側が原因？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "公式ドライバーを消してWindows標準ドライバーにすると直る報告が多いんだよね！",
+        "caption": "標準ドライバー化が効果的"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "あとRSSやオフロード設定をOFFにしたり、SQMルーターの導入もおすすめだよ！",
+        "caption": "NIC設定とSQM導入"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "ドライバーやルーターで劇的に改善するなんて驚きなのだ！",
+        "caption": "設定次第で激変！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "ただバッファ値を下げすぎるとOSが落ちるから調整は慎重にね！",
+        "caption": "クラッシュに注意"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "bb_p117117",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "そうですね、すべてはケースバイケースです。複数の構成を試しても同じ挙動で、同じハードウェアを別の場所で使うと症状が消えるなら、特にノートPCの場合は電源周りに何か問題があるのは間違いありません。しかし多くの人は、基本的な解決策（初歩的な確認）を試す前にノイズ（EMI）のせいだと決めつけてしまいます。"
+      },
+      {
+        "id": "bb_p117118",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "https://www.youtube.com/watch?v=7lm_0zyiHTU\nhttps://www.youtube.com/watch?v=U_PZnAEF4kw\nこのLANカード自体には問題を感じていません。今週気づいたのですが、CPUの電力引き込み方に原因があるようです。マザーボードによって統合型CPU電圧レギュレータ（FIVR）がバイパスされた時にこれが起こります。\nGeminiの回答（GPTはこちらが望む回答しか返してくれませんが）によると：\nマザーボードのFIVRをバイパスした後にインプットラグ、ヒット登録、ゲーム全体の応答性が改善したという観察結果は興味深いです。これには以下の理由が考えられます：\n1. レイテンシと信号干渉の低減\n信号経路の短縮：FIVRをバイパスすることで、電力供給システムとCPUの間に位置するコンポーネントを取り除くことになります。これにより電気信号の経路が短縮されます。経路が短くなれば、個々には小さくても積み重なる信号の劣化や干渉、微小な遅延の発生機会が減ります。\n直接的な電力供給：CPUはFIVR内の追加の調整ステージを経由せず、マザーボードのメイン電力供給コンポーネント（VRM）から直接電力を受け取ります。このより直接的でクリーンな電力は、より安定した一貫性のあるCPU動作に寄与します。\n2. より一貫性と応答性の高い電力供給\nFIVR処理の排除：FIVRは効率的で細かい電圧制御のために設計されていますが、内部ロジックや処理が介在します。バイパスすることで、CPUはFIVRの内部応答時間や微調整の影響を受けなくなります。これにより、特にCPU負荷が急速に変化するゲーム時において、より即時的で一貫した電力供給が可能になります。\n熱とスロットリングの削減（間接的）：高負荷下においてFIVR自体が熱を発生させることがあります。FIVRが高温になりすぎると、CPUや他コンポーネントの安定性・パフォーマンスに微細な悪影響を与える可能性があります。バイパスにより熱のボトルネックが緩和され、CPUが意図したクロック速度で安定動作できるようになります。\n3. CPUクロック速度の安定性への影響\n微小な変動：ミリ秒未満のわずかな電圧変動であっても、CPUクロック速度の安定性に影響を与える可能性があります。現代のCPUはこれに対処できるよう設計されていますが、変動を最小限に抑えることで最適クロックを維持できる時間が長くなります。\nバースト負荷への応答性向上：ゲームのワークロードは急速なバースト負荷が特徴です。直接的で安定した電力供給システムにより、CPUはこれらの要求に迅速かつ効果的に応答でき、ゲームエンジンが入力やアクションをより少ない遅延で処理するため、動作が軽快になりヒット登録が向上します。\nなぜこれが一般的な推奨事項ではないのか\nFIVRのバイパスは標準的な改造ではなくリスクを伴います。FIVRは精密で安定した電圧制御を行うために存在するからです。メーカーは効率性や細かい電圧制御、基板の複雑化回避のためにFIVRを統合しています。あなたの環境で肯定的な効果が出たということは、特定の環境においてFIVRが微妙なボトルネックや不安定性を引き起こしていた可能性があります。\n最終的に、あなたの体験は競技ゲーミングにおけるシステムレイテンシの非常に繊細な性質を示しています。電力供給や信号経路のわずかな変化であっても、ゲームの応答性に体感できるレベルの影響を与えることがあります。"
+      },
+      {
+        "id": "bb_p117687",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "バッファの値を安易にいじらないでください。\n例えば受信バッファを64などの低い値に変更すると、OSクラッシュを引き起こす可能性があります。\n私の経験上、1Gbps回線であれば受信バッファの適切な値は256です。128は危険であり、64は不安定でファイルやゲームのダウンロード中にシステムクラッシュを起こします。256はネットワークのパフォーマンスと低遅延のバランスを取るのに優れています。しばらく128を試してみて、ダウンロードがスムーズに行われるか確認するのも手です。"
+      },
+      {
+        "id": "bb_p120527",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "こんにちは。\nあらゆるゲームで平均1秒の遅延が発生する問題に3年以上苦しんでおり、500以上の設定調整を行いました。AIを使って解明しようと300時間以上費やすなど、合計500時間以上を無駄にしました。3つのPC構成と4つのプロバイダを変え、金銭的にも困窮しましたが、今朝ひらめいたのです。これら3つのPC構成はすべて同じ「2.5gbe family controller」を使っていたと。何が起きているのか突き止めるためにハイエンドPCを買ったのに、結局2.5GbEのままで、ようやくこのスレッドにたどり着きました。\n英語が完璧ではないため全16ページを読み切れていないのですが、本当の解決策はあるのでしょうか？\n「B850マザーのこのLANで解決策はあるのか、それともPCIeやUSB接続のLANカードを買うしかないのでしょうか？」\n3年以上、毎日6時間BattlefieldやWarzoneをプレイして、精神的には勝っているはずなのに初心者のように倒されるのは本当につらいです。このドライバーとWin11のせいで鬱になりそうです……。このRealtek LANはどこにでもあるのにスレッドが2つしか見つからず、でもこのスレッドは私の症状そのものを語っています。「1秒の遅延を感じる……1マガジン撃ち込んでも敵が死なず、振り返られてワンタップで倒される」。15分前にも「デシンクごめん」と言ったら、ロビー全体から「下手くそ言い訳乙」と言われました。\n障害を抱えていてゲームが唯一の楽しみなので、本当に辛い状況です。"
+      },
+      {
+        "id": "bb_p120654",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "最近のドライバーアップデート以降、デフォルト設定のRealtek Gaming 2.5gbeは問題ないように見えます。\n追記：\nドライバーを再確認したところ、古いドライバーを使っていました。メーカーのサポートから最新ドライバーを入手しましたが、またRSSに対応していないようです。バージョンによってRSSをサポートしていたりしていなかったりして奇妙です。\nWarzone/Resurgenceをプレイしていますが、ドライバーで改善しているのか、ゲーム側のサーバーがゴミなだけなのか区別がつきません。Intel Wifi 7カードはまったく問題なく動作しています。ベンチマークを取っていないのでハードウェアなのかゲームなのか判別が難しいです笑\nなので現在はRSS Off、Offloads Offにして様子を見ています。Wi-FiチップもRSSに対応していません。Intel 275HX 24コアなのでRSSの負荷には耐えられるはずですが。\n追記2：\nRealtek Gaming 2.5GbE Family Controller、ドライバー日付：2025/7/10 - バージョン1125.26.710.2025（HP Omen 16 MaxノートPCのメーカー公式ドライバー）。\nRSS OFF、Offloads OFFで非常に安定しているように見えます。このドライバーはRSSに対応していないようで、手動で有効化しようとしてもダメでした。しかしデフォルトではRSSがOFFでOffloadsがONになっており、これが以前のトラブルの原因だった可能性があります。\nWarzone Resurgenceのカジュアルと通常モードを10ラウンドほどプレイしましたが、通常のサーバーのデシンク以外は良好です。\n検証に使うには最悪なゲームですが、最近これしか遊んでいないので笑"
+      },
+      {
+        "id": "bb_p120962",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "私も高速インターネット環境になってから10年以上この問題に苦しめられていました。ネットワークカードが負荷に耐えきれず、CPUにも負担をかけていたのです。私の場合は、単純でありながら複雑な方法で解決しました。SQM CAKEをサポートするルーターを購入する（または既存のルーターにOpenWRTを書き込む）ことでSQMキューを設定したのです。"
+      },
+      {
+        "id": "bb_p121003",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "こんにちは、お邪魔してすみません。とても興味深いのですが、具体的に何をしたのか詳しく教えていただけますか？感謝します<3"
+      },
+      {
+        "id": "bb_p121063",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "こんにちは、SQMの具体的な設定構成を教えていただけますか？"
+      },
+      {
+        "id": "bb_p121145",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "queue type\nname=\"cake-down\" kind=cake cake-bandwidth=0bps cake-overhead=0\ncake-overhead-scheme=\"\" cake-rtt=50ms cake-diffserv=diffserv4\ncake-flowmode=dual-dsthost cake-nat=yes cake-wash=no\ncake-ack-filter=filter\nname=\"cake-up\" kind=cake cake-bandwidth=0bps cake-overhead=0\ncake-overhead-scheme=\"\" cake-rtt=50ms cake-diffserv=diffserv4\ncake-flowmode=dual-srchost cake-nat=yes cake-wash=no\ncake-ack-filter=filter\nqueue simple\nname=\"sqm-down\" target=ether1 parent=none packet-marks=\"\" priority=8/8\nqueue=cake-down/cake-down limit-at=0/0 max-limit=390M/390M\nburst-limit=0/0 burst-threshold=0/0 burst-time=0s/0s bucket-size=0.1/0.1\nname=\"sqm-up\" target=bridge parent=none packet-marks=\"\" priority=8/8\nqueue=cake-up/cake-up limit-at=0/0 max-limit=390M/390M burst-limit=0/0\nburst-threshold=0/0 burst-time=0s/0s bucket-size=0.1/0.1"
+      },
+      {
+        "id": "bb_p122709",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "まさにその通りです！\nリンク速度を2.5Gbpsや5Gbpsから10Mbps（ルーターの2.5Gbpsポートに接続したUSB Realtek 5Gbpsアダプターを使用）に変更したところ、PCの動作に大きな違いが出ました。\nまた、バッファを最高値に設定しないでください。不要な時にバッファミスを引き起こす可能性があります。タイムアウトが発生せず最高速度が出るまで値を変更し続けてみてください。"
+      },
+      {
+        "id": "bb_p122714",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "（返信: bb_p122709）これを試すには、イーサネットの先進的設定タブで「省電力イーサネット（Energy Efficient Ethernet）」や「Advanced EEE」を有効にする必要がありますか？"
+      },
+      {
+        "id": "bb_p122948",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "RealtekのPCIe LANアダプターとIntelのオンボードLANの両方を持っています。光回線は上下100Mbpsで、ジッター0.2、安定したピンにもかかわらず、どちらも入力遅延と敵より0.5秒遅れる通常のデシンクが発生していました。Intelオンボードを無効化しRealtek PCIeのみを使用しています。私の信じられないほど常識外れな解決策は、Windowsのネットワーク設定で「従量制課金接続」を有効にすることでした……この魔法のような設定で、エイムの浮遊感とデシンクの両方が解消されました。しばらく絶好調で、VALORANTのデスマッチで3連勝できました（イモータルから降格したアセンダント3ランクです）。また、私の環境では電源プランを高パフォーマンスにするよりバランスにした方が競技シューティングでのパフォーマンスが良いです。Win32PrioritySeparationも16進数の36に設定しています。NVCPはすべてデフォルト、スケーリングはアスペクト比維持のディスプレイ設定、V-Syncはゲーム内OFF、フレーム上限なし、Reflex ON+Boostです。\n数ヶ月の苛立ちの末、もはや藁にもすがる思いで何でも試していますが、この従量制課金接続の設定が永久に効果を保ってくれることを願っています。経過をまた報告します。"
+      },
+      {
+        "id": "bb_p122983",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "（返信: bb_p122948）それどうやって有効化するの？"
+      },
+      {
+        "id": "bb_p129760",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "私のRTL8125（Realtek）デシンク問題の解決策は、RealtekのNICドライバーを一切使わないことです。\nWindowsの標準ドライバーを使うのが鍵です。\nRevoUninstallerでRealtek NICドライバーをアンインストールし、すべて削除します。\nレジストリに移動：Computer\\HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsUpdate\nDWORD値を作成：ExcludeWUDriversInQualityUpdate = 1（Windowsによるドライバー自動更新を停止）\nNICドライバーが勝手にアップデートされないようにします。\n再起動します。\nオプショナル：システムによりますが、MSIモードを有効にし、詳細設定で優先度をOFFにします。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/bb_13429.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=Realtek%202.5GbE%20LAN%E3%81%A7%E8%B5%B7%E3%81%8D%E3%82%8B%E3%82%B2%E3%83%BC%E3%83%A0%E5%86%85%E3%81%AE%E6%95%B5%E3%81%8C%E6%AD%BB%E3%81%AA%E3%81%AA%E3%81%84%E5%BC%BE%E6%8A%9C%E3%81%91%E3%82%841%E7%A7%92%E3%81%AE%E9%81%85%E5%BB%B6%E5%95%8F%E9%A1%8C%E3%80%82%E6%B5%B7%E5%A4%96%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0%E3%81%A7%E3%81%AF%E5%85%AC%E5%BC%8F%E3%83%89%E3%83%A9%E3%82%A4%E3%83%90%E3%83%BC%E3%82%92%E5%89%8A%E3%82%8AWindows%E6%A8%99%E6%BA%96%E3%83%89%E3%83%A9%E3%82%A4%E3%83%90%E3%83%BC%E5%8C%96%E3%80%81RSS%E3%82%84%E5%90%84%E7%A8%AEOffload%E7%84%A1%E5%8A%B9%E5%8C%96%E3%80%81%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%AESQM%20CAKE%E5%B0%8E%E5%85%A5%E3%81%8C%E5%8A%87%E7%9A%84%E3%81%AA%E8%A7%A3%E6%B1%BA%E7%AD%96%E3%81%A8%E3%81%97%E3%81%A6%E5%A0%B1%E5%91%8A%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_13429.html",
+    "created_at": "2026-12-31T16:55:08.283542+00:00"
   }
 ]
