@@ -197800,5 +197800,391 @@
     "article_url": "https://aimswamp.com/articles/bb_13429.html",
     "x_intent_url": "https://x.com/intent/tweet?text=Realtek%202.5GbE%20LAN%E3%81%A7%E8%B5%B7%E3%81%8D%E3%82%8B%E3%82%B2%E3%83%BC%E3%83%A0%E5%86%85%E3%81%AE%E6%95%B5%E3%81%8C%E6%AD%BB%E3%81%AA%E3%81%AA%E3%81%84%E5%BC%BE%E6%8A%9C%E3%81%91%E3%82%841%E7%A7%92%E3%81%AE%E9%81%85%E5%BB%B6%E5%95%8F%E9%A1%8C%E3%80%82%E6%B5%B7%E5%A4%96%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0%E3%81%A7%E3%81%AF%E5%85%AC%E5%BC%8F%E3%83%89%E3%83%A9%E3%82%A4%E3%83%90%E3%83%BC%E3%82%92%E5%89%8A%E3%82%8AWindows%E6%A8%99%E6%BA%96%E3%83%89%E3%83%A9%E3%82%A4%E3%83%90%E3%83%BC%E5%8C%96%E3%80%81RSS%E3%82%84%E5%90%84%E7%A8%AEOffload%E7%84%A1%E5%8A%B9%E5%8C%96%E3%80%81%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%AESQM%20CAKE%E5%B0%8E%E5%85%A5%E3%81%8C%E5%8A%87%E7%9A%84%E3%81%AA%E8%A7%A3%E6%B1%BA%E7%AD%96%E3%81%A8%E3%81%97%E3%81%A6%E5%A0%B1%E5%91%8A%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_13429.html",
     "created_at": "2026-12-31T16:55:08.283542+00:00"
+  },
+  {
+    "id": "bb_14762",
+    "subreddit": "FPSAimTrainer",
+    "source": "Blur Busters Forums",
+    "op_author": "スレ主",
+    "op_flair": "",
+    "title_en": "Severe Imput Lag.Desync.Hitreg Issues in cs2 Reward offered",
+    "selftext_en": "Hi there, I might have an idea that could help with your network issue. I've been learning MikroTik RouterOS and have been getting great results with it for solving various network problems.\nJust to give you some context, I'm from the CIS region and I've already run multiple tests with other gamers here. They all report that the game (or online experience) has become much smoother and more stable after the mikrotik and his settings.\nHi. I'm also from the CIS and use a Mikrotik Hex, I also have a Hex S. Could you share your settings?",
+    "image_urls": [],
+    "score": 14,
+    "num_comments": 14,
+    "permalink": "https://forums.blurbusters.com/viewtopic.php?t=14762",
+    "comments": [
+      "[+1] Please do share your settings man, I happen to have a MikroTik router as well, RB4011iGS, RouterOS version 7.15.2.\nI haven't done much to it besides changing the order of the default ipv4 and ipv6 firewall rules to cut some negligible amount of latency.",
+      "[+1] Hi. I'm also from the CIS and use a Mikrotik Hex, I also have a Hex S. Could you share your settings?\nNot very active here. For contact details, see my profile.\nTrying different queues and bridge settings — already getting some positive outcomes.",
+      "[+1] I second this I also want the RouterOS settings you have I work with mikrotik for 15 years and I have like 10 different mtiks lying around.",
+      "[+1] try this at the bottom of your autoexec(or make an autoexec if you dont have one), if its anything net related this will solve it. if still inconsistent prob not (*only*) net issue, and something else it interfering aswell\nrate 512512\ncl_interp_simulationvars 0\ncl_hold_game_events_until_server_tick 1\nent_steadystate_enable 0;\n;sv_parallel_sendsnapshot 4\n;sv_parallel_checktransmit 1\n;sv_parallel_packentities 1\n;cl_parallel_readpacketentities true;\ncl_parallel_readpacketentities_threshold 0\nnet_allow_multicast 1;\nnet_option SendTimeSincePreviousPacket -1\nnet_option ECN 1\nnet_client_steamdatagram_enable_override 0\ncl_net_buffer_ticks 2\ncl_net_buffer_ticks_use_interp 1\ncl_tickpacket_desired_queuelength 2.680000\ncl_interp_ratio 1.976;\ncl_buffer_incoming_net_messages 0\n//cl_buffer_incoming_net_messages requires highly tuned settings that are isp/pc dependant\nsv_clockcorrection_msecs -46.875\ncl_clockdrift_max_ticks 1\n//try 0 or 2\nsv_late_commands_allowed -12\n//can also try -16\ncl_usercmd_max_per_movemsg 4\ncq_dilation_percentage 10\nsv_cq_trim_bloat_space 1\nsv_cq_trim_bloat_remainder 0\nsv_cq_trim_catchup_remainder 0\nsv_script_think_interval 0.000744\nsv_condense_late_buttons 1",
+      "[+1] I am gonna try this later but wouldn't net_buffer_ticks 2 introduce more network delay ?",
+      "[+1] Too many parameters with missing value explanation.\nDidnt know you can even set negative value for sv_clockcorrection_msecs, i play with zero (default is 30ms). It makes opponents a bit earlier visible but its a tradeoff, their movement is raw and harder to read, vs high pingers its nightmare. Great for awping, not so great for rifling. Dont see any difference between zero and higher negative value.\ncl_net_buffer_ticks 2 will put you 2 ticks behind other players (but the jitter will still usually be the same lol), cl_interp_ratio 1.976 why jesus? All the values are oddly and irrationally set imho, i dont see any logic there, all the parameters are looking random, dadaistic, not tuned to any meaningful result.\nSome commands are also for dota and not cs2.",
+      "[+1] phpBB [video]\nAll network settings are default, router settings are default, and there are no Windows tweaks.\nI play with a 100-150 ping on faceit.",
+      "[+1] Because your ping doesn’t jump up and down it’s stable, that’s why.",
+      "[+1] Have u fixed your issue or still?",
+      "[+1] Keep cables separated: Make sure your power cable isn’t touching or wrapped together with the video cable, mouse cables nothing. One stupid think i wrap mine with staniol, Power lines can induce electromagnetic interference, use ferrite magnets in all cables, sometimes shows up as small signal delays or flickering, especially on high refresh rate monitors.\nDisplayPort cable: Use a DisplayPort 1.4 certified cable, not newer “2.0” ones. The reason is simple — some higher-bandwidth or mismatched cables can introduce processing lag inside the monitor, depending on how it handles the signal.\nTest your DP cable: Always test the DisplayPort cable on each GPU ports. Some graphics cards output slightly different signal strengths or timings, so it’s good to verify that your specific cable–GPU–monitor combination runs clean.\nDedicated PCIe cards: It really helps to have a separate PCI-Express USB controller and also a dedicated PCIe network card. That way, USB and network traffic aren’t sharing the same internal bus, which can reduce micro-stutters or latency spikes under load.",
+      "[+1] I don't know your budget, but you can try a Vatrer 12V 300Ah LiFePO4 battery paired with a pure sine wave, low-frequency inverter. Avoid high-frequency inverters because they tend to produce more EMI noise and offer less surge protection.",
+      "[+1] Hello Im having similar issues. Any updates?",
+      "[+1] Have you tried solo monitor.",
+      "[+1] I have the same mobo and cpu. Nothing but no regs in Val and everyone kills me instantly. I uninstalled vanguard mid game and reinstalled + restarted pc. The desync went away for about 60 seconds and came back. I think it’s an unresolved issues with our fTPM."
+    ],
+    "comment_tree": [
+      {
+        "id": "bb_p119765",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Please do share your settings man, I happen to have a MikroTik router as well, RB4011iGS, RouterOS version 7.15.2.\nI haven't done much to it besides changing the order of the default ipv4 and ipv6 firewall rules to cut some negligible amount of latency.",
+        "body_ja": "ぜひ設定を共有してください！私もちょうどMikroTikルーター（RB4011iGS、RouterOSバージョン7.15.2）を使っているんです。デフォルトのIPv4とIPv6ファイアウォールルールの順番を入れ替えて極小の遅延を削ったくらいで、まだあまり手をつけていないんですよね。"
+      },
+      {
+        "id": "bb_p119771",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Hi. I'm also from the CIS and use a Mikrotik Hex, I also have a Hex S. Could you share your settings?\nNot very active here. For contact details, see my profile.\nTrying different queues and bridge settings — already getting some positive outcomes.",
+        "body_ja": "こんにちは。私もCIS出身でMikroTik hEXを使っていて、hEX Sも持っています。設定を共有してもらえますか？連絡先はプロフィールに記載しています。色々なキューやブリッジ設定を試しているところで、すでにいくつか良い結果が出始めています。"
+      },
+      {
+        "id": "bb_p119773",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I second this I also want the RouterOS settings you have I work with mikrotik for 15 years and I have like 10 different mtiks lying around.",
+        "body_ja": "私も同感です。そのRouterOS設定が欲しいです。MikroTikを15年扱っていて、手元に10台くらい転がっていますので。"
+      },
+      {
+        "id": "bb_p119786",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "try this at the bottom of your autoexec(or make an autoexec if you dont have one), if its anything net related this will solve it. if still inconsistent prob not (*only*) net issue, and something else it interfering aswell\nrate 512512\ncl_interp_simulationvars 0\ncl_hold_game_events_until_server_tick 1\nent_steadystate_enable 0;\n;sv_parallel_sendsnapshot 4\n;sv_parallel_checktransmit 1\n;sv_parallel_packentities 1\n;cl_parallel_readpacketentities true;\ncl_parallel_readpacketentities_threshold 0\nnet_allow_multicast 1;\nnet_option SendTimeSincePreviousPacket -1\nnet_option ECN 1\nnet_client_steamdatagram_enable_override 0\ncl_net_buffer_ticks 2\ncl_net_buffer_ticks_use_interp 1\ncl_tickpacket_desired_queuelength 2.680000\ncl_interp_ratio 1.976;\ncl_buffer_incoming_net_messages 0\n//cl_buffer_incoming_net_messages requires highly tuned settings that are isp/pc dependant\nsv_clockcorrection_msecs -46.875\ncl_clockdrift_max_ticks 1\n//try 0 or 2\nsv_late_commands_allowed -12\n//can also try -16\ncl_usercmd_max_per_movemsg 4\ncq_dilation_percentage 10\nsv_cq_trim_bloat_space 1\nsv_cq_trim_bloat_remainder 0\nsv_cq_trim_catchup_remainder 0\nsv_script_think_interval 0.000744\nsv_condense_late_buttons 1\nengine_allow_multiple_simulates_per_frame 1\nengine_allow_multiple_ticks_per_frame 1\nengine_max_ticks_to_simulate 1\nengine_accurate_input_processing_delta_time 1\nengine_client_tick_pad_enable 1\nupdate_voices_low_priority true\nnet_use_delta_property_fastpath 2\nsv_merge_changes_after_tick_with_calcdelta 1\nsv_predictable_damage_tag_ticks 2\nnet_p2p_listen_dedicated 1\nanimgraph_verify_dirty_netvar_optimization 1\nnet_option OutOfOrderCorrectionWindowMicroseconds 15\nengine_low_latency_sleep_after_client_tick 0",
+        "body_ja": "autoexecの最下部にこれを入れて試してみてください（無ければ作成してください）。ネットワーク関連の問題ならこれで解決するはずです。もしこれでも不安定ならネットワーク（だけ）の問題ではなく、何か他の要因も干渉しています。\nrate 512512\ncl_interp_simulationvars 0\ncl_hold_game_events_until_server_tick 1\nent_steadystate_enable 0;\n;sv_parallel_sendsnapshot 4\n;sv_parallel_checktransmit 1\n;sv_parallel_packentities 1\n;cl_parallel_readpacketentities true;\ncl_parallel_readpacketentities_threshold 0\nnet_allow_multicast 1;\nnet_option SendTimeSincePreviousPacket -1\nnet_option ECN 1\nnet_client_steamdatagram_enable_override 0\ncl_net_buffer_ticks 2\ncl_net_buffer_ticks_use_interp 1\ncl_tickpacket_desired_queuelength 2.680000\ncl_interp_ratio 1.976;\ncl_buffer_incoming_net_messages 0\n//cl_buffer_incoming_net_messages はISPやPC環境に応じた高度な調整が必要です\nsv_clockcorrection_msecs -46.875\ncl_clockdrift_max_ticks 1\n//0 または 2 も試してみてください\nsv_late_commands_allowed -12\n// -16 も試せます\ncl_usercmd_max_per_movemsg 4\ncq_dilation_percentage 10\nsv_cq_trim_bloat_space 1\nsv_cq_trim_bloat_remainder 0\nsv_cq_trim_catchup_remainder 0\nsv_script_think_interval 0.000744\nsv_condense_late_buttons 1\nengine_allow_multiple_simulates_per_frame 1\nengine_allow_multiple_ticks_per_frame 1\nengine_max_ticks_to_simulate 1\nengine_accurate_input_processing_delta_time 1\nengine_client_tick_pad_enable 1\nupdate_voices_low_priority true\nnet_use_delta_property_fastpath 2\nsv_merge_changes_after_tick_with_calcdelta 1\nsv_predictable_damage_tag_ticks 2\nnet_p2p_listen_dedicated 1\nanimgraph_verify_dirty_netvar_optimization 1\nnet_option OutOfOrderCorrectionWindowMicroseconds 15\nengine_low_latency_sleep_after_client_tick 0"
+      },
+      {
+        "id": "bb_p119818",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I am gonna try this later but wouldn't net_buffer_ticks 2 introduce more network delay ?",
+        "body_ja": "後で試してみようと思いますが、`net_buffer_ticks 2` にすると逆にネットワーク遅延が増加しませんか？"
+      },
+      {
+        "id": "bb_p119897",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Too many parameters with missing value explanation.\nDidnt know you can even set negative value for sv_clockcorrection_msecs, i play with zero (default is 30ms). It makes opponents a bit earlier visible but its a tradeoff, their movement is raw and harder to read, vs high pingers its nightmare. Great for awping, not so great for rifling. Dont see any difference between zero and higher negative value.\ncl_net_buffer_ticks 2 will put you 2 ticks behind other players (but the jitter will still usually be the same lol), cl_interp_ratio 1.976 why jesus? All the values are oddly and irrationally set imho, i dont see any logic there, all the parameters are looking random, dadaistic, not tuned to any meaningful result.\nSome commands are also for dota and not cs2.",
+        "body_ja": "値の説明が欠けているパラメータが多すぎますね。`sv_clockcorrection_msecs` に負の値を設定できることすら知りませんでした。私は0でプレイしています（デフォルトは30ms）。0にすると敵が少し早く視認できるようになりますが、トレードオフとして敵の動きがカクついて読みづらくなり、高Pingプレイヤー相手だと地獄です。AWPには最適ですが、ライフルには向いていません。0とそれ以下の負の値で違いは見られませんでした。`cl_net_buffer_ticks 2` は他プレイヤーより2ティック遅れることになりますし、`cl_interp_ratio 1.976` とかもなぜその数値なのか疑問です。正直どれもランダムで脈絡のない設定に見え、意味のある調整がされているとは思えません。一部Dota用のコマンドも混ざっていますし。"
+      },
+      {
+        "id": "bb_p119898",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "phpBB [video]\nAll network settings are default, router settings are default, and there are no Windows tweaks.\nI play with a 100-150 ping on faceit.",
+        "body_ja": "（動画リンク）ネットワーク設定もルーター設定もデフォルトで、Windowsのチューニングも一切していません。FACEITでPing 100〜150でプレイしていますが問題ないです。"
+      },
+      {
+        "id": "bb_p119902",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Because your ping doesn’t jump up and down it’s stable, that’s why.",
+        "body_ja": "それはあなたのPingが上下に跳ねず、安定しているからですよ。だから問題ないんです。"
+      },
+      {
+        "id": "bb_p119970",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Have u fixed your issue or still?",
+        "body_ja": "問題は解決しましたか？それともまだ続いていますか？"
+      },
+      {
+        "id": "bb_p120003",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Keep cables separated: Make sure your power cable isn’t touching or wrapped together with the video cable, mouse cables nothing. One stupid think i wrap mine with staniol, Power lines can induce electromagnetic interference, use ferrite magnets in all cables, sometimes shows up as small signal delays or flickering, especially on high refresh rate monitors.\nDisplayPort cable: Use a DisplayPort 1.4 certified cable, not newer “2.0” ones. The reason is simple — some higher-bandwidth or mismatched cables can introduce processing lag inside the monitor, depending on how it handles the signal.\nTest your DP cable: Always test the DisplayPort cable on each GPU ports. Some graphics cards output slightly different signal strengths or timings, so it’s good to verify that your specific cable–GPU–monitor combination runs clean.\nDedicated PCIe cards: It really helps to have a separate PCI-Express USB controller and also a dedicated PCIe network card. That way, USB and network traffic aren’t sharing the same internal bus, which can reduce micro-stutters or latency spikes under load.\nGrounding and stability: On the back metal plate of the case, it might sound silly, but you can attach two small ground wires that physically touch the chassis. This helps with static discharge and keeps electrical potential even across the system,\nStable power: Use a high-quality surge protector or voltage stabilizer — ideally a medical-grade or professional one that keeps power clean and steady.\nMake sure everything is connected through that same stabilizer: the PC, monitor, and router. Having all of them on the same stable power source eliminates potential ground loops and voltage fluctuations that can cause signal instability or added latency.\nFollow also this guide\nhttps://docs.google.com/document/d/1ILu ... p=drivesdk",
+        "body_ja": "ケーブル類を離す：電源ケーブルが映像ケーブルやマウスケーブル等と接触したり巻き付いたりしないようにしてください。電源線は電磁干渉を引き起こす可能性があるため、フェライトコアを装着しましょう。高リフレッシュレートモニターでは微小な信号遅延やチラつきとして現れます。DisplayPortケーブル：DP 2.0ではなくDP 1.4認定ケーブルを使ってください。帯域の合わないケーブルはモニター内部で処理ラグを生むことがあります。DPケーブルのテスト：グラボの各ポートに挿してテストしてください。ポートによって信号強度がわずかに異なります。専用PCIeカード：USBカードやLANカードをPCIe拡張カードとして独立させると、内部バスの帯域競合が減りマイクロスタッターが軽減されます。接地と安定性：ケース背面に接地線を付けて静電気を逃がすのも有効です。安定した電源：医療用などの高品質なノイズフィルター付き電源タップ（クリーン電源）を使い、PC・モニター・ルーターを全て同じ電源から取るとグランドループを防げます。添付のガイドも参考にしてください。"
+      },
+      {
+        "id": "bb_p129079",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I don't know your budget, but you can try a Vatrer 12V 300Ah LiFePO4 battery paired with a pure sine wave, low-frequency inverter. Avoid high-frequency inverters because they tend to produce more EMI noise and offer less surge protection.",
+        "body_ja": "予算が許すなら、Vatrer 12V 300Ah LiFePO4バッテリーと正弦波・低周波インバーターの組み合わせを試してみてください。高周波インバーターはEMIノイズが多く、サージ保護能力も低いので避けるべきです。"
+      },
+      {
+        "id": "bb_p129122",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Hello Im having similar issues. Any updates?",
+        "body_ja": "こんにちは、私も同じような問題に悩まされています。何か進展はありましたか？"
+      },
+      {
+        "id": "bb_p129188",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "Have you tried solo monitor.",
+        "body_ja": "シングルモニター環境だけで試したことはありますか？"
+      },
+      {
+        "id": "bb_p129784",
+        "parent_id": null,
+        "depth": 0,
+        "author": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "body_en": "I have the same mobo and cpu. Nothing but no regs in Val and everyone kills me instantly. I uninstalled vanguard mid game and reinstalled + restarted pc. The desync went away for about 60 seconds and came back. I think it’s an unresolved issues with our fTPM.",
+        "body_ja": "私も同じマザーボードとCPUを使っていますが、VALORANTで弾が全く当たらない（ノーレジ）状態になり、即死させられます。試合中にVanguardをアンインストールして再インストール＆PC再起動をしたら約60秒間だけ同期ズレが治りましたが、また元に戻りました。fTPMに関する未解決の不具合が原因ではないかと思っています。"
+      }
+    ],
+    "title_ja": "CS2の深刻なインプットラグと同期ズレ問題：ルーター設定やノイズ対策による解決アプローチ",
+    "hook_ja": "CS2やVALORANTで発生する深刻なヒットレジ遅延や同期ズレ（Desync）に対する海外コミュニティの議論です。MikroTikルーターのQoS調整から電磁ノイズ（EMI）対策まで、様々な視点から検証が行われています。",
+    "op_post_ja": "こんにちは。あなたのネットワーク問題を解決するのに役立つアイデアがあるかもしれません。私はMikroTik RouterOSについて学んでおり、様々なネットワーク問題を解決する上で非常に素晴らしい結果を得ています。\n状況を説明すると、私はCIS地域出身で、すでに地元の他のゲーマーたちと何度もテストを行いました。全員がMikroTikと私の設定を適用した後、ゲーム（オンライン体験全般）が遥かにスムーズかつ安定したと報告しています。\n追記：私もCIS出身でMikroTik hEXを使っており、hEX Sも所有しています。設定を共有してもらえませんか？",
+    "consensus_points": [
+      "ネットワークの安定性が最優先であり、Pingの数値そのものよりもパケットジッターの排除が撃ち合いの同期ズレ解消に直結する",
+      "ゲーム内のコンソールコマンドによる無理な補正値変更は、環境によって逆効果や無意味になる場合が多い",
+      "電源環境やケーブル類の電磁ノイズ（EMI）干渉、接地状態がシステムの微細な遅延やスタッターの原因になり得る"
+    ],
+    "detailed_analysis_ja": "【1. ネットワークキューイングとルーター最適化】\nCS2などの競技用FPSにおいて、ネットワークの遅延や同期ズレ（Desync）はプレイヤースキルに直接影響を及ぼします。海外フォーラムでは、MikroTik等のプロ向けルーターに搭載されている「RouterOS」を用い、QoS（Quality of Service）やCAKE（Common Applications Kept Enhanced）といったキューイングアルゴリズムを適応させることで、パケットの溜まり込み（バッファブロート）を抑え、ジッターを最小限に抑える手法が推奨されています。\n\n【2. CS2コンソールコマンドと補正機能の注意点】\nネットコードに関連するコンソール設定（`cl_net_buffer_ticks` や `sv_clockcorrection_msecs` など）を極端な数値に変更する試みも見られますが、サーバー側とクライアント側の補正処理に矛盾が生じるリスクがあります。一部の数値を過剰に下げると、AWPなどの単発射撃では相手が早く見えやすくなる反面、ライフルでの追従性低下やパケット損失時の不快感が増すというトレードオフが存在するため、デフォルト維持または慎重な調整が推奨されます。\n\n【3. 電源品質とEMI（電磁干渉）の物理的対策】\nシステム的な設定以外にも、電源ラインやケーブル間の電磁干渉（EMI）が入力遅延や画面のスタッターを引き起こす可能性が指摘されています。電源ケーブルと映像/デバイスケーブルの分離、フェライトコアの装着、アース線の確実な接地、安定した電源供給（UPSやバッテリーシステム）といったハードウェア面の環境整備も、ネットワークとシステム遅延の根本的な安定化に貢献します。",
+    "devices": [],
+    "x_main_post": "CS2やVALORANTの弾が当たらない同期ズレ問題！\n海外フォーラムではネットコードコマンドの乱用よりも、ルーターのQoS調整によるパケット安定化や、電源・ケーブルのノイズ対策による遅延カットが強く推奨されています。",
+    "x_reply_post": "スレッド全訳・海外コメントはこちら👇\n{{ARTICLE_URL}}",
+    "short_script": [
+      {
+        "speaker": "zundamon",
+        "text": "CS2で弾が当たらない気がするのだ！",
+        "caption": "弾が当たらない？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "それ、同期ズレや遅延が原因かもしれないよ！海外でも大議論になってるんだよね。",
+        "caption": "原因は同期ズレかも"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "ネット設定を変えれば直るのだ？",
+        "caption": "設定変更で直る？"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "コマンドをいじるよりルーターのQoS設定でパケットを安定させる方が効果的なんだよ！",
+        "caption": "ルーターのQoSが有効"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "電源ケーブルと通信線を離してノイズ対策するのも推奨されてるんだよね！",
+        "caption": "ケーブルのノイズ対策"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "配線や電源の安定化も大事なのだね！",
+        "caption": "配線環境も重要！"
+      },
+      {
+        "speaker": "tsumugi",
+        "text": "極端なコンソール設定は逆効果になることもあるから注意してね！",
+        "caption": "無理な設定は注意"
+      },
+      {
+        "speaker": "zundamon",
+        "text": "登場デバイスやスレ全訳はプロフィールのリンクにあるのだ！",
+        "caption": "詳細はプロフのリンクへ"
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "bb_p119765",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー1",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ぜひ設定を共有してください！私もちょうどMikroTikルーター（RB4011iGS、RouterOSバージョン7.15.2）を使っているんです。デフォルトのIPv4とIPv6ファイアウォールルールの順番を入れ替えて極小の遅延を削ったくらいで、まだあまり手をつけていないんですよね。"
+      },
+      {
+        "id": "bb_p119771",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー2",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "こんにちは。私もCIS出身でMikroTik hEXを使っていて、hEX Sも持っています。設定を共有してもらえますか？連絡先はプロフィールに記載しています。色々なキューやブリッジ設定を試しているところで、すでにいくつか良い結果が出始めています。"
+      },
+      {
+        "id": "bb_p119773",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "私も同感です。そのRouterOS設定が欲しいです。MikroTikを15年扱っていて、手元に10台くらい転がっていますので。"
+      },
+      {
+        "id": "bb_p119786",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー4",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "autoexecの最下部にこれを入れて試してみてください（無ければ作成してください）。ネットワーク関連の問題ならこれで解決するはずです。もしこれでも不安定ならネットワーク（だけ）の問題ではなく、何か他の要因も干渉しています。\nrate 512512\ncl_interp_simulationvars 0\ncl_hold_game_events_until_server_tick 1\nent_steadystate_enable 0;\n;sv_parallel_sendsnapshot 4\n;sv_parallel_checktransmit 1\n;sv_parallel_packentities 1\n;cl_parallel_readpacketentities true;\ncl_parallel_readpacketentities_threshold 0\nnet_allow_multicast 1;\nnet_option SendTimeSincePreviousPacket -1\nnet_option ECN 1\nnet_client_steamdatagram_enable_override 0\ncl_net_buffer_ticks 2\ncl_net_buffer_ticks_use_interp 1\ncl_tickpacket_desired_queuelength 2.680000\ncl_interp_ratio 1.976;\ncl_buffer_incoming_net_messages 0\n//cl_buffer_incoming_net_messages はISPやPC環境に応じた高度な調整が必要です\nsv_clockcorrection_msecs -46.875\ncl_clockdrift_max_ticks 1\n//0 または 2 も試してみてください\nsv_late_commands_allowed -12\n// -16 も試せます\ncl_usercmd_max_per_movemsg 4\ncq_dilation_percentage 10\nsv_cq_trim_bloat_space 1\nsv_cq_trim_bloat_remainder 0\nsv_cq_trim_catchup_remainder 0\nsv_script_think_interval 0.000744\nsv_condense_late_buttons 1\nengine_allow_multiple_simulates_per_frame 1\nengine_allow_multiple_ticks_per_frame 1\nengine_max_ticks_to_simulate 1\nengine_accurate_input_processing_delta_time 1\nengine_client_tick_pad_enable 1\nupdate_voices_low_priority true\nnet_use_delta_property_fastpath 2\nsv_merge_changes_after_tick_with_calcdelta 1\nsv_predictable_damage_tag_ticks 2\nnet_p2p_listen_dedicated 1\nanimgraph_verify_dirty_netvar_optimization 1\nnet_option OutOfOrderCorrectionWindowMicroseconds 15\nengine_low_latency_sleep_after_client_tick 0"
+      },
+      {
+        "id": "bb_p119818",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー3",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "後で試してみようと思いますが、`net_buffer_ticks 2` にすると逆にネットワーク遅延が増加しませんか？"
+      },
+      {
+        "id": "bb_p119897",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー5",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "値の説明が欠けているパラメータが多すぎますね。`sv_clockcorrection_msecs` に負の値を設定できることすら知りませんでした。私は0でプレイしています（デフォルトは30ms）。0にすると敵が少し早く視認できるようになりますが、トレードオフとして敵の動きがカクついて読みづらくなり、高Pingプレイヤー相手だと地獄です。AWPには最適ですが、ライフルには向いていません。0とそれ以下の負の値で違いは見られませんでした。`cl_net_buffer_ticks 2` は他プレイヤーより2ティック遅れることになりますし、`cl_interp_ratio 1.976` とかもなぜその数値なのか疑問です。正直どれもランダムで脈絡のない設定に見え、意味のある調整がされているとは思えません。一部Dota用のコマンドも混ざっていますし。"
+      },
+      {
+        "id": "bb_p119898",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー6",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "（動画リンク）ネットワーク設定もルーター設定もデフォルトで、Windowsのチューニングも一切していません。FACEITでPing 100〜150でプレイしていますが問題ないです。"
+      },
+      {
+        "id": "bb_p119902",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー7",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "それはあなたのPingが上下に跳ねず、安定しているからですよ。だから問題ないんです。"
+      },
+      {
+        "id": "bb_p119970",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー8",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "問題は解決しましたか？それともまだ続いていますか？"
+      },
+      {
+        "id": "bb_p120003",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー9",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "ケーブル類を離す：電源ケーブルが映像ケーブルやマウスケーブル等と接触したり巻き付いたりしないようにしてください。電源線は電磁干渉を引き起こす可能性があるため、フェライトコアを装着しましょう。高リフレッシュレートモニターでは微小な信号遅延やチラつきとして現れます。DisplayPortケーブル：DP 2.0ではなくDP 1.4認定ケーブルを使ってください。帯域の合わないケーブルはモニター内部で処理ラグを生むことがあります。DPケーブルのテスト：グラボの各ポートに挿してテストしてください。ポートによって信号強度がわずかに異なります。専用PCIeカード：USBカードやLANカードをPCIe拡張カードとして独立させると、内部バスの帯域競合が減りマイクロスタッターが軽減されます。接地と安定性：ケース背面に接地線を付けて静電気を逃がすのも有効です。安定した電源：医療用などの高品質なノイズフィルター付き電源タップ（クリーン電源）を使い、PC・モニター・ルーターを全て同じ電源から取るとグランドループを防げます。添付のガイドも参考にしてください。"
+      },
+      {
+        "id": "bb_p129079",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー10",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "予算が許すなら、Vatrer 12V 300Ah LiFePO4バッテリーと正弦波・低周波インバーターの組み合わせを試してみてください。高周波インバーターはEMIノイズが多く、サージ保護能力も低いので避けるべきです。"
+      },
+      {
+        "id": "bb_p129122",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー11",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "こんにちは、私も同じような問題に悩まされています。何か進展はありましたか？"
+      },
+      {
+        "id": "bb_p129188",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー12",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "シングルモニター環境だけで試したことはありますか？"
+      },
+      {
+        "id": "bb_p129784",
+        "parent_id": null,
+        "depth": 0,
+        "speaker": "海外ユーザー13",
+        "flair": "",
+        "is_op": false,
+        "score": 1,
+        "text": "私も同じマザーボードとCPUを使っていますが、VALORANTで弾が全く当たらない（ノーレジ）状態になり、即死させられます。試合中にVanguardをアンインストールして再インストール＆PC再起動をしたら約60秒間だけ同期ズレが治りましたが、また元に戻りました。fTPMに関する未解決の不具合が原因ではないかと思っています。"
+      }
+    ],
+    "status": "draft",
+    "x_posted": false,
+    "article_url": "https://aimswamp.com/articles/bb_14762.html",
+    "x_intent_url": "https://x.com/intent/tweet?text=CS2%E3%82%84VALORANT%E3%81%AE%E5%BC%BE%E3%81%8C%E5%BD%93%E3%81%9F%E3%82%89%E3%81%AA%E3%81%84%E5%90%8C%E6%9C%9F%E3%82%BA%E3%83%AC%E5%95%8F%E9%A1%8C%EF%BC%81%0A%E6%B5%B7%E5%A4%96%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0%E3%81%A7%E3%81%AF%E3%83%8D%E3%83%83%E3%83%88%E3%82%B3%E3%83%BC%E3%83%89%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E4%B9%B1%E7%94%A8%E3%82%88%E3%82%8A%E3%82%82%E3%80%81%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%AEQoS%E8%AA%BF%E6%95%B4%E3%81%AB%E3%82%88%E3%82%8B%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E5%AE%89%E5%AE%9A%E5%8C%96%E3%82%84%E3%80%81%E9%9B%BB%E6%BA%90%E3%83%BB%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%81%AE%E3%83%8E%E3%82%A4%E3%82%BA%E5%AF%BE%E7%AD%96%E3%81%AB%E3%82%88%E3%82%8B%E9%81%85%E5%BB%B6%E3%82%AB%E3%83%83%E3%83%88%E3%81%8C%E5%BC%B7%E3%81%8F%E6%8E%A8%E5%A5%A8%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%0A%0A%E5%85%A8%E8%A8%B3%E3%83%BB%E8%A9%B3%E7%B4%B0%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%0Ahttps%3A//aimswamp.com/articles/bb_14762.html",
+    "created_at": "2027-01-01T17:05:20.450822+00:00"
   }
 ]
